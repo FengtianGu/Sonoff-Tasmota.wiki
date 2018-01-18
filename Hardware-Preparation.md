@@ -44,7 +44,7 @@ If everything went well, you are now in Flash Mode and ready to continue with th
 Check the module specific instructions and restrictions documented in the **device specific articles linked in the menu on the right** 🡺
 
 * [Sonoff Basic](Sonoff-Basic#serial-connection)
-* [Sonoff Dual](Sonoff-Dual)
+* [Sonoff Dual](Sonoff-Dual-and-Dual-R2#serial-connection)
 * [Sonoff RF](Sonoff-RF#serial-connection)
 * [Sonoff Pow](Sonoff-Pow)
 * [Sonoff Touch](Sonoff-Touch)
