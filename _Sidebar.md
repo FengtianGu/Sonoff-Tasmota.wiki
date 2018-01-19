@@ -55,6 +55,7 @@
 - [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/BrettSheleski/sonoff-tasmota.src/readme.md)
 - [**Secure Setup**](Securing-your-IoT-from-hacking)
 - [**IP-Symcon**](IP-Symcon)
+- [**SonWEB**](https://github.com/arendst/Sonoff-Tasmota/wiki/SonWEB)
 
 **Other Integrations**
 - [**OctoPrint**](https://github.com/arendst/Sonoff-Tasmota/wiki/Octoprint)
