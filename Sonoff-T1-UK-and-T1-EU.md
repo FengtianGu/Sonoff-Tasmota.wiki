@@ -97,6 +97,14 @@ The front circuit board should be disconnected from the rear relay board to prev
 
 Tasmota can then be flashed and configured as usual. Once booted, the module type will need to be configured to a T1 1/2/3CH.
 
+
+DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
+
+## 433MHz remote
+
+The Tasmota firmware is compatible with the RF remote feature built in to the T1 modules. 
+Pairing a new remote is the same procedure as a stock Sonoff, I.E. hold the desired button on your sonoff until you are given 2 beeps (approx 7 seconds), press the button on your RF remote. The Sonoff will beep to confirm the pairing.
+
 ## Circuit
 I tried to reverse engineer the circuit and I noticed:
 
@@ -132,9 +140,12 @@ P1,6 ESP8285 EXT_RSTB (RESET)
 ## Known so far
 * It seems that the state of the 3 relays are saved inside the EFM8BB1, and not inside the ESP8285.
 * When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress. There is no serial data, that i have seen at all.
+* 433MHz remotes are compatible with the Tasmota firmware
+* DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
+
+
 
 ## Unknown so far
 
 * How does the ESP8285 change and read the the state inside EFM8BB1. We only know that the ESP8285 can read if button is pressed or not, but now how the ESP8285 changes or reads the state.  
-* Is the 433MHz remote function supported? I suspect it is as it is not managed by the ESP
 
