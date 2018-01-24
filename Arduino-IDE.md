@@ -25,7 +25,7 @@ If not available copy from the Tasmota release Source code folder *arduino\versi
 Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.3.0* file *boards.txt* with the Tasmota Source code file *arduino\version 2.3.0\boards.txt*.
 
 #### ESP8266 Board version 2.4.0
-Remove default compile options for floating point printf and scanf which are not being used by Tasmota and save 15k code space. Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.3.0* file *platform.txt* with the Tasmota Source code file *arduino\version 2.4.0\platform.txt*.
+To remove default compile options for floating point ``printf`` and ``scanf`` which are not being used by Tasmota and save 15k code space replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.3.0* file *platform.txt* with the Tasmota Source code file *arduino\version 2.4.0\platform.txt*.
 
 #### For all versions
 Copy all files from the Tasmota release Source code folder *lib* into your *sketchbook\libraries* folder.
