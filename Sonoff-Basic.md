@@ -25,3 +25,4 @@ For flashing the sonoff basic V1.1, please hold the button while connecting the 
 * GPIO 14 - Below GND PIN
 
 ![](http://tinkerman.cat/wp-content/uploads/2016/06/pinout_back.jpg)
+![](https://cdn.instructables.com/F8Q/0U89/J1WEQK7J/F8Q0U89J1WEQK7J.MEDIUM.jpg)
