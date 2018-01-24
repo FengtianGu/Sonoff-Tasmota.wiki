@@ -74,27 +74,27 @@ https://home-assistant.io/components/light.mqtt/
 
 Edit `automations.yaml` and add:
 ```
-- alias: "HA power state after start-up"
+- alias: "Power state on HA start-up"
   trigger:
     platform: homeassistant
     event: start
   action:
-    service: mqtt.publish
-    data:
-      topic: "cmnd/sonoffs/power1"
-      payload: ""
-    service: mqtt.publish
-    data:
-      topic: "cmnd/sonoffs/power2"
-      payload: ""
-    service: mqtt.publish
-    data:
-      topic: "cmnd/sonoffs/power3"
-      payload: ""
-    service: mqtt.publish
-    data:
-      topic: "cmnd/sonoffs/power4"
-      payload: "" 
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/power1"
+        payload: ""
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/power2"
+        payload: ""
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/Power3"
+        payload: "" 
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/power4"
+        payload: ""
 ```
 
 ## DHT22 sensor
