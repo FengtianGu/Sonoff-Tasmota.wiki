@@ -70,6 +70,33 @@ https://home-assistant.io/components/switch.mqtt/
 
 https://home-assistant.io/components/light.mqtt/
 
+## Power state on start-up without retain option
+
+Edit `automations.yaml` and add:
+```
+- alias: "HA power state after start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    service: mqtt.publish
+    data:
+      topic: "cmnd/sonoffs/power1"
+      payload: ""
+    service: mqtt.publish
+    data:
+      topic: "cmnd/sonoffs/power2"
+      payload: ""
+    service: mqtt.publish
+    data:
+      topic: "cmnd/sonoffs/power3"
+      payload: ""
+    service: mqtt.publish
+    data:
+      topic: "cmnd/sonoffs/power4"
+      payload: "" 
+```
+
 ## DHT22 sensor
 
 ### Periodical updates
