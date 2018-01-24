@@ -32,21 +32,7 @@ Copy the Tasmota release Source code folder *sonoff* to your *sketchbook*.
 ## Configure Arduino IDE
 
 Select ``Tools`` and verify the following settings for **All Tasmota devices**:
-```
-Board: "Generic ESP8266 Module"  <<<<!!!!
-Flash Mode: "DOUT"  <<<<!!!!
-Flash Size: "1M (no SPIFFS)"  <<<<!!!!
-Debug Port: "Disabled"
-Debug Level: "None"
-LwIP Variant: "v2 Prebuilt (MSS=536)"
-Reset Method: "ck"
-Crystal Frequency: "26 MHz"
-Flash Frequency: "40MHz"
-Upload Using: "Serial"
-CPU Frequency: "80 MHz"
-Upload Speed: "115200"
-Port: Your COM port connected to sonoff
-```
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide2.PNG" width="250" />
 
 ### Optional: Prepare for OTA upload
 Tasmota release Source code provides scripts to be installed in the Arduino IDE and your webserver to copy the compiled binary to your webserver. This webserver can then provide the firmware via OTA to the device.
