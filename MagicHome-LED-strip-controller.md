@@ -52,4 +52,4 @@ Due to variants, you can configure:
 
 
 Variant without Rx/Tx pads:
-![](https://bytebucket.org/xoseperez/espurna/wiki/images/flashing/ledcontroller-20-flash.jpg?rev=d9ba29098b873a331c76b1b8c4ac2614e1b4022e)
+![](https://raw.githubusercontent.com/wiki/xoseperez/espurna/images/flashing/ledcontroller-20-flash.jpg)
