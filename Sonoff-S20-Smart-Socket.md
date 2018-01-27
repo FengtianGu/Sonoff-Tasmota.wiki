@@ -47,24 +47,10 @@ O   - TXD
 
  
 
-<img alt="SonoffSC" src="http://tinkerman.cat/wp-content/uploads/2016/07/20160722_195356x-624x415.jpg" align="right" />
-I the info above correct? This picture of version 1.0 board suggests that the order is GND, TX, RX, and VCC.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+<img alt="SonoffSC" src="http://tinkerman.cat/wp-content/uploads/2016/07/20160722_195356x-624x415.jpg"/>
+
+Is the info above correct? The holes are unmarked on my EU version 1.3 board, but this picture of the version 1.0 board suggests that the order is GND, TX, RX, and VCC.
+
 Connected?
 Hold the little button pressed while connecting the USB cable to your Notebook, PC etc.
 after ca. 2 sec. let go of the button.
