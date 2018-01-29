@@ -450,6 +450,7 @@ SetOption17 |                | Reserved
 SetOption18 |                | Show Signal Light state - currently used with CO2 sensors only
 SetOption18 | 0 / off        | (default) Disable signal light
 SetOption18 | 1 / on         | Enable signal light
+SetOption19 | 1 / on         | Enable Home-Assistant automatic discovery
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
