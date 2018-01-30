@@ -1,3 +1,14 @@
+### 20180120 - 5.11.1d - MQTT device discovery
+
+To ease Home Assistant (and Domoticz [#1731](https://github.com/arendst/Sonoff-Tasmota/issues/1731)) a feature called MQTT device discovery is made available for Tasmota switches and lights.
+
+By executing command ``SetOption19 On`` this feature is enabled and after a forced reboot a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is send containing parameters used by Home Assistant to configure a switch or a light.
+
+So no user interaction is needed on Home Assistant.
+
+If you manage to let Home Assistant execute a script after it's restart containing a MQTT command like ``cmnd/your_light/state`` it will also use the current state of Tasmota without the use of the retain flag so hated by me.
+
+
 ### 20180110 - 5.11.1a - OtaMagic
 
 Tasmota is build to install on devices with 1MB usable flash. To easily use Over The Air (OTA) firmware updates only half of this flash space can be used by Tasmota as the other half is needed to store the OTA firmware image before it can be installed.
