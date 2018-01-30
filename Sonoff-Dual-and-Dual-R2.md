@@ -78,4 +78,4 @@ Execute command ```seriallog 0``` once to turn all communication on the serial p
 
 If within 10 minutes no input is received serial communication is turned off too.
 
-Another reason for intermittent switch errors can be Power Saving. Make sure it is disabled by executing the command ```seriallog 0```
+Another reason for intermittent switching errors can be Power Saving. Make sure it is disabled by executing the command ```seriallog 0```.
