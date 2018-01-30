@@ -76,4 +76,6 @@ To assist easy installation serial logging is enabled by default in user_config.
 
 Execute command ```seriallog 0``` once to turn all communication on the serial port off.
 
-If within 10 minutes no input is received serial communication is turned off too. 
+If within 10 minutes no input is received serial communication is turned off too.
+
+Another reason for intermittent switch errors can be Power Saving. Make sure it is disabled by executing the command ```seriallog 0```
