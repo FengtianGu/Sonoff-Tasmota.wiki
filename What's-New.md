@@ -1,6 +1,6 @@
 ### 20180120 - 5.11.1d - MQTT device discovery
 
-To ease Home Assistant (and Domoticz [#1731](https://github.com/arendst/Sonoff-Tasmota/issues/1731)) a feature called MQTT device discovery is made available for Tasmota switches and lights.
+To ease Home Assistant (and Domoticz [#1731](https://github.com/arendst/Sonoff-Tasmota/issues/1731)) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
 
 By executing command ``SetOption19 On`` this feature is enabled and after a forced reboot a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is send containing parameters used by Home Assistant to configure a switch or a light.
 
@@ -8,6 +8,7 @@ So no user interaction is needed on Home Assistant.
 
 If you manage to let Home Assistant execute a script after it's restart containing a MQTT command like ``cmnd/your_light/state`` it will also use the current state of Tasmota without the use of the retain flag so hated by me.
 
+To disable this feature and get rid of the retained message execute command ``SetOption19 Off`` and after a forced reboot the homeassistant topic should have been removed from the MQTT server.
 
 ### 20180110 - 5.11.1a - OtaMagic
 
