@@ -52,6 +52,7 @@ Starting with version 5.3.0 a backlog feature is available allowing to execute s
 ```
 Backlog status 1; power 2; delay 20; power 2; status 4
 Backlog ssid1 myssid; password1 mypassword
+http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle;Power1%20off
 ```
 
 ## Command Overview
