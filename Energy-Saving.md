@@ -7,3 +7,5 @@ If your Sonoff needs to do something continuously, this will be affected. E.g. S
 > From the release notes:
 > 
 > Expect overall button/key/switch misses and wrong values on Sonoff Pow
+
+The TelePeriod is also affected by the Sleep command. You may need to set TelePeriod significantly lower to get telemetry data as often as expected, especially for Sleep values greater than 50ms.
