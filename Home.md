@@ -19,7 +19,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [iTead Slampher](http://sonoff.itead.cc/en/products/residential/slampher-rf)
 - [iTead Sonoff Touch](http://sonoff.itead.cc/en/products/residential/sonoff-touch)
 - [iTead Sonoff T1](http://sonoff.itead.cc/en/products/residential/sonoff-t1)
-- [iTead Sonoff SC](http://sonoff.itead.cc/en/products/residential/sonoff-sc)
+- [iTead Sonoff SC](http://sonoff.itead.cc/en/products/residential/sonoff-sc)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/s31a.jpg" width="250" align="right" /> 
 - [iTead Sonoff Led](http://sonoff.itead.cc/en/products/appliances/sonoff-led)
 - [iTead Sonoff BN-SZ01 Ceiling Led](http://sonoff.itead.cc/en/products/appliances/bn-sz01)
 - [iTead Sonoff B1](http://sonoff.itead.cc/en/products/residential/sonoff-b1)
