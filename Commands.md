@@ -491,12 +491,16 @@ Command         | Payload       | Description
 ----------------|---------------|----------------------------------------------------------
 AmpRes          |               | Show current Current Resolution
 AmpRes          | 0..3          | Set Current Resolution
+CurrentCal      |               | Show calibration value for Current
+CurrentCal      | 1             | Set default calibration value for Current to (Pow 3500, S31 chip value)
+CurrentCal      | \<value\>     | Set user calibration value for Current starting from 1100
 CurrentHigh     |               | Show current current high threshold value
 CurrentHigh     | 0 / off       | (default) Disable current high threshold
 CurrentHigh     | \<milliamps\> | Set current high threshold value
 CurrentLow      |               | Show current current low threshold value
 CurrentLow      | 0 / off       | (default) Disable current low threshold
 CurrentLow      | \<milliamps\> | Set current low threshold value
+CurrentSet      | \<milliamps\> | Auto-calibrate current to a target value
 EnergyRes       |               | Show current Energy Resolution
 EnergyRes       | 0..5          | Set Energy Resolution
 EnergyReset     |               | Show Energy Total, Yesterday and Today
@@ -506,18 +510,12 @@ EnergyReset     | 3             | Reset Energy Total to value of Energy Today
 EnergyReset1    | 0..42500      | ((P)Re)Set Energy Today in Wh
 EnergyReset2    | 0..42500      | ((P)Re)Set Energy Yesterday in Wh
 EnergyReset3    | 0..42500000   | ((P)Re)Set Energy Total in Wh
-HlwIcal         |               | Show calibration value for Current
-HlwIcal         | 1             | Set default calibration value for Current to 3500
-HlwIcal         | \<value\>     | Set user calibration value for Current starting from 1100
-HlwIset         | \<milliamps\> | Auto-calibrate current to a target value
-HlwPcal         |               | Show calibration value for Power
-HlwPcal         | 1             | Set default calibration value for Power to 12530
-HlwPcal         | \<value\>     | Set user calibration value for Power starting from 4000
-HlwPset         | \<watts\>     | Auto-calibrate power to a target value
-HlwUcal         |               | Show calibration value for Voltage
-HlwUcal         | 1             | Set default calibration value for Voltage to 1950
-HlwUcal         | \<value\>     | Set user calibration value for Voltage starting from 1000
-HlwUset         | \<volts\>     | Auto-calibrate voltage to a target value
+HlwIcal         |               | replaced by CurrentCal
+HlwIset         |               | replaced by CurrentSet
+HlwPcal         |               | replaced by PowerCal
+HlwPset         |               | replaced by PowerSet
+HlwUcal         |               | replaced by VoltageCal
+HlwUset         |               | replaced by VoltageSet
 MaxPower        |               | Show current maximum power allowed setting
 MaxPower        | 0 / off       | Disable use maximum power monitoring
 MaxPower        | \<watt\>      | Set maximum allowed power
@@ -527,23 +525,31 @@ MaxPowerHold    | \<seconds\>   | Set time in seconds to stay over MaxPower befo
 MaxPowerWindow  |               | Show current time in seconds to stay power off before re-applying power up to 5 times
 MaxPowerWindow  | 1             | Set default time to 30 seconds to stay power off before re-applying power up to 5 times
 MaxPowerWindow  | \<seconds\>   | Set time in seconds to stay power off before re-applying power up to 5 times
+PowerCal        |               | Show calibration value for Power
+PowerCal        | 1             | Set default calibration value for Power to (Pow 12530, S31 chip value)
+PowerCal        | \<value\>     | Set user calibration value for Power starting from 4000
 PowerHigh       |               | Show current power high threshold value
 PowerHigh       | 0 / off       | (default) Disable power high threshold
 PowerHigh       | \<watt\>      | Set power high threshold value
 PowerLow        |               | Show current power low threshold value
 PowerLow        | 0 / off       | (default) Disable power low threshold
 PowerLow        | \<watt\>      | Set power low threshold value
+PowerSet        | \<watt\>      | Auto-calibrate power to a target value
 SetOption21     | 1 / on        | Enable reporting Energy usage while power off
 SetOption33     |               | Show Sonoff Pow Max_Power_Retry value
 SetOption33     | 1..250        | Set Sonoff Pow Max_Power_Retry from 1 to 250 
 Status          | 8             | Show Power usage
 Status          | 9             | Show Power thresholds
+VoltageCal      |               | Show calibration value for Voltage
+VoltageCal      | 1             | Set default calibration value for Voltage to (Pow 1950, S31 chip value)
+VoltageCal      | \<value\>     | Set user calibration value for Voltage starting from 1000
 VoltageHigh     |               | Show current voltage high threshold value
 VoltageHigh     | 0 / off       | (default) Disable voltage high threshold
 VoltageHigh     | \<voltage\>   | Set voltage high threshold value
 VoltageLow      |               | Show current voltage low threshold value
 VoltageLow      | 0 / off       | (default) Disable voltage low threshold
 VoltageLow      | \<voltage\>   | Set voltage low threshold value
+VoltageSet      | \<volt\>      | Auto-calibrate voltage to a target value
 VoltRes         |               | Show current Voltage Resolution
 VoltRes         | 0..3          | Set Voltage Resolution
 WattRes         |               | Show current Power Resolution
