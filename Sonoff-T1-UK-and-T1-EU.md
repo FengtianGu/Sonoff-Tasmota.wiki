@@ -103,6 +103,10 @@ Tasmota can then be flashed and configured as usual. Once booted, the module typ
 
 DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
 
+## Quick config
+
+After flashing and communication setup you might want to execute command ``SetOption13 1`` to configure the touch switches to only allow a single tap for quick response.
+
 ## 433MHz remote
 
 The Tasmota firmware is compatible with the RF remote feature built in to the T1 modules. 
