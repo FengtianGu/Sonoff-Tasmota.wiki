@@ -66,7 +66,7 @@ The following command tables are available:
 - [MQTT](#mqtt-specific)
 - [SetOption Overview](#setoption-overview)
 - [Logging](#logging)
-- [Sonoff Pow specific](#sonoff-pow)
+- [Sonoff Pow, Sonoff S31 and Pzem004T specific](#sonoff-pow-sonoff-s31-and-pzem004t)
 - [WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome](#ws2812-ailight-sonoff-led-b1-bn-sz01-h801-and-magichome)
 - [WS2812 led string specific](#ws2812-led-string-specific)
 - [Sonoff RF Bridge 433](#sonoff-rf-bridge-433)
@@ -441,17 +441,13 @@ SetOption13 | 1 / on         | Enable button single press only for immediate res
 SetOption14 |                | Show current relay switch mode
 SetOption14 | 0 / off        | (default) Set self-locking mode for all relays
 SetOption14 | 1 / on         | Set interlock mode for all relays 
-SetOption15 |                | Show current PWM control mode
-SetOption15 | 0 / off        | (default) Allow Pwm command control
 SetOption15 | 1 / on         | Disable Pwm command and allow control by Dimmer or Color commands
-SetOption16 |                | Show LED reverse (clock Scheme)
-SetOption16 | 0              | (default) LED clock-wise mode
-SetOption16 | 1              | Set LED counter-clock-wise mode
+SetOption16 | 1              | Switch Clock scheme leds from clock-wise to counter-clock-wise mode
 SetOption17 |                | Reserved
-SetOption18 |                | Show Signal Light state - currently used with CO2 sensors only
-SetOption18 | 0 / off        | (default) Disable signal light
-SetOption18 | 1 / on         | Enable signal light
+SetOption18 | 1 / on         | Enable signal light currently used with CO2 sensors only
 SetOption19 | 1 / on         | Enable Home-Assistant automatic discovery
+SetOption20 | 1 / on         | Enable changing Dimmer value without turning power on
+SetOption21 | 1 / on         | Enable reporting Energy usage while power off
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
@@ -489,7 +485,7 @@ WebLog          | 4         | Show all messages
 CfgDump         |           | Dump all configuration to log file
 
 
-### Sonoff Pow
+### Sonoff Pow, Sonoff S31 and Pzem004T
 
 Command         | Payload       | Description
 ----------------|---------------|----------------------------------------------------------
@@ -537,6 +533,7 @@ PowerHigh       | \<watt\>      | Set power high threshold value
 PowerLow        |               | Show current power low threshold value
 PowerLow        | 0 / off       | (default) Disable power low threshold
 PowerLow        | \<watt\>      | Set power low threshold value
+SetOption21     | 1 / on        | Enable reporting Energy usage while power off
 SetOption33     |               | Show Sonoff Pow Max_Power_Retry value
 SetOption33     | 1..250        | Set Sonoff Pow Max_Power_Retry from 1 to 250 
 Status          | 8             | Show Power usage
@@ -605,6 +602,7 @@ Scheme          | -         | Set previous Scheme
 SetOption15     |           | Show current PWM control mode
 SetOption15     | 0 / off   | (default) Allow Pwm command control
 SetOption15     | 1 / on    | Disable Pwm command and allow control by Dimmer or Color commands
+SetOption20     | 1 / on    | Enable changing Dimmer value without turning power on
 Speed           |           | Show current fade speed selection
 Speed           | 1..20     | Select desired fade speed from 1 = fast to 20 = very slow
 Speed           | +         | Increase Speed
@@ -649,6 +647,7 @@ Scheme             | 12         | Show fire pattern
 SetOption16        |            | Show LED reverse (clock Scheme)
 SetOption16        | 0          | (default) LED clock-wise mode
 SetOption16        | 1          | Set LED counter-clock-wise mode
+SetOption20        | 1 / on     | Enable changing Dimmer value without turning power on
 Width(1)           |            | Show current led group width
 Width(1)           | 0..4       | Set led group width used by Schemes 6 - 12
 Width2             |            | Show current width of the seconds clock hand 
