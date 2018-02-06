@@ -158,12 +158,14 @@ EnergyRes         |                | Show current Energy Resolution
 EnergyRes         | 0..5           | Set Energy Resolution
 HumRes            |                | Show current Humidity Resolution
 HumRes            | 0..3           | Set Humidity Resolution
-Ina219Mode        |                | Show current Ina219 Calibration Mode
-Ina219Mode        | 0              | Set Ina219 Calibration to max 32V and 2A
-Ina219Mode        | 1              | Set Ina219 Calibration to max 32V and 1A
-Ina219Mode        | 2              | Set Ina219 Calibration to max 16V and 0.4A
+Ina219Mode        |                | replaced by command Sensor13
 PressRes          |                | Show current Pressure Resolution
 PressRes          | 0..3           | Set Pressure Resolution
+Sensor13          |                | Show current Ina219 Calibration Mode
+Sensor13          | 0              | Set Ina219 Calibration to max 32V and 2A
+Sensor13          | 1              | Set Ina219 Calibration to max 32V and 1A
+Sensor13          | 2              | Set Ina219 Calibration to max 16V and 0.4A
+Sensor15          | 2              | Start MHZ19(B) Zero Point Calibration
 SetOption8        |                | Show current Temperature as either Celsius or Fahrenheit
 SetOption8        | 0 / celsius    | Set Temperature to Celsius
 SetOption8        | 1 / fahrenheit | Set Temperature to Fahrenheit
