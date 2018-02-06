@@ -4,9 +4,9 @@
 * Itead Shop: https://www.itead.cc/sonoff-t1.html
 * Itead Wiki: (na)
 
-The Sonoff T1 UK with 1 to 3 gang dated 2017-6-18 is fully supported by Tasmota starting with version 5.6.1.
+The Sonoff T1 UK with 1 to 3 gang is fully supported by Tasmota starting with version 5.6.1.
 
-Newer versions of the hardware may or may not work as has been noted in issue #1424 below. The community has proven the most recent UK versions supplied with 1.6.2 firmware are working with Tasmota v5.11.1 and possibly earlier versions too.
+See below for verified way of flashing.
 
 ## Sonoff T1 EU
 
@@ -14,7 +14,9 @@ Newer versions of the hardware may or may not work as has been noted in issue #1
 * Itead Shop: https://www.itead.cc/smart-home/sonoff-t1-eu.html
 * Itead Wiki: (na)
 
-The Sonoff T1 EU version has not been verified by me (Theo) but may or may not work.
+The Sonoff T1 EU with 1 to 3 gang is fully supported by Tasmota starting with version 5.6.1.
+
+See below for verified way of flashing.
 
 ## State of implementation
 ** Follow support progress in this issue: https://github.com/arendst/Sonoff-Tasmota/issues/1424
