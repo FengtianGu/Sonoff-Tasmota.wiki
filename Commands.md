@@ -506,9 +506,6 @@ CurrentSet      | \<milliamps\> | Auto-calibrate current to a target value
 EnergyRes       |               | Show current Energy Resolution
 EnergyRes       | 0..5          | Set Energy Resolution
 EnergyReset     |               | Show Energy Total, Yesterday and Today
-EnergyReset     | 1             | Reset Energy Today
-EnergyReset     | 2             | Reset Energy Yesterday
-EnergyReset     | 3             | Reset Energy Total to value of Energy Today
 EnergyReset1    | 0..42500      | ((P)Re)Set Energy Today in Wh
 EnergyReset2    | 0..42500      | ((P)Re)Set Energy Yesterday in Wh
 EnergyReset3    | 0..42500000   | ((P)Re)Set Energy Total in Wh
