@@ -35,19 +35,16 @@ Connect the jumper cables.
 
 <img alt="SonoffSC" src="https://www2.pic-upload.de/img/34211430/inside-connected.jpg" width="230" />
 
-When holding the socket from top to bottom.
+RX and TX is reversed.
 
-O   - GND
+From top to bottom:
 
-O   - RXD
+- Vcc (3,3V)
+- TXD
+- RXD
+- GND
 
-O   - TXD
-
-[O] - VCCIO
-
- 
-
-<img alt="SonoffSC" src="http://tinkerman.cat/wp-content/uploads/2016/07/20160722_195356x-624x415.jpg"/>
+![S20 Board](https://raw.githubusercontent.com/reloxx13/reloxx13.github.io/master/media/tasmota-wiki-beginner-guide/20160722_195356x-624x415.jpg)
 
 Connected?
 Hold the little button pressed while connecting the USB cable to your Notebook, PC etc.
