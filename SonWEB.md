@@ -14,8 +14,8 @@ You can find it here: [SonWEB GitHub](https://github.com/reloxx13/SonWEB)
 ## Requirements
 
 ### Windows
-I provide a ready2use ZIP on the releases page with XAMPP
-Be sure to update it by using the SelfUpdate.
+I provide a ready2use ZIP on the releases page with XAMPP   
+Be sure to update it by using the SelfUpdate.   
 
 ### Unix
 * A Webserver 
