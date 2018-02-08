@@ -5,7 +5,7 @@ You can find it here: [SonWEB GitHub](https://github.com/reloxx13/SonWEB)
 * Login protected
 * **Multi Update Process**
   * Select devices to update
-  * Automatic Modus downoads latest firmware bin from teh Tasmota GIT
+  * Automatic Modus downloads latest firmware bin from teh Tasmota GIT
 * Show device informations
 * Mobile Responsive
 * Config devices
