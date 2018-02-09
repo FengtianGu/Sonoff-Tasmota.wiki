@@ -23,7 +23,7 @@ https://www.arduino.cc/en/Main/Software
    Enter your Wifi name and password
    Enter your MQTT broker IP address, port, username and    password
 
-7. On the Tools menu, ensure you set these settings (Theo: wrong parameter Flash should be 1M (no SPIFFS)):
+7. On the Tools menu, ensure you set these settings:
     ![settings](https://i.imgur.com/JzKUQcp.png)
 
 > Board: Generic ESP8266 Module   
