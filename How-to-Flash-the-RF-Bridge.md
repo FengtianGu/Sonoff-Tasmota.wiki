@@ -33,7 +33,7 @@ https://www.arduino.cc/en/Main/Software
 > Board: Generic ESP8266 Module   
 > Flashmode: DOUT    
 > Freq: 40 CPU: 80    
-> Flash: 1M (64K SPIFFS)    
+> Flash: 1M (no SPIFFS)    
 > Upload speed: 115200    
 > Port: Com   
 
