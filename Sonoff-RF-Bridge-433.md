@@ -1,7 +1,7 @@
 * Itead Product Page: http://sonoff.itead.cc/en/products/appliances/sonoff-rf-bridge-433
 * Itead Shop: https://www.itead.cc/sonoff-rf-bridge-433.html
 * Itead Wiki: https://www.itead.cc/wiki/Sonoff_RF_Bridge_433
-
+* Flash Guide: https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Flash-the-RF-Bridge
 ## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_bridge_2.jpg" width="250" align="right" />
