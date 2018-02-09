@@ -24,7 +24,7 @@ https://www.arduino.cc/en/Main/Software
    Enter your MQTT broker IP address, port, username and    password
 
 7. On the Tools menu, ensure you set these settings (Theo: wrong parameter Flash should be 1M (no SPIFFS)):
-    ![settings](https://i.imgur.com/sTOctw1.png)
+    ![settings](https://i.imgur.com/iSU9aai.png)
 
 > Board: Generic ESP8266 Module   
 > Flashmode: DOUT    
