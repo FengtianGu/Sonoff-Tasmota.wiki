@@ -1,5 +1,5 @@
 ### 20180209 - 5.12.0 - Release
-### MQTT device discovery
+#### MQTT device discovery
 
 To ease Home Assistant (and Domoticz [#1731](https://github.com/arendst/Sonoff-Tasmota/issues/1731)) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
 
@@ -11,7 +11,7 @@ If you manage to let Home Assistant execute a script after it's restart containi
 
 To disable this feature and get rid of the retained message execute command ``SetOption19 Off`` and after a forced reboot the homeassistant topic should have been removed from the MQTT server.
 
-### OtaMagic
+#### OtaMagic
 
 Tasmota is build to install on devices with 1MB usable flash. To easily use Over The Air (OTA) firmware updates only half of this flash space can be used by Tasmota as the other half is needed to store the OTA firmware image before it can be installed.
 
@@ -24,7 +24,7 @@ Luckily the ESP8266/Arduino board manager software adjusts it's free flash space
 - First OTA upload the _sonoff-minimal.bin_ image in the small free space area
 - Then OTA upload the final _sonoff.bin_ image in the larger free space area
 
-With the pre-release version of **Tasmota development branch v5.11.1a** this process is now automated if used with an external OTA server.
+This process is now automated if used with an external OTA server.
 
 Tasmota now tries to load the requested image and if it notices that the image won't fit it will load the minimal version first which in turn will load the requested final image. This is OtaMagic.
 
@@ -34,7 +34,7 @@ To ade in OtaMagic the file _pio/espupload.py_ has been updated to rename the pl
 
 Updated libraries
 - TasmotaSerial-1.1.0
-- PubSubClient library file pubsubclient.h define MQTT_MAX_PACKET_SIZE 1000
+- PubSubClient library file PubSubClient.h define MQTT_MAX_PACKET_SIZE 1000
 
 ### 20180107 - 5.11.1 - Release 
 
