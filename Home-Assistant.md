@@ -165,7 +165,7 @@ sensor:
 
 A Sonoff Pow device called ``pow1`` will periodically send the following message:
 ```
-tele/sonoff/SENSOR = {"Time":"2018-02-14T21:51:31","ENERGY":{"Total":0.984,"Yesterday":0.000,"Today":0.984,"Period":12,"Power":145,"Factor":0.90,"Voltage":220,"Current":0.731}}
+tele/pow1/SENSOR = {"Time":"2018-02-14T21:51:31","ENERGY":{"Total":0.984,"Yesterday":0.000,"Today":0.984,"Period":12,"Power":145,"Factor":0.90,"Voltage":220,"Current":0.731}}
 ```
 The HA configuration for Energy, Power, Voltage and Current would be:
 ```sensor:
