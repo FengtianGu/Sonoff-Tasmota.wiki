@@ -168,23 +168,27 @@ A Sonoff Pow device called ``pow1`` will periodically send the following message
 tele/sonoff/SENSOR = {"Time":"2018-02-14T21:51:31","ENERGY":{"Total":0.984,"Yesterday":0.000,"Today":0.984,"Period":12,"Power":145,"Factor":0.90,"Voltage":220,"Current":0.731}}
 ```
 The HA configuration for Energy, Power and Voltage would be:
-```
-sensor:
-  - platform: mqtt
+```sensor:
+   - platform: mqtt
     name: "Energy"
-    state_topic: "tele/pow1/SENSOR"
-    value_template: "{{ value_json.Today }}"
+    state_topic: "tele/sonoff-pow/SENSOR"
+    value_template: '{{ value_json["ENERGY"]["Today"] }}'
     unit_of_measurement: "kWh"
   - platform: mqtt
     name: "Power"
-    state_topic: "tele/pow1/SENSOR"
-    value_template: "{{ value_json.Power }}"
+    state_topic: "tele/sonoff-pow/SENSOR"
+    value_template: '{{ value_json["ENERGY"]["Power"] }}'
     unit_of_measurement: "W"
   - platform: mqtt
     name: "Voltage"
-    state_topic: "tele/pow1/SENSOR"
-    value_template: "{{ value_json.Voltage }}"
+    state_topic: "tele/sonoff-pow/SENSOR"
+    value_template: '{{ value_json["ENERGY"]["Voltage"] }}'
     unit_of_measurement: "V"
+  - platform: mqtt
+    name: "Current"
+    state_topic: "tele/sonoff-pow/SENSOR"
+    value_template: '{{ value_json["ENERGY"]["Current"] }}'
+    unit_of_measurement: "A"```
 ```
 
 ### Manual updates
