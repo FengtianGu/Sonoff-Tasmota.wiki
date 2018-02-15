@@ -70,3 +70,4 @@
 - [**Expand Sonoff 4CH with jack plug**](Expanding-4CH)
 - [**Defining new module types**](Adding-new-Module-types)
 - [**GPIO Locations**](https://github.com/arendst/Sonoff-Tasmota/wiki/GPIO-Locations)
+- [**JSON Status Responses**](https://github.com/arendst/Sonoff-Tasmota/wiki/JSON-Status-Responses)
