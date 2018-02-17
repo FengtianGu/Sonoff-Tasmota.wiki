@@ -169,7 +169,7 @@ tele/pow1/SENSOR = {"Time":"2018-02-14T21:51:31","ENERGY":{"Total":0.984,"Yester
 ```
 The HA configuration for Energy, Power, Voltage and Current would be:
 ```sensor:
-   - platform: mqtt
+  - platform: mqtt
     name: "Energy"
     state_topic: "tele/pow1/SENSOR"
     value_template: '{{ value_json["ENERGY"]["Today"] }}'
