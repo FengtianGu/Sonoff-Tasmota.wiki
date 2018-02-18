@@ -48,6 +48,10 @@ J1 is tied to EFM8BB1:
 J2 goes to the relay board (Pins counted cw):
 1. Relay 3
 2. Relay 1
+3. GND
+4. +5V
+5. +5V
+6. GND
 7. Relay 2
 8. Some kind of relay feedback.
 
