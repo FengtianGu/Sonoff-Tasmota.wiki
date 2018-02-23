@@ -44,6 +44,7 @@
 - [**Sonoff SC**](Sonoff-SC)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
+- [**Other Devices**](Other-Devices)
 - [**retired**](others)
 
 **Home Automation Integration**
