@@ -5,7 +5,7 @@ RX - TX
 GND - GND
    
 ### Additional Information
-PowStro are fakes Sonoff Basic, but they still work with Tasmota.   
+PowStro are fake Sonoff Basic, but they still work with Tasmota.   
 More Infos can be found here: [#1419](https://github.com/arendst/Sonoff-Tasmota/issues/1419).  
      
 ### Device Images
