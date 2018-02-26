@@ -72,6 +72,8 @@
 - [**Defining new module types**](Adding-new-Module-types)
 - [**GPIO Locations**](https://github.com/arendst/Sonoff-Tasmota/wiki/GPIO-Locations)
 - [**JSON Status Responses**](https://github.com/arendst/Sonoff-Tasmota/wiki/JSON-Status-Responses)
+- [**Expand Sonoff Basic to 4MB Flash**](https://github.com/arendst/Sonoff-Tasmota/wiki/Howto:-Expand-Sonoff-Basic-to-4MB-Flash)
+
 
 **ESP32**
 - [**ESP32 port**](https://github.com/JacekDob/Sonoff-Tasmota)
