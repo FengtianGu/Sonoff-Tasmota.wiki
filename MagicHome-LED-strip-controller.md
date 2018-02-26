@@ -7,7 +7,7 @@
 
 Board is essentially a ESP-12S  (or ESP-2M) with necessary voltage converters, little bit of flash, 3 or 4 MOSFETs to drive LED strip (depending on the model), connector for LED strip and optional IR receiver. 
 
-Module is powered by 12V that is used to power LED strip as well. Some models are declared as 144W, some other as 192W. Seems all use the same hardware though.
+Module is powered by 12V that is used to power LED strip as well. RGB models are declared as 144W, RGBW models as 192W.
 
 Module comes in (at least) 3 variants: 
 - RGB, 
