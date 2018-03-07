@@ -65,7 +65,7 @@ switch:
 #Update the configure of switch NECESSARY with the v.5.9.1
 - platform: mqtt
   name: "On/Off Sonoff"
-  state_topic: "tele/salon/STATE"
+  state_topic: "tele/sonoff/STATE"
   value_template: '{{ value_json["POWER"] }}'
   command_topic: "cmnd/salon/POWER"
   availability_topic: "tele/salon/LWT"
@@ -223,22 +223,22 @@ sensor:
 #Update the configure of sensor NECESSARY with the v.5.9.1
 - platform: mqtt
   name: "Energy"
-  state_topic: "tele/salon/ENERGY"
+  state_topic: "tele/pow1/ENERGY"
   value_template: '{{ value_json["Today"] }}'
   unit_of_measurement: "kWh"
 - platform: mqtt
   name: "Power"
-  state_topic: "tele/salon/ENERGY"
+  state_topic: "tele/pow1/ENERGY"
   value_template: '{{ value_json["Power"] }}'
   unit_of_measurement: "W"
 - platform: mqtt
   name: "Voltage"
-  state_topic: "tele/salon/ENERGY"
+  state_topic: "tele/pow1/ENERGY"
   value_template: '{{ value_json["Voltage"] }}'
   unit_of_measurement: "V"
 - platform: mqtt
   name: "Current"
-  state_topic: "tele/salon/ENERGY"
+  state_topic: "tele/pow1/ENERGY"
   value_template: '{{ value_json["Current"] }}'
   unit_of_measurement: "A"
 
