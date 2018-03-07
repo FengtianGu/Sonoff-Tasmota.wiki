@@ -62,7 +62,7 @@ switch:
     payload_not_available: "Offline"
     retain: true
 ```
-#Update the configure of switch NECESSARY with the v.5.9.1
+###Update the configure of switch NECESSARY with the v.5.9.1
 - platform: mqtt
   name: "On/Off Sonoff"
   state_topic: "tele/sonoff/STATE"
@@ -205,22 +205,7 @@ The HA configuration for Energy, Power, Voltage and Current would be:
     unit_of_measurement: "A"
 ```
 
-### Manual updates
-
-The manual message retrieved with command ``Status 8`` or ``cmnd/pow1/status 8`` will show:
-```
-stat/pow1/STATUS8 = {"StatusPWR":{"Yesterday":0.002, "Today":0.002, "Power":4, "Factor":0.37, "Voltage":227, "Current":0.056}}
-```
-The HA configuration for Power Factor would then be:
-```
-sensor:
-  - platform: mqtt
-    name: "Power Factor"
-    state_topic: "stat/pow1/STATUS8"
-    value_template: "{{ value_json.StatusPWR.Factor }}"
-```
-
-#Update the configure of sensor NECESSARY with the v.5.9.1
+####Update the configure of sensor NECESSARY with the v.5.9.1
 - platform: mqtt
   name: "Energy"
   state_topic: "tele/pow1/ENERGY"
@@ -241,6 +226,21 @@ sensor:
   state_topic: "tele/pow1/ENERGY"
   value_template: '{{ value_json["Current"] }}'
   unit_of_measurement: "A"
+
+### Manual updates
+
+The manual message retrieved with command ``Status 8`` or ``cmnd/pow1/status 8`` will show:
+```
+stat/pow1/STATUS8 = {"StatusPWR":{"Yesterday":0.002, "Today":0.002, "Power":4, "Factor":0.37, "Voltage":227, "Current":0.056}}
+```
+The HA configuration for Power Factor would then be:
+```
+sensor:
+  - platform: mqtt
+    name: "Power Factor"
+    state_topic: "stat/pow1/STATUS8"
+    value_template: "{{ value_json.StatusPWR.Factor }}"
+```
 
 ## MagicHome Led Controller 
 
