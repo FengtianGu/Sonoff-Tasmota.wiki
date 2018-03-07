@@ -62,6 +62,20 @@ switch:
     payload_not_available: "Offline"
     retain: true
 ```
+#Update the configure of switch NECESSARY with the v.5.9.1
+- platform: mqtt
+  name: "On/Off Sonoff"
+  state_topic: "tele/salon/STATE"
+  value_template: '{{ value_json["POWER"] }}'
+  command_topic: "cmnd/salon/POWER"
+  availability_topic: "tele/salon/LWT"
+  qos: 1
+  payload_on: "ON"
+  payload_off: "OFF"
+  payload_available: "Online"
+  payload_not_available: "Offline"
+  retain: true
+
 If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
 
 Further documentation on the Home Assistant `switch` and `light` components can be found here:
@@ -205,6 +219,28 @@ sensor:
     state_topic: "stat/pow1/STATUS8"
     value_template: "{{ value_json.StatusPWR.Factor }}"
 ```
+
+#Update the configure of sensor NECESSARY with the v.5.9.1
+- platform: mqtt
+  name: "Energy"
+  state_topic: "tele/salon/ENERGY"
+  value_template: '{{ value_json["Today"] }}'
+  unit_of_measurement: "kWh"
+- platform: mqtt
+  name: "Power"
+  state_topic: "tele/salon/ENERGY"
+  value_template: '{{ value_json["Power"] }}'
+  unit_of_measurement: "W"
+- platform: mqtt
+  name: "Voltage"
+  state_topic: "tele/salon/ENERGY"
+  value_template: '{{ value_json["Voltage"] }}'
+  unit_of_measurement: "V"
+- platform: mqtt
+  name: "Current"
+  state_topic: "tele/salon/ENERGY"
+  value_template: '{{ value_json["Current"] }}'
+  unit_of_measurement: "A"
 
 ## MagicHome Led Controller 
 
