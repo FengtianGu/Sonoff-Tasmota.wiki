@@ -62,7 +62,8 @@ switch:
     payload_not_available: "Offline"
     retain: true
 ```
-###Update the configure of switch NECESSARY with the v.5.9.1 and Home Assistant 0.64.3
+### Update the configure of switch NECESSARY with the v.5.9.1 and Home Assistant 0.64.3
+```
 - platform: mqtt
   name: "On/Off Sonoff"
   state_topic: "tele/sonoff/STATE"
@@ -75,6 +76,7 @@ switch:
   payload_available: "Online"
   payload_not_available: "Offline"
   retain: true
+```
 
 If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
 
@@ -205,7 +207,8 @@ The HA configuration for Energy, Power, Voltage and Current would be:
     unit_of_measurement: "A"
 ```
 
-####Update the configure of sensor NECESSARY with the v.5.9.1 and Home Assistant 0.64.3
+#### Update the configure of sensor NECESSARY with the v.5.9.1 and Home Assistant 0.64.3
+```
 - platform: mqtt
   name: "Energy"
   state_topic: "tele/pow1/ENERGY"
@@ -226,7 +229,7 @@ The HA configuration for Energy, Power, Voltage and Current would be:
   state_topic: "tele/pow1/ENERGY"
   value_template: '{{ value_json["Current"] }}'
   unit_of_measurement: "A"
-
+```
 ### Manual updates
 
 The manual message retrieved with command ``Status 8`` or ``cmnd/pow1/status 8`` will show:
