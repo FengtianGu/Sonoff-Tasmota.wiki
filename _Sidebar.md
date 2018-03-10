@@ -9,6 +9,7 @@
 - [**Upgrade**](Upgrade)
 - [**First Steps**](Initial-Configuration)
 - [**Tutorials**](Tutorials)
+- [**FAQs**](FAQs)
 
 **Upload tools**
 - [**SonOTA**](SonOTA)
