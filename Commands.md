@@ -631,10 +631,14 @@ Color4             |            | Show current minutes clock hand color setting 
 Color4             | \<RRGGBB\> | Set minutes clock hand color to RRGGBB hexadecimal value
 Color5             |            | Show current hour clock hand color setting as RRGGBB
 Color5             | \<RRGGBB\> | Set hour clock hand color to RRGGBB hexadecimal value
+Color6             |            | Show current marker color setting as RRGGBB
+Color6             | \<RRGGBB\> | Set marker color to RRGGBB hexadecimal value
 Led1..Led\<count\> |            | Show specific led current color as RRGGBB
 Led1..Led\<count\> | \<RRGGBB\> | Set specific led to desired color RRGGBB
 Pixels             |            | Show current pixel count
-Pixels             | \<count\>  | Set amount of pixels in strip or ring up to 512
+Pixels             | \<count\>  | Set amount of pixels in strip or ring up to 512 and reset Rotation
+Rotation           |            | Show current rotation in pixel count
+Rotation           | \<count\>  | Set amount of pixels to rotate strip or ring up to Pixels value
 Scheme             |            | Show current selected scheme
 Scheme             | 0          | (default) Use a single color for all pixels in light/strip/ring
 Scheme             | 1          | (= Wakeup) Start wake up sequence
