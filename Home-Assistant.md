@@ -68,8 +68,8 @@ switch:
   name: "On/Off Sonoff"
   state_topic: "tele/sonoff/STATE"
   value_template: '{{ value_json["POWER"] }}'
-  command_topic: "cmnd/salon/POWER"
-  availability_topic: "tele/salon/LWT"
+  command_topic: "cmnd/sonoff/POWER"
+  availability_topic: "tele/sonoff/LWT"
   qos: 1
   payload_on: "ON"
   payload_off: "OFF"
