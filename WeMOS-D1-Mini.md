@@ -1,6 +1,32 @@
-# Flashing WEMOS with Tasmota
-_todo_
+# Flashing Wemos with Tasmota
+Follow [these](https://github.com/arendst/Sonoff-Tasmota/wiki/PlatformIO) steps to flash a Wemos D1 Mini with Tasmota firmware and add the following lines at the end of platformio.ini:
 
+```
+[env:wemos-d1-mini]
+platform = espressif8266
+framework = arduino
+board = esp01_1m
+board_flash_mode = dout
+build_flags = -Wl,-Tesp8266.flash.1m0.ld -DMQTT_MAX_PACKET_SIZE=1000
+lib_deps = PubSubClient, NeoPixelBus, IRremoteESP8266, ArduinoJSON
+extra_scripts = pio/strip-floats.py
+
+; *** Serial Monitor options
+monitor_baud = 115200
+
+; *** Upload Serial reset method for Wemos and NodeMCU
+upload_resetmethod = nodemcu
+upload_speed = 115200
+;upload_port = COM6
+
+; *** Upload file to OTA server using SCP
+;upload_port = user@host:/path
+;extra_scripts = pio/strip-floats.py, pio/sftp-uploader.py
+
+; *** Upload file to OTA server using HTTP
+;upload_port = domus1:80/api/upload-arduino.php
+;extra_scripts = pio/strip-floats.py, pio/http-uploader.py
+```
 # Configure Tasmota for WEMOS
 
 ## Generic Module
