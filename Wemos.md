@@ -5,7 +5,16 @@ In the Configuration -> Configure Module page, select **Module Type: "18 Generic
 
 <add_screenshot_config_module_page>
 
-## SHT30 High Precision Humidity & Temperature (I2C)
+## SHT30 Shield High Precision Humidity & Temperature (I2C)
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sht30_shield_v1.0.0.jpg" align="right" width=250>
+
+<div class="img-with-text">
+    <img src="yourimage.jpg" alt="sometext" />
+    <p>Some text</p>
+</div>
+Following the [specs](https://wiki.wemos.cc/products:d1_mini_shields:sht30_shield) from Wemos, the SDA pin on the SHT30 shield is connected to D1 and the SCL pin to D2. Therefore the following configuration in Tasmota is required.
+
 In the Configuration -> Configure Module page, select the following:
 * **D2 GPIO4** : **06 I2C SDA**
 * **D1 GPIO5** : **05 I2C SCL**
