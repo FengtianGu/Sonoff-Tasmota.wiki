@@ -43,7 +43,7 @@
 - [**Sonoff T1**](Sonoff-T1-UK-and-T1-EU)
 - [**Sonoff B1**](Sonoff-B1)
 - [**Sonoff SC**](Sonoff-SC)
-- [**Wemos**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos)
+- [**WeMOS D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
 - [**Other Devices**](Other-Devices)
