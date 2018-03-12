@@ -20,8 +20,12 @@ After reboot, temperature and humidity are shown.
 In the Configuration -> Configure Module page, select the following:
 * **D4 GPIO2** : **01 DHT11**
 
-<add_screenshot_config_module_page_for_dht11>
+<p align="center"> 
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_dht11_config.png"/>
+</p>
 
 After reboot, temperature and humidity are shown.
 
-<add_screenshot_main_page>
+<p align="center"> 
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_dht11_main.png"/>
+</p>
