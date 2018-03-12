@@ -7,10 +7,10 @@ In the Configuration -> Configure Module page, select **Module Type: "18 Generic
 
 ## SHT30 Shield High Precision Humidity & Temperature (I2C)
 
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sht30_shield_v1.0.0.jpg" align="right" width=250>
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sht30_shield_v1.0.0.jpg" align="right" width=220>
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sht30_shield_v2.0.0.jpg" align="right" width=250>
 
-Following the [specs](https://wiki.wemos.cc/products:d1_mini_shields:sht30_shield) from Wemos, the SDA pin on the SHT30 shield is connected to D2 and the SCL pin to D1. 
+From the [Wemos SHT30 shield specs](https://wiki.wemos.cc/products:d1_mini_shields:sht30_shield) the SDA pin on the SHT30 shield is connected to D2 and the SCL pin to D1. 
 
 _Note: v1.0.0 is retired, but v2.0.0 has the same pining._
 
@@ -20,16 +20,22 @@ In the Configuration -> Configure Module page, select the following:
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sht30_config_marked.jpg">
 
-After reboot, temperature and humidity are shown.
+After reboot of the device the temperature and humidity are displayed.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sht30_main_marked.jpg">
 
-## DHT11 Shield Humidity & Temperature
+## DHT11 Shield Humidity & Temperature (single pin - retired)
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_dth11_shield.jpg" align="right" width=300>
+
+From the [Wemos DHT11 shield specs](https://wiki.wemos.cc/products:retired:dht_shield_v1.0.0) the DATA OUT pin is connected to D4 of the Wemos.
+
+_Note: this is ONLY for v1.0.0 of the DHT11 shield, since v2.0.0 uses I2C and pinned differently._
+
 In the Configuration -> Configure Module page, select the following:
 * **D4 GPIO2** : **01 DHT11**
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_dht11_config_marked.jpg"/>
 
-After reboot, temperature and humidity are shown.
+After reboot of the device the temperature and humidity are displayed.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_dht11_main_marked.jpg"/>
