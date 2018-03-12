@@ -1,7 +1,7 @@
 # Configure Tasmota for WEMOS
 
 ## Generic Module
-In the Configuration -> Configure Module page, select **Module Type: "18 Generic"**. After Saving the settings, the WEMOS reboots with the Generic configuration.
+In the Configuration -> Configure Module page, select **Module Type: "18 Generic"** (releases before 5.12.0 this was called "Wemos D1 Mini").  After Saving the settings, the WEMOS reboots with the Generic configuration.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/tasmota_module_config.jpg">
 
