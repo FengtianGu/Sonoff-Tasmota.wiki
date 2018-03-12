@@ -31,6 +31,11 @@ upload_speed = 115200
 ;upload_port = domus1:80/api/upload-arduino.php
 ;extra_scripts = pio/strip-floats.py, pio/http-uploader.py
 ```
+
+From the Menu -> PlatformIO -> Run Other Target... (F7) and choose PIO Upload (wemos-d1-mini), this compiles tasmota and uploads the firmware to the Wemos device connected to usb.
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/platformio_run_other_target.jpg" width=625>
+
 # Configure Tasmota for WEMOS
 
 ## Generic Module
