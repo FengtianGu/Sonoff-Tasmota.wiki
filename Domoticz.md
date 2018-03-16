@@ -33,7 +33,7 @@ Make a new virtual switch and remeber its Idx number.
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/domoticz3.jpg" width="250" align="right" /> 
 Sonoff provides different ways to configure Domoticz parameters. Choose the method you prefer:
 
-[The sections below don;t look like they are needed anylonger. The intopic and out tpoic entry areas don't appear to be in the DOMOTICZ config section for the Sonoffs running Tasmota firmware - at least they are not there in mine and mine is working 17/03/2018]
+[The sections below don't look like they are needed any longer. The in topic and out topic entry areas don't appear to be in the DOMOTICZ config section for the Sonoffs running Tasmota firmware - at least they are not there in mine and mine is working 17/03/2018]
 
 - Use the webinterface and select ```Configuration - Configure Domoticz```
     1. Set ```In topic``` to ```domoticz/in``` as hardcoded in Domoticz
