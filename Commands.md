@@ -275,14 +275,14 @@ Hostname         |             | Show current hostname
 Hostname         | 1           | Reset hostname to `MQTT_TOPIC-<4digits>` and restart
 Hostname         | \<host\>    | Set hostname (32 chars max) and restart. If \<host\> contains % the hostname will be reset to the default.
 IPAddress1       |             | Show current IP address
-IPAddress1       | 0.0.0.0     | Use dynamic IP addresses (DHCP) and restart
-IPAddress1       | x.x.x.x     | Set (decimal) static IP address and restart
+IPAddress1       | 0.0.0.0     | Use dynamic IP addresses (DHCP) [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet sask & sateway]
+IPAddress1       | x.x.x.x     | Set (decimal) static IP address  [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet sask & sateway]
 IPAddress2       |             | Show current IP address of Gateway
-IPAddress2       | x.x.x.x     | Set (decimal) IP address of Gateway and restart
+IPAddress2       | x.x.x.x     | Set (decimal) IP address of Gateway [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet sask & sateway]
 IPAddress3       |             | Show current subnet mask
-IPAddress3       | x.x.x.x     | Set (decimal) subnet mask and restart
+IPAddress3       | x.x.x.x     | Set (decimal) subnet mask  [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet sask & sateway]
 IPAddress4       |             | Show current IP address of DNS server
-IPAddress4       | x.x.x.x     | Set (decimal) IP address of DNS server and restart
+IPAddress4       | x.x.x.x     | Set (decimal) IP address of DNS server  [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet sask & sateway]
 NtpServer\<x\>   |             | Show NTP server 1 to 3 name or ip address
 NtpServer\<x\>   | 0           | Set NTP server 1 to 3 name to none and restart
 NtpServer\<x\>   | 1           | Reset NTP server 1 to 3 name to `user_config.h` (`NTP_SERVERx`) and restart
