@@ -479,11 +479,11 @@ LogPort         |           | Show current syslog port
 LogPort         | 1         | Reset syslog port to `user_config.h` (`SYS_LOG_PORT`)
 LogPort         | \<port\>  | Set syslog port between 2 and 32766
 SerialLog       |           | Show current serial log level
-SerialLog       | 0 / off   | Disable serial logging
-SerialLog       | 1         | Show only error messages
-SerialLog       | 2         | Show error and info messages
-SerialLog       | 3         | Show error, info and debug messages
-SerialLog       | 4         | Show all messages
+SerialLog       | 0 / off   | Disable Mqtt serial bridge and disable serial logging
+SerialLog       | 1         | Disable Mqtt serial bridge and Show only error messages
+SerialLog       | 2         | Disable Mqtt serial bridge and Show error and info messages
+SerialLog       | 3         | Disable Mqtt serial bridge and Show error, info and debug messages
+SerialLog       | 4         | Disable Mqtt serial bridge and Show all messages
 SysLog          |           | Show current syslog level
 SysLog          | 0 / off   | Disable syslog logging
 SysLog          | 1         | Show only error messages
