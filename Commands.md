@@ -406,6 +406,17 @@ Topic           | \<topic\>      | Set MQTT topic (32 chars max) AND button topi
 Units           |                | Replaced by SetOption2
 
 
+### Serial interface
+
+Command     | Payload        | Description
+------------|----------------|--------------------------------------------------------------
+Baudrate    |                | Show current serial baudrate
+Baudrate    | 1              | Set to default baudrate of 115200 bps
+Baudrate    | \<baudrate\>   | Set to baudrate
+SerialSend  | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
+SerialSend2 | \<text\>       | Disable Serial logging and send text to serial port
+
+
 ### SetOption Overview
 
 Command     | Payload        | Description
@@ -450,6 +461,7 @@ SetOption18 | 1 / on         | Enable signal light currently used with CO2 senso
 SetOption19 | 1 / on         | Enable Home-Assistant automatic discovery
 SetOption20 | 1 / on         | Enable changing Dimmer value without turning power on
 SetOption21 | 1 / on         | Enable reporting Energy usage while power off
+SetOption22 |                | Reserved
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
