@@ -242,6 +242,7 @@ SetOption15       | 1 / on     | Disable Pwm command and allow control by Dimmer
 Sleep             |            | Show current sleep state as 0 (Off) or duration of up to 250 mSec
 Sleep             | 0 / off    | (default) Turn sleep off
 Sleep             | 1..250     | Set sleep duration from 1 to 250 mSec to enable energy saving
+State             |            | Show current device states
 Status            |            | Show abbreviated status information
 Status            | 0          | Show all status information
 Status            | 1          | Show more status information
@@ -613,6 +614,7 @@ Command         | Payload   | Description
 Channel\<x\>    |           | Show current channel color where x is 1(red), 2(green), 3(blue), 4(cold), 5(warm)
 Channel\<x\>    | 0..100    | Set channel dimmer value from 0 to 100%
 Color           |           | Show current color setting as CCWW, RRGGBB, RRGGBBWW or RRGGBBCCWW
+Color           | \<red\>,\<green\>,\<blue\> | Set color to decimal values
 Color           | #\<value\>   | Set color to hexadecimal value
 Color           | \<CCWW\>  | (Sonoff Led) Set color to CCWW hexadecimal value
 Color           | \<RRGGBB\>   | (WS2812, H801, MagicHome) Set color to RRGGBB hexadecimal value
@@ -675,6 +677,7 @@ WakeupDuration  | 1..3600   | Set wake up light duration in seconds
 
 Command            | Payload    | Description
 -------------------|------------|------------------------------------------------------
+Color              | \<red\>,\<green\>,\<blue\> | Set color to decimal values
 Color              | #RRGGBB    | (WS2812x) Set Color to hexadecimal value
 Color              | #RRGGBBWW  | (SK6812) Set Color to hexadecimal value
 Color2             | #\<value\> | Set color to hexadecimal value but adjust to current Dimmer value
