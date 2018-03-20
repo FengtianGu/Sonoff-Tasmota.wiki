@@ -66,7 +66,7 @@ switch:
 ```
 - platform: mqtt
   name: "On/Off Sonoff"
-  state_topic: "tele/sonoff/STATE"
+  state_topic: "tele/sonoff/RESULT"
   value_template: '{{ value_json["POWER"] }}'
   command_topic: "cmnd/sonoff/POWER"
   availability_topic: "tele/sonoff/LWT"
