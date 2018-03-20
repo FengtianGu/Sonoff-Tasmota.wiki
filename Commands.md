@@ -424,6 +424,11 @@ SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
 SerialDelimiter | 128..255       | Disable serial delimiter
 SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
 SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
+SerialLog       | 0 / off        | Disable Hardware Serial Bridge and disable serial logging
+SerialLog       | 1              | Disable Hardware Serial Bridge and Show only error messages
+SerialLog       | 2              | Disable Hardware Serial Bridge and Show error and info messages
+SerialLog       | 3              | Disable Hardware Serial Bridge and Show error, info and debug messages
+SerialLog       | 4              | Disable Hardware Serial Bridge and Show all messages
 SerialSend      | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
 SerialSend2     | \<text\>       | Disable Serial logging and send text to serial port
 SerialSend3     | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
@@ -507,11 +512,11 @@ LogPort         |           | Show current syslog port
 LogPort         | 1         | Reset syslog port to `user_config.h` (`SYS_LOG_PORT`)
 LogPort         | \<port\>  | Set syslog port between 2 and 32766
 SerialLog       |           | Show current serial log level
-SerialLog       | 0 / off   | Disable Mqtt serial bridge and disable serial logging
-SerialLog       | 1         | Disable Mqtt serial bridge and Show only error messages
-SerialLog       | 2         | Disable Mqtt serial bridge and Show error and info messages
-SerialLog       | 3         | Disable Mqtt serial bridge and Show error, info and debug messages
-SerialLog       | 4         | Disable Mqtt serial bridge and Show all messages
+SerialLog       | 0 / off   | Disable Hardware Serial Bridge and disable serial logging
+SerialLog       | 1         | Disable Hardware Serial Bridge and Show only error messages
+SerialLog       | 2         | Disable Hardware Serial Bridge and Show error and info messages
+SerialLog       | 3         | Disable Hardware Serial Bridge and Show error, info and debug messages
+SerialLog       | 4         | Disable Hardware Serial Bridge and Show all messages
 SysLog          |           | Show current syslog level
 SysLog          | 0 / off   | Disable syslog logging
 SysLog          | 1         | Show only error messages
