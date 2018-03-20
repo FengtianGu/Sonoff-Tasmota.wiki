@@ -410,7 +410,7 @@ Units           |                | Replaced by SetOption2
 ### Serial Bridge
 Both hardware and software Serial Bridge are supported.
 Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
-Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68 or Web Module Configuration options ``SerBr Rx`` and ``SerBr Tx``
+Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68`` or Web Module Configuration options ``SerBr Rx`` and ``SerBr Tx``.
 
 #### Hardware Serial Bridge commands
 
