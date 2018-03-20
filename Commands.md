@@ -610,6 +610,8 @@ MagicHome is also sold as Arilux.
 
 Command         | Payload   | Description
 ----------------|-----------|--------------------------------------------------------
+Channel\<x\>    |           | Show current channel color where x is 1(red), 2(green), 3(blue), 4(cold), 5(warm)
+Channel\<x\>    | 0..100    | Set channel dimmer value from 0 to 100%
 Color           |           | Show current color setting as CCWW, RRGGBB, RRGGBBWW or RRGGBBCCWW
 Color           | #\<value\>   | Set color to hexadecimal value
 Color           | \<CCWW\>  | (Sonoff Led) Set color to CCWW hexadecimal value
@@ -642,6 +644,8 @@ Dimmer          | -         | Decrement brightness in 10 steps
 Fade            |           | Show current fade state
 Fade            | 0 / off   | (default) Do not use fade
 Fade            | 1 / on    | Use fade
+HsbColor        |           | Show current Hue, Saturation and Brightness
+HsbColor        | \<hue\>,\<sat\>,\<bri\> | Set Hue, Saturation and Brightness
 LedTable        |           | Show current Led table intensity correction state
 LedTable        | 0 / off   | (default) Do not use Led table for intensity correction
 LedTable        | 1 / on    | Use Led table for intensity correction
