@@ -412,7 +412,7 @@ Both hardware and software Serial Bridge are supported.
 Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
 Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68 or Web Module Configuration options ``SerBr Rx`` and ``SerBr Tx``
 
-## Hardware Serial Bridge commands
+#### Hardware Serial Bridge commands
 
 Command         | Payload        | Description
 ----------------|----------------|--------------------------------------------------------------
@@ -428,7 +428,7 @@ SerialSend      | \<text\>       | Disable Serial logging and send text to seria
 SerialSend2     | \<text\>       | Disable Serial logging and send text to serial port
 SerialSend3     | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
 
-## Software Serial Bridge commands
+#### Software Serial Bridge commands
 
 Command         | Payload        | Description
 ----------------|----------------|--------------------------------------------------------------
@@ -440,9 +440,9 @@ SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
 SerialDelimiter | 128..255       | Disable serial delimiter
 SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
 SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
-SBridgeSend     | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
-SBridgeSend2    | \<text\>       | Disable Serial logging and send text to serial port
-SBridgeSend3    | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
+SBridgeSend     | \<text\>       | Send text to serial port ending with "\n"
+SBridgeSend2    | \<text\>       | Send text to serial port
+SBridgeSend3    | \<text\>       | Replace escape characters and send text to serial port
 
 
 ### SetOption Overview
