@@ -64,6 +64,7 @@ The following command tables are available:
 - [Management](#management)
 - [Wifi](#wifi)
 - [MQTT](#mqtt-specific)
+- [Serial Bridge](#serial-bridge)
 - [SetOption Overview](#setoption-overview)
 - [Logging](#logging)
 - [Sonoff Pow, Sonoff S31 and Pzem004T specific](#sonoff-pow-sonoff-s31-and-pzem004t)
@@ -406,15 +407,42 @@ Topic           | \<topic\>      | Set MQTT topic (32 chars max) AND button topi
 Units           |                | Replaced by SetOption2
 
 
-### Serial interface
+### Serial Bridge
+Both hardware and software Serial Bridge are supported.
+Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
+Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68 or Web Module Configuration options ``SerBr Rx`` and ``SerBr Tx``
 
-Command     | Payload        | Description
-------------|----------------|--------------------------------------------------------------
-Baudrate    |                | Show current serial baudrate
-Baudrate    | 1              | Set to default baudrate of 115200 bps
-Baudrate    | \<baudrate\>   | Set to baudrate
-SerialSend  | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
-SerialSend2 | \<text\>       | Disable Serial logging and send text to serial port
+## Hardware Serial Bridge commands
+
+Command         | Payload        | Description
+----------------|----------------|--------------------------------------------------------------
+Baudrate        |                | Show current serial baudrate
+Baudrate        | 1              | Set to default baudrate of 115200 bps
+Baudrate        | \<baudrate\>   | Set to baudrate
+SerialDelimiter |                | Show current serial delimiter
+SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
+SerialDelimiter | 128..255       | Disable serial delimiter
+SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
+SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
+SerialSend      | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
+SerialSend2     | \<text\>       | Disable Serial logging and send text to serial port
+SerialSend3     | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
+
+## Software Serial Bridge commands
+
+Command         | Payload        | Description
+----------------|----------------|--------------------------------------------------------------
+SBridgeBaudrate |                | Show current serial baudrate
+SBridgeBaudrate | 1              | Set to default baudrate of 9600 bps
+SBridgeBaudrate | \<baudrate\>   | Set to baudrate
+SerialDelimiter |                | Show current serial delimiter
+SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
+SerialDelimiter | 128..255       | Disable serial delimiter
+SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
+SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
+SBridgeSend     | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
+SBridgeSend2    | \<text\>       | Disable Serial logging and send text to serial port
+SBridgeSend3    | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
 
 
 ### SetOption Overview
