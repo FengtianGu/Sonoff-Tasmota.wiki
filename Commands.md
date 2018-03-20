@@ -408,14 +408,14 @@ Units           |                | Replaced by SetOption2
 
 
 ### Serial Bridge
-Both hardware and software Serial Bridge are supported.
+Both Hardware and Software Serial Bridge are supported.
 Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
-Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68`` or Web Module Configuration options ``SerBr Rx`` and ``SerBr Tx``.
+Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68`` or Web Module Configuration options ``SerBr Tx`` and ``SerBr Rx``.
 
 #### Hardware Serial Bridge commands
 
 Command         | Payload        | Description
-----------------|----------------|--------------------------------------------------------------
+----------------|----------------|----------------------------------------------------------------
 Baudrate        |                | Show current serial baudrate
 Baudrate        | 1              | Set to default baudrate of 115200 bps
 Baudrate        | \<baudrate\>   | Set to baudrate
@@ -434,20 +434,21 @@ SerialSend2     | \<text\>       | Disable Serial logging and send text to seria
 SerialSend3     | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
 
 #### Software Serial Bridge commands
+Expect possible communication errors when additional sensors are configured.
 
 Command         | Payload        | Description
-----------------|----------------|--------------------------------------------------------------
-SBridgeBaudrate |                | Show current serial baudrate
-SBridgeBaudrate | 1              | Set to default baudrate of 9600 bps
-SBridgeBaudrate | \<baudrate\>   | Set to baudrate
+----------------|----------------|----------------------------------------------------------------
+SBaudrate       |                | Show current Software Serial baudrate
+SBaudrate       | 1              | Set to default baudrate of 9600 bps
+SBaudrate       | \<baudrate\>   | Set to baudrate
 SerialDelimiter |                | Show current serial delimiter
 SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
 SerialDelimiter | 128..255       | Disable serial delimiter
 SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
 SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
-SBridgeSend     | \<text\>       | Send text to serial port ending with "\n"
-SBridgeSend2    | \<text\>       | Send text to serial port
-SBridgeSend3    | \<text\>       | Replace escape characters and send text to serial port
+SSerialSend     | \<text\>       | Send text to Software Serial port ending with "\n"
+SSerialSend2    | \<text\>       | Send text to Software Serial port
+SSerialSend3    | \<text\>       | Replace escape characters and send text to Software Serial port
 
 
 ### SetOption Overview
