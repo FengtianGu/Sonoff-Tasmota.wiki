@@ -50,6 +50,7 @@
     - [**DHT22/21 AM2301/2302/2321 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#dht22-dht21-am2301-am2302-am2321-shield-humidity--temperature-single-pin)
     - [**DHT11 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#dht11-shield-humidity--temperature-single-pin---retired)
     - [**HC-SR501 Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#motion-sensor-pir-hc-sr501)
+    - [**TSL2561 Luminosity Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#tsl2561-luminosity-sensor)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
 - [**Other Devices**](Other-Devices)
