@@ -65,6 +65,7 @@
 - [**Secure Setup**](Securing-your-IoT-from-hacking)
 - [**IP-Symcon**](IP-Symcon)
 - [**SonWEB**](https://github.com/arendst/Sonoff-Tasmota/wiki/SonWEB)
+- [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti)
 
 **Other Integrations**
 - [**OctoPrint**](https://github.com/arendst/Sonoff-Tasmota/wiki/Octoprint)
