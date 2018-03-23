@@ -182,6 +182,35 @@ WattRes           |                | Show current Power Resolution
 WattRes           | 0..3           | Set Power Resolution
 
 
+### Timers
+To control a device locally 16 Timers are available. They can be configured with the Timer\<x\> command followed by a JSON string with optional parameters. Full command examples are:
+```
+Timer1 {"Arm":1,"Time":"09:23","Days":"--TW--S","Repeat":1,"Device":1,"Power":1}
+Timer4 {"Arm":1,"Time":"16:23","Days":"SM00TF0","Repeat":0,"Device":2,"Power":2}
+```
+Each parameter will be documented below.
+
+Command        | Payload    | Description
+---------------|------------|-------------------------------------------------------------------------------
+Timer\<x\>     |            | Show current parameters for Timer 1 to 16
+Timer\<x\>     | { ... }    | Set all or individual parameters following example above
+Timers         |            | Show parameters of all 16 timers
+
+JSON Parameter | Value     | Description
+---------------|-----------|-------------------------------------------------------------------------------
+Arm            | 0         | Dis-arm or disable timer
+Arm            | 1         | Arm or enable timer
+Time           | "hh:mm"   | Set time in hours 0 .. 23 and minutes 0 .. 59
+Days           | "SMTWTFS" | Set day of weeks where "0" or "-" means Off and all other character means On
+Repeat         | 0         | Allow timer only once
+Repeat         | 1         | Check for timer execution every day
+Device         | 1 .. 16   | Select one device to be used
+Power          | 0         | Turn device Off
+Power          | 1         | Turn device On
+Power          | 2         | Toggle device On or Off
+Power          | 3         | Blink device using parameters BlinkCount and BlinkTime 
+
+
 ### Management
 
 Command           | Payload    | Description
