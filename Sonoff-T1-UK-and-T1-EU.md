@@ -18,6 +18,14 @@ The Sonoff T1 EU with 1 to 3 gang is fully supported by Tasmota starting with ve
 
 See below for verified way of flashing.
 
+## Sonoff T1 US
+
+* Itead Product Page: http://sonoff.itead.cc/en/products/residential/sonoff-t1-us
+* Itead Shop: https://www.itead.cc/smart-home/sonoff-t1-us.html
+* Itead Wiki: (na)
+
+The Sonoff T1 US with 1 to 3 gang was launched March 2018. Support is not known.
+
 ## State of implementation
 ** Follow support progress in this issue: https://github.com/arendst/Sonoff-Tasmota/issues/1424
 
