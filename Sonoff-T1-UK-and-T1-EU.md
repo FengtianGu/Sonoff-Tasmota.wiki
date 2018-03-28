@@ -3,6 +3,8 @@
   * This will cause the T1 board to reset if relay board is not connected, because long press on button 1 will be detected
   * These special functions probably do not make sense for a wall switch
   * To disable, use command `setoption13 1`
+* If powered only with 3.3 V from debug connector long press will be detected on button 1
+* If powered only with 3.3 V from debug connected RF functions do not work
 
 ## Sonoff T1 UK
 
@@ -132,7 +134,9 @@ After flashing and communication setup you might want to execute command ``SetOp
 ## 433MHz remote
 
 The Tasmota firmware is compatible with the RF remote feature built in to the T1 modules. 
-Pairing a new remote is the same procedure as a stock Sonoff, I.E. hold the desired button on your sonoff until you are given 2 beeps (approx 7 seconds), press the button on your RF remote. The Sonoff will beep to confirm the pairing.
+Pairing a new remote is the same procedure as a stock Sonoff, I.E. hold the desired button on your sonoff until you are 
+given 1 beep (approx 7 seconds), press the button on your RF remote. The Sonoff will beep to confirm the pairing.
+To unpair a remote, press until you are given 2 beeps, press the button on your RF remote. The Sonoff will beep to confirm the unpairing.
 
 ## Circuit
 I tried to reverse engineer the circuit and I noticed:
