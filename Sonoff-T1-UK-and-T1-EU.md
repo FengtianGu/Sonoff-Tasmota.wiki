@@ -3,7 +3,7 @@
   * This will cause the T1 board to reset if relay board is not connected, because long press on button 1 will be detected
   * These special functions probably do not make sense for a wall switch
   * To disable, use command `setoption13 1`
-* If powered only with 3.3 V from debug connector long press will be detected on button 1
+* If powered only with 3.3 V from debug connector long press will be detected by Tasmota on button 1
 * If powered only with 3.3 V from debug connected RF functions do not work
 
 ## Sonoff T1 UK
