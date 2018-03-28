@@ -1,3 +1,9 @@
+## Known issues, please read
+* Tasmota firmware has functionality to perform special actions on multiple quick button presses and long press
+  * This will cause the T1 board to reset if relay board is not connected, because long press on button 1 will be detected
+  * These special functions probably do not make sense for a wall switch
+  * To disable, use command `setoption13 1`
+
 ## Sonoff T1 UK
 
 * Itead Product Page: http://sonoff.itead.cc/en/products/residential/sonoff-t1
