@@ -194,6 +194,8 @@ Each parameter will be documented below.
 Command        | Payload    | Description
 ---------------|------------|-------------------------------------------------------------------------------
 Timer\<x\>     |            | Show current parameters for Timer\<x\> where x = 1 to 16
+Timer\<x\>     | 0          | Clear Timer\<x\> parameters
+Timer\<x\>     | 1 .. 16    | Copy Timer(payload) parameters to Timer\<x\>
 Timer\<x\>     | { ... }    | Set all or individual parameters following example above
 Timers         |            | Show parameters of all 16 timers
 
