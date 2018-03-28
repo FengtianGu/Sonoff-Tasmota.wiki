@@ -105,15 +105,15 @@ This version of the stock firmware makes them unsuitable for flashing with SonOT
 
 ![img_20180113_094236](https://user-images.githubusercontent.com/10469147/34905168-6128981a-f84b-11e7-9cf0-e0e4c3b0bd55.jpg)
 
+Preparation  
+The front circuit board should be disconnected from the rear relay board to prevent power draw upsetting the flashing process. The unit must be powered up before attempting to enter programming mode. If touch button 1 is held while power is connected, the ESP will not go into programming mode. The touch IC does not have time to recognise the key-press before the ESP boots.
+
 Entering Flashing mode varies between the 1 2 and 3 channel versions. See the above picture for button nomenclature used.
   (The variations between the 3 versions appear to be managed by the touch IC rather than in the ESP).  
 To enter flashing mode the unit should be powered and connected to the programmer of choice. Touch Button 1 should then be held while the reset button (4) is pressed. This will cause the unit to reboot into flash mode. This is confirmed on a serial console (74880 baud) by the boot mode displaying (1,x) indicating that we are booted to the bootloader and not the flash. Button 1 can then be released. You can also confirm booted to flash without a serial console, the main led should be off and the backlight LEDs lit dimly.
 There is no longer a need to solder anything to GPIO0 or to ground it while powering up, like previously believed. This step is replaced by the above button sequence.
 
-The front circuit board should be disconnected from the rear relay board to prevent power draw upsetting the flashing process. The unit must be powered up before attempting to enter programming mode, as per the above instructions. The ESP will not go into programming mode if touch button 1 is held while power is connected. The touch IC does not have time to recognise the key-press before the ESP boots. 
-
-Tasmota can then be flashed and configured as usual. Once booted, the module type will need to be configured to a T1 1/2/3CH.
-
+The board contains a ESP8285 - which is an ESP8266 with built-in 1M bytes of SPI Flash. Tasmota can be flashed and configured as usual. Both firmware based on ESP8285 or ESP8266 seems to function. The module type will need to be configured to a T1 1/2/3CH.
 
 DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
 
@@ -163,8 +163,6 @@ P1,6 ESP8285 EXT_RSTB (RESET)
 * When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress. There is no serial data, that i have seen at all.
 * 433MHz remotes are compatible with the Tasmota firmware
 * DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
-
-
 
 ## Unknown so far
 
