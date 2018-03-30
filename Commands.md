@@ -186,8 +186,8 @@ WattRes           | 0..3           | Set Power Resolution
 ### Timers
 To control a device locally 16 Timers are available. They can be configured with the Timer\<x\> command following by a JSON string with optional parameters. Full command examples are:
 ```
-Timer1 {"Arm":1,"Time":"09:23","Days":"--TW--S","Repeat":1,"Device":1,"Power":1}
-Timer4 {"Arm":1,"Time":"16:23","Days":"SM00TF0","Repeat":0,"Device":2,"Power":2}
+Timer1 {"Arm":1,"Time":"09:23","Days":"--TW--S","Repeat":1,"Output":1,"Power":1}
+Timer4 {"Arm":1,"Time":"16:23","Days":"SM00TF0","Repeat":0,"Output":2,"Power":2}
 ```
 Each parameter will be documented below.
 
@@ -207,7 +207,7 @@ Time           | "hh:mm"   | Set time in hours 0 .. 23 and minutes 0 .. 59
 Days           | "SMTWTFS" | Set day of weeks mask where "0" or "-" = Off and any different character = On
 Repeat         | 0         | Allow timer only once
 Repeat         | 1         | Repeat timer execution
-Device         | 1 .. 16   | Select one device to be used
+Output         | 1 .. 16   | Select an output to be used
 Power          | 0         | Turn device Off
 Power          | 1         | Turn device On
 Power          | 2         | Toggle device On or Off
