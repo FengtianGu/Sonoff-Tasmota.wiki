@@ -809,7 +809,7 @@ DomoticzUpdateTimer    | 1..3600 | Send status to Domoticz between every 1 and 3
 
 ### IRremote
 
-Using IRsend as documented below it is possible to send the same IR code:
+Using IRsend as documented below it is possible to send the same IR code in decimal or hexadecimal notation using the 0x prefix:
 ```
 IRsend {"protocol": "NEC", "bits": 32, "data":2170978686}
 IRsend {"protocol": "NEC", "bits": 32, "data":0x8166817E}
