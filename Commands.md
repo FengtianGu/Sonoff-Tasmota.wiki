@@ -809,6 +809,13 @@ DomoticzUpdateTimer    | 1..3600 | Send status to Domoticz between every 1 and 3
 
 ### IRremote
 
+Using IRsend as documented below it is possible to send the same IR code:
+```
+IRsend {"protocol": "NEC", "bits": 32, "data":2170978686}
+IRsend {"protocol": "NEC", "bits": 32, "data":0x8166817E}
+```
+See http://www.lirc.org/ for more info.
+
 | Command | Payload                   | Description
 | --------|---------------------------|------------------------------------------------------
 | IRsend  |                           | Send IR remote control as JSON encapsulated command.
@@ -819,8 +826,6 @@ DomoticzUpdateTimer    | 1..3600 | Send status to Domoticz between every 1 and 3
 |         | `{"Protocol": "<proto>",` | \<proto\> is NEC, SONY, RC5, RC6, DISH, JVC, PANASONIC or SAMSUNG
 |         |  `"Bits": 1..32`          | bits are the required number of data bits or for PANASONIC the address.
 |         |  `"Data": 0x1..0xFFFFFFFF}` | data is the data frame as 32 bit hexadecimal.
-|         |                           |
-|         |                           | See http://www.lirc.org/ for more info.
 |         |                           |
 | IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi>",`       | Send IR remote control data to Toshiba
 |         |  `"Power": <0/1>,`                         | or Mitsubishi HVAC
