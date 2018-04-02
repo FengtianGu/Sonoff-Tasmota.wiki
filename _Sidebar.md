@@ -84,6 +84,7 @@
 - [**GPIO Locations**](https://github.com/arendst/Sonoff-Tasmota/wiki/GPIO-Locations)
 - [**JSON Status Responses**](https://github.com/arendst/Sonoff-Tasmota/wiki/JSON-Status-Responses)
 - [**Expand Sonoff Basic to 4MB Flash**](https://github.com/arendst/Sonoff-Tasmota/wiki/Howto:-Expand-Sonoff-Basic-to-4MB-Flash)
+- [**Time Proportioned Output support**](https://github.com/arendst/Sonoff-Tasmota/wiki/Time-Proportioned-Output-support)
 
 
 **ESP32**
