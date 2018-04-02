@@ -814,7 +814,12 @@ DomoticzUpdateTimer    | 1..3600 | Send status to Domoticz between every 1 and 3
 | IRsend  |                           | Send IR remote control as JSON encapsulated command.
 |         | `{"Protocol": "<proto>",` | \<proto\> is NEC, SONY, RC5, RC6, DISH, JVC, PANASONIC or SAMSUNG
 |         |  `"Bits": 1..32`          | bits are the required number of data bits or for PANASONIC the address.
-|         |  `"Data": 1..(2^32)-1}`   | data is the data frame as 32 bit unsigned integer.
+|         |  `"Data": 1..(2^32)-1}`   | data is the data frame as 32 bit decimal.
+|         |                           |
+|         | `{"Protocol": "<proto>",` | \<proto\> is NEC, SONY, RC5, RC6, DISH, JVC, PANASONIC or SAMSUNG
+|         |  `"Bits": 1..32`          | bits are the required number of data bits or for PANASONIC the address.
+|         |  `"Data": 0x1..0xFFFFFFFF}` | data is the data frame as 32 bit hexadecimal.
+|         |                           |
 |         |                           | See http://www.lirc.org/ for more info.
 |         |                           |
 | IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi>",`       | Send IR remote control data to Toshiba
