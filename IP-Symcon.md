@@ -4,6 +4,13 @@ The Tasmota IP-Symcon interface can be found at https://github.com/Schnittcher/I
 
 There are currently two modules for IP Symcon
 
+
+## Conditions
+* Mosquitto Broker
+* MQTT Client - currently a modified version of IPS_MQTT by thomasf68
+* IP-Symcon version > 4.1
+
+
 ## IPS-Tasmota
 
 With this Module it is possible to map devices that contain standard functions of the Tasmota firmware. For example: Sonoff Switch, Sonoff POW, Sonoff 4CH, Sonoff TH
