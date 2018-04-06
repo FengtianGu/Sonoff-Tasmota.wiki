@@ -4,12 +4,10 @@ The Tasmota IP-Symcon interface can be found at https://github.com/Schnittcher/I
 
 There are currently two modules for IP Symcon
 
-
 ## Conditions
 * Mosquitto Broker
 * MQTT Client - currently a modified version of IPS_MQTT by thomasf68
-* IP-Symcon version > 4.1
-
+* IP-Symcon version 4.1 or higher
 
 ## IPS-Tasmota
 
