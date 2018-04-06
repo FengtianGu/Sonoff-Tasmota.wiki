@@ -16,3 +16,17 @@ With this Module it is possible to map devices that contain standard functions o
 ## IPS-TasmotaLED
 
 With the IPS-TasmotaLED module it is possible to map the LED modules that run with the Tasmota firmware. For example: WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome
+
+## Installation
+
+Github Repositorys in IP Symcon via Core Instances -> Modules -> Add
+
+### IPS-KS-MQTT Client:
+
+```
+https://github.com/Schnittcher/IPS-KS-MQTT.git
+```
+IPS-Tasmota:
+```
+https://github.com/Schnittcher/IPS-Tasmota.git
+```
