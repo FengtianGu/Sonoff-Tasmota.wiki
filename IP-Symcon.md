@@ -1,3 +1,11 @@
 For users knowing more about integrating Tasmota with IP-Symcon please update this page.
 
 The Tasmota IP-Symcon interface can be found at https://github.com/Schnittcher/IPS-Tasmota
+
+There are currently two modules for IP Symcon
+
+* IPS-Tasmota
+With this Module it is possible to map devices that contain standard functions of the Tasmota firmware. For example: Sonoff Switch, Sonoff POW, Sonoff 4CH, Sonoff TH
+
+*IPS-TasmotaLED
+With the IPS-TasmotaLED module it is possible to map the LED modules that run with the Tasmota firmware. For example: WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome
