@@ -9,6 +9,9 @@ There are currently two modules for IP Symcon
 * MQTT Client - currently a modified version of IPS_MQTT by thomasf68
 * IP-Symcon version 4.1 or higher
 
+## IPS-TasmotaConfigurator
+With the configurator it is possible to generate automatically  the IP Symcon instances for the Tasmota devices.
+
 ## IPS-Tasmota
 
 With this Module it is possible to map devices that contain standard functions of the Tasmota firmware. For example: Sonoff Switch, Sonoff POW, Sonoff 4CH, Sonoff TH
