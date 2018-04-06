@@ -26,7 +26,8 @@ Github Repositorys in IP Symcon via Core Instances -> Modules -> Add
 ```
 https://github.com/Schnittcher/IPS-KS-MQTT.git
 ```
-IPS-Tasmota:
+
+### IPS-Tasmota:
 ```
 https://github.com/Schnittcher/IPS-Tasmota.git
 ```
