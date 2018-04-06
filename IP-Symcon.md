@@ -7,5 +7,5 @@ There are currently two modules for IP Symcon
 * IPS-Tasmota
 With this Module it is possible to map devices that contain standard functions of the Tasmota firmware. For example: Sonoff Switch, Sonoff POW, Sonoff 4CH, Sonoff TH
 
-*IPS-TasmotaLED
+* IPS-TasmotaLED
 With the IPS-TasmotaLED module it is possible to map the LED modules that run with the Tasmota firmware. For example: WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome
