@@ -62,7 +62,7 @@ switch:
     payload_not_available: "Offline"
     retain: true
 ```
-### Update the configure of switch NECESSARY with the v.5.9.1 and Home Assistant 0.64.3
+### Update the configure of switch NECESSARY ONLY with v.5.9.1
 ```
 - platform: mqtt
   name: "On/Off Sonoff"
@@ -207,7 +207,7 @@ The HA configuration for Energy, Power, Voltage and Current would be:
     unit_of_measurement: "A"
 ```
 
-#### Update the configure of sensor NECESSARY BEFORE v.5.9.1 and Home Assistant 0.64.3
+#### Update the configure of sensor NECESSARY ONLY with v.5.9.1
 ```
 - platform: mqtt
   name: "Energy"
