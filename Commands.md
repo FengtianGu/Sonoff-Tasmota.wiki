@@ -48,7 +48,12 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Power%20Toggle
 The serial interface is set to 115200 bps except for Sonoff Dual where it is set to 19200 bps.
 
 ## Using backlog
-Starting with version 5.3.0 a backlog feature is available allowing to execute several commands in sequence (maximum 16/request). Examples of this command are:
+Starting with version 5.3.0 a backlog feature is available allowing to execute several commands in sequence.
+Maximum commands per request:
+* Versions < 5.12.0i = 16/request
+* Versions >= 5.12.0i = 30/request 
+
+Examples of this command are:
 ```
 Backlog status 1; power 2; delay 20; power 2; status 4
 Backlog ssid1 myssid; password1 mypassword
