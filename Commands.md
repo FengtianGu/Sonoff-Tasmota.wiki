@@ -191,7 +191,7 @@ WattRes           | 0..3           | Set Power Resolution
 ### Timers
 To control a device locally 16 Timers are available. They can be configured with the Timer\<x\> command following by a JSON string with optional parameters. Full command examples are:
 ```
-Timer1 {"Arm":1,"Time":"09:23","Days":"--TW--S","Repeat":1,"Output":1,"Action":1}
+Timer1 {"Arm":1,"Mode":1,"Time":"09:23","Days":"--TW--S","Repeat":1,"Output":1,"Action":1}
 Timer4 {"Arm":1,"Time":"16:23","Days":"SM00TF0","Repeat":0,"Output":2,"Action":2}
 ```
 Each parameter will be documented below.
@@ -208,6 +208,9 @@ JSON Parameter | Value     | Description
 ---------------|-----------|-------------------------------------------------------------------------------
 Arm            | 0         | Dis-arm or disable timer
 Arm            | 1         | Arm or enable timer
+Mode           | 0         | Use clock time
+Mode           | 1         | Use local sunrise time using Longitude and Latitude
+Mode           | 2         | Use local sunset time using Longitude and Latitude
 Time           | "hh:mm"   | Set time in hours 0 .. 23 and minutes 0 .. 59
 Days           | "SMTWTFS" | Set day of weeks mask where "0" or "-" = Off and any different character = On
 Repeat         | 0         | Allow timer only once
