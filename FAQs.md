@@ -1,5 +1,7 @@
 ### How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
-[Someone _please_ fill this in. It not only is a FAQ, but it's a question that keeps going unanswered when it is asked.]
+
+LedState default value is 1 (on) - Show power state on led.  The LED can be disabled completely with LedState 0 (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota wiki  
+link.  https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#main
 
 ### Flashing is failing under MacOS High Sierra. ref: [#957](https://github.com/arendst/Sonoff-Tasmota/issues/957#issuecomment-338779258)
 
