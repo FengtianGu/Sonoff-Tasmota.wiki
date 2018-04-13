@@ -216,7 +216,7 @@ Output         | 1 .. 16   | Select an output to be used
 Action         | 0         | Turn output Off
 Action         | 1         | Turn output On
 Action         | 2         | Toggle output On or Off
-Action         | 3         | Blink output using parameters BlinkCount and BlinkTime or once released execute a rule
+Action         | 3         | Blink output using parameters BlinkCount and BlinkTime or Execute a rule when enabled
 
 
 ### Management
@@ -259,6 +259,14 @@ Reset             | 1          | Reset sonoff parameters to `user_config.h` valu
 Reset             | 2          | Erase flash, reset sonoff parameters to `user_config.h` values and restart
 Restart           | 1          | Restart sonoff
 Restart           | 99         | Force restart sonoff without config save
+Rule              |            | Show current rule and settings
+Rule              | 0          | Disable rules
+Rule              | 1          | Enable rules
+Rule              | 2          | Toggle rules
+Rule              | 4          | Disable one-shot detection
+Rule              | 5          | Enable one-shot detection
+Rule              | 6          | Toggle one-shot detection
+Rule              | \<rule\>   | Define a rule as documented here https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 SaveData          |            | Save parameter changes and show current state as Manual, On or every x seconds
 SaveData          | 0 / off    | Save parameter changes only manually
 SaveData          | 1 / on     | (default) Save parameter changes every second
@@ -405,6 +413,7 @@ Prefix2         | \<prefix\>     | Set MQTT status prefix (10 chars max) and res
 Prefix3         |                | Show current MQTT telemetry prefix
 Prefix3         | 1              | Reset MQTT telemetry prefix to `user_config.h` (`PUB_PREFIX2`) and restart
 Prefix3         | \<prefix\>     | Set MQTT telemetry prefix (10 chars max) and restart
+Publish         | \<topic\> \<payload\> | Publish any topic and optional payload
 SensorRetain    |                | Show current sensor MQTT retain flag state
 SensorRetain    | 0 / off        | (default) Disable use of sensor MQTT retain flag
 SensorRetain    | 1 / on         | Enable MQTT retain flag on message tele/sonoff/SENSOR
