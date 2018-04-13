@@ -4,7 +4,7 @@ Starting with version 5.12.0l Sonoff-Tasmota optionally provides Rules heavily i
 
 Rules expand the available functionality in Sonoff-Tasmota with user flexibility. It allows for different actions on different button, switch or power responses. Rules are stored in flash and therefore will survive a reboot. Rules act on triggers initiated by events like a System Boot or a Timer being activated.
 
-Using rules many issues can be resloved.
+Using rules many issues can be resolved.
 
 ### Commands
 
