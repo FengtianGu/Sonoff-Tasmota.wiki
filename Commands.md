@@ -194,10 +194,16 @@ To control a device locally 16 Timers are available. They can be configured with
 Timer1 {"Arm":1,"Mode":1,"Time":"09:23","Days":"--TW--S","Repeat":1,"Output":1,"Action":1}
 Timer4 {"Arm":1,"Time":"16:23","Days":"SM00TF0","Repeat":0,"Output":2,"Action":2}
 ```
+When define USE_SUNRISE is enabled commands Latitude and Longitude together with parameter mode become available.
+
 Each parameter will be documented below.
 
 Command        | Payload    | Description
 ---------------|------------|-------------------------------------------------------------------------------
+Latitude       |            | Show current user provided latitude
+Latitude       | \<value\>  | Set latitude
+Longitude      |            | Show current user provided longitude
+Longitude      | \<value\>  | Set longitude
 Timer\<x\>     |            | Show current parameters for Timer\<x\> where x = 1 to 16
 Timer\<x\>     | 0          | Clear Timer\<x\> parameters
 Timer\<x\>     | 1 .. 16    | Copy Timer(payload) parameters to Timer\<x\>
