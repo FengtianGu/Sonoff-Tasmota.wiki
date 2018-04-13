@@ -23,6 +23,7 @@
 - [**Button Functionality**](Button-usage)
 - [**MQTT Features**](MQTT-Features)
 - [**Supported Commands**](Commands)
+- [**Using Rules**](Rules)
 - [**Sensor Configuration**](Sensor-Configuration)
 - [**PowerOnState Configuration**](PowerOnState-Configuration)
 - [**SwitchMode/SwitchTopic**](Understanding-SwitchMode-and-SwitchTopic)
