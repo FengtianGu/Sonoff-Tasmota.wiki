@@ -1,0 +1,127 @@
+Starting with version 5.12.0l Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
+
+### Introduction
+
+Rules expand the available functionality in Sonoff-Tasmota with user flexibility. It allows for different actions on different button, switch or power responses. Rules are stored in flash and therefore will survive a reboot. Rules act on triggers initiated by events like a System Boot or a Timer being activated.
+
+Using rules many issues can be resloved.
+
+### Commands
+
+To use rules the define USE_RULES has to be enabled in file user_config_override.h
+
+When enabled three new powerful commands are available.
+
+- ``Rule`` controls the storage of user defined rules up to 255 characters. It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
+- ``RuleTimer`` provides up to eight timers to be used as countdown event.
+- ``Event`` allows a user to initiate a rule.
+
+### Rule Syntax
+
+A rule is using the following syntax:
+
+``on <trigger> do <command> endon``
+
+Rules can be concatenated and have to be on one line:
+
+``on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+
+Spaces after **on**, around **do** and before **endon** are mandatory. A rule is **not** case sensitive.
+
+#### Trigger
+
+A trigger consists of one of either:
+```
+<SensorName>#<ValueName>
+<SensorName>#<ValueName>=<value>
+<SensorName>#<ValueName><<value>
+<SensorName>#<ValueName>><value>
+```
+
+Available triggers are:
+
+- ``System#Boot`` occurs once after mqtt is initialized. Due to command execution it cannot be made available earlier.
+- ``Mqtt#Connected`` when MQTT is connected.
+- ``Mqtt#Disconnected`` when MQTT is disconnected.
+- ``Time#Initialized`` once when NTP is initialized and time is in sync
+- ``Time#Set`` every hour when NTP makes time in sync
+- ``Clock#Timer=3`` when global Timer3 is activated
+- ``Rules#Timer=1`` when countdown RuleTimer1 expires
+- ``Event#Anyname`` when command ``Event Anyname`` is executed
+- ``Power1#State`` when a power output is changed
+- ``Button2#State`` when a button input is changed
+- ``Switch1#State`` when a switch input is changed
+
+In addition all connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
+
+- ``Dsb18b20#Temperature<20`` whenever the temperature of sensor DSB18B20 is below 20 degrees
+- ``AM2301-12#Humidity=55.5`` whenever the hunidity of sensor AM2301-15 equals 55.5 %
+- ``INA219#Current>0.100`` whenever the current drawn is more than 0.1A
+- ``Energy#Power>100`` whenever the power used is more than 100W
+
+``<value>`` can be any number or text to test the rule on.
+
+#### Command
+
+A command is any available command including command Backlog. A command parameter may be replaced with variable ``%eventvalue%`` to be substituted by the trigger ``<value>``. See example below.
+
+#### Note
+
+Currently no ``if`` directive or nested rules are supported.
+
+
+### Examples
+
+The following examples will explain some use cases.
+
+#### 1. Prevent Wemos D1 mini load overcurrent
+As a WS2812 24 led ring draws approximately 24x3x20 mA = 1.44A and the Wemos D1 mini powered from a PC's USB port can only provide up to 0.5A it would be nice to have some kind of mechanism in place to limit the amount of current to the WS2812 ledring to 0.1A. This is still enough to light all 24 leds up to color 202020.
+
+Hardware
+- Wemos D1 mini
+- INA219 I2C sensor
+- WS2812 ledring with 24 leds powered by the Wemos D1 mini 5V thru the INA219 sensor
+
+Software
+- Sonoff-Tasmota v5.12.0l or up with define USE_RULES enabled
+
+Rule
+- ``on INA219#Current>0.100 do Backlog Dimmer 10;Color 10,0,0 endon``
+
+Result
+- When a user raises brightness to a level using more than 0.1A the rule kicks in and lowers the current by executing command ``Dimmer 10`` and changes the color to Red with command ``Color 10,0,0``.
+
+#### 2. Execute any MQTT message when a button is pressed
+When a button is pressed the user has the possibility to send a MQTT message based on FullTopic and ButtonTopic. The problem with this solution is that on a Sonoff 4CH all four buttons will be sending the same MQTT topic using only a different Power index number like ``cmnd/buttontopic/power3 toggle``.
+
+By using a rule a single button can now send any MQTT message allowing much more flexibility.
+
+Hardware
+- Sonoff 4CH
+
+Software
+- Sonoff-Tasmota v5.12.0l or up with define USE_RULES enabled
+
+Rule
+- ``on button1#state do publish cmnd/ring2/power %eventvalue% endon on button2#state do publish cmnd/strip1/power %eventvalue% endon``
+
+Result
+- When button 1 is pressed the rule kicks in and sends a MQTT message substituting variable ``%eventvalue%`` with the button state like ``cmnd/ring2/power 2``. When button 2 is pressed a MQTT message like ``cmnd/strip1/power 2`` will be send.
+
+#### 3. Execute several commands when a Timer expires
+The default Timer1..16 functionality allows for controlling one output to either off, on, toggle or blink. When rules are enabled the blink option will be replaced by rule functionality allowing much more flexibility.
+
+Hardware
+- Sonoff 4CH
+
+Software
+- Sonoff-Tasmota v5.12.0l or up with define USE_RULES enabled
+- Configure timer3 for rule execution when activated: ``timer3 {"Arm":1,"Mode":0,"Time":"16:00","Days":"1111111","Repeat":1,"Output":1,"Action":3}``
+
+Rule
+- ``on clock#timer=3 do backlog power2 on;power1 off;power3 2 endon``
+
+Result
+- When the timer expires the rule kicks in and set Power1 to OFF, Power2 to ON and Toggles Power3
+
+If you want to have blink functionality define a rule like ``on clock#timer=3 do power 3 endon``
