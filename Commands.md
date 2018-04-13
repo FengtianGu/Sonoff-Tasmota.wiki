@@ -232,6 +232,7 @@ Emulation         |            | Show current emulation state
 Emulation         | 0 / off    | Disable emulation
 Emulation         | 1          | Enable Belkin WeMo emulation for Alexa
 Emulation         | 2          | Enable Hue Bridge emulation for Alexa
+Event             | \<event\>  | Execute an event to trigger a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 FriendlyName      |            | Show friendly name as used by emulation
 FriendlyName\<x\> |            | Show friendly name as used by emulation
 FriendlyName\<x\> | 1          | Reset friendly name to `user_config.h` value (`FRIENDLY_NAME`)
@@ -266,7 +267,9 @@ Rule              | 2          | Toggle rules
 Rule              | 4          | Disable one-shot detection
 Rule              | 5          | Enable one-shot detection
 Rule              | 6          | Toggle one-shot detection
-Rule              | \<rule\>   | Define a rule as documented here https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
+Rule              | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
+RuleTimer1..8     |            | Show current RuleTimer in seconds
+RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds
 SaveData          |            | Save parameter changes and show current state as Manual, On or every x seconds
 SaveData          | 0 / off    | Save parameter changes only manually
 SaveData          | 1 / on     | (default) Save parameter changes every second
