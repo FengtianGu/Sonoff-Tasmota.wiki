@@ -12,7 +12,7 @@ To use rules the define USE_RULES has to be enabled in file user_config_override
 
 When enabled three new powerful commands are available.
 
-- ``Rule`` controls the storage of user defined rules up to 255 characters. It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
+- ``Rule`` controls the storage of user defined rules up to 511 characters. It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
 - ``RuleTimer`` provides up to eight timers to be used as countdown event.
 - ``Event`` allows a user to initiate a rule.
 
@@ -63,7 +63,7 @@ In addition all connected sensors can be a trigger in the form as they are repre
 
 #### Command
 
-A command is any available command including command Backlog. A command parameter may be replaced with variable ``%eventvalue%`` to be substituted by the trigger ``<value>``. See example below.
+A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
 
 #### Note
 
@@ -104,10 +104,10 @@ Software
 - Disable ButtonTopic as it overrides rules for buttons: ``ButtonTopic 0``
 
 Rule
-- ``on button1#state do publish cmnd/ring2/power %eventvalue% endon on button2#state do publish cmnd/strip1/power %eventvalue% endon``
+- ``on button1#state do publish cmnd/ring2/power %value% endon on button2#state do publish cmnd/strip1/power %value% endon``
 
 Result
-- When button 1 is pressed the rule kicks in and sends a MQTT message substituting variable ``%eventvalue%`` with the button state like ``cmnd/ring2/power 2``. When button 2 is pressed a MQTT message like ``cmnd/strip1/power 2`` will be send.
+- When button 1 is pressed the rule kicks in and sends a MQTT message substituting variable ``%value%`` with the button state like ``cmnd/ring2/power 2``. When button 2 is pressed a MQTT message like ``cmnd/strip1/power 2`` will be send.
 
 #### 3. Execute several commands when a Timer expires
 The default Timer1..16 functionality allows for controlling one output to either off, on, toggle or blink. When rules are enabled the blink option will be replaced by rule functionality allowing much more flexibility.
