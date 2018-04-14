@@ -20,3 +20,8 @@ If you use "MQTT" plugin you need to synch the virtual device to reflect the sta
 
 If you use "mcsMQTT", starting from ver 3.0.3+ it allows to create a device that both report and control the status of the Sonoff. More info here: https://forums.homeseer.com/showthread.php?t=192675
 
+Tasmota Plug-in
+
+If your interested in a specific plug-in for Tasmota which is currently in Beta then Instructions are [HERE](https://www.gen.net.uk/sonoff-homeseer)
+
+This plug-in is in beta and as such it's not guaranteed to work perfectly. Development is ongoing and there are already a number of beta testers using the plug-in successfully. 
