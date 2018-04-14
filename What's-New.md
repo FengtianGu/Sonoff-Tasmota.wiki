@@ -1,3 +1,13 @@
+### 20180414 - 5.12.0l
+#### Rules
+
+To have more flexible control this release introduces rules to act on different events like activated timers, button presses or sensor readings. See the [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules) for more information and examples.
+
+### 20180328 - 5.12.0i
+#### Timers
+
+To provide more local control 16 timers were introduced for controlling power outlets during different times during the week. Optional webinterface and Sunrise/Sunset support is also available.
+
 ### 20180209 - 5.12.0 - Release
 #### MQTT device discovery
 
