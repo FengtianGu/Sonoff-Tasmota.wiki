@@ -55,7 +55,7 @@ Available triggers are:
 In addition all connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
 
 - ``Dsb18b20#Temperature<20`` whenever the temperature of sensor DSB18B20 is below 20 degrees
-- ``AM2301-12#Humidity=55.5`` whenever the hunidity of sensor AM2301-15 equals 55.5 %
+- ``AM2301-12#Humidity=55.5`` whenever the hunidity of sensor AM2301-12 equals 55.5 %
 - ``INA219#Current>0.100`` whenever the current drawn is more than 0.1A
 - ``Energy#Power>100`` whenever the power used is more than 100W
 
@@ -101,6 +101,7 @@ Hardware
 
 Software
 - Sonoff-Tasmota v5.12.0l or up with define USE_RULES enabled
+- Disable ButtonTopic as it overrides rules for buttons: ``ButtonTopic 0``
 
 Rule
 - ``on button1#state do publish cmnd/ring2/power %eventvalue% endon on button2#state do publish cmnd/strip1/power %eventvalue% endon``
