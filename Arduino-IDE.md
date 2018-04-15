@@ -36,6 +36,10 @@ Copy the Tasmota release Source code folder *sonoff* to your *sketchbook*.
 
 Select ``Tools`` and verify the following settings for **All Tasmota devices**.
 
+#### ESP8266 Board version 2.3.0:
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide230b.png" width="300" />
+
 #### ESP8266 Board version 2.4.0:
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide2b.png" width="300" />
