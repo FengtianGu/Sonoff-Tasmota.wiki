@@ -22,6 +22,8 @@ If you use "mcsMQTT", starting from ver 3.0.3+ it allows to create a device that
 
 **Tasmota Plug-in**
 
-If your interested in a specific plug-in for Tasmota which is currently in Beta then Instructions are [HERE](https://www.gen.net.uk/sonoff-homeseer)
+If your interested in a specific plug-in for Sonoff + Tasmota, which is currently in Beta then Instructions are [HERE](https://www.gen.net.uk/sonoff-homeseer)
+
+This plug-in takes care of two-way updates so wall switches update Homseer devices and homeseer changes update Sonoff devices. The plug-in also takes care of monitoring sonoff availability and optionally flags homeseer devices as offline so events can take that into consideration before making changes. When devices come back online Homeseer is updated with the current status of the devices. The plug-in has so far been tested extensively with Sonoff Basic, Dual, 2 and 3 button wall switches and 4CH. 
 
 This plug-in is in beta and as such it's not guaranteed to work perfectly. Development is ongoing and there are already a number of beta testers using the plug-in successfully. 
