@@ -17,7 +17,7 @@
 - [**Esptool**](Esptool)
 - [**Arduino IDE**](Arduino-IDE)
 - [**PlatformIO**](PlatformIO)
-- [**PlatformIO-CLI**](PlatformIO-CLI)
+- [**PlatformIO CLI**](PlatformIO-CLI)
 - [**Visual Studio Code**](Visual-Studio-Code)
 
 **Usage**
