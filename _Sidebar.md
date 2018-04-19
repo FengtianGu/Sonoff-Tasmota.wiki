@@ -30,6 +30,7 @@
 - [**SwitchMode/SwitchTopic**](Understanding-SwitchMode-and-SwitchTopic)
 - [**Button Multipress**](Control-other-devices)
 - [**Energy Saving**](Energy-Saving)
+- [**KNX Features**](KNX-Features)
 - [**Misc. Tips**](Tips)
 - [**Troubleshooting**](Troubleshooting)
 
