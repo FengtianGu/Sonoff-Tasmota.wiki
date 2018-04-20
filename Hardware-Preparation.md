@@ -46,7 +46,7 @@ Check the module specific instructions and restrictions documented in the **devi
 * [Sonoff Basic](Sonoff-Basic#serial-connection)
 * [Sonoff Dual](Sonoff-Dual-and-Dual-R2#serial-connection)
 * [Sonoff RF](Sonoff-RF#serial-connection)
-* [Sonoff Pow](Sonoff-Pow)
+* [Sonoff Pow and Pow R2](Sonoff-Pow-and-Pow-R2)
 * [Sonoff Touch](Sonoff-Touch)
 * [Sonoff 4CH / 4CH Pro](Sonoff-4CH-and-4CH-Pro)
 * ... (see menu on the right)
