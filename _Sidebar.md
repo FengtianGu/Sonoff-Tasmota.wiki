@@ -41,7 +41,7 @@
 - [**Sonoff 4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
 - [**Sonoff RF and Slampher**](Sonoff-RF)
 - [**Sonoff RF Bridge 433**](Sonoff-RF-Bridge-433)
-- [**Sonoff Pow**](Sonoff-Pow)
+- [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)
 - [**Sonoff Touch**](Sonoff-Touch)
 - [**Sonoff T1**](Sonoff-T1-UK-and-T1-EU)
 - [**Sonoff B1**](Sonoff-B1)
