@@ -15,8 +15,8 @@ It can at least destroy your Pow!
 **The GPIOs on the Pow might be connected to AC power**, therefore it is not possible to add sensors to the Pow. 
 
 **The AC connection between Pow and Pow R2 is different**, so be careful when you perform an in-place replacement.
-- Pow R2:  Lo-E-E-Li-N-N = LineOut-EarthOut-EarthIn-LineIn-NeutralOut-NeutralIn
-- Pow:     Lo-E-E-N-N-Li = LineOut-EarthOut-EarthIn-NeutralOut-NeutralIn-LineIn
+- Pow R2: Lo-E-E-Li-N-N = LineOut-EarthOut-EarthIn-LineIn-NeutralOut-NeutralIn
+- Pow: Lo-E-E-N-N-Li = LineOut-EarthOut-EarthIn-NeutralOut-NeutralIn-LineIn
 
 ## Serial Connection 
 
