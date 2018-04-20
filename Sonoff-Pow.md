@@ -1,5 +1,6 @@
 
 * Itead Product Page: http://sonoff.itead.cc/en/products/sonoff/sonoff-pow
+* Itead Shop (R2): https://www.itead.cc/sonoff-pow-r2.html
 * Itead Shop: https://www.itead.cc/sonoff-pow.html
 * Itead Wiki: https://www.itead.cc/wiki/Sonoff_Pow
 
@@ -13,7 +14,9 @@ It can at least destroy your Pow!
 
 **The GPIOs on the Pow might be connected to AC power**, therefore it is not possible to add sensors to the Pow. 
 
-## Serial Connection
+**The AC connection between Pow and Pow R2 is different so be careful when you perform an in-place replacement**
+
+## Serial Connection 
 
 <img alt="picture of the Sonoff Pow PCB, the needed pin header can be seen on the top end" src="https://www.itead.cc/wiki/images/e/e3/Sonoff-Pow-00.JPG" width="40%" align="right" />
 
