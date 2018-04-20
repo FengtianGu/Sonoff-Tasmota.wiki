@@ -16,7 +16,7 @@ It can at least destroy your Pow!
 
 **The AC connection between Pow and Pow R2 is different**, so be careful when you perform an in-place replacement.
 - Pow R2:  Lo-E-E-Li-N-N = LineOut-EarthOut-EarthIn-LineIn-NeutralOut-NeutralIn
-- Pow: Lo-E-E-N-N-Lin = LineOut-EarthOut-EarthIn-NeutralOut-NeutralIn-LineIn
+- Pow:     Lo-E-E-N-N-Li = LineOut-EarthOut-EarthIn-NeutralOut-NeutralIn-LineIn
 
 ## Serial Connection 
 
