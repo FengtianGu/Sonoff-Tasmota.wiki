@@ -191,12 +191,12 @@ WattRes           | 0..3           | Set Power Resolution
 ### Timers
 To control a device locally 16 Timers are available. They can be configured with the Timer\<x\> command following by a JSON string with optional parameters. Full command examples are:
 ```
-Timer1 {"Arm":1,"Time":"02:23","Days":"--TW--S","Repeat":1,"Output":1,"Action":1}
-Timer4 {"Arm":1,"Time":"16:23","Days":"SM00TF0","Repeat":0,"Output":2,"Action":2}
+Timer1 {"Arm":1,"Time":"02:23","Window":0,"Days":"--TW--S","Repeat":1,"Output":1,"Action":1}
+Timer4 {"Arm":1,"Time":"16:23","Window":15,"Days":"SM00TF0","Repeat":0,"Output":2,"Action":2}
 ```
 When define USE_SUNRISE is enabled commands ``Latitude`` and ``Longitude`` together with parameter mode become available. In that case the Time value is ALWAYS used as an offset so make sure to set it to 00:00 if no offset is wanted.
 ```
-Timer1 {"Arm":1,"Mode":2,"Time":"-2:23","Days":"11TW11S","Repeat":1,"Output":1,"Action":1}
+Timer1 {"Arm":1,"Mode":2,"Time":"-2:23","Window":0,"Days":"11TW11S","Repeat":1,"Output":1,"Action":1}
 ```
 
 Each parameter will be documented below.
@@ -222,6 +222,7 @@ Mode           | 1         | Use local sunrise time using Longitude, Latitude an
 Mode           | 2         | Use local sunset time using Longitude, Latitude and Time offset
 Time           | "hh:mm"   | Set time in hours 0 .. 23 and minutes 0 .. 59
 Time           | "-hh:mm"  | Set time in offset hours of -11 .. 12 and minutes 0 .. 59 used with Mode 1 and 2
+Window         | 0 .. 15   | Add or substract a random number of minutes to Time
 Days           | "SMTWTFS" | Set day of weeks mask where "0" or "-" = Off and any different character = On
 Repeat         | 0         | Allow timer only once
 Repeat         | 1         | Repeat timer execution
