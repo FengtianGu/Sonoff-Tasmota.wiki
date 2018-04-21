@@ -57,6 +57,7 @@
     - [**BH1750 Luminosity Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#dh1750-luminosity-sensor-i2c)
     - [**WS2812B Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#ws2812b-rgb-shield-single-pin)
     - [**VEML6070 UV Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#veml6070-uv-sensor-i2c)
+    - [**SR-HC04 Ultrasonic Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#hc-sr04-ultrasonic-sensor)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
 - [**Other Devices**](Other-Devices)
