@@ -109,7 +109,7 @@ The board is normally powered by the relay board with 5V. When 3.3 volts get app
 ## Flashing
 
 The following board layouts are from the 3 variants of the Sonoff T1 UK variant and are marked Sonoff T1 R2 UK Touch Board, Ver 1.0. These are the currently supplied versions shipping with firmware version 1.6.2.  
-This version of the stock firmware makes them unsuitable for flashing with SonOTA which only works on versions up to 1.6. Version 1.6 onwards removed the broadcast WiFi network for configuration.
+This version of the stock firmware makes them unsuitable for flashing with SonOTA which only works on versions up to 1.6. Version 1.6 onwards removed the broadcast WiFi network for configuration. _Seems that [SonOTA works again with Sonoff firmware v2.0.1](https://github.com/mirko/SonOTA/wiki#known-working-configurations) but this need to be checked._
 
 For the Sonoff T1 R2 EU version when pointing the arrow up and the reset button above the touch buttons, the most left touch button is 1, and the needed pins are at the right.
 
