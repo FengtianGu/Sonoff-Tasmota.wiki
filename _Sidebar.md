@@ -75,6 +75,7 @@
 - [**IP-Symcon**](IP-Symcon)
 - [**SonWEB**](https://github.com/arendst/Sonoff-Tasmota/wiki/SonWEB)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti)
+- [**NodeRed Examples**](https://github.com/arendst/Sonoff-Tasmota/wiki/NodeRed)
 
 **Other Integrations**
 - [**OctoPrint**](https://github.com/arendst/Sonoff-Tasmota/wiki/Octoprint)
