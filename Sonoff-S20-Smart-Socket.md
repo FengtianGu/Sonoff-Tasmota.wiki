@@ -20,20 +20,20 @@ Be sure it is **NOT** plugged in!
 
 Remove the "hidden" screw.
 
-<img alt="SonoffSC" src="https://www2.pic-upload.de/img/34211427/back-first-screw.jpg" width="230" />
+<img alt="SonoffSC" src="https://i.imgur.com/fnXEqOW.jpg" width="230" />
 
 ### Step 2. (optional)
 
 Remove the board so you can access the GND,TXD,RXD,VCCIO better.
 There are 2 screws. At the Red and the Blue cable. Be careful not to damage the soldered connection!
 
-<img alt="SonoffSC" src="https://www2.pic-upload.de/img/34211425/inside.jpg" width="230" />
+<img alt="SonoffSC" src="https://i.imgur.com/KX00Uer.jpg" width="230" />
 
 ### Step 3.
 
 Connect the jumper cables.
 
-<img alt="SonoffSC" src="https://www2.pic-upload.de/img/34211430/inside-connected.jpg" width="230" />
+<img alt="SonoffSC" src="https://i.imgur.com/i8DCijJ.jpg" width="230" />
 
 RX and TX is reversed.
 
