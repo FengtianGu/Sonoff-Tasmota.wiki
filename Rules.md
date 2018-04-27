@@ -16,6 +16,8 @@ When enabled three new powerful commands are available.
 - ``RuleTimer`` provides up to eight timers to be used as countdown event.
 - ``Event`` allows a user to initiate a rule.
 
+See the [commands description](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) for the correct syntax and options.
+
 ### Rule Syntax
 
 A rule is using the following syntax:
@@ -36,6 +38,7 @@ A trigger consists of one of either:
 <SensorName>#<ValueName>=<value>
 <SensorName>#<ValueName><<value>
 <SensorName>#<ValueName>><value>
+Tele-<SensorName>#<ValueName>
 ```
 
 Available triggers are:
@@ -59,11 +62,15 @@ In addition all connected sensors can be a trigger in the form as they are repre
 - ``INA219#Current>0.100`` whenever the current drawn is more than 0.1A
 - ``Energy#Power>100`` whenever the power used is more than 100W
 
+To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word **tele-** to distinguish it from the above shown trigger. See example 5 below. 
+
 ``<value>`` can be any number or text to test the rule on.
 
 #### Command
 
 A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
+
+Special commands are the words ``var1`` until ``var5``. They provide a means to store the trigger ``<value>`` in a variable ``%var1%`` until ``%var5%`` to be used in a next rule within the rules. All variables will be empty on start of the first rule. See example 5 below.
 
 #### Note
 
@@ -141,8 +148,19 @@ Now the MQTT message will be sent once, and only once, while the condition is me
 
 It meets the 'hard thermostat' requests that have been common.
 
-#### 5. Use of variables
-This will need to be explained further but for now...
+#### 5. Use of variables and **tele-**
+Using variables allows for storing sensor results to be used in composing a single HA message like used with Domoticz. To prevent flooding Domoticz with messages we only want to send a message at TelePeriod time. This is achieved by prefixing the SensorName with the label **tele-**. This example will use a variable storing the temperature to be used together with humidity in one Domoticz MQTT message.
+
+Hardware
+- Sonoff TH or Wemos D1 mini
+- AM2301 Temperature and Humidity sensor
+
+Software
+- Sonoff-Tasmota v5.12.0m or up with define USE_RULES enabled
+- Home Automation tool Domoticz configured with a virtual sensor Temp+Hum using Idx 134
 
 Rule
-- ``on tele-si7021-14#temperature do var1=%value% endon on tele-si7021-14#humidity do publish domoticz/in {"idx":134,"svalue":"%var1%;%value%;1"} endon``
+- ``on tele-am2301-12#temperature do var1=%value% endon on tele-am2301-12#humidity do publish domoticz/in {"idx":134,"svalue":"%var1%;%value%;1"} endon``
+
+Result
+- As a result of the **tele-** prefix the rules will be checked at TelePeriod time for sensor AM2301-12 Temperature and Humidity. The first rule will use the Temperature stored in ``%value%`` and save it in ``%var1%`` for future use. The second rule will use the Humidity stored in ``%value%`` and the Temperature stored in ``%var1%`` to compose a single MQTT message suitable for Domoticz. 
