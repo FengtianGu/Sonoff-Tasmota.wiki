@@ -140,3 +140,9 @@ This creates a rule to publish MQTT commands whenever a Sonoff POW has current p
 Now the MQTT message will be sent once, and only once, while the condition is met. This is perfect for thermostat on/off depending on temperature, bathroom extractor fan on/off depending on humidity, workshop dust collector on/off depending on whether some dust-producing machine is running.
 
 It meets the 'hard thermostat' requests that have been common.
+
+#### 5. Use of variables
+This will need to be explained further but for now...
+
+Rule
+- ``on tele-si7021-14#temperature do var1=%value% endon on tele-si7021-14#humidity do publish domoticz/in {"idx":134,"svalue":"%var1%;%value%;1"} endon``
