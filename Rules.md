@@ -62,7 +62,7 @@ In addition all connected sensors can be a trigger in the form as they are repre
 - ``INA219#Current>0.100`` whenever the current drawn is more than 0.1A
 - ``Energy#Power>100`` whenever the power used is more than 100W
 
-To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word **tele-** to distinguish it from the above shown trigger. See example 5 below. 
+To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
 ``<value>`` can be any number or text to test the rule on.
 
@@ -148,8 +148,8 @@ Now the MQTT message will be sent once, and only once, while the condition is me
 
 It meets the 'hard thermostat' requests that have been common.
 
-#### 5. Use of variables and **tele-**
-Using variables allows for storing sensor results to be used in composing a single HA message like used with Domoticz. To prevent flooding Domoticz with messages we only want to send a message at TelePeriod time. This is achieved by prefixing the SensorName with the label **tele-**. This example will use a variable storing the temperature to be used together with humidity in one Domoticz MQTT message.
+#### 5. Use of variables and tele-
+Using variables allows for storing sensor results to be used in composing a single HA message like used with Domoticz. To prevent flooding Domoticz with messages we only want to send a message at TelePeriod time. This is achieved by prefixing the SensorName with the label ``tele-``. This example will use a variable storing the temperature to be used together with humidity in one Domoticz MQTT message.
 
 Hardware
 - Sonoff TH or Wemos D1 mini
@@ -163,4 +163,6 @@ Rule
 - ``on tele-am2301-12#temperature do var1=%value% endon on tele-am2301-12#humidity do publish domoticz/in {"idx":134,"svalue":"%var1%;%value%;1"} endon``
 
 Result
-- As a result of the **tele-** prefix the rules will be checked at TelePeriod time for sensor AM2301-12 Temperature and Humidity. The first rule will use the Temperature stored in ``%value%`` and save it in ``%var1%`` for future use. The second rule will use the Humidity stored in ``%value%`` and the Temperature stored in ``%var1%`` to compose a single MQTT message suitable for Domoticz. 
+- As a result of the ``tele-`` prefix the rules will be checked at TelePeriod time for sensor AM2301-12 Temperature and Humidity. The first rule will use the Temperature stored in ``%value%`` and save it in ``%var1%`` for future use. The second rule will use the Humidity stored in ``%value%`` and the Temperature stored in ``%var1%`` to compose a single MQTT message suitable for Domoticz. 
+
+Clever Dickies now finally have a way to send Temperatures from multiple DS18B20 to Domoticz
