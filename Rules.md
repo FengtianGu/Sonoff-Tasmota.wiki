@@ -190,3 +190,5 @@ Rule
 
 Result
 - This time all lights configured with GroupTopic ``grouplight`` will change their brightness according to the potentiometer position.
+
+NOTE: You might want to execute command ``SaveData 2`` to reduce flash writes ;-)
