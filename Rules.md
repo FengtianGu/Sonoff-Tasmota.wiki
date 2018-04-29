@@ -54,6 +54,7 @@ Available triggers are:
 - ``Power1#State`` when a power output is changed
 - ``Button2#State`` when a button input is changed
 - ``Switch1#State`` when a switch input is changed
+- ``Analog#A0div10`` when the A0 input changes by more than 1% it provides a value between 1 and 100
 
 In addition all connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
 
@@ -166,3 +167,26 @@ Result
 - As a result of the ``tele-`` prefix the rules will be checked at TelePeriod time for sensor AM2301-12 Temperature and Humidity. The first rule will use the Temperature stored in ``%value%`` and save it in ``%var1%`` for future use. The second rule will use the Humidity stored in ``%value%`` and the Temperature stored in ``%var1%`` to compose a single MQTT message suitable for Domoticz. 
 
 Clever Dickies now finally have a way to send Temperatures from multiple DS18B20 to Domoticz
+
+#### 6. Use a potentiometer
+Connecting a potentiometer to the Analog A0 input and a rule can be used to control the dimmer state of any device.
+
+Hardware
+- Wemos D1 mini
+- Potentiometer of 2k2 connected to Gnd, A0 and 3V3
+- WS2812 led
+
+Software
+- Sonoff-Tasmota v5.12.0n or up with define USE_RULES enabled
+
+Rule
+- ``on analog#a0div10 do dimmer %value% endon``
+
+Result
+- Turning the potentiometer the voltage on the analog input will change resulting in a value change of 1 to 100 for the trigger. Using this value to control the dimmer of the WS2812 will control the brightness of the led(s)
+
+Rule
+- ``on analog#a0div10 do publish cmnd/grouplight/dimmer %value% endon``
+
+Result
+- This time all lights configured with GroupTopic ``grouplight`` will change their brightness according to the potentiometer position.
