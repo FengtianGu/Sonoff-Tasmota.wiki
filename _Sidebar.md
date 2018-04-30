@@ -61,6 +61,7 @@
     - [**SR-HC04 Ultrasonic Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#hc-sr04-ultrasonic-sensor)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
+- [**H801**](H801)
 - [**Other Devices**](Other-Devices)
 - [**retired**](others)
 
