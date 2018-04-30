@@ -101,6 +101,7 @@ Result
 
 #### 2. Execute any MQTT message when a button is pressed
 When a button is pressed the user has the possibility to send a MQTT message based on FullTopic and ButtonTopic. This MQTT message is going to be received by the MQTT Broker and if there is any other device(s) subscripted to that Topic, it will receive also that message. So this approach can be used for sending messages/commands to MQTT Broker to Home Automation System, and/or sending messages/commands to MQTT Broker to other device(s).
+
 The problem with this solution is that on a Sonoff 4CH all four buttons will be sending the same MQTT topic using only a different Power index number like ``cmnd/buttontopic/power3 toggle``.
 
 By using a rule a single button can now send any MQTT message allowing much more flexibility.
