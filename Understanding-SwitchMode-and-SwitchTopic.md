@@ -94,7 +94,7 @@ To trigger something within your smart home setup (e.g. [openHAB]) you can defin
 
 This will send a message like this: `cmnd/sonoff01-switch1/POWER ON`
 
-In openhab you define an item that subscribes to this topic and sets its state according to the message content.
+In openHAB you define an item that subscribes to this topic and sets its state according to the message content.
 
 ```java
 Switch Sonoff01_Switch1 "Sonoff01 Switch1 [%s]" <switch> { mqtt="<[mosquitto:cmnd/sonoff01-switch1/POWER1:state:default]" }
