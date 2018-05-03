@@ -6,9 +6,9 @@ To have more flexible control this release introduces rules to act on different 
 To provide more local control 16 timers were introduced for controlling power outlets during different times during the week. Optional webinterface and Sunrise/Sunset support is also available.
 
 #### ESP8266/Arduino core information
-The current release is compiled with core version v2.4.0. This is done to use at least a newer version of the core as it allows better interrupt support due to more free iRAM used by the Arilux Rf and Software Serial interrupt handlers. In v2.3.0 they had to use normal RAM because of lack of free iRAM which sometimes results in software watchdog restarts.
+The current release is compiled with core version v2.4.0. This is done to use at least a newer version of the core as it allows better interrupt support due to more free iRAM used by the Arilux Rf and Software Serial interrupt handlers. In v2.3.0 my interrupts had to use normal RAM because of lack of free iRAM which sometimes results in software watchdog restarts.
 
-Core v2.4.1 could have been used too but this version has a problem with sleep mode making the device unresponsive and only a serial firmware upload would revive it. See issue [#2559](https://github.com/arendst/Sonoff-Tasmota/issues/2559) for background information.
+Core v2.4.1 could have been used too but this version has a problem with sleep mode making the device unresponsive and only a serial firmware upload would revive it. See issue [#2559](https://github.com/arendst/Sonoff-Tasmota/issues/2559) for background information. This version of Tasmota disables sleep mode on core v2.4.1
 
 #### Under the hood
 Updated libraries
