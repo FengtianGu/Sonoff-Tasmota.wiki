@@ -32,4 +32,6 @@ This plug-in takes care of two-way updates so wall switches update Homseer devic
 * Sonoff 4CH & 4CH Pro
 * Sonoff S20 Smart Socket 
 
+![](https://www.gen.net.uk/images/External/TasMQTT1.png)
+
 This plug-in is in beta and as such it's not guaranteed to work perfectly. Development is ongoing and there are already a number of beta testers using the plug-in successfully. 
