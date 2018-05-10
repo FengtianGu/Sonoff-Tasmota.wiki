@@ -1,3 +1,16 @@
+### 20180510 - 5.13.1a with TasmotaSerial 2.0.0
+Starting with TasmotaSerial version 2.0.0 it is possible for serial connected sensors to use the Hardware Serial interface. This solves possible software interrupts failures resulting in lost sensor readings or watchdog/exception reboots. This is especially true for ESP8266/Arduino core version 2.3.0 which, by lack of iRam, does only allow interrupts routine from flash which might lead to before mentioned failures. 
+
+When the following sensor configurations are made Hardware Serial is used which will disable user serial input, SerialLog and force a sensor specific baudrate.
+
+Sensor   | GPIO1 (Tx) | GPIO3 (Rx) | Baudrate
+---------|------------|------------|---------
+PZEM004T | 59 PZEM Rx | 58 PZEM Tx | 9600
+MHZ19(B) | 57 MHZ Rx  | 56 MHZ Tx  | 9600
+SenseAir | 61 SAir Rx | 60 SAir Tx | 9600
+PMS5003  | 00 None    | 65 PMS5003 | 9600
+NovaSds  | 00 None    | 66 SDS0X1  | 9600
+
 ### 20180430 - 5.13.0 - Release
 #### Rules
 To have more flexible control this release introduces rules to act on different events like activated timers, button presses or sensor readings. See the [wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules) for more information and examples.
