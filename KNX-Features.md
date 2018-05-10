@@ -15,6 +15,8 @@ Several home automation systems have KNX support. For example, [Home Assistant](
 
 If you use the ETS (KNX Configurator Software) you can add any Sonoff Tasmota KNX as a dummy device.
 
+If the Sonoff device is connecting to a Wifi Repeater you might experience some issues receiving KNX Telegrams. This also applies to mDNS and Emulation features.
+
 ## Usage Examples ##
 
 There are multiple possible configurations. Here are explained just a few as example. The options for selecting relays, buttons, sensors, etc. are only available if were configured on _Configure Module Menu_.
