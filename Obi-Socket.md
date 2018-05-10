@@ -4,6 +4,8 @@ TX - RX
 RX - TX  
 GND - GND
 
+Connect GPIO0 to GND before connecting power to enable flash mode!
+
 ### Additional Information
 A low pulse on GPIO12 switches the relay on, a low pulse on GPIO5 switches it off.  
 I have solved the 'pulse issue' by setting GPIO12 to always 0 (as LED) and works fine.   
