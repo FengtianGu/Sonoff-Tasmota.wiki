@@ -158,7 +158,9 @@ If you try to update the Tasmota FW over the WebUI and get the message
 you forgot to upload a minimal version first. This is necessery because there is no free space on the flash chip for the new firmware
 
 - Upload a minimal firmware first
-- Upload the new firmware
+- Upload the new firmware   
+
+
 Read this: 
 - [Functionality vs Firmware size vs OTA](https://github.com/arendst/Sonoff-Tasmota/wiki/Upgrade#functionality-vs-firmware-size-vs-ota)
 - [OtaMagic](https://github.com/arendst/Sonoff-Tasmota/wiki/What%27s-New#otamagic)
