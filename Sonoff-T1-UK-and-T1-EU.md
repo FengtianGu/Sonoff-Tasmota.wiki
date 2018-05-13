@@ -32,7 +32,7 @@ See below for verified way of flashing.
 * Itead Shop: https://www.itead.cc/smart-home/sonoff-t1-us.html
 * Itead Wiki: (na)
 
-The Sonoff T1 US with 1 to 3 gang was launched March 2018. Support is not known.
+The Sonoff T1 US with 1 to 3 gang was launched March 2018. Supported, at least 3 gang. Photos linked at bottom of page, can be flashed with SonOTA.exe and works great. Unable to find GPIO0, so far, and so unable to get into flash mode for serial connection, even following directions below. 
 
 ## State of implementation
 ** Follow support progress in this issue: https://github.com/arendst/Sonoff-Tasmota/issues/1424
