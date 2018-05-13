@@ -81,3 +81,6 @@ Example for 10K Resistor:
 ![](https://user-images.githubusercontent.com/35574450/39960640-8b2735ca-5626-11e8-8128-461b6d9976ad.png)
 Read here:
 [#2708](https://github.com/arendst/Sonoff-Tasmota/issues/2708#issuecomment-388574891)
+
+
+If the Sensor is connected, go on here: [Sensor Configuration](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration)
