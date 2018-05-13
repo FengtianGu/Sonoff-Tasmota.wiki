@@ -130,8 +130,10 @@ SetOption14      |              | Show current relay switch mode
 SetOption14      | 0 / off      | (default) Set self-locking mode for all relays
 SetOption14      | 1 / on       | Set interlock mode for all relays 
 SetOption15      |              | Show current LED control
-SetOption15      | 0            | (default) command PWM control
-SetOption15      | 1            | command Color/Dimmer control to PWM RGB(CW) leds
+SetOption15      | 0 / off      | (default) command PWM control
+SetOption15      | 1 / on       | command Color/Dimmer control to PWM RGB(CW) leds
+SetOption26      | 0 / off      | (default) Keep using POWER without postfix for single power devices
+SetOption26      | 1 / on       | Add postfix to all POWER messages
 SetOption32      |              | Show current key hold time in 0.1 seconds
 SetOption32      | 1..100       | Set key hold time from 0.1 to 10 seconds
 SwitchMode\<x\>  |              | Show current external switch mode
@@ -560,6 +562,11 @@ SetOption19 | 1 / on         | Enable Home-Assistant automatic discovery
 SetOption20 | 1 / on         | Enable changing Dimmer value without turning power on
 SetOption21 | 1 / on         | Enable reporting Energy usage while power off
 SetOption22 |                | Reserved
+SetOption23 |                | Reserved
+SetOption24 |                | Reserved
+SetOption25 |                | Reserved
+SetOption26 | 0 / off        | (default) Keep using POWER without postfix for single power devices
+SetOption26 | 1 / on         | Add postfix to all POWER messages
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
