@@ -314,9 +314,9 @@ FIX:
 You need to clear the retain messages of your HA/Broker/MQTT Server.
 
 Read also:
-[#2140](https://github.com/arendst/Sonoff-Tasmota/issues/2140)
-[#2658 (comment)](https://github.com/arendst/Sonoff-Tasmota/issues/2658#issuecomment-387112217)
-[#2716](https://github.com/arendst/Sonoff-Tasmota/issues/2716)
+- [#2140](https://github.com/arendst/Sonoff-Tasmota/issues/2140)
+- [#2658 (comment)](https://github.com/arendst/Sonoff-Tasmota/issues/2658#issuecomment-387112217)
+- [#2716](https://github.com/arendst/Sonoff-Tasmota/issues/2716)
       
 
 
