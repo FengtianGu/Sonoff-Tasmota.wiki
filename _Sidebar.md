@@ -10,6 +10,7 @@
 - [**First Steps**](Initial-Configuration)
 - [**Tutorials**](Tutorials)
 - [**FAQs**](FAQs)
+- [**Troubleshooting**](Troubleshooting)
 
 **Upload tools**
 - [**SonOTA**](SonOTA)
@@ -32,7 +33,6 @@
 - [**Energy Saving**](Energy-Saving)
 - [**KNX Features**](KNX-Features)
 - [**Misc. Tips**](Tips)
-- [**Troubleshooting**](Troubleshooting)
 
 **Devices - Additional Info**
 - [**Sonoff Basic**](Sonoff-Basic)
