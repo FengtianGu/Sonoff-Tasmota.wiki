@@ -58,7 +58,7 @@ By releasing the firmware 5.12, the new ExpressIf library 2.4.0 is being used by
 
 For now, there are several issues known for this Version:
 - 2.4.0)
-	- HUE Emulation still bugged ([Issue & Workaround](https://github.com/esp8266/Arduino/issues/4235))
+	- HUE Emulation still bugged ([Issue & Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536))
 	 - WIFI Disconnects flooding Router Logs
 	- WebUI very unresponsive (cuz of Wifi DC ?)
 	- Devices often does not respond to Alexa (cuz of Wifi DC ?)
