@@ -183,3 +183,14 @@ P1,6 ESP8285 EXT_RSTB (RESET)
 New model, PCB looks like https://photos.google.com/share/AF1QipM1zLb_7_2SkFFfRWgVAL75VhNBYn3hvkkeMLeLkXOfQvsnIUuK9D5nzLNwrKg-Gw/photo/AF1QipMuZaw48dtqAuP1Ibk1dVZfBIwMPFnkN3kjNseb?key=UWsyS3VrZHBpaldyUnl3Zmh0c2hqNDRmM2wyaDRB
 
 Looks like the programming headers are top right
+
+## US Model of 3-button T1, received direct from Sonoff China 2018-05-12
+[Front photo (Google photos)](https://photos.app.goo.gl/1aPKEnBMvacy3uMK9)
+[Rear photo (Google photos)](https://photos.app.goo.gl/7Rs9ftshCUdVH1qP2)
+(Sorry about the tape smudges).
+
+The header labels are accurate (apparently some boards have TX and RX reversed; this doesn't seem to suffer that).
+
+Anyone know where GPIO0 is? 
+
+I did succeed in installing Tasmoto using SONOTA.exe. I'm impressed.
