@@ -57,4 +57,4 @@ If your new configuration does not seem to be applied after flashing then you ca
 
 
 ### Problems
-Check the [Troubleshooting](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting) page if got problems while flashing.
+Check the [Troubleshooting](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting#flashing-issues) page if got problems while flashing.
