@@ -1,3 +1,9 @@
+## Device not in the Modul Type list on the Device Configuration page of Tasmota WebUI
+
+If you got a device which is not listed in the module type list, use the Generic Module Type and set up your GPIOs.
+Note: Device will restart after setting a device type. Refresh the Page after restart to see the new editabe GPIOs
+   
+   
 ## How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
 
 LedState default value is 1 (on) - Show power state on led.  The LED can be disabled completely with LedState 0 (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota wiki  
