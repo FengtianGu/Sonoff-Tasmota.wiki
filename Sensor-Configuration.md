@@ -1,3 +1,6 @@
+Pre:
+[HowTo connect a sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Expanding-Sonoffs) 
+
 The software allows for dynamically configuration of sensors and devices to selected GPIO pins. Depending on the type of (Sonoff) Module certain GPIO pins are easily accessable.
 
 Sensor configuration is possible by either the web pages OR using the commands ``modules``, ``module``, ``gpios`` and ``gpio``.
