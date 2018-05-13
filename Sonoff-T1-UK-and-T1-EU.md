@@ -32,7 +32,7 @@ See below for verified way of flashing.
 * Itead Shop: https://www.itead.cc/smart-home/sonoff-t1-us.html
 * Itead Wiki: (na)
 
-The Sonoff T1 US with 1 to 3 gang was launched March 2018. Supported, at least 3 gang. Photos linked at bottom of page, can be flashed with SonOTA.exe and works great. Unable to find GPIO0, so far, and so unable to get into flash mode for serial connection, even following directions below. 
+The Sonoff T1 US with 1 to 3 gang was launched March 2018. Supported, at least 3 gang, at least with SonOTA.exe.
 
 ## State of implementation
 ** Follow support progress in this issue: https://github.com/arendst/Sonoff-Tasmota/issues/1424
@@ -189,8 +189,6 @@ Looks like the programming headers are top right
 [Rear photo (Google photos)](https://photos.app.goo.gl/7Rs9ftshCUdVH1qP2)
 (Sorry about the tape smudges).
 
-The header labels are accurate (apparently some boards have TX and RX reversed; this doesn't seem to suffer that).
+The header labels on J3 are accurate (apparently some boards have TX and RX reversed; this doesn't seem to suffer that).
 
-Anyone know where GPIO0 is? 
-
-I did succeed in installing Tasmoto using SONOTA.exe. I'm impressed.
+Flashed with SONOTA.exe. Above method of getting into flash mode doesn't seem to work.
