@@ -16,6 +16,7 @@
 - [Config problems (can cause boot loops, items set in user_config to not appear, etc)](#config-problems-can-cause-boot-loops-items-set-in-user_config-to-not-appear-etc)
 	- [CFG_HOLDER explained](#cfg_holder-explained)
 - [Flashing Issues](#flashing-issues)
+	- [Flashing is failing under MacOS High Sierra](#flashing-is-failing-under-macos-high-sierra-ref-957)
 	- [Update over WebUI not working](#update-over-webui-not-working)
 		- Upload buffer miscompare
 	- [Uploading Sketch via FTDI/UART Not Working](#uploading-sketch-via-ftdiuart-not-working)
@@ -203,6 +204,15 @@ Testing with two different (fairly new) FTDI boards and two new (Purchased 28/06
 I found that the problem in both Sonoff's was that instead of the FTDI Sonoff cross-over TX->RX and RX->TX I had to do 
 TX->TX RX->RX this then allowed me to upload the sketch.
 
+
+### Flashing is failing under MacOS High Sierra. ref: [#957](https://github.com/arendst/Sonoff-Tasmota/issues/957#issuecomment-338779258)
+
+1. Install the VCP drivers for Mac from the FTDI website : http://www.ftdichip.com/Drivers/VCP.htm
+2. After install, reboot (it does not work if you do not reboot).
+3. After reboot, plug the FTDI USB/serial converter. Accept the security alert from MacOS.
+4. Restart the flash process. It works!
+
+
 ## Esptool/Flashing 'Timed out waiting for packet header'
     %USERPROFILE%.platformio\python27\Scripts>esptool --port COM12 write_flash --flash_mode dout --flash_size 1MB 0x0 
     firmware.bin
@@ -332,7 +342,3 @@ Through either a terminal program or the android serial monitor, set the baud ra
 
 ## Crashdumps
 If the ESP-8266 crashes, it frequently dumps information about the crash out the serial port, so the process listed above to see serial logs can provide extremely useful information
-
-
-
-
