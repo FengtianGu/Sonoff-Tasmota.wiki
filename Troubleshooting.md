@@ -17,12 +17,13 @@
 - [Config problems (can cause boot loops, items set in user_config to not appear, etc)](#config-problems-can-cause-boot-loops-items-set-in-user_config-to-not-appear-etc)
 	- [CFG_HOLDER explained](#cfg_holder-explained)
 - [Flashing Issues](#flashing-issues)
-	- [Flashing is failing under MacOS High Sierra](#flashing-is-failing-under-macos-high-sierra-ref-957)
+	- [Flashing is failing under MacOS High Sierra](#flashing-is-failing-under-macos-high-sierra)
 	- [Update over WebUI not working](#update-over-webui-not-working)
 		- Upload buffer miscompare
 	- [Esptool/Flashing 'Timed out waiting for packet header'](#esptoolflashing-timed-out-waiting-for-packet-header)
 - [esptool usage](#esptool-usage)
-- [PlatformIO + esptool](#platformio--esptool)
+  - Clear flash completly
+  - [PlatformIO + esptool](#platformio--esptool)
 - [Device does not respond/freeze for short time (with MQTT on)](#device-does-not-respondfreeze-for-short-time-with-mqtt-on)
 - [Disconnects and Reconnects](#disconnects-and-reconnects) 
 	- MQTT Log, already connected, no service found
