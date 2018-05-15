@@ -322,17 +322,17 @@ Status            | 10         | Show sensor information
 Status            | 11         | Show power information equal to teleperiod state message
 Timezone          |            | Show current timezone
 Timezone          | -13..13    | Set timezone
-Timezone          | 99         | Use Daylight Saving parameters configured with `Time_DST` and `Time_STD`
-Time_DST          |            | Show Daylight Saving TimeZone Parameters
-Time_DST          | H,W,M,D,h,T | Set Daylight Saving TimeZone Parameters
+Timezone          | 99         | Use Daylight Saving parameters configured with `TimeDST` and `TimeSTD`
+TimeDST          |            | Show Daylight Saving TimeZone Parameters
+TimeDST          | H,W,M,D,h,T | Set Daylight Saving TimeZone Parameters
 |             | H          | Hemisphere : (0 to 1) 0=Northern, 1=Southern Hemisphere |
 |             | W          | Week :  (0 to 4) 0=Last week of the month, 1=First, 2=Second, 3=Third, 4=Fourth |
 |             | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec |
 |             | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat |
 |             | h          | Hour : 0-23 |
 |             | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours) |
-| Time_STD          |            | Show Standard TimeZone Parameters |
-| Time_STD          | H,W,M,D,h,T | Set Standard TimeZone Parameters |
+| TimeSTD          |            | Show Standard TimeZone Parameters |
+| TimeSTD          | H,W,M,D,h,T | Set Standard TimeZone Parameters |
 |             | H          | Hemisphere : (0 to 1) 0=Northern, 1=Southern Hemisphere |
 |             | W          | Week :  (0 to 4) 0=Last week of the month, 1=First, 2=Second, 3=Third, 4=Fourth |
 |             | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec |
