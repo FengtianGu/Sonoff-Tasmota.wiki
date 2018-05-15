@@ -251,7 +251,7 @@ Emulation         | 2          | Enable Hue Bridge emulation for Alexa
 Event             | \<event\>  | Execute an event to trigger a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 FriendlyName      |            | Show friendly name as used by emulation
 FriendlyName\<x\> |            | Show friendly name as used by emulation
-FriendlyName\<x\> | 1          | Reset friendly name to `user_config.h` value (`FRIENDLY_NAME`)
+FriendlyName\<x\> | 1          | Reset friendly name to user_config(_override).h value (`FRIENDLY_NAME`)
 FriendlyName\<x\> | \<name\>   | Set friendly name (32 chars max)
 Gpios             |            | Show available sensors and devices by name and index for user selection
 Gpio              |            | Show current GPIO usage for current module
@@ -262,7 +262,7 @@ Module            |            | Show active module by name and index
 Module            | \<index\>  | Switch to selected module and restart
 Mqtt              |            | Replaced by SetOption3
 OtaUrl            |            | Show current otaurl
-OtaUrl            | 1          | Reset otaurl to `user_config.h` value (`OTA_URL`)
+OtaUrl            | 1          | Reset otaurl to user_config(_override).h value (`OTA_URL`)
 OtaUrl            | \<url\>    | Set otaurl (100 chars max)
 Pwm               |            | Show current PWM setting for enabled channels
 Pwm\<x\>          | 0..1023    | Set Pwm channel x to value ranging from 0 to 1023
@@ -272,8 +272,8 @@ PwmFrequency      | 100..4000  | Set PWM frequency from minimum 100Hz to maximum
 PwmRange          |            | Show current maximum PWM range value
 PwmRange          | 1          | Reset maximum PWM range to 1023
 PwmRange          | 255..1023  | Set maximum PWM range
-Reset             | 1          | Reset sonoff parameters to `user_config.h` values and restart
-Reset             | 2          | Erase flash, reset sonoff parameters to `user_config.h` values and restart
+Reset             | 1          | Reset sonoff parameters to user_config(_override).h values and restart
+Reset             | 2          | Erase flash, reset sonoff parameters to user_config(_override).h values and restart
 Restart           | 1          | Restart sonoff
 Restart           | 99         | Force restart sonoff without config save
 Rule              |            | Show current rule and settings
@@ -316,29 +316,31 @@ Status            | 4          | Show memory information
 Status            | 5          | Show network information
 Status            | 6          | Show MQTT information
 Status            | 7          | Show Real Time Clock information
-Status            | 8          | (Sonoff Pow only) Show Power usage
+Status            | 8          | Show sensor information
 Status            | 9          | (Sonoff Pow only) Show Power thresholds
 Status            | 10         | Show sensor information
 Status            | 11         | Show power information equal to teleperiod state message
 Timezone          |            | Show current timezone
 Timezone          | -13..13    | Set timezone
 Timezone          | 99         | Use Daylight Saving parameters configured with `TimeDST` and `TimeSTD`
-TimeDST          |            | Show Daylight Saving TimeZone Parameters
-TimeDST          | H,W,M,D,h,T | Set Daylight Saving TimeZone Parameters
-|             | H          | Hemisphere : (0 to 1) 0=Northern, 1=Southern Hemisphere |
-|             | W          | Week :  (0 to 4) 0=Last week of the month, 1=First, 2=Second, 3=Third, 4=Fourth |
-|             | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec |
-|             | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat |
-|             | h          | Hour : 0-23 |
-|             | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours) |
-| TimeSTD          |            | Show Standard TimeZone Parameters |
-| TimeSTD          | H,W,M,D,h,T | Set Standard TimeZone Parameters |
-|             | H          | Hemisphere : (0 to 1) 0=Northern, 1=Southern Hemisphere |
-|             | W          | Week :  (0 to 4) 0=Last week of the month, 1=First, 2=Second, 3=Third, 4=Fourth |
-|             | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec |
-|             | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat |
-|             | h          | Hour : 0-23 |
-|             | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours) |
+TimeDST           |            | Show Daylight Saving TimeZone Parameters
+TimeDST           | 0          | Reset Daylight Saving TimeZone parameters to user_config(_override).h values
+TimeDST           | H,W,M,D,h,T | Set Daylight Saving TimeZone Parameters
+                  | H          | Hemisphere : (0 to 1) 0=Northern, 1=Southern Hemisphere
+                  | W          | Week :  (0 to 4) 0=Last week of the month, 1=First, 2=Second, 3=Third, 4=Fourth
+                  | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec
+                  | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat
+                  | h          | Hour : 0-23
+                  | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours)
+TimeSTD           |            | Show Standard TimeZone Parameters
+TimeSTD           | 0          | Reset Standard TimeZone parameters to user_config(_override).h values
+TimeSTD           | H,W,M,D,h,T | Set Standard TimeZone Parameters
+                  | H          | Hemisphere : (0 to 1) 0=Northern, 1=Southern Hemisphere
+                  | W          | Week :  (0 to 4) 0=Last week of the month, 1=First, 2=Second, 3=Third, 4=Fourth
+                  | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec
+                  | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat
+                  | h          | Hour : 0-23
+                  | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours)
 Upgrade           | 1          | Download ota firmware from your web server and restart
 Upgrade           | \<version\> | Download ota firmware from web server if \<version\> is higher than device version
 Upload            | 1          | Download ota firmware from your web server and restart
