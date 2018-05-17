@@ -59,6 +59,7 @@
     - [**WS2812B Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#ws2812b-rgb-shield-single-pin)
     - [**VEML6070 UV Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#veml6070-uv-sensor-i2c)
     - [**BME280 THP Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#bme280-temperature-humidity-and-pressure-sensor-i2c)
+    - [**BME680 THPG Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#bme680-temperature-humidity-pressure-and-gas-sensor-i2c)
     - [**HC-SR04 Ultrasonic Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#hc-sr04-ultrasonic-sensor)
     - [**SDS011 Dust Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#nova-fitness-sds011-pm25-pm10-laser-dust-sensor-serial)
     - [**HM-Z19B CO2 Sensor**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini#mh-z19b-co2-sensor-serial)
