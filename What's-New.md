@@ -1,4 +1,4 @@
-### 20180515 - 5.14.0
+### 20180515 - 5.14.0 - Release
 #### Hardware Serial fallback
 Starting with TasmotaSerial version 2.0.0 it is possible for serial connected sensors to use the Hardware Serial interface. This solves possible software interrupts failures resulting in lost sensor readings or watchdog/exception reboots. This is especially true for ESP8266/Arduino core version 2.3.0 which, by lack of iRam, does only allow interrupt routines from flash which might lead to before mentioned failures. 
 
