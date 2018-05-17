@@ -1,4 +1,5 @@
-### 20180510 - 5.13.1a with TasmotaSerial 2.0.0
+### 20180515 - 5.14.0
+#### Hardware Serial fallback
 Starting with TasmotaSerial version 2.0.0 it is possible for serial connected sensors to use the Hardware Serial interface. This solves possible software interrupts failures resulting in lost sensor readings or watchdog/exception reboots. This is especially true for ESP8266/Arduino core version 2.3.0 which, by lack of iRam, does only allow interrupt routines from flash which might lead to before mentioned failures. 
 
 When the following sensor configurations are made Hardware Serial is used which will disable **user serial input**, SerialLog and force a sensor specific baudrate.
@@ -11,6 +12,13 @@ MHZ19(B) | 57 MHZ Rx    | 56 MHZ Tx    | 9600
 SenseAir | 61 SAir Rx   | 60 SAir Tx   | 9600
 PMS5003  | 00 None      | 65 PMS5003   | 9600
 NovaSds  | 00 None      | 66 SDS0X1    | 9600
+
+#### ESP8266/Arduino core information
+The current release is compiled with core version v2.3.0. Due to increased wifi issues like no connection and lower signal strength using core 2.4.0 this release falls back to core 2.3.0.
+
+#### Under the hood
+Updated libraries
+- TasmotaSerial-2.0.0
 
 ### 20180430 - 5.13.0 - Release
 #### Rules
