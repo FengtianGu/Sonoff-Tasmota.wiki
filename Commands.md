@@ -613,7 +613,7 @@ SysLog          | 1         | Show only error messages
 SysLog          | 2         | Show error and info messages
 SysLog          | 3         | Show error, info and debug messages
 SysLog          | 4         | Show all messages
-WebLog          |           | Show current serial log level
+WebLog          |           | Show current Web log level
 WebLog          | 0 / off   | Disable Web logging
 WebLog          | 1         | Show only error messages
 WebLog          | 2         | Show error and info messages
