@@ -194,3 +194,53 @@ Result
 - This time all lights configured with GroupTopic ``grouplight`` will change their brightness according to the potentiometer position.
 
 NOTE: You might want to execute command ``SaveData 2`` to reduce flash writes ;-)
+
+#### 7. Setting variables
+
+* Set a variable
+
+rule needed:
+``on event#setvar1 do var1 endon``
+
+command:
+``event setvar1=1``
+
+* View a variable
+
+rule needed:
+``on event#getvar1 do publish stat/[topic]/VAR1 %var1% endon``
+
+command:
+``event getvar1``
+
+* Toggle a variable
+
+rules needed:
+
+``on event#togglevar1 do backlog event toggling1=%var1% endon``
+
+``on event#toggling1<1 do backlog event setvar1=1 endon``
+
+``on event#toggling1>0 do backlog event setvar1=0 endon``
+
+``on event#setvar1 do var1 endon``
+
+command:
+``event togglevar1``
+
+* Show Messages:
+
+rule needed:
+``on event#message do publish stat/[topic]/log %value% endon``
+
+command:
+``event message=INIT``
+
+* All event commands can be executed from:
+
+console: ``event anyname=number``
+mqtt:    ``cmnd/[topic]/event anyname=number``
+
+Everything together:
+
+``rule on event#togglevar1 do backlog event toggling1=%var1% endon on event#toggling1<1 do backlog event setvar1=1 endon on event#toggling1>0 do backlog event setvar1=0 endon on event#setvar1 do var1 endon on event#getvar1 do publish stat/sonoff/VAR1 %var1% endon on event#message do publish stat/sonoff/log %value% endon``
