@@ -365,3 +365,4 @@ Put it into a group
 restart HA
 plug you newly flash ESP8266
 click the EXECUTE in the new group and it display the ipaddress in the "SonOff IP" sensor
+dont forget to change the topic name 
