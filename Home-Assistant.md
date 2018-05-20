@@ -333,7 +333,7 @@ light:
           - 12
 ```
 
-## Get the IP address of a newly flash Sonoff
+## Get the IP address of a newly flash Sonoff (ESP8266)
 Here some code that will display the ip addess of a Newly flash ESP8266 the Tasmota
 If you change the project name in the in the user_config.h default is sonoff
 
