@@ -257,6 +257,8 @@ Gpios             |            | Show available sensors and devices by name and 
 Gpio              |            | Show current GPIO usage for current module
 Gpio\<pin\>       | \<sensor\> | Select sensor to be connected to \<pin\>
 I2Cscan           |            | Scan I2C bus and show device addresses found
+Mem1..5           |            | Show current persistent variable data
+Mem1..5           | \<value\>  | Store a string value in a variable      | 
 Modules           |            | Show available modules by name and index
 Module            |            | Show active module by name and index
 Module            | \<index\>  | Switch to selected module and restart
@@ -345,6 +347,8 @@ Upgrade           | 1          | Download ota firmware from your web server and 
 Upgrade           | \<version\> | Download ota firmware from web server if \<version\> is higher than device version
 Upload            | 1          | Download ota firmware from your web server and restart
 Upload            | \<version\> | Download ota firmware from web server if \<version\> is higher than device version
+Var1..5           |            | Show current temporary variable data
+Var1..5           | \<value\>  | Store a string value in a variable      | 
 
 
 ### Wifi
