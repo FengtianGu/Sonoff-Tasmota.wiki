@@ -10,11 +10,13 @@ Using rules many issues can be resolved.
 
 To use rules the define USE_RULES has to be enabled in file user_config_override.h
 
-When enabled three new powerful commands are available.
+When enabled five new powerful commands are available.
 
 - ``Rule`` controls the storage of user defined rules up to 511 characters. It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
 - ``RuleTimer`` provides up to eight timers to be used as countdown event.
 - ``Event`` allows a user to initiate a rule.
+- ``Var`` provides temporary storage for up to five variables
+- ``Mem`` provides persistent storage for up to five variables
 
 See the [commands description](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) for the correct syntax and options.
 
@@ -65,13 +67,15 @@ In addition all connected sensors can be a trigger in the form as they are repre
 
 To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
-``<value>`` can be any number or text to test the rule on.
+``<value>`` can be any number, text, %var1% - %var5% or %mem1% - %mem5% to test the rule on.
 
 #### Command
 
 A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
 
-Special commands are the words ``var1`` until ``var5``. They provide a means to store the trigger ``<value>`` in a variable ``%var1%`` until ``%var5%`` to be used in a next rule within the rules. All variables will be empty on start of the first rule. See example 5 below.
+Special commands are the words ``var1`` until ``var5``. They provide a means to store the trigger ``<value>`` in a variable ``%var1%`` until ``%var5%`` to be used in any rule. All variables will be empty strings on program start. See example 5 below.
+
+In addition to %varx% other special commands are the words ``mem1`` until ``mem5``. They provide a means to store the trigger ``<value>`` in a variable ``%mem1%`` until ``%mem5%`` to be used in any rule. All variables will be initialized with stored strings from flash on program start. See example 5 below.
 
 #### Note
 
