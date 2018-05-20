@@ -200,6 +200,7 @@ Result
 NOTE: You might want to execute command ``SaveData 2`` to reduce flash writes ;-)
 
 #### 7. Setting variables
+Demonstrate the use of variables. Make sure to execute commands ``rule 4`` first when trying the following example.
 
 * Set a variable
 
