@@ -332,3 +332,36 @@ light:
           - 11
           - 12
 ```
+
+## Get the IP address of a newly flash Sonoff
+Here some code that will display the ip addess of a Newly flash ESP8266 the Tasmota
+If you change the project name in the in the user_config.h default is sonoff
+
+The script
+```yaml
+ get_gonoff_ip:
+  alias: Get Sonoff New IP (sonoff)
+  sequence:
+  - data:
+      topic: cmnd/sonoff/ipaddress
+    service: mqtt.publish
+```
+now the sensor
+```yaml
+  - platform: mqtt
+    name: "SonOff IP"
+    state_topic: 'stat/#'
+    value_template: "{{ value_json.IPAddress1.split(' ')[1].replace('(','').replace(')','') }}"
+```
+Put it into a group
+```yaml
+  sonoff:
+    name: "Sonoff Tasmota"
+    control: hidden
+    entities:
+      - sensor.sonoff_ip
+      - script.get_gonoff_ip
+```
+restart HA
+plug you newly flash ESP8266
+click the EXECUTE in the new group and it display the ipaddress in the "SonOff IP" sensor
