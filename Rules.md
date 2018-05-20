@@ -167,7 +167,7 @@ Software
 - Home Automation tool Domoticz configured with a virtual sensor Temp+Hum using Idx 134
 
 Rule
-- ``on tele-am2301-12#temperature do var1=%value% endon on tele-am2301-12#humidity do publish domoticz/in {"idx":134,"svalue":"%var1%;%value%;1"} endon``
+- ``on tele-am2301-12#temperature do var1 %value% endon on tele-am2301-12#humidity do publish domoticz/in {"idx":134,"svalue":"%var1%;%value%;1"} endon``
 
 Result
 - As a result of the ``tele-`` prefix the rules will be checked at TelePeriod time for sensor AM2301-12 Temperature and Humidity. The first rule will use the Temperature stored in ``%value%`` and save it in ``%var1%`` for future use. The second rule will use the Humidity stored in ``%value%`` and the Temperature stored in ``%var1%`` to compose a single MQTT message suitable for Domoticz. 
@@ -204,7 +204,7 @@ NOTE: You might want to execute command ``SaveData 2`` to reduce flash writes ;-
 * Set a variable
 
 rule needed:
-``on event#setvar1 do var1 endon``
+``on event#setvar1 do var1 %value% endon``
 
 command:
 ``event setvar1=1``
@@ -212,7 +212,7 @@ command:
 * View a variable
 
 rule needed:
-``on event#getvar1 do publish stat/[topic]/VAR1 %var1% endon``
+``on event#getvar1 do var1 endon``
 
 command:
 ``event getvar1``
@@ -221,13 +221,13 @@ command:
 
 rules needed:
 
-``on event#togglevar1 do backlog event toggling1=%var1% endon``
+``on event#togglevar1 do event toggling1=%var1% endon``
 
-``on event#toggling1<1 do backlog event setvar1=1 endon``
+``on event#toggling1<1 do event setvar1=1 endon``
 
-``on event#toggling1>0 do backlog event setvar1=0 endon``
+``on event#toggling1>0 do event setvar1=0 endon``
 
-``on event#setvar1 do var1 endon``
+``on event#setvar1 do var1 %value% endon``
 
 command:
 ``event togglevar1``
@@ -247,4 +247,4 @@ mqtt:    ``cmnd/[topic]/event anyname=number``
 
 Everything together:
 
-``rule on event#togglevar1 do backlog event toggling1=%var1% endon on event#toggling1<1 do backlog event setvar1=1 endon on event#toggling1>0 do backlog event setvar1=0 endon on event#setvar1 do var1 endon on event#getvar1 do publish stat/sonoff/VAR1 %var1% endon on event#message do publish stat/sonoff/log %value% endon``
+``rule on event#togglevar1 do event toggling1=%var1% endon on event#toggling1<1 do event setvar1=1 endon on event#toggling1>0 do event setvar1=0 endon on event#setvar1 do var1 %value% endon on event#getvar1 do var1 endon on event#message do publish stat/sonoff/log %value% endon``
