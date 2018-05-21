@@ -292,11 +292,11 @@ Inital config on console:
 Rules:
 
 On boot start a watch dog timer to check temp sensor connection.
-`rule on system#boot do backlog ruletimer1 70 endon`
+`rule on system#boot do ruletimer1 70 endon`
 
 An available button is configured as switch to set thermostat ON or OFF
 `on switch1#state do backlog event toggling1=%mem1% endon`
-`on event#toggling1=0 do backlog mem 1 endon`
+`on event#toggling1=0 do mem 1 endon`
 `on event#toggling1=1 do backlog mem 0; var1 0; power1 0 endon`
 
 Check temp sensor connection. If fails, set to off and turn off thermostat. Also continue checking
@@ -339,11 +339,11 @@ INITIAL CONFIG:
 
 RULES:
 
-`rule on system#boot do backlog ruletimer1 70 endon on Switch1#State do backlog event toggling1=%mem1% endon on event#toggling1=0 do backlog mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on tele-SI7021#temperature do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
+`rule on system#boot do ruletimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on tele-SI7021#temperature do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
 
 EXAMPLE RULES WITHOUT TEMP SENSOR TO TEST THE THERMOSTAT RULES
 
-`rule on system#boot do backlog ruletimer1 70 endon on Switch1#State do backlog event toggling1=%mem1% endon on event#toggling1=0 do backlog mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on event#temp do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
+`rule on system#boot do ruletimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on event#temp do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
 
 TESTS:
 
