@@ -1,5 +1,3 @@
-# Wemos D1 Mini - HC-SR04 Ultrasonic Sensor
-
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/hc-sr04-ultrasonic-sensor-blue.jpg" align=right width=200>
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/hc-sr04-ultrasonic-sensor-red.jpg" align=right width=225>
 
