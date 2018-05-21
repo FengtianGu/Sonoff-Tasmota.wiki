@@ -258,3 +258,98 @@ Note that the following won't work:
 ``rule on event#setvar1 do backlog var1 %value%; power1 %var1% endon``
 
 Well at least not as you probably would expect. The var1 value used by the power1 command will be the value present before the backlog command is executed. This is so, because the rule will replace %var1% BEFORE the backlog commands are put in the backlog-log.
+
+
+#### 7. Simple Thermostat Example
+
+As example, to be used on a Sonoff TH10 with Sensor Si7021
+
+This example turn on and off an output based on the temperature value and the upper set point and the lower set point.
+It waits until is enabled by pressing the button or by mqtt message 1 to mem1. This value is remembered. So if power cycle occurs, will resume operation.
+The set point values can be changed on the fly by mqtt or console commands
+If the Temperature sensor disconnects, the outputs will shutdown until the sensor is back again and will resume operation.
+When the device is power up, the thermostat also waits until the sensor value to resume operation.
+
+Inital Config:
+
+* Available physical button as **switch1**
+* **Relay1** will be used the controller
+
+Inital config on console:
+
+* `switchmode1 3`  <- Use the switch1 as pushbutton and disable the link between the button and the relay. The relay is now controlled by the rules and not by the button.
+* `rule 1 `        <- turn on rules
+* `rule 4`        <- turn off one-shot rule
+* `teleperiod 60`  <- check temp every minute
+* `setoption26 1`  <- use power1 on mqtt messages
+* `setoption0 0`   <- dont save relay status on eeprom
+* `poweronstate 0` <- start all relays off
+* `mem1 0`         <- thermostat status: 0-off 1-enabled - View or set by MQTT cmnd/sonoff/mem1
+* `mem2 25`       <- setpoint Temp upper limit - View or set by MQTT cmnd/sonoff/mem2
+* `mem3 23`        <- setpoint Temp lower limit - View or set by MQTT cmnd/sonoff/mem3
+* `var1 0 `       <- thermostat actual status: 1-OK 0-NOT READY - View by MQTT cmnd/sonoff/var1
+
+Rules:
+
+On boot start a watch dog timer to check temp sensor connection.
+`rule on system#boot do backlog ruletimer1 70 endon`
+
+An available button is configured as switch to set thermostat ON or OFF
+`on switch1#state do backlog event toggling1=%mem1% endon`
+`on event#toggling1=0 do backlog mem 1 endon`
+`on event#toggling1=1 do backlog mem 0; var1 0; power1 0 endon`
+
+Check temp sensor connection. If fails, set to off and turn off thermostat. Also continue checking
+`on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0 endon`
+
+Resets checking timer if temperature is connected
+`on tele-SI7021#temperature do backlog var1 1; ruletimer1 70; event control=%value% endon`
+
+Thermostat control - upper limit and lower limit
+`on event#control>%mem2% do power1 0 endon`
+`on event#control<%mem3% do power1 %var1% endon`
+
+
+Thermostat can be turned On by:
+
+* pushing button
+* by command on local console: mem1 1
+* by command on any other console: publish cmnd/sonoff/mem1 1
+* or MQTT at: cmnd/sonoff/mem1 1
+
+Thermostat can be turned Off by:
+
+* pushing button
+* by command on local console: mem1 0
+* by command on any other console: publish cmnd/sonoff/mem1 0
+* or MQTT at: cmnd/sonoff/mem1 1
+
+To get the status:
+
+* `mem1`        <- thermostat status: 0-off 1-enabled - View or set by MQTT cmnd/sonoff/mem1
+* `mem2`       <- setpoint Temp upper limit - View or set by MQTT cmnd/sonoff/mem2
+* `mem3`         <- setpoint Temp lower limit - View or set by MQTT cmnd/sonoff/mem3
+* `var1`        <- thermostat actual status: 1-OK 0-NOT READY - View by MQTT cmnd/sonoff/var1
+
+Everything together:
+
+INITIAL CONFIG:
+
+`backlog rule 1; rule 4; teleperiod 60; setoption26 1; setoption0 0; poweronstate 0; mem1 0; mem2 25; mem3 23`
+
+RULES:
+
+`rule on system#boot do backlog ruletimer1 70 endon on Switch1#State do backlog event toggling1=%mem1% endon on event#toggling1=0 do backlog mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on tele-SI7021#temperature do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
+
+EXAMPLE RULES WITHOUT TEMP SENSOR TO TEST THE THERMOSTAT RULES
+
+`rule on system#boot do backlog ruletimer1 70 endon on Switch1#State do backlog event toggling1=%mem1% endon on event#toggling1=0 do backlog mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on event#temp do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
+
+TESTS:
+
+* Push the button1. The thermostat changes to ENABLED (mem1=1)
+* on console: event temp=20 (now the system receives like a tele message from temperature sensor) and will turn on the relay1 (to heat)
+* on console: event temp=26 (the thermostat turn off the heater)
+* on console: event temp=22 (the thermostat turn on the heater)
+* wait more than a minute without using the event temp and the thermostat will turn off as there is no temperature value (like a sensor error or disconnection)
+* will resume when using again the event temp
