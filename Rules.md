@@ -335,7 +335,7 @@ Everything together:
 
 INITIAL CONFIG:
 
-`backlog rule 1; rule 4; teleperiod 60; setoption26 1; setoption0 0; poweronstate 0; mem1 0; mem2 25; mem3 23`
+`backlog switchmode1 3; rule 1; rule 4; teleperiod 60; setoption26 1; setoption0 0; poweronstate 0; mem1 0; mem2 25; mem3 23; var1 0`
 
 RULES:
 
