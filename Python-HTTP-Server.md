@@ -1,4 +1,6 @@
 
+## Introduction
+
 Sonoff-Tasmota firmware can be ugraded using 'Firmware Upgrade' option on main menu and selecting an OTA URL to fetch (and flash) a new firmware on the device.
 
 <p align="center">
@@ -12,5 +14,25 @@ Python makes available Flask (micro)framework (http://flask.pocoo.org) that can 
 
 A Flask application to offer Sonoff-Tasmota firmware images for OTA upgrades is available in 'tools' directory (https://github.com/arendst/Sonoff-Tasmota/blob/development/tools/fw-server.py).
 
+## Requirements
+
+* Python3 (follow instruction related to your operating system)
+* netifaces and Flask libraries - can be installed by 'pip' package manager:
+```
+pip install netifaces flask
+```
+
+## Instructions:
+
+Copy Sonoff-Tasmota firmware binary files in 'tools/fw' directory.
+A set of prebuilt files can be downloaded by Sonoff-Tasmota release page: 
+
+* https://github.com/arendst/Sonoff-Tasmota/releases
+
+Configure your Sonoff-Tasmota device with your fw-server URL:
+
+```
+Firmware Upgrade -> Upgrade by web server: http://<ip_address>:5000/sonoff-minimal.bin
+```
 
 
