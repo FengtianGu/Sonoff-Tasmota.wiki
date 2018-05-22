@@ -52,6 +52,8 @@ python fw-server.py -d wlan0
 python fw-server.py -i 192.168.1.1
 ```
 
-Note: on Windows operating system it is advisable to use '-i' option because Windows uses UUID name for network interfaces that are not so easy to type...
+## Note
+
+On Windows operating system it is advisable to use '-i' option because Windows uses UUID name for network interfaces that are not so easy to type...
 
 
