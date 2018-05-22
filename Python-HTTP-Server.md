@@ -32,7 +32,26 @@ A set of prebuilt files can be downloaded by Sonoff-Tasmota release page:
 Configure your Sonoff-Tasmota device with your fw-server URL:
 
 ```
-Firmware Upgrade -> Upgrade by web server: http://<ip_address>:5000/sonoff-minimal.bin
+Firmware Upgrade -> Upgrade by web server:
+     http://<ip_address>:5000/sonoff-minimal.bin
 ```
+
+## Usage:
+
+To start Python HTTP server:
+```
+python fw-server.py -d <net_iface>   (default: eth0)
+  or
+python fw-server.py -i <ip_address>
+```
+
+Example:
+```
+python fw-server.py -d wlan0
+  or
+python fw-server.py -i 192.168.1.1
+```
+
+Note: on Windows operating system it is advisable to use '-i' option because Windows uses UUID name for network interfaces that are not so easy to type...
 
 
