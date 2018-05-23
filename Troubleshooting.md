@@ -133,7 +133,7 @@ There are multiple ways to force the config to what's set in user_config to reco
 3. change the value of CFG_HOLDER in user_config and re-flash the device (CFG_HOLDER is a 0xYYYYDDMM setup. Just change it to today. Any future updates should not be hindered by that).
 
 ### CFG_HOLDER explained
-In short: The CFG_HOLDER is the place where the config is stored on your device.
+**In short**: The CFG_HOLDER is the place where the config is stored on your device.
 The Device checks if a config is saved in this CFG_HOLDER (value from the user_config.h and always loads this if exists.
 => wont load new applied configs in your user_config.h
 
@@ -149,6 +149,20 @@ BUT: You should always try to stay on the default CFG_HOLDER, to reach this, you
 After this, your new config is saved in the default CFG_HOLDER on your device. 
 
 This is necessery to avoid loosing your config if you update to a new firmware by using the pre-build images or if you forget to change the CFG_HOLDER to your custom one if you build the firmware yourself.
+
+**How CFG_HOLDER works**: The config of your Tasmota is stored in an area of the flash memory (flash config area or _FCA_). Using a new device (where Tasmota firmware runs the first time) the FCA does not contain a Tasmota configuration so on the very first start of Tasmota it uses your settings from _user_config.h_ or _user_config_override.h_ and copy this into the FCA.
+To prevent that the following Tasmota starts will overwrite your FCA settings again (e.g. because you has changed some things using commands) the FCA will be marked by a header value to indicate not copy the values from _user_config.h_/_user_config_override.h_ again. This header becomes the value from CFG_HOLDER.
+
+On every start the device compares the header of FCA with the CFG_HOLDER from your source code and only if this header value is not identical, Tasmotat will copy the data from user_config.h/user_config_override.h to flash settings area - this is normaly only the case on a fresh device or if you has changed the CFG_HOLDER value.
+
+**Summarize**: To force Tasmota to overwrite current (valid or invalid) settings in FCA with your settings from _user_config.h_/_user_config_override.h_ you can
+- change CFG_HOLDER value once, compile, reflash device (as described above). To avoid overwriting settings by new versions don't forget etiher
+  - repeat the step above using original CFG_HOLDER value
+  - or never forget to change CFG_HOLDER value for even all upcoming version to your value
+- or use the [Management](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) command `Reset 1` or `Reset 2` after changes in your _user_config.h_/_user_config_override.h_ without the need to double reflash your device and/or double change your CFG_HOLDER value:
+  - change values in _user_config.h_/_user_config_override.h_
+  - leave CFG_HOLDER as is
+  - start your device and push command `Reset 1` or `Reset 2`
 
 
 ## Update over WebUI not working
