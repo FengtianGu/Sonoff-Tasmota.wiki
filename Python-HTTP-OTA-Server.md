@@ -36,6 +36,12 @@ Firmware Upgrade -> Upgrade by web server:
      http://<ip_address>:5000/sonoff-minimal.bin
 ```
 
+or use the following commands:
+```
+otaurl http://<ip_address>:5000/sonoff-minimal.bin
+upgrade 1
+```
+
 ## Usage:
 
 To start Python HTTP server:
