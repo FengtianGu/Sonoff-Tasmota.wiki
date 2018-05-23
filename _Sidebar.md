@@ -20,7 +20,7 @@
 - [**PlatformIO**](PlatformIO)
 - [**PlatformIO CLI**](PlatformIO-CLI)
 - [**Visual Studio Code**](Visual-Studio-Code)
-- [**Python HTTP server**](Python-HTTP-Server)
+- [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
 
 **Usage**
 - [**Button Functionality**](Button-usage)
