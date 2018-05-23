@@ -9,7 +9,7 @@ Wifi performance |   -   |   X   |   -   | Due to moving wifi code from SDK to c
 Hue bridge       |   -   |   x   |   x   | Due to a change in the core webserver code Hue bridge fails. A workaround is available here [#1639](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536).
 Wifi Memory leak |   -   |   -   |   x   | Due to a change in core wifi reconnection memory leaks are possible. Tasmota uses workarounds as adviced by core [#4497](https://github.com/esp8266/Arduino/issues/4497)
 
-Depending on your needs you might want to select core version 2.4.1 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly.
+Depending on your needs I recommend core version 2.4.1 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly [#2745](https://github.com/arendst/Sonoff-Tasmota/issues/2745).
 
 ### 20180110 - My preferred Tasmota development environment
 After years of using the Arduino IDE I started using Visual Studio Code with integrated PlatformIO some months ago and I wonder what took me so long. It's great in editing as you may have noticed as changing global variables is a breeze. Using my latest [OtaMagic](https://github.com/arendst/Sonoff-Tasmota/wiki/What's-New#20180110---5111a---otamagic)  integration makes it even more friendly.
