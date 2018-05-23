@@ -5,8 +5,9 @@ Feature          | 2.3.0 | 2.4.0 | 2.4.1 | Background
 -----------------|-------|-------|-------|----------------------------------
 Wifi security    |   X   |   -   |   -   | Due to a problem in the core SDK the wifi Krack vulnerability exists allowing unwanted wifi entry [#1101](https://github.com/arendst/Sonoff-Tasmota/issues/1101).
 Software Serial  |   X   |   -   |   -   | Due to lack of iRAM serial interrupts need to be handled in Flash resulting in missed interrupts and possible exceptions. Workaround is provided by TasmotaSerial v2.0.0 allowing to select the correct GPIOs to auto switch to Hardware Serial.
-Alexa            |   -   |   X   |   X   | Due to a change in the core webserver code Alexa control is not working [#1639](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536).
 Wifi performance |   -   |   X   |   -   | Due to moving wifi code from SDK to core (v1.4 Prebuilt) the wifi reception signal seems to have dropped resulting in bad connections.
+Hue bridge       |   -   |   x   |   x   | Due to a change in the core webserver code Hue bridge fails. A workaround is available here [#1639](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536).
+Wifi Memory leak |   -   |   -   |   x   | Due to a change in core wifi reconnection memory leaks are possible. Tasmota uses workarounds as adviced by core #4497 (https://github.com/esp8266/Arduino/issues/4497)
 
 Depending on your needs you might want to select core version 2.4.1 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly.
 
