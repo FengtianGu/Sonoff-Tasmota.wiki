@@ -1,12 +1,11 @@
 ### 20180523 - Relation Tasmota and ESP8266/Arduino core version
 By now some people have encountered issues with Tasmota caused by different ESP8266/Arduino core versions. Most issues are kind of known problems related to changes within the core version. The following table tries to provide some background information.
 
-                 | ESP8266/Arduino core  |
-Tasmota feature  | 2.3.0 | 2.4.0 | 2.4.1 | Background
+Feature          | 2.3.0 | 2.4.0 | 2.4.1 | Background
 -----------------|-------|-------|-------|----------------------------------
-Wifi security    |   X   |   -   |   -   | Due to a problem in the SDK used by core the wifi Krack vulnerability exists allowing unwanted entry.
+Wifi security    |   X   |   -   |   -   | Due to a problem in the core SDK the wifi Krack vulnerability exists allowing unwanted entry (#1101).
 Software Serial  |   X   |   -   |   -   | Due to lack of iRAM serial interrupts need to be handled in Flash resulting in missed interrupts and possible exceptions. Workaround is provided by TasmotaSerial v2.0.0 allowing to select the correct GPIOs to auto switch to Hardware Serial.
-Alexa            |   -   |   X   |   X   | Due to a change in the core webserver code Alexa control is not working.
+Alexa            |   -   |   X   |   X   | Due to a change in the core webserver code Alexa control is not working (#1639)[https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536].
 Wifi performance |   -   |   X   |   -   | Due to moving wifi code from SDK to core (v1.4 Prebuilt) the wifi reception signal seems to have dropped resulting in bad connections.
 
 Depending on your needs you might want to select core version 2.4.1 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly.
