@@ -1,5 +1,17 @@
-### 20180110 - My preferred Tasmota development environment
+### 20180523 - Relation Tasmota and ESP8266/Arduino core version
+By now some people have encountered issues with Tasmota caused by different ESP8266/Arduino core versions. Most issues are kind of known problems related to changes within the core version. The following table tries to provide some background information.
 
+                 | ESP8266/Arduino core  |
+Tasmota feature  | 2.3.0 | 2.4.0 | 2.4.1 | Background
+-----------------|-------|-------|-------|----------------------------------
+Wifi security    |   X   |   -   |   -   | Due to a problem in the SDK used by core the wifi Krack vulnerability exists allowing unwanted entry.
+Software Serial  |   X   |   -   |   -   | Due to lack of iRAM serial interrupts need to be handled in Flash resulting in missed interrupts and possible exceptions. Workaround is provided by TasmotaSerial v2.0.0 allowing to select the correct GPIOs to auto switch to Hardware Serial.
+Alexa            |   -   |   X   |   X   | Due to a change in the core webserver code Alexa control is not working.
+Wifi performance |   -   |   X   |   -   | Due to moving wifi code from SDK to core (v1.4 Prebuilt) the wifi reception signal seems to have dropped resulting in bad connections.
+
+Depending on your needs you might want to select core version 2.4.1 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly.
+
+### 20180110 - My preferred Tasmota development environment
 After years of using the Arduino IDE I started using Visual Studio Code with integrated PlatformIO some months ago and I wonder what took me so long. It's great in editing as you may have noticed as changing global variables is a breeze. Using my latest [OtaMagic](https://github.com/arendst/Sonoff-Tasmota/wiki/What's-New#20180110---5111a---otamagic)  integration makes it even more friendly.
 
 I only miss the Arduino IDE integrated ESP Exception Decoder used for yet another Exception analysis. 
