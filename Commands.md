@@ -258,7 +258,8 @@ Gpio              |            | Show current GPIO usage for current module
 Gpio\<pin\>       | \<sensor\> | Select sensor to be connected to \<pin\>
 I2Cscan           |            | Scan I2C bus and show device addresses found
 Mem1..5           |            | Show current persistent variable data
-Mem1..5           | \<value\>  | Store a string value in a variable      | 
+Mem1..5           | \<value\>  | Store a string value in a variable
+Mem1..5           | \"         | Clear value
 Modules           |            | Show available modules by name and index
 Module            |            | Show active module by name and index
 Module            | \<index\>  | Switch to selected module and restart
@@ -278,14 +279,15 @@ Reset             | 1          | Reset sonoff parameters to user_config(_overrid
 Reset             | 2          | Erase flash, reset sonoff parameters to user_config(_override).h values and restart
 Restart           | 1          | Restart sonoff
 Restart           | 99         | Force restart sonoff without config save
-Rule              |            | Show current rule and settings
-Rule              | 0          | Disable rules
-Rule              | 1          | Enable rules
-Rule              | 2          | Toggle rules
-Rule              | 4          | Disable one-shot detection
-Rule              | 5          | Enable one-shot detection
-Rule              | 6          | Toggle one-shot detection
-Rule              | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
+Rule1..3          |            | Show current rule and settings
+Rule1..3          | 0          | Disable rules
+Rule1..3          | 1          | Enable rules
+Rule1..3          | 2          | Toggle rules
+Rule1..3          | 4          | Disable one-shot detection
+Rule1..3          | 5          | Enable one-shot detection
+Rule1..3          | 6          | Toggle one-shot detection
+Rule1..3          | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
+Rule1..3          | \"         | Clear rule
 RuleTimer1..8     |            | Show current RuleTimer in seconds
 RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds
 SaveData          |            | Save parameter changes and show current state as Manual, On or every x seconds
@@ -348,8 +350,8 @@ Upgrade           | \<version\> | Download ota firmware from web server if \<ver
 Upload            | 1          | Download ota firmware from your web server and restart
 Upload            | \<version\> | Download ota firmware from web server if \<version\> is higher than device version
 Var1..5           |            | Show current temporary variable data
-Var1..5           | \<value\>  | Store a string value in a variable      | 
-
+Var1..5           | \<value\>  | Store a string value in a variable
+Var1..5           | \"         | Clear value
 
 ### Wifi
 
