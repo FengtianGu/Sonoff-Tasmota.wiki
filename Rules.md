@@ -58,12 +58,17 @@ Available triggers are:
 - ``Switch1#State`` when a switch input is changed
 - ``Analog#A0div10`` when the A0 input changes by more than 1% it provides a value between 0 and 100
 
-In addition all connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
+All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
 
 - ``Dsb18b20#Temperature<20`` whenever the temperature of sensor DSB18B20 is below 20 degrees
 - ``AM2301-12#Humidity=55.5`` whenever the hunidity of sensor AM2301-12 equals 55.5 %
 - ``INA219#Current>0.100`` whenever the current drawn is more than 0.1A
 - ``Energy#Power>100`` whenever the power used is more than 100W
+
+Devices using RfReceived (Sonoff Bridge) or IrReceived are also supported based on their JSON message like:
+
+- ``IrReceived#Data=801`` whenever an IR signal for a RC5 remote control button 1 is received
+- ``RfReceived#RfKey=4`` whenever the Sonoff Bridge receives a recognized Rf signal
 
 To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
