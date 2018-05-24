@@ -7,6 +7,8 @@ HS3 is the industry standard for flexible, powerful, home automation software. A
 
 The following [forum link](https://forums.homeseer.com/showpost.php?p=1365811&postcount=250) provides a guide to upload Tasmota to an S20 using SonOTA and integrate it with HomeSeer HS3 using the mcsMQTT plugin.
 
+[Here](https://forums.homeseer.com/showpost.php?p=1367158&postcount=289) is a guide for integrating HomeSeer HS3 with the Sonoff 4CH Pro and Tasmota firmware as a Garage Door controller using the mcsMQTT plugin.  
+
 Requirements for HomeSeer HS3 and Tasmota devices:
 * HomeSeer HS3 
 * MQTT server
