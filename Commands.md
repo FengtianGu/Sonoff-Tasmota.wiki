@@ -335,7 +335,7 @@ TimeDST           | H,W,M,D,h,T | Set Daylight Saving TimeZone Parameters
 |                 | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec
 |                 | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat
 |                 | h          | Hour : 0-23
-|                 | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours)
+|                 | T          | TimeZone : offset from UTC in **MINUTES** (-780 to 780) (780min/60min = 13hours)
 TimeSTD           |            | Show Standard TimeZone Parameters
 TimeSTD           | 0          | Reset Standard TimeZone parameters to user_config(_override).h values
 TimeSTD           | H,W,M,D,h,T | Set Standard TimeZone Parameters
@@ -344,7 +344,7 @@ TimeSTD           | H,W,M,D,h,T | Set Standard TimeZone Parameters
 |                 | M          | Month : (1 to 12) 1=Jan, 2=Feb, ... 12=Dec
 |                 | D          | DayOfWeek : (1 to 7) 1=Sun, 2=Mon, ... 7=Sat
 |                 | h          | Hour : 0-23
-|                 | T          | TimeZone : offset from UTC in minutes (-780 to 780) (780min/60min = 13hours)
+|                 | T          | TimeZone : offset from UTC in **MINUTES** (-780 to 780) (780min/60min = 13hours)
 Upgrade           | 1          | Download ota firmware from your web server and restart
 Upgrade           | \<version\> | Download ota firmware from web server if \<version\> is higher than device version
 Upload            | 1          | Download ota firmware from your web server and restart
