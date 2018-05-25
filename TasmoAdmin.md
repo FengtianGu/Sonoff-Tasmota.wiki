@@ -10,10 +10,11 @@ It supports running on Windows, Linux and as Docker container.
 * Show device information
 * Mobile Responsive (Bootstrap4)
 * Config devices
-* SelfUpdate function for TasmoAdmin
+* SelfUpdate function for TasmoAdmin (disabled for Docker)
 * NightMode (Enable/Disable/Auto) in settings
 * AutoScan to find Tasmota Devices
 * Support for multiple sensors
+* chat (beta)
 
 ## Installation
 
