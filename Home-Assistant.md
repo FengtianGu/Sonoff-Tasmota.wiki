@@ -253,34 +253,29 @@ Configure the module as "34 MagicHome" and form the Console run `SetOption15 1`.
 light:
 - platform: mqtt
   name: magic
-  effect_list:
-      - 0
-      - 1
-      - 2
-      - 3
-      - 4
-      - 5
-      - 6
-      - 7
-      - 8
-      - 9
-      - 10
-      - 11
-      - 12
-  state_topic: "cmnd/sonoff/POWER"
+  state_topic: "stat/sonoff/RESULT"
   command_topic: "cmnd/sonoff/POWER"
-  brightness_state_topic: "cmnd/sonoff/Dimmer"
+  state_value_template: "{{ value_json.POWER }}"
+  brightness_state_topic: "stat/sonoff/RESULT"
   brightness_command_topic: "cmnd/sonoff/Dimmer"
   brightness_scale: 100
-  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
-  rgb_state_topic: "cmnd/sonoff/Color"
+  brightness_value_template: "{{ value_json.Dimmer }}"
+  white_value_state_topic: "stat/sonoff/RESULT"
+  white_value_command_topic: "cmnd/sonoff/Channel4"
+  white_value_scale: 100
+  white_value_template: "{{ value_json.Channel[3] }}"
   rgb_command_topic: "cmnd/sonoff/Color"
+  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+  rgb_state_topic: "stat/sonoff/RESULT"
+  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
+  effect_state_topic: "stat/sonoff/RESULT"
   effect_command_topic: "cmnd/sonoff/Scheme"
-  effect_state_topic: "cmnd/sonoff/Scheme"
-  state_value_template: "{{ value }}"
-  brightness_value_template: "{{ value }}"
-  effect_value_template: "{{ value }}"
-  rgb_command_mode: hex
+  effect_list:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
   retain: false
   qos: 1
   payload_on: "ON"
