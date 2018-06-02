@@ -51,7 +51,7 @@ We've also seen reports then when a specific LED light bulb was hooked up near o
 All you can really do is check the solder joints, move them around (try hooking up different loads), and if all else fails, replace the units.
 
 ### Wifi does not connect
-If your device does not connect to your Wifi, its mostly causing by special chars or white spaces in your SSID or Passworf of your wifi. Remove them and try again.
+If your device does not connect to your Wifi, its mostly causing by special chars or white spaces in your SSID or Password of your wifi. Remove them and try again.
 
 (Dont forget to change the CFG_HOLDER => [CFG_HOLDER explained](#cfg_holder-explained) ) 
 
