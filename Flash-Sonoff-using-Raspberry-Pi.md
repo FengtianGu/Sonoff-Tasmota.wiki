@@ -40,6 +40,9 @@ https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html
 
 (For RaspberryPi 3 (40 GPIO pins) GND is the last pin on the left, the 39th pin.)
 
+This is how it looks in real-life 😆
+![Wiring2](https://user-images.githubusercontent.com/19333006/40923782-ffa98f82-6815-11e8-80e2-98856bdccf39.jpg)
+
 
 # Flashing the firmware
 1. Erase flash memory:
