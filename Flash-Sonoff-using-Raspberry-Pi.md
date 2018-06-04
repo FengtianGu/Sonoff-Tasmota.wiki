@@ -61,9 +61,9 @@ You will see some output, after pressing enter.
 
 Now just type in, your SSID, press enter and then type the password…
 
-ssid _yourSSID_
+`ssid _yourSSID_`
 
-password _yourPassword_
+`password _yourPassword_`
 
 
 
