@@ -850,6 +850,20 @@ RfSync       | 1           | Reset start sync pulse time to 8470 microseconds
 RfSync       | 2..32767    | Set start sync pulse time in microseconds
 RfSync       | #2..#7FFF   | Set start sync pulse time in hexadecimal microseconds
 
+With EFM8BB1 RF chip firmware update support (released 20180604) the following commands become useful when the firmware has been updated by the provided Portisch firmware in folder tools/fw_efm8bb1.
+
+Command      | Payload | Description
+-------------|---------|---------------------------------------------------------------------------
+RfRaw        |         | Show current state. Off for iTead default firmware, On for Portisch firmware support
+RfRaw        | 0       | (Default on restart) Set iTead default firmware support
+RfRaw        | 1       | Set Portisch firmware support
+RfRaw        | 166     | (Portisch) Start reading RF signals disabling iTead default RF handling
+RfRaw        | 167     | (Portisch) Stop reading RF signals enabling iTead default RF handling
+RfRaw        | 169     | (Portisch) Start learning predefined protocols
+RfRaw        | 176     | (Portisch) Stop sniffing
+RfRaw        | 177     | (Portisch) Start sniffing
+RfRaw        | 192     | (Portisch) Beep
+RfRaw        | \<Hexadecimal\> | (Portisch) Data to be send to RF chip
 
 ### Domoticz
 
