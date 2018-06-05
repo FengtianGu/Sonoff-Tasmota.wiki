@@ -855,14 +855,15 @@ With EFM8BB1 RF chip firmware update support (released 20180604) the following c
 Command      | Payload | Description
 -------------|---------|---------------------------------------------------------------------------
 RfRaw        |         | Show current state. Off for iTead default firmware, On for Portisch firmware support
-RfRaw        | 0       | (Default on restart) Set iTead default firmware support
-RfRaw        | 1       | Set Portisch firmware support
-RfRaw        | 166     | (Portisch) Start reading RF signals disabling iTead default RF handling
-RfRaw        | 167     | (Portisch) Stop reading RF signals enabling iTead default RF handling
-RfRaw        | 169     | (Portisch) Start learning predefined protocols
-RfRaw        | 176     | (Portisch) Stop sniffing
-RfRaw        | 177     | (Portisch) Start sniffing
-RfRaw        | 192     | (Portisch) Beep
+RfRaw        | 0       | (Default on restart) Set iTead default firmware support and messages
+RfRaw        | 1       | Set Portisch firmware support and messages
+RfRaw        | 166 or AAA655 | (Portisch) Start reading RF signals disabling iTead default RF handling
+RfRaw        | 167 or AAA755 | (Portisch) Stop reading RF signals enabling iTead default RF handling
+RfRaw        | 169 or AAA955 | (Portisch) Start learning predefined protocols
+RfRaw        | 176 or AAB055 | (Portisch) Stop sniffing
+RfRaw        | 177 or AAB155 | (Portisch) Start sniffing
+RfRaw        | 192 or AAC000C055 | (Portisch) Beep
+RfRaw        | 255 or AAFF55 | (Portisch) Show Rf firmware version
 RfRaw        | \<Hexadecimal\> | (Portisch) Data to be send to RF chip
 
 ### Domoticz
