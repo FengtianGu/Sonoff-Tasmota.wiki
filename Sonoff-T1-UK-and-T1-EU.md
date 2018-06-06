@@ -192,3 +192,16 @@ Looks like the programming headers are top right
 The header labels on J3 are accurate (apparently some boards have TX and RX reversed; this doesn't seem to suffer that).
 
 Flashed with SONOTA.exe. Above method of getting into flash mode doesn't seem to work.
+
+## EU Model of 1-button T1, received direct from Sonoff China 2018-06-04
+![](https://i.imgur.com/lE9sSCg.jpg)
+All the flashing pins are in the front top right corner (sorry about covering them with the wires). From top to bottom:
+- LOG (not using it)
+- GND
+- TXD
+- RXD
+- VCC
+* To flash simply connect GND, TXD, RXD, and VCC, as a regular ESP. Hold the touch button, press reset at once, then it boots into flash mode.
+* Stock baud rate: 74880
+* Relay pin: 0
+
