@@ -10,3 +10,10 @@
 ### Advanced Guides
 
 * [Expand Sonoff Basic to 4MB Flash](https://github.com/arendst/Sonoff-Tasmota/wiki/Howto:-Expand-Sonoff-Basic-to-4MB-Flash)
+
+### Video Tutorials for Tasmota and Home Automation
+
+* [DrZzs Youtube Channel - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
+* [Super House Youtube Channel - Home Automation Tutorials](https://www.youtube.com/user/SuperHouseTV/videos)
+* [BRUH Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w/videos)
+* [Burns Home Automation Youtube Channel - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
