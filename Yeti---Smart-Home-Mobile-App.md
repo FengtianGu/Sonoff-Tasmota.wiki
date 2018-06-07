@@ -45,6 +45,19 @@ Finally, you'll be able to control your Tasmota devices
 
 <img src="https://image.ibb.co/jgOoLH/iPhone_7.jpg" width="50%" height="50%">
 
+## Common Issues
+
+### Yeti can't find my devices in the first Scan
+
+If Yeti can't find your devices in the first scan it can be because Yeti is not able to find it automatically or you have your Sonoff Password-Protected.
+
+To solve this issue, we've implemented an "Advanced Option" menu where you can introduce the Ip of your devices manually and also the user and password in case you have a sonoff password-protected.
+
+1. In the home screen press the **+ button**. 
+2. Then tap **Configure Brands**, look for Sonoff and the press **connect**
+3. In that menu you will see some information and also an **Advanced Menu** text in the bottom. **Tap it**
+4. Finally you'll be required to introduce the Ip and in case you have password set up, you can also introduce it. By default username is admin, in case you changed it, please add the new username
+
 ## Anything Else?
 
 I highly recommend trying charms and routines features in Yeti
