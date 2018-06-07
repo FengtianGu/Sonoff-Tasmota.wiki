@@ -60,7 +60,7 @@ switch:
     payload_off: "OFF"
     payload_available: "Online"
     payload_not_available: "Offline"
-    retain: true
+    retain: false
 ```
 ### Update the configure of switch NECESSARY ONLY with v.5.9.1
 ```
@@ -75,7 +75,7 @@ switch:
   payload_off: "OFF"
   payload_available: "Online"
   payload_not_available: "Offline"
-  retain: true
+  retain: false
 ```
 
 If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
@@ -291,7 +291,7 @@ light:
 # LED WS2812b
     - platform: mqtt
       name: "TiraLed"
-      retain: true
+      retain: false
       state_topic: "stat/led/POWER"
       command_topic: "cmnd/led/POWER"
       availability_topic: "tele/led/LWT"
