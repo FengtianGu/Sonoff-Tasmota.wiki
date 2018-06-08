@@ -282,6 +282,54 @@ light:
   payload_off: "OFF"
 ```
 
+
+## Sonoff B1
+
+Configure the module as "Sonoff B1".
+
+```yaml
+light:
+  - platform: mqtt
+    name: 'Living room lamp'
+    state_topic: "stat/lr_lamp/POWER"
+    command_topic: "cmnd/lr_lamp/POWER"
+    rgb_state_topic: "stat/lr_lamp/COLOR"
+    rgb_command_topic: "cmnd/lr_lamp/COLOR"
+    rgb_command_template: "{{ '%02x%02x%02x0000' | format(red, green, blue) }}"
+    brightness_state_topic: "stat/lr_lamp/DIMMER"
+    brightness_value_template: "{{ value_json.brightness }}"
+    brightness_command_topic: "cmnd/lr_lamp/DIMMER"
+    brightness_scale: 100
+    color_temp_command_topic: "cmnd/lr_lamp/CT"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    retain: true
+```
+
+## AiLight
+
+Configure the module as "AiLight".
+
+```yaml
+light:
+  - platform: mqtt
+    name: 'Family room lamp'
+    state_topic: "stat/fr_lamp/POWER"
+    command_topic: "cmnd/fr_lamp/POWER"
+    brightness_state_topic: "stat/fr_lamp/DIMMER"
+    brightness_command_topic: "cmnd/fr_lamp/DIMMER"
+    brightness_value_template: "{{ value_json.brightness }}"
+    brightness_scale: 100
+    rgb_state_topic: "stat/fr_lamp/COLOR"
+    rgb_command_topic: "cmnd/fr_lamp/COLOR"
+    rgb_command_template: "{{ '%02x%02x%02x00' | format(red, green, blue) }}"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    retain: true
+```
+
 ## Led WS2812B
 
 Configure any of the pins of the module as "WS2812B" and on the Console run `SetOption15 1`.
