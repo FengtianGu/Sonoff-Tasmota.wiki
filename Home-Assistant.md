@@ -22,7 +22,7 @@ In the examples shown the Sonoff-Tasmota parameters are set:
 ## MQTT broker
 
 As Sonoff-Tasmota is MQTT based you will need to configure Home Assistant to [connect to an MQTT broker](https://home-assistant.io/components/mqtt/). You can use the following configuration to an MQTT server with the hostname ``domus1``.
-```
+```yaml
 mqtt:
   broker: domus1
   port: 1883
@@ -48,7 +48,7 @@ mqtt:
 As HA is non persistent it is important to configure Sonoff-Tasmota for sending retained power status messages to the broker. This is accomplished with the command ``PowerRetain On`` or ``cmnd/sonoff/PowerRetain On``.
 
 Add the device as a switch to HA by updating the configuration file.
-```
+```yaml
 switch:
   - platform: mqtt
     name: "Sonoff power"
@@ -63,7 +63,7 @@ switch:
     retain: false
 ```
 ### Update the configure of switch NECESSARY ONLY with v.5.9.1
-```
+```yaml
 - platform: mqtt
   name: "On/Off Sonoff"
   state_topic: "stat/sonoff/RESULT"
@@ -89,7 +89,7 @@ https://home-assistant.io/components/light.mqtt/
 ## Power state on start-up without retain option
 
 Edit `automations.yaml` and add:
-```
+```yaml
 - alias: "Power state on HA start-up"
   trigger:
     platform: homeassistant
@@ -122,7 +122,7 @@ A DHT22 Temperature and Humidity sensor connected to a Sonoff TH10 will send at 
 tele/sonoff/SENSOR = {"Time":"2017-02-12T16:11:12", "DHT22":{"Temperature":23.9, "Humidity":34.1}}
 ```
 To make the information visible in HA add the following lines to the configuration file.
-```
+```yaml
 sensor:
   - platform: mqtt
     name: "Tele Temperature"
@@ -144,7 +144,7 @@ Another means of sensor information retrieval from Sonoff-Tasmota is using the s
 stat/sonoff/STATUS10 {"StatusSNS":{"Time":"2017-02-11T18:06:05", "DHT22":{"Temperature":"21.8", "Humidity":"48.0"}}}
 ```
 The HA configuration would then look like this:
-```
+```yaml
 sensor:
   - platform: mqtt
     name: "Stat Temperature"
@@ -166,7 +166,7 @@ HTU21 and BMP280 sensors connected to ``sonoff2`` send messages like:
 16:16:43 MQTT: tele/sonoff2/SENSOR = {"Time":"2017-02-12T16:16:43", "HTU21":{"Temperature":24.0, "Humidity":34.0}, "BMP280":{"Temperature":24.9, "Pressure":1032.5}}
 ```
 Where the Pressure information would be made available to HA with
-```
+```yaml
 sensor:
   - platform: mqtt
     name: "Tele Pressure"
@@ -184,7 +184,8 @@ A Sonoff Pow device called ``pow1`` will periodically send the following message
 tele/pow1/SENSOR = {"Time":"2018-02-14T21:51:31","ENERGY":{"Total":0.984,"Yesterday":0.000,"Today":0.984,"Period":12,"Power":145,"Factor":0.90,"Voltage":220,"Current":0.731}}
 ```
 The HA configuration for Energy, Power, Voltage and Current would be:
-```sensor:
+```yaml
+sensor:
   - platform: mqtt
     name: "Energy"
     state_topic: "tele/pow1/SENSOR"
@@ -208,7 +209,7 @@ The HA configuration for Energy, Power, Voltage and Current would be:
 ```
 
 #### Update the configure of sensor NECESSARY ONLY with v.5.9.1
-```
+```yaml
 - platform: mqtt
   name: "Energy"
   state_topic: "tele/pow1/ENERGY"
@@ -237,7 +238,7 @@ The manual message retrieved with command ``Status 8`` or ``cmnd/pow1/status 8``
 stat/pow1/STATUS8 = {"StatusPWR":{"Yesterday":0.002, "Today":0.002, "Power":4, "Factor":0.37, "Voltage":227, "Current":0.056}}
 ```
 The HA configuration for Power Factor would then be:
-```
+```yaml
 sensor:
   - platform: mqtt
     name: "Power Factor"
@@ -431,5 +432,18 @@ plug you newly flash ESP8266
 click the EXECUTE in the new group and it display the ipaddress in the "SonOff IP" sensor
 don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
 
-
 I run this on wemos and sonoff flash with tasmota and it has not let me down.
+
+
+## RF Codes from Sonoff-Bridge
+
+```yaml
+binary_sensor:
+  - platform: mqtt
+    name: "Test RF bridge rfkey 1"
+    payload_on: "1"
+    payload_off: "0"
+    device_class: opening
+    state_topic: "tele/sonoff_bridge/RESULT"
+    value_template: '{{ value_json.RfReceived.RfKey }}'
+```
