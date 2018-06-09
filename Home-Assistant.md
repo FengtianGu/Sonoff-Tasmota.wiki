@@ -306,6 +306,25 @@ light:
     payload_off: "OFF"
     retain: true
 ```
+Additional example for Sonoff B1
+
+```yaml
+light: 
+  - platform: mqtt
+    name: "B1"
+    command_topic: "cmnd/DEVb1/power"
+    state_topic: "stat/DEVb1/POWER"
+    rgb_state_topic: "stat/DEVb1/color"
+    rgb_command_topic: "cmnd/DEVb1/color"
+    brightness_state_topic: "stat/DEVb1/dimmer"
+    brightness_command_topic: "cmnd/DEVb1/dimmer"
+    color_temp_state_topic: "stat/DEVb1/CT"
+    color_temp_command_topic: "cmnd/DEVb1/CT"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    retain: true
+```
 
 ## AiLight
 
