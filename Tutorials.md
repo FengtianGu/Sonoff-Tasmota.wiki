@@ -9,7 +9,7 @@
 
 ### Advanced Guides
 
-* [Expand Sonoff Basic to 4MB Flash](https://github.com/arendst/Sonoff-Tasmota/wiki/Howto:-Expand-Sonoff-Basic-to-4MB-Flash)
+* [Expand Sonoff Basic to 4MB Flash](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Expand-Sonoff-Basic-to-4MB-Flash)
 
 ### Video Tutorials for Tasmota and Home Automation
 
