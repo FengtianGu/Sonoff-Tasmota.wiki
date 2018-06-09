@@ -360,15 +360,6 @@ The sonoff dual uses the serial port to control the relays, so serial logging in
 
 Through either a terminal program or the android serial monitor, set the baud rate to 115200 and disable hardware flow control and you will see the logs
 
-## Crashdumps
+### Crashdumps
 If the ESP-8266 crashes, it frequently dumps information about the crash out the serial port, so the process listed above to see serial logs can provide extremely useful information
 These show up on the web console (http://device/cs)
-   
-### Serial Logs
-WARNING, on sonoff POW you cannot be connected to the serial port while the device is connected to mains power. You can still collect the logs, but only when powering it via your serial connection
-The sonoff dual uses the serial port to control the relays, so serial logging interferes with the relay control
-
-Through either a terminal program or the android serial monitor, set the baud rate to 115200 and disable hardware flow control and you will see the logs
-
-## Crashdumps
-If the ESP-8266 crashes, it frequently dumps information about the crash out the serial port, so the process listed above to see serial logs can provide extremely useful information
