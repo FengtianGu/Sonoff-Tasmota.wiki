@@ -98,7 +98,7 @@
 - [**Defining new module types**](Adding-new-Module-types)
 - [**GPIO Locations**](https://github.com/arendst/Sonoff-Tasmota/wiki/GPIO-Locations)
 - [**JSON Status Responses**](https://github.com/arendst/Sonoff-Tasmota/wiki/JSON-Status-Responses)
-- [**Expand Sonoff Basic to 4MB Flash**](https://github.com/arendst/Sonoff-Tasmota/wiki/Howto:-Expand-Sonoff-Basic-to-4MB-Flash)
+- [**Expand Sonoff Basic to 4MB Flash**](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Expand-Sonoff-Basic-to-4MB-Flash)
 - [**Time Proportioned Output support**](https://github.com/arendst/Sonoff-Tasmota/wiki/Time-Proportioned-Output-support)
 - [**PID Control with Sonoff Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/PID-Control-with-Sonoff-Devices)
 
