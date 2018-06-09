@@ -72,17 +72,17 @@
 - [**retired**](others)
 
 **Home Automation Integration**
-- [**openHAB**](openHAB)
+- [**OpenHAB**](openHAB)
 - [**Home Assistant**](Home-Assistant)
 - [**Domoticz**](Domoticz)
 - [**HomeBridge**](Homebridge)
 - [**HomeSeer**](HomeSeer)
 - [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/BrettSheleski/sonoff-tasmota.src/readme.md)
-- [**Secure Setup**](Securing-your-IoT-from-hacking)
 - [**IP-Symcon**](IP-Symcon)
 - [**TasmoAdmin**](https://github.com/arendst/Sonoff-Tasmota/wiki/TasmoAdmin)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti)
 - [**NodeRed Examples**](https://github.com/arendst/Sonoff-Tasmota/wiki/NodeRed)
+- [**Securing your Setup**](Securing-your-IoT-from-hacking)
 
 **Other Integrations**
 - [**OctoPrint**](https://github.com/arendst/Sonoff-Tasmota/wiki/Octoprint)
