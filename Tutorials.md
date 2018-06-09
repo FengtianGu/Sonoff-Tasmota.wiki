@@ -6,14 +6,13 @@
 * [How to Flash the RF Bridge](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Flash-the-RF-Bridge)  
 * [Flash your Sonoff switch using a RaspberryPi instead of USB-to-TTL serial connector](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi) 
 
-
-### Advanced Guides
-
-* [Expand Sonoff Basic to 4MB Flash](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Expand-Sonoff-Basic-to-4MB-Flash)
-
 ### Video Tutorials for Tasmota and Home Automation
 
 * [DrZzs Youtube Channel - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
 * [Super House Youtube Channel - Home Automation Tutorials](https://www.youtube.com/user/SuperHouseTV/videos)
 * [BRUH Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w/videos)
 * [Burns Home Automation Youtube Channel - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
+
+### Advanced Guides
+
+* [Expand Sonoff Basic to 4MB Flash](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Expand-Sonoff-Basic-to-4MB-Flash)
