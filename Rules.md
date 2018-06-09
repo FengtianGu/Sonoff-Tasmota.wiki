@@ -265,7 +265,7 @@ Note that the following won't work:
 Well at least not as you probably would expect. The var1 value used by the power1 command will be the value present before the backlog command is executed. This is so, because the rule will replace %var1% BEFORE the backlog commands are put in the backlog-log.
 
 
-#### 7. Simple Thermostat Example
+#### 8. Simple Thermostat Example
 
 As example, to be used on a Sonoff TH10 with Sensor Si7021
 
