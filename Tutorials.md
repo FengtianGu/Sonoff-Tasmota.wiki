@@ -8,10 +8,10 @@
 
 ### Video Tutorials for Tasmota and Home Automation
 
-* [DrZzs Youtube Channel - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
-* [Super House Youtube Channel - Home Automation Tutorials](https://www.youtube.com/user/SuperHouseTV/videos)
+* [DrZzs - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
+* [Super House - Home Automation Tutorials](https://www.youtube.com/user/SuperHouseTV/videos)
 * [BRUH Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w/videos)
-* [Burns Home Automation Youtube Channel - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
+* [Burns Home Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
 
 ### Advanced Guides
 
