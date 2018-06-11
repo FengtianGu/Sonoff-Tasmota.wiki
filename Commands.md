@@ -130,8 +130,8 @@ SetOption14      |              | Show current relay switch mode
 SetOption14      | 0 / off      | (default) Set self-locking mode for all relays
 SetOption14      | 1 / on       | Set interlock mode for all relays 
 SetOption15      |              | Show current LED control
-SetOption15      | 0 / off      | (default) command PWM control
-SetOption15      | 1 / on       | command Color/Dimmer control to PWM RGB(CW) leds
+SetOption15      | 0 / off      | Command PWM control
+SetOption15      | 1 / on       | (default) command Color/Dimmer control to PWM RGB(CW) leds
 SetOption26      | 0 / off      | (default) Keep using POWER without postfix for single power devices
 SetOption26      | 1 / on       | Add postfix to all POWER messages
 SetOption32      |              | Show current key hold time in 0.1 seconds
@@ -305,8 +305,8 @@ SetOption12       |            | Show current configuration flash usage option
 SetOption12       | 0 / off    | (default) Use dynamic flash to save configuration lowering flash wear
 SetOption12       | 1 / on     | Legacy save configuration in eeprom flash location only
 SetOption15       |            | Show current PWM control mode
-SetOption15       | 0 / off    | (default) Allow Pwm command control
-SetOption15       | 1 / on     | Disable Pwm command and allow control by Dimmer or Color commands
+SetOption15       | 0 / off    | Allow Pwm command control
+SetOption15       | 1 / on     | (default) Disable Pwm command and allow control by Dimmer or Color commands
 Sleep             |            | Show current sleep state as 0 (Off) or duration of up to 250 mSec
 Sleep             | 0 / off    | (default) Turn sleep off
 Sleep             | 1..250     | Set sleep duration from 1 to 250 mSec to enable energy saving
@@ -757,8 +757,8 @@ Scheme          | 4         | Random cycle through colors using speed and fade o
 Scheme          | +         | Set next Scheme
 Scheme          | -         | Set previous Scheme
 SetOption15     |           | Show current PWM control mode
-SetOption15     | 0 / off   | (default) Allow Pwm command control
-SetOption15     | 1 / on    | Disable Pwm command and allow control by Dimmer or Color commands
+SetOption15     | 0 / off   | Allow Pwm command control
+SetOption15     | 1 / on    | (default) Disable Pwm command and allow control by Dimmer or Color commands
 SetOption20     | 1 / on    | Enable changing Dimmer value without turning power on
 Speed           |           | Show current fade speed selection
 Speed           | 1..20     | Select desired fade speed from 1 = fast to 20 = very slow
