@@ -3,7 +3,11 @@
 * Itead Wiki: https://www.itead.cc/wiki/Sonoff_RF_Bridge_433
 * Flash Guide: [How to Flash the RF Bridge](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Flash-the-RF-Bridge)   
 * RF Bridge 433 R2 Information: https://github.com/arendst/Sonoff-Tasmota/issues/1916
-  
+
+## Attention ⚠️️⚠️️⚠️️ ##
+
+On R2 V1.0 Boards, GPIO4 and GPIO5 are swapped!
+
 ## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_bridge_2.jpg" width="250" align="right" />
