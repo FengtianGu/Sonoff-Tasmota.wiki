@@ -1,6 +1,8 @@
 HomeBridge is using Node.js to provide Home Automation.
 
-Sonoff-Tasmota plugins have been developed by [macwynawca](https://www.npmjs.com/~macwyznawca)
+Sonoff-Tasmota plugins have been developed by [macwynawca](https://www.npmjs.com/~macwyznawca).
+
+The [`homebridge-sonoff-tasmota-mqtt-hsb`](https://www.npmjs.com/package/homebridge-sonoff-tasmota-mqtt-hsb) package can be used to control RGB devices such as the MagicHome LED controller. 
 
 To use HomeBridge with Sonoff-Tasmota you need to have installed the broker MQTT.
 
