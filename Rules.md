@@ -358,3 +358,22 @@ TESTS:
 * on console: event temp=22 (the thermostat turn on the heater)
 * wait more than a minute without using the event temp and the thermostat will turn off as there is no temperature value (like a sensor error or disconnection)
 * will resume when using again the event temp
+
+#### 9 simple staircase timer
+**Rule:**
+
+`rule1 on button1#state do backlog power1 %value%; ruletimer1 600 endon on rules#timer=1 do power1 off endon`
+
+**Result:**
+
+` on button1#state do backlog power1 %value%;`
+
+ * On Button press the Light in the Staircase will switch on/off
+
+` ruletimer1 600 endon`
+
+ * Additionaly ruletimer1 will begin to countdown 10 minutes
+
+` on rules#timer=1 do power1 off endon`
+
+ * After the ruletimer1 expires the ligth will be switched off (if you forgot to switch it off)
