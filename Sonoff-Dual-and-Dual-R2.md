@@ -24,6 +24,8 @@ Programming the Sonoff Dual R2 is a breeze although the on-board-button is not c
 
 Luckily both GND and GPIO0 (as BUTTON 0) are available on the second header. A simple jumper between GND and BUTTON 0  while programming will do.
 
+_**For a video on how to flash the Sonoff Dual R2 with Tasmota, take a look [here](https://youtu.be/pgp-V3qCMic).**_
+
 ### Use external switches
 
 The relays can be controlled by external push buttons or switches connected to the header at the designated positions. BUTTON 0 (= GPIO0) connected to GND controls relay 1 and BUTTON 1 (= GPIO9) connected to GND controls relay 2.
