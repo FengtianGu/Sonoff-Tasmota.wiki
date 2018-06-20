@@ -82,7 +82,8 @@ To trigger on a sensor at Teleperiod time only you may prefix the sensor with th
 
 A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
 
-for one rule several commands can be combined with backlog and separated by ``";"``: (see [commands syntax](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) 
+for one rule several commands can be combined with backlog and separated by ``";"``: (see [backlog]
+(https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#using-backlog) 
 
 ``on <trigger1> do backlog <command1>;<comand2> ... endon``
 
