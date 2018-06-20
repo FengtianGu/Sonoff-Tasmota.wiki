@@ -32,6 +32,10 @@ Rules can be concatenated and have to be on one line:
 
 Spaces after **on**, around **do** and before **endon** are mandatory. A rule is **not** case sensitive.
 
+There is one buffer for all rule commands. To store a complete set of commands in the flash memory buffer the ``rule`` keyword can be used:
+
+``rule on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+
 #### Trigger
 
 A trigger consists of one of either:
@@ -77,6 +81,10 @@ To trigger on a sensor at Teleperiod time only you may prefix the sensor with th
 #### Command
 
 A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
+
+for one rule several commands can be combined separated by ``";"``:
+
+``on <trigger1> do <command1>;<comand2> ... endon``
 
 Special commands are the words ``var1`` until ``var5``. They provide a means to store the trigger ``<value>`` in a variable ``%var1%`` until ``%var5%`` to be used in any rule. All variables will be empty strings on program start. See example 5 below.
 
