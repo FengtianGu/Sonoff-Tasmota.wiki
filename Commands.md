@@ -352,6 +352,19 @@ Upload            | \<version\> | Download ota firmware from web server if \<ver
 Var1..5           |            | Show current temporary variable data
 Var1..5           | \<value\>  | Store a string value in a variable
 Var1..5           | \"         | Clear value
+Add1..5           |            | Show current temporary data in Var1..5
+Add1..5           | \<value\>  | Add a value to a variable Var1..5
+Sub1..5           |            | Show current temporary data in Var1..5
+Sub1..5           | \<value\>  | Substract a value to a variable Var1..5
+Mult1..5          |            | Show current temporary data in Var1..5
+Mult1..5          | \<value\>  | Multiply a value to a variable Var1..5
+Scale1..5         |            | Show current temporary data in Var1..5
+Scale1..5         | v,fl,fh,tl,th | Scale a value from a low and high limit to another low and high limits and save in VAR1..5
+|                 | v          | value: the number to scale
+|                 | fl         | fromLow: the lower bound of the value’s current range
+|                 | fh         | fromHigh: the upper bound of the value’s current range
+|                 | tl         | toLow: the lower bound of the value’s target range
+|                 | th         | toHigh: the upper bound of the value’s target range
 
 ### Wifi
 
