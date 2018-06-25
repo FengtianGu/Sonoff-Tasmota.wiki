@@ -595,6 +595,8 @@ SetOption24 |                | Reserved
 SetOption25 |                | Reserved
 SetOption26 | 0 / off        | (default) Keep using POWER without postfix for single power devices
 SetOption26 | 1 / on         | Add postfix to all POWER messages
+SetOption28 |                | Enable hex (0) or decimal (1) RF signal receive data representation
+SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
@@ -824,6 +826,7 @@ Width4             | 0..30      | Set the width of the hour clock hand
 
 Command      | Payload     | Description
 -------------|-------------|---------------------------------------------------------------------------------------------
+SetOption28  |             | Enable hex (0) or decimal (1) RF signal receive data representation
 RfCode       |             | Show last send 24-bit user code
 RfCode       | 1..8388607  | Send 24-bit user code using RfSync, RfLow and RfHigh timing
 RfCode       | #1..#7FFFFF | Send 24-bit hexadecimal user code using RfSync, RfLow and RfHigh timing
@@ -918,3 +921,4 @@ See http://www.lirc.org/ for more info.
 |         |  `"Mode": "<Hot/Cold/Dry/Auto>",`          |
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
 |         |  `"Temp": <17..30>}`                       |
+| SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
