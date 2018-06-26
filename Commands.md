@@ -177,6 +177,9 @@ Sensor13          | 0              | Set Ina219 Calibration to max 32V and 2A
 Sensor13          | 1              | Set Ina219 Calibration to max 32V and 1A
 Sensor13          | 2              | Set Ina219 Calibration to max 16V and 0.4A
 Sensor15          | 2              | Start MHZ19(B) Zero Point Calibration
+Sensor27          |                | Show APDS9960 gesture mode
+Sensor27          | 0 / off        | Disable APDS9960 gesture mode
+Sensor27          | 1 / on         | Enable APDS9960 gesture mode
 SetOption8        |                | Show current Temperature as either Celsius or Fahrenheit
 SetOption8        | 0 / celsius    | Set Temperature to Celsius
 SetOption8        | 1 / fahrenheit | Set Temperature to Fahrenheit
