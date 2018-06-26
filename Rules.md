@@ -53,7 +53,10 @@ Available triggers are:
 - ``Mqtt#Connected`` when MQTT is connected.
 - ``Mqtt#Disconnected`` when MQTT is disconnected.
 - ``Time#Initialized`` once when NTP is initialized and time is in sync
+- ``Time#Initialized>120`` once when NTP is initialized and time is in sync after 02:00
 - ``Time#Set`` every hour when NTP makes time in sync
+- ``Time#Minute`` every minute
+- ``Time#Minute=241`` every day once at 04:01
 - ``Clock#Timer=3`` when global Timer3 is activated
 - ``Rules#Timer=1`` when countdown RuleTimer1 expires
 - ``Event#Anyname`` when command ``Event Anyname`` is executed
@@ -76,7 +79,7 @@ Devices using RfReceived (Sonoff Bridge) or IrReceived are also supported based 
 
 To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
-``<value>`` can be any number, text, %var1% - %var5% or %mem1% - %mem5% to test the rule on.
+``<value>`` can be any number, text, %var1% - %var5%, %mem1% - %mem5%, %time%, %uptime%, %sunrise% or %sunset% to test the rule on.
 
 #### Command
 
