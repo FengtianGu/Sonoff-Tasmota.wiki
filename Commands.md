@@ -157,6 +157,8 @@ AmpRes            | 0..3           | Set Current Resolution
 Counter\<x\>      |                | Show current Counter 1..4 value
 Counter\<x\>      | 0              | Reset Counter 1..4
 Counter\<x\>      | 1..64900       | Preset Counter 1..4
+Counter\<x\>      | -1..64900      | Decrement Counter 1..4
+Counter\<x\>      | +1..64900      | Increment Counter 1..4
 CounterDebounce   |                | Show current global Counter debounce time in mSec
 CounterDebounce   | 0 / off        | Turn global Counter debounce off
 CounterDebounce   | 1..3200        | Set global Counter debounce in mSec
@@ -214,6 +216,7 @@ Timer\<x\>     | 0          | Clear Timer\<x\> parameters
 Timer\<x\>     | 1 .. 16    | Copy Timer(payload) parameters to Timer\<x\>
 Timer\<x\>     | { ... }    | Set all or individual parameters following example above
 Timers         |            | Show parameters of all 16 timers
+Timers         | 0          | Dis-arm all timers
 
 JSON Parameter | Value     | Description
 ---------------|-----------|-------------------------------------------------------------------------------
