@@ -616,6 +616,7 @@ SetOption26 | 0 / off        | (default) Keep using POWER without postfix for si
 SetOption26 | 1 / on         | Add postfix to all POWER messages
 SetOption28 |                | Enable hex (0) or decimal (1) RF signal receive data representation
 SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
+SetOption30 | 1 / on         | Enforce Home-Assistant discovery for light group only
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
