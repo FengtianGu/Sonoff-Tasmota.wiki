@@ -123,6 +123,8 @@ The following examples will explain some use cases.
 
 [10. Simple Staircase Timer](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10-simple-staircase-timer)
 
+[11. Energy Saving Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#11-energy-saving-smart-switch)
+
 ------------------------------------------------------------------------------
 
 #### 1. Prevent Wemos D1 mini load overcurrent
@@ -483,3 +485,23 @@ TESTS:
 
 ------------------------------------------------------------------------------
 
+#### 11. Energy Saving Smart Switch
+
+Example of a switch controlling a light with a condition of a required amount of lux.
+
+When the switch is on, the light will turn on but only when you have less than 100 lux in that room. While if the switch is off the light will be off.
+
+```
+on switch1#state=1 do var1 100 endon
+on switch1#state=0 do backlog var1 0; power1 off endon
+on APDS9960#Ambient<%var1% do power1 on endon
+```
+
+_All together to work as a rule:_
+
+```
+rule 1
+rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; power1 off endon on APDS9960#Ambient<%var1% do power1 on endon
+```
+
+------------------------------------------------------------------------------
