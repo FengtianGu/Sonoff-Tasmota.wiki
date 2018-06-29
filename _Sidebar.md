@@ -39,6 +39,7 @@
 - [**Sonoff Basic**](Sonoff-Basic)
 - [**Sonoff SV**](Sonoff-SV)
 - [**Sonoff S20 Smart Socket**](Sonoff-S20-Smart-Socket)
+- [**Sonoff S26 Smart Socket**](Sonoff-S26-Smart-Socket)
 - [**Sonoff Dual / Dual R2**](Sonoff-Dual-and-Dual-R2)
 - [**Sonoff 4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
 - [**Sonoff RF and Slampher**](Sonoff-RF)
