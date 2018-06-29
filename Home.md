@@ -15,7 +15,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [iTead Sonoff 4CH Pro (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-4ch-pro)
 - [iTead S20 Smart Socket](http://sonoff.itead.cc/en/products/residential/s20-socket)
 - [Sonoff S22 Smart Socket](https://github.com/arendst/Sonoff-Tasmota/issues/627)
-- [iTead Sonoff S26 Smart Socket](sonoff.itead.cc/en/products/residential/sonoff-s26-smart-plug)
+- [iTead Sonoff S26 Smart Socket](http://sonoff.itead.cc/en/products/residential/sonoff-s26-smart-plug)
 - [iTead Sonoff S31 Smart Socket with Energy Monitoring](http://sonoff.itead.cc/en/products/residential/sonoff-s31)
 - [iTead Slampher](http://sonoff.itead.cc/en/products/residential/slampher-rf)
 - [iTead Sonoff Touch](http://sonoff.itead.cc/en/products/residential/sonoff-touch)
