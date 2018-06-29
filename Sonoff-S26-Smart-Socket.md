@@ -1,4 +1,4 @@
-* Itead Product Page: sonoff.itead.cc/en/products/residential/sonoff-s26-smart-plug
+* Itead Product Page: http://sonoff.itead.cc/en/products/residential/sonoff-s26-smart-plug
 
 ## Serial Connection
 
