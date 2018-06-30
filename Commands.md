@@ -89,6 +89,9 @@ BlinkCount       | 0            | Blink many times before restoring power state
 BlinkCount       | 1..32000     | Set how many blinks before restoring power state
 BlinkTime        |              | Show current BlinkTime in 0.1 seconds
 BlinkTime        | 2..3600      | Set BlinkTime with 0.1 seconds increment
+FanSpeed         |              | (iFan02 only) Show current fan speed
+FanSpeed         | 0 / off      | (iFan02 only) Turn fan Off
+FanSpeed         | 1..3         | (iFan02 only) Set fan speed
 LedPower         |              | Show current led power state as On or Off
 LedPower         | 0 / off      | Turn led AND LedState Off
 LedPower         | 1 / on       | Turn led On AND LedState Off
