@@ -289,8 +289,8 @@ Rule1..3          |            | Show current rule and settings
 Rule1..3          | 0          | Disable rules
 Rule1..3          | 1          | Enable rules
 Rule1..3          | 2          | Toggle rules
-Rule1..3          | 4          | Disable one-shot detection
-Rule1..3          | 5          | Enable one-shot detection
+Rule1..3          | 4          | Disable one-shot detection (Perform commands as long as trigger is met)
+Rule1..3          | 5          | Enable one-shot detection (Perform commands once until trigger is not met)
 Rule1..3          | 6          | Toggle one-shot detection
 Rule1..3          | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 Rule1..3          | \"         | Clear rule
