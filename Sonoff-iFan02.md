@@ -1,4 +1,4 @@
-The Sonoff iFan02 is supported in Tasmota from version 6.0.0a
+The Sonoff iFan02 is supported in Tasmota from version 6.0.0b
 
 * Itead Product Page: http://sonoff.itead.cc/en/products/appliances/sonoff-ifan02
 * Itead Shop: https://www.itead.cc/sonoff-ifan02-wifi-smart-ceiling-fan-with-light.html
