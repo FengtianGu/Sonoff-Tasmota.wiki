@@ -13,4 +13,4 @@ The button is not connected to GPIO00 so flashing the unit requires some extra w
 
 ## More information
 
-See issue [#2808](https://github.com/arendst/Sonoff-Tasmota/issues/2808) for user information
+See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for user information
