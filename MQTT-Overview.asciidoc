@@ -11,8 +11,6 @@ Here is a diagram showing the connection phase and the network transactions requ
 
 image::http://alt.pbeirne.com/images/sonoff_cmnd_flow3.png[flow diagram]
 
-pass:[<small>*In fact, the sonoff subscribes to "cmnd/my-topic/#", "cmnd/group-topic/#" and "cmnd/DVES_123456/#"</small>]
-
 In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side.  
 
 image::http://alt.pbeirne.com/images/sonoff_cmnd_flow2.png[multiple devices diagram]
@@ -97,6 +95,12 @@ If you have subscribed to these `stat` messages, you can be informed of changes 
 You'll need an MQTT server somewhere to communicate with your Sonoff. Some people use publicly available servers, such as iot.eclipse.org. There's a list at http://moxd.io/2015/10/public-mqtt-brokers/
 
 Other people think the MQTT server should reside inside your private LAN. You could use a Raspberry/Orange Pi, or just about any Linux machine as the server/broker; you might even squeeze it into your router if you're using OpenWRT.
+
+#### Topics
+The middle word of the 'topic' phrase indicates the name of the device. You can communicate with a sonoff using its topic name, its group name or its unique ID.
+
+At the time the sonoff connects with the MQTT server, the sonoff subscribes to +++"cmnd/my-topic/#", "cmnd/group-topic/#" and "cmnd/DVES_123456/#",+++ and listens on all those names. You can find the group name using "status 0" and the unique ID using "status 6" or both on the MQTT config web page.
+
 
 #### Creating your own MQTT server/broker
 See these sites: https://www.digitalocean.com/community/questions/how-to-setup-a-mosquitto-mqtt-server-and-receive-data-from-owntracks[Rufio howto] +
