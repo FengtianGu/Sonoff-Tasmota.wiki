@@ -16,6 +16,9 @@ The button is not connected to GPIO00 so flashing the unit requires some extra w
 
 See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for user information
 
+
+***
+
 Under the shield:
 In case the TP16 lead lifts off like mine did on the first attempt to flash. 
 
