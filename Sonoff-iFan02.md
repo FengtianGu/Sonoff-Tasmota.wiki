@@ -20,6 +20,4 @@ Under the shield:
 In case the TP16 lead lifts off like mine did on the first attempt to flash. 
 
 
-![](https://imgur.com/a/HlHHjhb)
-
-<img alt="Unshielded" src="https://imgur.com/a/HlHHjhb" width="50%" align="right" />
+[https://imgur.com/a/HlHHjhb](https://imgur.com/a/HlHHjhb)
