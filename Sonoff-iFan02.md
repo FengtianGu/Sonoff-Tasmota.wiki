@@ -19,4 +19,5 @@ See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for use
 Under the shield:
 In case the TP16 lead lifts off like mine did on the first attempt to flash. 
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/HlHHjhb"><a href="//imgur.com/HlHHjhb"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+https://imgur.com/a/HlHHjhb
+![](https://imgur.com/a/HlHHjhb)
