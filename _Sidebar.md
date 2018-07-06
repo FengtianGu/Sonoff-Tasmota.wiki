@@ -69,7 +69,7 @@
    - [**MH-Z19B**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
    - [**MPR121**](https://github.com/arendst/Sonoff-Tasmota/wiki/MPR121)
    - [**LM75AD**](https://github.com/arendst/Sonoff-Tasmota/wiki/LM75AD)
-   - [**MCP23008/MCP23017**](https://github.com/arendst/Sonoff-Tasmota/wiki/MCP230xx---Microchip-MCP23008---MCP23017-I2C-GP-INPUT)
+   - [**MCP23008/MCP23017**](https://github.com/arendst/Sonoff-Tasmota/wiki/MCP23008-MCP23017)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
