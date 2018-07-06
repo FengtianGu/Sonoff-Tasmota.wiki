@@ -67,6 +67,7 @@
    - [**HC-SR04**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
    - [**SDS011**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
    - [**MH-Z19B**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
+   - [**MPR121**](https://github.com/arendst/Sonoff-Tasmota/wiki/MPR121)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
