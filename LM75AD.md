@@ -1,4 +1,4 @@
-# LM75AD I2C Temperature Sensor
+## LM75AD I2C Temperature Sensor
 
 ### Features
 
