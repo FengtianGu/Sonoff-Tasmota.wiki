@@ -137,6 +137,7 @@ SetOption15      | 0 / off      | Command PWM control
 SetOption15      | 1 / on       | (default) command Color/Dimmer control to PWM RGB(CW) leds
 SetOption26      | 0 / off      | (default) Keep using POWER without postfix for single power devices
 SetOption26      | 1 / on       | Add postfix to all POWER messages
+SetOption31      | 1 / on       | Disable wifi (once every second) and mqtt (once every 2 seconds) status information blink of wifi led
 SetOption32      |              | Show current key hold time in 0.1 seconds
 SetOption32      | 1..100       | Set key hold time from 0.1 to 10 seconds
 SwitchMode\<x\>  |              | Show current external switch mode
@@ -620,6 +621,7 @@ SetOption26 | 1 / on         | Add postfix to all POWER messages
 SetOption28 |                | Enable hex (0) or decimal (1) RF signal receive data representation
 SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
 SetOption30 | 1 / on         | Enforce Home-Assistant discovery for light group only
+SetOption31 | 1 / on         | Disable wifi (once every second) and mqtt (once every 2 seconds) status information blink of wifi led
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
