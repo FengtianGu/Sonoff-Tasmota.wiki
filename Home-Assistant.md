@@ -402,7 +402,7 @@ if you have to change PROJECT name in user_config.h you must also changethe scri
 
 The script
 ```yaml
- get_gonoff_ip:
+ get_sonoff_ip:
   alias: Get Sonoff New IP (sonoff)
   sequence:
   - data:
@@ -428,8 +428,8 @@ Put it into a group
       - script.get_gonoff_ip
 ```
 restart HA
-plug you newly flash ESP8266
-click the EXECUTE in the new group and it display the ipaddress in the "SonOff IP" sensor
+plug in your newly flashed ESP8266
+click EXECUTE in the new group and it will display the ipaddress in the "Sonoff IP" sensor
 don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
 
 I run this on wemos and sonoff flash with tasmota and it has not let me down.
