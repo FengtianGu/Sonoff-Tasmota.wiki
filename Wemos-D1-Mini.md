@@ -69,6 +69,6 @@ Below a list of devices supported by Tasmota and Wemos
 
 - [Wemos D1 Mini and HC-SR04 Ultrasonic Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
 
-- [Wemos D1 Mini and Nova Fitness SDS011 Laser Dust Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
+- [Wemos D1 Mini and Nova Fitness SDS011 Laser Dust Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor)
 
 - [Wemos D1 Mini and MH-Z19B CO2 Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
