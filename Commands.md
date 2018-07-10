@@ -890,7 +890,7 @@ RfRaw        | 167 or AAA755 | (Portisch) Stop reading RF signals enabling iTead
 RfRaw        | 169 or AAA955 | (Portisch) Start learning predefined protocols
 RfRaw        | 176 or AAB055 | (Portisch) Stop sniffing
 RfRaw        | 177 or AAB155 | (Portisch) Start sniffing
-RfRaw        | 192 or AAC000C055 | (Portisch) Beep
+RfRaw        | 192 or AAC000C055 | (Portisch) Beep - 00C0 is the length of the sound
 RfRaw        | 255 or AAFF55 | (Portisch) Show Rf firmware version
 RfRaw        | \<Hexadecimal\> | (Portisch) Data to be send to RF chip
 
