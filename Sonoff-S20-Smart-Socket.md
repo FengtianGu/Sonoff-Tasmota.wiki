@@ -37,7 +37,7 @@ Connect the jumper cables.
 
 RX and TX is reversed.
 
-From top to bottom:
+From top to bottom (see image below):
 
 - Vcc (3,3V)
 - TXD
