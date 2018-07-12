@@ -108,7 +108,7 @@
 - [**Expand Sonoff Basic to 4MB Flash**](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Expand-Sonoff-Basic-to-4MB-Flash)
 - [**Time Proportioned Output support**](https://github.com/arendst/Sonoff-Tasmota/wiki/Time-Proportioned-Output-support)
 - [**PID Control with Sonoff Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/PID-Control-with-Sonoff-Devices)
-
+- [**Sensor-API**](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-API)
 
 **ESP32**
 - [**ESP32 port**](https://github.com/JacekDob/Sonoff-Tasmota)
