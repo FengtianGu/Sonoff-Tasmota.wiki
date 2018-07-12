@@ -127,6 +127,8 @@ The board contains a ESP8285 - which is an ESP8266 with built-in 1M bytes of SPI
 
 DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
 
+The version of T1 1/2/3CH US which is currently being shipped by Sonoff China works with SonOTA. To get it working you can simply plug it to mains, once it's powered up, press and hold the button that's closer to the wi-fi logo (you'll hear a beep sound). Keep holding it until you hear that beep for the second time. Now let go. The wi-fi light should blink in pairs of 3. Now repeat the procedure (Press and hold until you hear the beep 2 times). Now you should be seing the wi-fi logo flashing rapidly. You can proceed to flash with SonOTA now.
+
 ## Quick config
 
 After flashing and communication setup you might want to execute command ``SetOption13 1`` to configure the touch switches to only allow a single tap for quick response.
