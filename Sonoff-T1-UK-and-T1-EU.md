@@ -197,6 +197,8 @@ Flashed with SONOTA.exe. Above method of getting into flash mode doesn't seem to
 
 UPDATE: I did flash it with the FTDI method. To put then in flash mode press 2 times quickly the internal switch S1.
 
+UPDATE 2: Confirmed by another user that flashed with OTA works as described on "Preparing"
+
 ## EU Model of 1-button T1, received direct from Sonoff China 2018-06-04
 ![Sonoff T1 EU 1 gang  June version Image](https://i.imgur.com/lE9sSCg.jpg)
 All the flashing pins are in the front top right corner (sorry about covering them with the wires). From top to bottom:
