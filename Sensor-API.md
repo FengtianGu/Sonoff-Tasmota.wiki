@@ -1,6 +1,6 @@
 This wiki page is an attempt to document the Tasmota sensor API for sensor driver development.
 
-# File structure
+# Directory/file structure
 Sensor libraries are located in the `lib/` directory. Sensor drivers are located in the `sonoff/` directory. The filename of the sensor driver is `xsns_<driver_ID>_<driver_name>.ino`, e.g. `xsns_05_ds18b20.ino` where `<driver_ID>` is a _unique_ number between 01 and 90 and `<driver_name>` is a human-readable name of the driver.
 
 # API structure
