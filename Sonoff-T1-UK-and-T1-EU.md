@@ -181,6 +181,7 @@ P1,6 ESP8285 EXT_RSTB (RESET)
 * When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress.
 * 433MHz remotes are compatible with the Tasmota firmware
 * DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
+* The relay state can be read on the above mentioned GPIO's.
 
 ## Unknown so far
 
