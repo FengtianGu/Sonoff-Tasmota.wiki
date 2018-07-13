@@ -13,7 +13,7 @@
 * [The Hook Up - Home Automation Tutorials](https://www.youtube.com/channel/UC2gyzKcHbYfqoXA5xbyGXtQ/videos)
 * [BRUH Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w/videos)
 * [Burns Home Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
-* [Step to Step Tutorials](https://hobbytronics.pk/blog/)
+* [Step to Step Tutorials - Hobbytronics Tutorials](https://hobbytronics.pk/blog/)
 
 ### Advanced Guides
 
