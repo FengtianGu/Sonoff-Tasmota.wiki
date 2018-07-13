@@ -151,6 +151,10 @@ GPIO04 is connected to the small (soft) reset button on the front.
 GPIO09 EFM8BB1 P1,4
 GPIO10 EFM8BB1 P1,5
 GPIO13 is connected to status LED D3.
+GPIO12 Relay 1 Status
+GPIO5 Relay 2 Status
+GPIO4 Relay 3 Status
+GPIO2 is connected on J3 pin 5 (LOG)
 ```
 
 On the EFM8BB1 (QFN20 package)
@@ -174,13 +178,13 @@ P1,6 ESP8285 EXT_RSTB (RESET)
 
 ## Known so far
 * It seems that the state of the 3 relays are saved inside the EFM8BB1, and not inside the ESP8285.
-* When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress. There is no serial data, that i have seen at all.
+* When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress.
 * 433MHz remotes are compatible with the Tasmota firmware
 * DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
 
 ## Unknown so far
 
-* How does the ESP8285 change and read the the state inside EFM8BB1. We only know that the ESP8285 can read if button is pressed or not, but now how the ESP8285 changes or reads the state.  
+* How does the ESP8285 change the state inside EFM8BB1. We only know that the ESP8285 can read if button is pressed or not, but now how the ESP8285 changes the state. The communication is probably on the ports GPIO0, 9 and 10 and must be serial.
 
 New model, PCB looks like https://photos.google.com/share/AF1QipM1zLb_7_2SkFFfRWgVAL75VhNBYn3hvkkeMLeLkXOfQvsnIUuK9D5nzLNwrKg-Gw/photo/AF1QipMuZaw48dtqAuP1Ibk1dVZfBIwMPFnkN3kjNseb?key=UWsyS3VrZHBpaldyUnl3Zmh0c2hqNDRmM2wyaDRB
 
