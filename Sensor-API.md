@@ -147,6 +147,7 @@ It should be wrapped in `#ifdef USE_WEBSERVER ... #endif  // USE_WEBSERVER`
 ## Useful functions
 
 ### MQTT
+___
 #### void MqttPublishPrefixTopic_P(uint8_t prefix, const char* subtopic, boolean retained)
 This function publishes MQTT messages immediately, e.g.
 ```
@@ -154,6 +155,7 @@ snprintf_P(mqtt_data, sizeof(mqtt_data), PSTR("{\"MPR121%c\":{\"Button%i\":%i}}"
 MqttPublishPrefixTopic_P(RESULT_OR_STAT, mqtt_data);
 ```
 ### Logging
+___
 #### void AddLog(byte loglevel)
 This function adds log messages to the local logging system, e.g.
 ```
@@ -170,6 +172,7 @@ AddLogSerial(LOG_LEVEL_INFO);
 ???
 
 ### I2C interface
+___
 #### bool I2cValidRead8(uint8_t *data, uint8_t addr, uint8_t reg)
 #### bool I2cValidRead16(uint16_t *data, uint8_t addr, uint8_t reg)
 #### bool I2cValidReadS16(int16_t *data, uint8_t addr, uint8_t reg)
