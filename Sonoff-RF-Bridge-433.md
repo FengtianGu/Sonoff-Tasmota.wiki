@@ -44,3 +44,5 @@ If you dont like the idea cutting something in your bridge there is no need for!
 After flash process is done the bridge can be powered over USB for normal use.
  
 Once the hardware changes have been made or the Bridge is powered via a 3.3V pin and the correct Tasmota firmware has been uploaded select the desired RF_Bridge.hex firmware file from the tools/fw_efm8bb1 folder and Start upgrade. This will replace the current Rf chip firmware within 60 seconds.
+
+**IMPORTANT:** In the Module configuration GPIO4 and GPIO5 must be left as **00 None**
