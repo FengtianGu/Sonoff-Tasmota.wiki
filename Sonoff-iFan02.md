@@ -17,4 +17,12 @@ The button is not connected to GPIO00 so flashing the unit requires some extra w
 
 See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for user information
 
+## Pictures
+![TP16](https://user-images.githubusercontent.com/32016319/42733081-30196220-8849-11e8-8c97-e3aa31796d47.png)
 
+
+Two users report the TP16 pad lifting after soldering a wire to ground as shown in picture.  This renders it useless.  It may be better to use a pogo pin contact, bare wire or solder and then epoxy/glue the wire in place, leaving it permanently.
+
+![UNSHIELDED Board Top Showing ESP8285](https://user-images.githubusercontent.com/24206271/42735638-e8f4ac6a-8825-11e8-8fa8-84d4edc633a6.png)
+
+![esp8285 PINOUT](https://user-images.githubusercontent.com/24206271/42735641-ec448494-8825-11e8-82e8-78d97bd3a087.png)
