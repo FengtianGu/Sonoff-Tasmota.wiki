@@ -1,11 +1,31 @@
-HomeBridge is using Node.js to provide Home Automation.
+[Homebridge](https://github.com/nfarina/homebridge) is a NodeJS server which emulates the iOS HomeKit API to enable support for non-native devices (like Sonoff and Magichome devices).
 
-Sonoff-Tasmota plugins have been developed by [macwynawca](https://www.npmjs.com/~macwyznawca).
+Sonoff-Tasmota compatible plugins have been developed by [macwynawca](https://www.npmjs.com/~macwyznawca) and [arachnetech](https://www.npmjs.com/~arachnetech) as well as others to add support for these devices in Apple's Home app and through iCloud for automation (iPad, HomePod/Apple TV 4 or newer required).
+_Note these plugins are not necessarily specific to Sonoff devices._
 
-The [`homebridge-sonoff-tasmota-mqtt-hsb`](https://www.npmjs.com/package/homebridge-sonoff-tasmota-mqtt-hsb) package can be used to control RGB devices such as the MagicHome LED controller. 
+The [`homebridge-mqttthing`](https://www.npmjs.com/package/homebridge-mqttthing) package has support for many types of devices and is quite flexible with different options especially for RGB/RGBW LED strips.
 
-To use HomeBridge with Sonoff-Tasmota you need to have installed the broker MQTT.
+As of 1.0.11 [`homebridge-mqttthing`](https://www.npmjs.com/package/homebridge-mqttthing) supports the following Homekit device types:
+*  Light bulb
+*  Switch
+*  Outlet
+*  Motion Sensor
+*  Occupancy Sensor
+*  Light Sensor
+*  Contact Sensor
+*  Doorbell
+*  Security System
+*  Smoke Sensor
+*  Temperature Sensor
+*  Humidity Sensor
+*  Stateless Programmable Switch
+*  Garage Door
+*  Garage Door Opener
 
-Homebridge is a unofficial server that emulates the iOS HomeKit API. Thanks HomeBridge you can use unsupported devices (like Sonoff) in applications compatible with HomeKit.
+Check out [macwynawca's packages](https://www.npmjs.com/~macwyznawca) for supported functions, each in a separate package.
+
+To use Homebridge with Sonoff-Tasmota you need to have an existing MQTT broker set up ([see wiki overview](https://github.com/arendst/Sonoff-Tasmota/wiki/MQTT-Overview)) and each of your Sonoff devices should have a unique topic set.
+
+Example screenshot from Apple Home.app
 
 ![Home iOS app HomeKit example](http://macwyznawca.pl/homekitsonoff.PNG)
