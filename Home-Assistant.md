@@ -446,3 +446,31 @@ binary_sensor:
     state_topic: "tele/sonoff_bridge/RESULT"
     value_template: '{{ value_json.RfReceived.RfKey }}'
 ```
+
+# iFan02
+
+From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
+
+```
+fan:
+  platform: mqtt  
+  name: "Ceiling Fan"  
+  state_topic: "stat/ceiling_fan/RESULT"
+  speed_state_topic: "stat/ceiling_fan/RESULT"
+  state_value_template: "{% if value_json.FanSpeed == 0 -%}0{%- elif value_json.FanSpeed > 0 -%}2{%- endif %}" 
+  speed_value_template: "{{ value_json.FanSpeed }}"
+  availability_topic: tele/ceiling_fan/LWT
+  payload_available: Online
+  payload_not_available: Offline
+  speed_command_topic: "cmnd/ceiling_fan/FanSpeed"
+  payload_low_speed: "1"
+  payload_medium_speed: "2"
+  payload_high_speed: "3"
+  command_topic: "cmnd/ceiling_fan/FanSpeed"
+  payload_off: "0"
+  payload_on: "2"
+  speeds:
+    - low
+    - medium
+    - high
+```
