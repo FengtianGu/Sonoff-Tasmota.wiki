@@ -17,12 +17,16 @@ The button is not connected to GPIO00 so flashing the unit requires some extra w
 See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for user information
 
 ## Pictures
+### Functioning iFan02 Web Interface
+<img src="https://user-images.githubusercontent.com/32016319/42774826-69493298-8950-11e8-8d7c-080df49d584f.png" alt="drawing" width="300px"/><br>
 
+***
 
-<img src="https://user-images.githubusercontent.com/32016319/42733081-30196220-8849-11e8-8c97-e3aa31796d47.png" alt="drawing" width="300px"/>
+### iFan02 PCA with TP16 
+<img src="https://user-images.githubusercontent.com/32016319/42733081-30196220-8849-11e8-8c97-e3aa31796d47.png" alt="drawing" width="300px"/><br>
 
 Two users report the TP16 pad lifting after soldering a wire to ground as shown in picture.  This renders it useless.  It may be better to use a pogo pin contact, bare wire or solder and then epoxy/glue the wire in place, leaving it permanently.
-
+***
 ### Board Top Showing ESP8285
 ![UNSHIELDED Board Top Showing ESP8285](https://user-images.githubusercontent.com/24206271/42735638-e8f4ac6a-8825-11e8-8fa8-84d4edc633a6.png )
 
