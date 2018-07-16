@@ -451,7 +451,7 @@ binary_sensor:
 
 From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
 
-```
+```yaml
 fan:
   platform: mqtt  
   name: "Ceiling Fan"  
