@@ -52,11 +52,7 @@ boolean Xsns<driverID>(byte callback_id) {
 
   // Check which callback ID is called by Tasmota
   switch (callback_id) {
-    case FUNC_PRE_INIT:
-      break;
     case FUNC_INIT:
-      break;
-    case FUNC_LOOP:
       break;
     case FUNC_EVERY_50_MSECOND:
       break;
@@ -73,20 +69,6 @@ boolean Xsns<driverID>(byte callback_id) {
     case FUNC_SAVE_BEFORE_RESTART:
       break;
     case FUNC_COMMAND:
-      break;
-    case FUNC_MQTT_SUBSCRIBE:
-      break;
-    case FUNC_MQTT_INIT:
-      break;
-    case FUNC_MQTT_DATA:
-      break;
-    case FUNC_SET_POWER:
-      break;
-    case FUNC_SHOW_SENSOR:
-      break;
-    case FUNC_RULES_PROCESS:
-      break;
-    case FUNC_FREE_MEM
       break;
   }
 // } // if(i2c_flg)
