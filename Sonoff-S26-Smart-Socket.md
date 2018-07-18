@@ -5,6 +5,14 @@
 
 Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
 
+## Soldering guide
+Apply rosin to shaved wires. Solder tin to the flats on the module.(First put solder tip to flat and apply tin). Gently solder the wires.
+
+![](http://hosting.pilsfree.cz/chudy/s26/1.jpg)
+![](http://hosting.pilsfree.cz/chudy/s26/2.jpg)
+![](http://hosting.pilsfree.cz/chudy/s26/3.jpg)
+![](http://hosting.pilsfree.cz/chudy/s26/4.jpg)
+
 ## More information
 
 See issue [#2808](https://github.com/arendst/Sonoff-Tasmota/issues/2808) for user information
