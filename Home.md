@@ -55,7 +55,7 @@ The following features are available:
 - Initial Wifi setup by user_config.h, Serial, Smartconfig, Wifi manager or WPS config
 - A web server provides control of Sonoff and contains a firmware upload facility
 - Support for DHTxx, AM2301 or DS18B20 temperature sensors as used in Sonoff TH10/TH16
-- Support for I2C sensors BH1750, BME280, BMP280, HTU21, SI70xx and SHT1x
+- Support for I2C sensors BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD and SHT1x
 - Telemetry data can be sent using optional different prefix from status messages
 - Native Domoticz MQTT support
 - Easy integration in home automation solutions like openHAB, HomeAssistant, ...
