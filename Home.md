@@ -60,6 +60,7 @@ The following features are available:
 - Native Domoticz MQTT support
 - Easy integration in home automation solutions like openHAB, HomeAssistant, ...
 - Wemo and Hue emulation for Amazon Echo (Alexa) support
+- KNX IP Protocol support for communication to KNX Networks and also device to device
 
 ## Community
 See [Community](https://groups.google.com/d/forum/sonoffusers) for forum and additional user experience
