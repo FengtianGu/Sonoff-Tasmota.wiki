@@ -84,7 +84,7 @@
 - [**Domoticz**](Domoticz)
 - [**HomeBridge**](Homebridge)
 - [**HomeSeer**](HomeSeer)
-- [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/BrettSheleski/sonoff-tasmota.src/readme.md)
+- [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
 - [**IP-Symcon**](IP-Symcon)
 - [**TasmoAdmin**](https://github.com/arendst/Sonoff-Tasmota/wiki/TasmoAdmin)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti)
