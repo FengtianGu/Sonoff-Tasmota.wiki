@@ -223,7 +223,8 @@ Timer\<x\>     | 0          | Clear Timer\<x\> parameters
 Timer\<x\>     | 1 .. 16    | Copy Timer(payload) parameters to Timer\<x\>
 Timer\<x\>     | { ... }    | Set all or individual parameters following example above
 Timers         |            | Show parameters of all 16 timers
-Timers         | 0          | Dis-arm all timers
+Timers         | 0          | Global Disable Timers
+Timers         | 1          | Global Enable Timers
 
 JSON Parameter | Value     | Description
 ---------------|-----------|-------------------------------------------------------------------------------
