@@ -112,7 +112,11 @@ Edit `automations.yaml` and add:
         topic: "cmnd/sonoffs/power4"
         payload: ""
 ```
-## Get Home-assistant in sync after restart (including MQTT) broker with Auto Discoverd devices
+## Sync auto discovered devices including power state
+
+When you use a partially dynamic configured environment without a persistant broker you have the risk that the data is running out out of sync when services are restarted. Use this to get all your (auto discovered) devices in sync including power state again after a reboot of one of service . 
+
+``` 
 - alias: "Power state on HA start-up"
   trigger:
     platform: homeassistant
@@ -126,6 +130,7 @@ Edit `automations.yaml` and add:
       data:
         topic: "cmnd/sonoffs/state"
         payload: "" 
+```
 
 ## DHT22 sensor
 
