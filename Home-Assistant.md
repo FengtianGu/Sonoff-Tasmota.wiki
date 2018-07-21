@@ -112,6 +112,20 @@ Edit `automations.yaml` and add:
         topic: "cmnd/sonoffs/power4"
         payload: ""
 ```
+## Get Home-assistant in sync after restart (including MQTT) broker with Auto Discoverd devices
+- alias: "Power state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/SetOption19"
+        payload: "1"
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/state"
+        payload: "" 
 
 ## DHT22 sensor
 
