@@ -9,3 +9,5 @@
 *  ?    15
 *  14   2
 *  ?    ?
+
+Is there a picture somewhere of these pins?  It is very unclear on the board which way round this is.
