@@ -40,7 +40,7 @@ Once enabled MQTT can be configured at Configuration -> Configure MQTT.
 [options="header"]
 |===
 |Field|Size|Default(user_config.h)|Notes
-|Host name |32|MQTT_HOST=domus1|URL or ip address. Note that without a special firmware build SSL is NOT supported. 
+|Host name |32|MQTT_HOST=mqtt_broker.com|Remote URL or ip address. Note that without a special firmware build SSL is NOT supported. 
 |Port|uint|MQTT_PORT=1883|0-65535
 |Client Id|32|MQTT_CLIENT_ID=DVES_%06X|FallBack topic of this device, will be unique for every device; logged by the MQTT server
 |Username|32|MQTT_USER=DVES_USER|Username for MQTT server authentication
@@ -49,7 +49,7 @@ Once enabled MQTT can be configured at Configuration -> Configure MQTT.
 |Full Topic|100|%prefix%/%topic%|Format string used to assemble the MQTT commands
 |===
 
-Note: By default firmware will search for an MQTT broker using mDNS by searching for a tcp record mqtt.local.
+Note: By default firmware will search for an MQTT broker using mDNS by searching for a tcp record mqtt.local. However the use of local mDNS hostnames (ex: mqtt_home.local) is not supported, if you want to use a broker on your local network you need to use its local IP or rely on a local DNS to resolve the hostnames.
 
 ## Programming examples for the Sonoff-MQTT-OTA-Arduino
 
