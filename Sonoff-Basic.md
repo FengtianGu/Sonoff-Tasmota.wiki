@@ -14,10 +14,8 @@ You need to access the serial interface. The **four serial pins** (3V3, Rx, Tx, 
 For flashing the sonoff basic V1.1, please hold the button while connecting the Plus Pole. The LED remains off until the flashing process is done and the board is rebooted.
 
 ## GPIO Locations
-   
-![gpio 01, 03,14](https://bytebucket.org/xoseperez/espurna/wiki/images/flashing/sonoff-flash.jpg)   
 
-![gpio 14](http://evertdekker.com/wp/wp-content/gallery/sonoff/p1010285.jpg)
+![gpios](https://cdn.instructables.com/F8Q/0U89/J1WEQK7J/F8Q0U89J1WEQK7J.MEDIUM.jpg)
 
 * GPIO 03 - RX PIN
 * GPIO 01 - TX PIN
@@ -25,4 +23,5 @@ For flashing the sonoff basic V1.1, please hold the button while connecting the 
 * GPIO 14 - Below GND PIN
 
 ![](http://tinkerman.cat/wp-content/uploads/2016/06/pinout_back.jpg)
-![](https://cdn.instructables.com/F8Q/0U89/J1WEQK7J/F8Q0U89J1WEQK7J.MEDIUM.jpg)
+
+![gpio 14](http://evertdekker.com/wp/wp-content/gallery/sonoff/p1010285.jpg)
