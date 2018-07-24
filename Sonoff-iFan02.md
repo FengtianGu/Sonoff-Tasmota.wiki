@@ -32,3 +32,6 @@ Two users report the TP16 pad lifting after soldering a wire to ground as shown 
 
 ### Pinout ESP8285
 ![esp8285 PINOUT](https://user-images.githubusercontent.com/24206271/42735641-ec448494-8825-11e8-82e8-78d97bd3a087.png)
+
+### Alternate Power Supply Schematic
+![esp8285 PINOUT](https://user-images.githubusercontent.com/24206271/43140236-857bc724-8f21-11e8-87c0-6f3688cb5eb0.gif)
