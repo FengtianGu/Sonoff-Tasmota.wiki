@@ -1,4 +1,4 @@
-## DH1750 Luminosity Sensor (I2C)
+## BH1750 Luminosity Sensor (I2C)
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/bh1750-light-intensity-sensor-front.jpg" align=right width=225>
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/bh1750-light-intensity-sensor-back.jpg" align=right width=225>
@@ -6,9 +6,9 @@
 The BH1750 is a digital ambient light sensor module which uses I2C to communicate. The BH1750 provides you with a digital value in lux (Lx) over a range of 1 - 65535 lx. See [Digital 16bit Serial Output Type
 Ambient Light Sensor IC](http://cpre.kmutnb.ac.th/esl/learning/bh1750-light-sensor/bh1750fvi-e_datasheet.pdf) for more information.
 
-### Connecting the DH1750 to a Wemos Mini D1
+### Connecting the BH1750 to a Wemos Mini D1
 
-| Wemos   | DH1750 |
+| Wemos   | BH1750 |
 |---|---|
 |GND   |GND   |
 |5V   |VCC   |
