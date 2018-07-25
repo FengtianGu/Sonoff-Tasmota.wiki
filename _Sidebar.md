@@ -59,7 +59,7 @@
     - [**HC-SR501**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor)
     - [**RCWL 0516**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
     - [**TSL2561**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
-    - [**DH1750**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-DH1750-Luminosity-Sensor)
+    - [**BH1750**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BH1750-Luminosity-Sensor)
     - [**WS2812B Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-WS2812B-RGB-Shield)
     - [**VEML6070**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-VEML6070-UV-Sensor)
     - [**BME280**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor)
