@@ -32,9 +32,13 @@ Rules can be concatenated and have to be on one line:
 
 Spaces after **on**, around **do** and before **endon** are mandatory. A rule is **not** case sensitive.
 
-There is one buffer for all rule commands. To store a complete set of commands in the flash memory buffer the ``rule`` keyword can be used:
+Before 6.1.0 20180706, there was one buffer for all rule commands. To store a complete set of commands in the flash memory buffer the ``rule`` keyword can be used:
 
 ``rule on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+
+Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of those buffers can be switched on and off individually. Instead of ``rule`` use  ``rule[123]``:
+
+``rule1 on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
 
 #### Trigger
 
