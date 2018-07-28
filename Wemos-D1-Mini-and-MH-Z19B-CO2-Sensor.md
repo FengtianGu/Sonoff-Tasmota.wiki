@@ -20,7 +20,7 @@ Operating current < 18mA average
 
 ### Connecting the MHZ19B to a Wemos Mini D1
 
-| Wemos   | SDS011 |
+| Wemos   | MH-Z19B |
 |---|---|
 |VCC +5V   | Vin |
 |GND   | GND |
