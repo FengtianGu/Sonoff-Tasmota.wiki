@@ -5,8 +5,6 @@ From the [Wemos DHT11 shield specs](https://wiki.wemos.cc/products:retired:dht_s
 
 _Note: this is ONLY for v1.0.0 of the DHT11 shield, since v2.0.0 uses I2C and pinned differently._
 
-_Note: Having the shield compact on top of the processor increases the temperature. In normal Mode this can be up to 6°C. So you should add sleep mode. Adding normal "Sleep 100" and putting the sensor vertically reduces the temperature difference to 2°C _
-
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 * **D4 GPIO2** : **01 DHT11**
@@ -17,6 +15,8 @@ In the Configuration -> Configure Module page, select the following:
 After reboot of the device the temperature and humidity are displayed.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_dht11_main_marked.jpg"/>
+
+_Note: Having the shield compact on top of the processor increases the temperature. In normal Mode this can be up to 6°C. So you should add sleep mode. Adding normal "Sleep 100" and putting the sensor vertically reduces the temperature difference to 2°C_
 
 ### OpenHab configuration
 
