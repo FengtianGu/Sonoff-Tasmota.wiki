@@ -5,6 +5,8 @@ From the [Wemos DHT11 shield specs](https://wiki.wemos.cc/products:retired:dht_s
 
 _Note: this is ONLY for v1.0.0 of the DHT11 shield, since v2.0.0 uses I2C and pinned differently._
 
+_Note: Having the shield compact on top of the processor increases the temperature. In normal Mode this can be up to 6°C. So you should add sleep mode. Adding normal "Sleep 100" and putting the sensor vertically reduces the temperature difference to 2°C _
+
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 * **D4 GPIO2** : **01 DHT11**
@@ -46,3 +48,9 @@ sonoff.sitemap
                    }
         }
 ```
+
+### Printable Housing
+
+https://www.thingiverse.com/thing:2814909
+<img src="https://cdn.thingiverse.com/renders/e4/71/a6/72/4e/e82dcefae2da7355761cba5b90d459db_preview_featured.jpg" align="right" width=300>
+
