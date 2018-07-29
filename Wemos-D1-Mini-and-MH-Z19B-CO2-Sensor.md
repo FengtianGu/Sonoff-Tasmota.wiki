@@ -24,8 +24,8 @@ Operating current < 18mA average
 |---|---|
 |VCC +5V   | Vin red|
 |GND   | GND blk|
-|GPIO 1)   |RX blue|
-|GPIO 3)   |TX gn|
+|GPIO 1   |RX blue|
+|GPIO 3   |TX gn|
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
@@ -33,7 +33,7 @@ In the Configuration -> Configure Module page, select the following:
 2. **GPIO01 : 61 MHZ Rx**
 3. **GPIO03 : 60 MHZ Tx**
 
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_mhz19b_config_marked.jpg" width=300>
+<img src="https://user-images.githubusercontent.com/24528715/43370428-273fe96c-937f-11e8-9a6c-66144cec5ffc.png>
 
 ### Tasmota Main
 After reboot of the device the displays the MHZ-19B measurements.
