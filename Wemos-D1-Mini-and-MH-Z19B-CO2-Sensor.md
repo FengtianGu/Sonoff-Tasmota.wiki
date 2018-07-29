@@ -29,7 +29,7 @@ Operating current < 18mA average
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
-1. **Module Type : 18 Generic**
+1. **Module Type : 18 Generic or the module you use (here a Sonoff basic)**
 2. **GPIO01 : 61 MHZ Rx**
 3. **GPIO03 : 60 MHZ Tx**
 
