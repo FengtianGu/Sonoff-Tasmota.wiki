@@ -24,8 +24,8 @@ Operating current < 18mA average
 |---|---|
 |VCC +5V   | Vin red|
 |GND   | GND blk|
-|TX (gpio01)   |RX blue|
-|RX (gpio03)   |TX gn|
+|GPIO 1)   |RX blue|
+|GPIO 3)   |TX gn|
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
