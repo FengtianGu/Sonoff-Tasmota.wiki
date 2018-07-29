@@ -22,16 +22,16 @@ Operating current < 18mA average
 
 | Wemos   | MH-Z19B |
 |---|---|
-|VCC +5V   | Vin |
-|GND   | GND |
-|TX (gpio01)   |RX   |
-|RX (gpio03)   |TX   |
+|VCC +5V   | Vin red|
+|GND   | GND blk|
+|TX (gpio01)   |RX blue|
+|RX (gpio03)   |TX gn|
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 1. **Module Type : 18 Generic**
-2. **TX GPIO01 : 56 MHZ Tx**
-3. **RX GPIO03 : 57 MHZ Rx**
+2. **GPIO01 : 61 MHZ Rx**
+3. **GPIO03 : 60 MHZ Tx**
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_mhz19b_config_marked.jpg" width=300>
 
