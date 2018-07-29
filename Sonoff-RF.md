@@ -28,3 +28,6 @@ Pairing the iTead RF remote controller is the same as with the original iTead so
 - three short button presses will keep the red led on for some seconds and erase the known RF code. 
 
 I was unable to pair the Sonoff RF 434MHz receiver with my KaKu switches but the iTead provided remote control works just fine.
+
+Guide with pictures for the Slampher v2.0 wich looks like mine:
+https://hobbytronics.pk/tasmota-sonoff-slampher-local-control/
