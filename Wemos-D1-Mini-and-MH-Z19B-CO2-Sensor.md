@@ -33,7 +33,7 @@ In the Configuration -> Configure Module page, select the following:
 2. **GPIO01 : 61 MHZ Rx**
 3. **GPIO03 : 60 MHZ Tx**
 
-<img src="https://user-images.githubusercontent.com/24528715/43370428-273fe96c-937f-11e8-9a6c-66144cec5ffc.png>
+<img src="https://user-images.githubusercontent.com/24528715/43370428-273fe96c-937f-11e8-9a6c-66144cec5ffc.png"width=300>
 
 ### Tasmota Main
 After reboot of the device the displays the MHZ-19B measurements.
