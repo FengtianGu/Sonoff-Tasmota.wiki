@@ -41,8 +41,13 @@ http://sonoff/cm?cmnd=Power%20TOGGLE
 http://sonoff/cm?cmnd=Power%20On
 http://sonoff/cm?cmnd=Power%20off
 http://sonoff/cm?user=admin&password=joker&cmnd=Power%20Toggle
-```
 
+```
+If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so: 
+
+```
+http://sonoff/cm?&user=%3Cusername%3E&password=%3Cpassword%3E&cmnd=Power%20On
+```
 ### Serial
 
 The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.
