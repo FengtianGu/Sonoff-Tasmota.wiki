@@ -46,7 +46,7 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Power%20Toggle
 If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so: 
 
 ```
-http://sonoff/cm?&user=%3Cusername%3E&password=%3Cpassword%3E&cmnd=Power%20On
+http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
 ```
 ### Serial
 
