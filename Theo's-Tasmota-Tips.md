@@ -1,3 +1,10 @@
+### 20180723 - Release binary corruption
+I found a Travis compiler error which results in corrupt release binaries as many users have noticed when they tried to use the provided images until 20180723.
+
+It seems Travis compiles using platformio on Linux and their xtensa cross-compiler does not correctly byte align 8-bit, 16-bit and 32-bit values.
+
+The newly provided images for release 6.1.1 and 5.14.0 are xtensa cross-compiled on Windows and proven the work correctly.
+
 ### 20180523 - Relation Tasmota and ESP8266/Arduino core version
 By now some people have encountered issues with Tasmota caused by different ESP8266/Arduino core versions. Most issues are kind of known problems related to changes within the core version. The following table tries to provide some background information where [X] means issue, [x] workaround and [-] no problem.
 
@@ -11,8 +18,6 @@ Wifi Memory leak |   -   |   -   |   x   | Due to a change in core wifi reconnec
 Sleep            |   -   |   -   |   x   | Device will freeze when sleep is enabled. Tasmota uses a workaround by disabling sleep when core 2.4.1 is being used [#2559](https://github.com/arendst/Sonoff-Tasmota/issues/2559)
 
 Depending on your needs I recommend core version 2.4.1 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly [#2745](https://github.com/arendst/Sonoff-Tasmota/issues/2745).
-
-Note: I found a Travis compiler error which results in corrupt release binaries as many users have noticed when they tried to use the provided images until 20180723. It seems Travis compiles using platformio on Linux and their compiler does not correctly align 8-bit, 16-bit and 32-bit values. The newly provided images for v6.1.1 and 5.14.0 are compiled on Windows and proven the work correctly.
 
 ### 20180110 - My preferred Tasmota development environment
 After years of using the Arduino IDE I started using Visual Studio Code with integrated PlatformIO some months ago and I wonder what took me so long. It's great in editing as you may have noticed as changing global variables is a breeze. Using my latest [OtaMagic](https://github.com/arendst/Sonoff-Tasmota/wiki/What's-New#20180110---5111a---otamagic)  integration makes it even more friendly.
