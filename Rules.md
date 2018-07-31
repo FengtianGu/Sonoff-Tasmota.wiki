@@ -68,7 +68,7 @@ Available triggers are:
 - ``Event#Anyname`` when command ``Event Anyname`` is executed
 - ``Power1#State`` when a power output is changed
 - ``Button2#State`` when a button input is changed
-- ``Switch1#State`` when a switch input is changed
+- ``Switch1#State`` when a switch input is changed (note SwitchTopic=0 must be set for this to trigger)
 - ``Analog#A0div10`` when the A0 input changes by more than 1% it provides a value between 0 and 100
 
 All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
