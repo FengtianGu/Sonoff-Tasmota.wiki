@@ -307,7 +307,7 @@ light:
 
 Configure the module as "18 Generic module" and form the Console run `SetOption15 1`.
 
-More info how to configure the GPIO: 
+More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
 
 ```yaml
 light:
