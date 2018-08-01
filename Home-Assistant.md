@@ -303,6 +303,46 @@ light:
 ```
 
 
+## Arilux LC02 
+
+Configure the module as "18 Generic module" and form the Console run `SetOption15 1`.
+
+More info how to configure the GPIO: 
+
+```yaml
+light:
+- platform: mqtt
+  name: magic
+  state_topic: "stat/sonoff/RESULT"
+  command_topic: "cmnd/sonoff/POWER"
+  state_value_template: "{{ value_json.POWER }}"
+  brightness_state_topic: "stat/sonoff/RESULT"
+  brightness_command_topic: "cmnd/sonoff/Dimmer"
+  brightness_scale: 100
+  brightness_value_template: "{{ value_json.Dimmer }}"
+  white_value_state_topic: "stat/sonoff/RESULT"
+  white_value_command_topic: "cmnd/sonoff/Channel4"
+  white_value_scale: 100
+  white_value_template: "{{ value_json.Channel[3] }}"
+  #Use Color2 to use actual dimmer value, Color set it to max when a new color is set
+  rgb_command_topic: "cmnd/sonoff/Color"
+  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+  rgb_state_topic: "stat/sonoff/RESULT"
+  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
+  effect_state_topic: "stat/sonoff/RESULT"
+  effect_command_topic: "cmnd/sonoff/Scheme"
+  effect_list:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+  retain: false
+  qos: 1
+  payload_on: "ON"
+  payload_off: "OFF"
+```
+
 ## Sonoff B1
 
 Configure the module as "Sonoff B1".
