@@ -77,7 +77,7 @@ Humidity-&-Temperature)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
 - [**H801**](H801)
-- [**Arilux LC02**](Arilux LC02)
+- [**Arilux LC02**](Arilux-LC02)
 - [**Other Devices**](Other-Devices)
 - [**retired**](others)
 
