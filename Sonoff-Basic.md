@@ -24,4 +24,4 @@ For flashing the sonoff basic V1.1, please hold the button while connecting the 
 
 ![](http://tinkerman.cat/wp-content/uploads/2016/06/pinout_back.jpg)
 
-![gpio 14](http://evertdekker.com/wp/wp-content/gallery/sonoff/p10102851.jpg)
+![gpio 14](http://evertdekker.com/wp/wp-content/gallery/sonoff/p1010285.jpg)
