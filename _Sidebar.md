@@ -54,7 +54,7 @@
     - [**Flashing**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#flashing-wemos-with-tasmota)
     - [**Configure**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#generic-module)
     - [**SHT30 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-SHT30-Shield-High-Precision-
-- [**Arilux LC02] 
+- [**Arilux LC02**] 
 Humidity-&-Temperature)
     - [**DHT22 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
     - [**DHT11 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
