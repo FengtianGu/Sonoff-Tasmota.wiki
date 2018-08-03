@@ -484,7 +484,7 @@ Put it into a group
     control: hidden
     entities:
       - sensor.sonoff_ip
-      - script.get_gonoff_ip
+      - script.get_sonoff_ip
 ```
 restart HA 
 plug in your newly flashed ESP8266 
