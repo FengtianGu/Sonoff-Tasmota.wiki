@@ -449,7 +449,7 @@ Thermostat can be turned Off by:
 * pushing button
 * by command on local console: mem1 0
 * by command on any other console: publish cmnd/sonoff/mem1 0
-* or MQTT at: cmnd/sonoff/mem1 1
+* or MQTT at: cmnd/sonoff/mem1 0
 
 To get the status:
 
