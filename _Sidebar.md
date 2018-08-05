@@ -83,7 +83,8 @@
 **Home Automation Integration**
 - [**OpenHAB**](openHAB)
 - [**Home Assistant**](Home-Assistant)
-- [**Domoticz**](Domoticz)
+- [**Domoticz - Manual configuaration**](Domoticz)
+- [**Domoticz - Automatic discovery**](Domoticz---Automatic-discovery)
 - [**HomeBridge**](Homebridge)
 - [**HomeSeer**](HomeSeer)
 - [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
