@@ -42,6 +42,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [HuaFan Smart Socket](HuaFan-Smart-Socket)
 - [Hyleton-313 Smart Plug](Hyleton-313-Smart-Plug)
 - NodeMcu and Ledunia
+- [KS-602 based switches (GresaTek, Jesiya, NewRice, Lyasi etc)] (https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
