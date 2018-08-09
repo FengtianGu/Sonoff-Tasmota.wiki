@@ -14,7 +14,7 @@ Module comes in (at least) 3 variants:
 - RGBW and 
 - RGBW with IR receiver.
 
-A different version of this controller is documented [here](../MagicHome-with-ESP8285)
+A different version of this controller with an ESP8285 is documented [here](../MagicHome-with-ESP8285)
 
 ## Serial Connection
 
