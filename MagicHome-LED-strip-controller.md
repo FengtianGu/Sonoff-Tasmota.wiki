@@ -14,6 +14,8 @@ Module comes in (at least) 3 variants:
 - RGBW and 
 - RGBW with IR receiver.
 
+A different version of this controller is documented [here](../MagicHome-with-ESP8285)
+
 ## Serial Connection
 
 Board has RX, TX, GND and GPIO00 pads exposed on the bottom side of the PCB. You need to solder temporary wires those pads.
