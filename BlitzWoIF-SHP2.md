@@ -13,7 +13,8 @@ Remove the 4 triangle screws. Special tool required!
 Solder cables to the ESP Pins
 
 ### Step 3.
-Connect serial Adapter and make a shortwire between Pin IO0 and GND during startup. (For entering flashmode)
+Connect serial Adapter and make a shortwire between Pin IO0 and GND during startup.
+(For entering flashmode)
 
 ### Step 4.
 Flash Tasmota
