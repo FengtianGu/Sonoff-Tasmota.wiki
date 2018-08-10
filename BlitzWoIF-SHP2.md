@@ -9,6 +9,7 @@ Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/
 Be sure it is **NOT** plugged in!
 Remove the 4 triangle screws. Special tool required!
 
+
 ### Step 2.
 Solder cables to the ESP Pins
 
