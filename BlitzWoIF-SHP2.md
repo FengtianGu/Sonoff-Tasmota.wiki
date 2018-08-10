@@ -8,14 +8,16 @@ Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/
 
 Be sure it is **NOT** plugged in!
 Remove the 4 triangle screws. Special tool required!
-
+![Triangle screws](https://user-images.githubusercontent.com/25499089/43945385-354fab6c-9c82-11e8-9d13-d405102a96bd.png)
 
 ### Step 2.
 Solder cables to the ESP Pins
-
+![ESP Pins](https://user-images.githubusercontent.com/25499089/43945384-3534d26a-9c82-11e8-8a46-95bb2a82ee65.png)
+![soldered cables](https://user-images.githubusercontent.com/25499089/43945387-358d35c2-9c82-11e8-8031-27754090e50c.jpg)
 ### Step 3.
-Connect serial Adapter and make a shortwire between Pin IO0 and GND during startup.
+Connect serial adapter and make a shortwire between Pin IO0 and GND during startup.
 (For entering flashmode)
+![shortwire during startup](https://user-images.githubusercontent.com/25499089/43945386-356ba65a-9c82-11e8-808d-6f00a9520092.jpg)
 
 ### Step 4.
 Flash Tasmota
