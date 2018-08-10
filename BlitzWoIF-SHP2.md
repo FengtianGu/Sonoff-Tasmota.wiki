@@ -17,6 +17,7 @@ Solder cables to the ESP Pins
 ### Step 3.
 Connect serial adapter and make a shortwire between Pin IO0 and GND during startup.
 (For entering flashmode)
+RX and TX must be crossed.
 ![shortwire during startup](https://user-images.githubusercontent.com/25499089/43945386-356ba65a-9c82-11e8-808d-6f00a9520092.jpg)
 
 ### Step 4.
