@@ -9,7 +9,7 @@ The newly provided images for release 6.1.1 and 5.14.0 are xtensa cross-compiled
 By now some people have encountered issues with Tasmota caused by different ESP8266/Arduino core versions. Most issues are kind of known problems related to changes within the core version. The following table tries to provide some background information where [X] means issue, [x] workaround and [-] no problem.
 
 Feature          | 2.3.0 | 2.4.0 | 2.4.1 | 2.4.2 | Background
------------------|-------|-------|-------|----------------------------------
+-----------------|-------|-------|-------|-------|----------------------------------
 Wifi security    |   X   |   -   |   -   |   -   | Due to a problem in the core SDK the wifi Krack vulnerability exists allowing unwanted wifi entry [#1101](https://github.com/arendst/Sonoff-Tasmota/issues/1101).
 Software Serial  |   x   |   -   |   -   |   -   | Due to lack of iRAM serial interrupts need to be handled in Flash resulting in missed interrupts and possible exceptions. Workaround is provided by TasmotaSerial v2.0.0 allowing to select the correct GPIOs to auto switch to Hardware Serial.
 Wifi performance |   -   |   X   |   -   |   -   | Due to moving wifi code from SDK to core (v1.4 Prebuilt) the wifi signal strength seems to have dropped resulting in bad connections [#2605](https://github.com/arendst/Sonoff-Tasmota/issues/2605).
