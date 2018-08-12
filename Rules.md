@@ -432,10 +432,8 @@ Check temp sensor connection. If fails, set to off and turn off thermostat. Also
 Resets checking timer if temperature is connected
 `on tele-SI7021#temperature do backlog var1 1; ruletimer1 30; event ctrl_ready=1; event temp_demand=%value%; endon`
 
-Thermostat control - upper limit and lower limit & enabled
-`on on event#ctrl_ready>%mem1% do var1 0 endon  
-`on event#temp_demand>%mem2% do power1 0 endon
-`on event#temp_demand<%mem3% do power1 %var1% endon`
+Thermostat control - upper limit and lower limit and enabled
+`on on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon`
 
 
 Thermostat can be turned On by:
