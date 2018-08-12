@@ -434,7 +434,7 @@ Resets checking timer if temperature is connected
 
 Thermostat control - upper limit and lower limit & enabled
 `on on event#ctrl_ready>%mem1% do var1 0 endon  
-`on event#temp_demand>%mem2% do power1 0 endon`
+`on event#temp_demand>%mem2% do power1 0 endon
 `on event#temp_demand<%mem3% do power1 %var1% endon`
 
 
