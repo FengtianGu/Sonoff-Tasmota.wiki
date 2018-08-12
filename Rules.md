@@ -424,17 +424,18 @@ On boot start a watch dog timer to check temp sensor connection.
 An available button is configured as switch to set thermostat ON or OFF
 `on switch1#state do backlog event toggling1=%mem1% endon`
 `on event#toggling1=0 do mem 1 endon`
-`on event#toggling1=1 do backlog mem 0; var1 0; power1 0 endon`
+`on event#toggling1=1 do mem 0 endon`
 
 Check temp sensor connection. If fails, set to off and turn off thermostat. Also continue checking
 `on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0 endon`
 
 Resets checking timer if temperature is connected
-`on tele-SI7021#temperature do backlog var1 1; ruletimer1 70; event control=%value% endon`
+`on tele-SI7021#temperature do backlog var1 1; ruletimer1 30; event ctrl_ready=1; event temp_demand=%value%; endon`
 
-Thermostat control - upper limit and lower limit
-`on event#control>%mem2% do power1 0 endon`
-`on event#control<%mem3% do power1 %var1% endon`
+Thermostat control - upper limit and lower limit & enabled
+`on on event#ctrl_ready>%mem1% do var1 0 endon  
+`on event#temp_demand>%mem2% do power1 0 endon`
+`on event#temp_demand<%mem3% do power1 %var1% endon`
 
 
 Thermostat can be turned On by:
@@ -466,11 +467,11 @@ INITIAL CONFIG:
 
 RULES:
 
-`rule on system#boot do ruletimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on tele-SI7021#temperature do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
+`rule1 on system#boot backlog do ruletimer1 30 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on rules#timer=1 do backlog var1 0; ruletimer1 30; power1 0; endon on tele-SI7021#temperature do backlog var1 1; ruletimer1 30; event ctrl_ready=1; event temp_demand=%value%; endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon`
 
 EXAMPLE RULES WITHOUT TEMP SENSOR TO TEST THE THERMOSTAT RULES
 
-`rule on system#boot do ruletimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do backlog mem 0; var1 0; power1 0; endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on event#temp do backlog var1 1; ruletimer1 70; event control=%value%; endon on event#control>%mem2% do power1 0 endon on event#control<%mem3% do power1 %var1% endon`
+`rule on system#boot do ruletimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on rules#timer=1 do backlog var1 0; ruletimer1 70; power1 0; endon on event#temp do backlog var1 1; ruletimer1 70; event ctrl_ready=1; event temp_demand=%value%; endon event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon`
 
 TESTS:
 
@@ -480,6 +481,11 @@ TESTS:
 * on console: event temp=22 (the thermostat turn on the heater)
 * wait more than a minute without using the event temp and the thermostat will turn off as there is no temperature value (like a sensor error or disconnection)
 * will resume when using again the event temp
+* console mem1 0, DISABLED, console mem1 1, ENABLED
+
+TIMERS:
+* With the above the timers can be used to control mem1 and add a schedule to when the thermostat will be enabled
+'rule2 on Clock#Timer=1 do mem 1 endon on Clock#Timer=2 do mem 0'
 
 ------------------------------------------------------------------------------
 
