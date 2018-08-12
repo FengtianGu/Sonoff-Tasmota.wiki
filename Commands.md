@@ -97,6 +97,8 @@ BlinkTime        | 2..3600      | Set BlinkTime with 0.1 seconds increment
 FanSpeed         |              | (iFan02 only) Show current fan speed
 FanSpeed         | 0 / off      | (iFan02 only) Turn fan Off
 FanSpeed         | 1..3         | (iFan02 only) Set fan speed
+FanSpeed         | +            | (6.1.1.4) (iFan02 only) Increment fan speed
+FanSpeed         | -            | (6.1.1.4) (iFan02 only) Decrement fan speed
 LedPower         |              | Show current led power state as On or Off
 LedPower         | 0 / off      | Turn led AND LedState Off
 LedPower         | 1 / on       | Turn led On AND LedState Off
