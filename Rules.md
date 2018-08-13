@@ -63,6 +63,7 @@ Available triggers are:
 - ``Time#Set`` every hour when NTP makes time in sync
 - ``Time#Minute`` every minute
 - ``Time#Minute=241`` every day once at 04:01 (v6.1.0)
+- ``Time#Minute|5`` every five minutes (v6.1.1.1)
 - ``Clock#Timer=3`` when global Timer3 is activated
 - ``Rules#Timer=1`` when countdown RuleTimer1 expires
 - ``Event#Anyname`` when command ``Event Anyname`` is executed
