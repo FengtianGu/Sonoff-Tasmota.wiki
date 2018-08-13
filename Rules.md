@@ -62,7 +62,7 @@ Available triggers are:
 - ``Time#Initialized>120`` once when NTP is initialized and time is in sync after 02:00 (6.1.0)
 - ``Time#Set`` every hour when NTP makes time in sync
 - ``Time#Minute`` every minute
-- ``Time#Minute=241`` every day once at 04:01 (6.1.0)
+- ``Time#Minute=241`` every day once at 04:01 (= 241 minutes after midnight) (6.1.0)
 - ``Time#Minute|5`` every five minutes (6.1.1.6)
 - ``Clock#Timer=3`` when global Timer3 is activated
 - ``Rules#Timer=1`` when countdown RuleTimer1 expires
