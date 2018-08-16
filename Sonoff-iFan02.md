@@ -16,7 +16,8 @@ If you have an Arduino you may be able to flash without providing an additional 
 
 ## More information
 
-See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for user information
+* See issue [#2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839) for user information
+* See issue [#3412](https://github.com/arendst/Sonoff-Tasmota/issues/3412) light on after restore power
 
 ## Pictures
 ### Functioning iFan02 Web Interface
