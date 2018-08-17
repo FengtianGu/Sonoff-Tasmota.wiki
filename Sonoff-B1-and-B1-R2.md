@@ -3,6 +3,8 @@
 * Itead Shop: https://www.itead.cc/sonoff-b1.html
 * Itead Wiki: (not available)
 
+Sonoff B1 R2 is the replacement for Sonoff B1 and can be programmed the same way as the B1. See [here](https://github.com/arendst/Sonoff-Tasmota/issues/3347#issuecomment-413579744) for more background information.
+
 ## Serial Connection
 
 Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
