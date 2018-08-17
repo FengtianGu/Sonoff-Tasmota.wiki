@@ -47,7 +47,7 @@
 - [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)
 - [**Sonoff Touch**](Sonoff-Touch)
 - [**Sonoff T1**](Sonoff-T1-UK-and-T1-EU)
-- [**Sonoff B1**](Sonoff-B1)
+- [**Sonoff B1 / B1 R2**](Sonoff-B1-and-B1-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
 - [**Sonoff SC**](Sonoff-SC)
 - [**Wemos D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
