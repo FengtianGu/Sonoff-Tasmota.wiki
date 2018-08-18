@@ -64,4 +64,4 @@ The following features are available:
 - KNX IP Protocol support for communication to KNX Networks and also device to device
 
 ## Community
-See [Community](https://groups.google.com/d/forum/sonoffusers) for forum and additional user experience
+See [Community](https://groups.google.com/d/forum/sonoffusers) and [Forum](https://forum.digital-pig.com) for additional user experience
