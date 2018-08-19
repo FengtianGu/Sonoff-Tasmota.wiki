@@ -20,6 +20,12 @@ _Note: before the BME280 can be used with Tasmota, make sure it's enabled. To en
 |D3 (gpio0)   |SDA   |
 |D4 (gpio2)   |SCL   |
 
+_If you are using breakout boards which break out pins CSB please ensure that you connect this pin to VCC to ensure that the chip stays in I2C mode - This is due to some manufacturers of breakout boards add pull-up resistors to allow for SPI compatibility (some would default to SPI, others to I2C)_
+
+_Also connect the SDO pin to GND or VCC to ensure required I2C address is used by the chip - Again some manufacturers add resistors to provide external bias but due to them wanting to retain SPI compatibility such pulldown resistors may not be sufficient to ensure that the pin levels are at the correct transition during power-up / reset state._
+
+_Since the chip supports both SPI and I2C, but in Tasmota only I2C is supported you want to make sure that the chip is in I2C mode during reset/power-on and remain in that state during operation otherwise unexpected behaviour may result when the Tasmota firmware polls the chip for sensor data._
+
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 1. **Module Type : 18 Generic**
