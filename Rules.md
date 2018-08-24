@@ -132,6 +132,8 @@ The following examples will explain some use cases.
 
 [11. Energy Saving Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#11-energy-saving-smart-switch)
 
+[12. Controlling Timers Enable from a switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#12-controlling-timers-enable-from-a-switch)
+
 ------------------------------------------------------------------------------
 
 #### 1. Prevent Wemos D1 mini load overcurrent
@@ -527,5 +529,21 @@ _All together to work as a rule:_
 rule 1
 rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; power1 off endon on APDS9960#Ambient<%var1% do power1 on endon
 ```
+
+------------------------------------------------------------------------------
+
+#### 12. Controlling Timers Enable from a switch
+
+Assuming that your switch is on `GPIO00` and configured as `Switch1`:
+
+```
+switchmode1 1
+rule 1
+rule on Switch1#state=1 do Timers 0 endon on Switch1#state=0 do Timers 1 endon
+```
+
+Switchmode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
+
+If you don't set Switchmode1 or it is equal 0, it will only have Switch1#state=2 (toggle) and the previous rule will not work.
 
 ------------------------------------------------------------------------------
