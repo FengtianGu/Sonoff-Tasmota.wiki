@@ -42,7 +42,7 @@ Two users report the TP16 pad lifting after soldering a wire to ground as shown 
 
 ### HomeAssistant MQTT Fan config
 
-Credit to [finity](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083/12)
+Credit to [finity](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083/13)
 ```
 - platform: mqtt  
     name: "Master Bedroom Fan"
