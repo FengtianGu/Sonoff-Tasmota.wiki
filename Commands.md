@@ -309,7 +309,7 @@ Rule1..3          | \<rule\>   | Define a rule as documented https://github.com/
 Rule1..3          | +\<rule\>  | Append a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 Rule1..3          | \"         | Clear rule
 RuleTimer1..8     |            | Show current RuleTimer in seconds
-RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds
+RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds (max. 32766 seconds)
 SaveData          |            | Save parameter changes and show current state as Manual, On or every x seconds
 SaveData          | 0 / off    | Save parameter changes only manually
 SaveData          | 1 / on     | (default) Save parameter changes every second
