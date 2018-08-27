@@ -136,7 +136,7 @@ The following examples will explain some use cases.
 
 [13. Toggle a Relay only when holding the button for 2 seconds](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
 
-[14. Sunlight Dependant Street Light](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#14-sunlight-dependant-street-light)
+[14. Rule to Make Sure Light is on at Night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#14-rule-to-make-sure-light-is-on-at-night)
 
 ------------------------------------------------------------------------------
 
@@ -580,18 +580,22 @@ rule 1
 
 ------------------------------------------------------------------------------
 
-#### 14. Sunlight Dependant Street Light
+#### 14. Rule to Make Sure Light is on at Night
 
-Using Timers, can be set to turn on and off a light for iluminate a street/patio by night. But if the Sonoff Device has no power at the trigger time, then, when it powers up, the light will be off all night. So, as a failsafe, can be implemented a conditional control to be checked at Sonoff Startup with the following rules:
+Using Timers, you can be set to turn on and off a light for iluminate a street/patio by night. But if the Sonoff Device has no power at the trigger time, then, when it powers up, the light will be off all night. So, as a failsafe, can be implemented a conditional control to be checked at Sonoff Startup with rules.
+
+Set Timers to turn on your light at Sunset and Turn off at sunrise.
+Use `poweronstate 0` in order to start with lights off when powering up your Sonoff.
+Set the following rules:
 
 ```
 on Time#Initialized do backlog event checksunrise=%time%; event checksunset=%time% endon
-on event#checksunset>%sunset% do power3 1 endon
-on event#checksunrise<%sunrise% do power3 1 endon
+on event#checksunset>%sunset% do power1 1 endon
+on event#checksunrise<%sunrise% do power1 1 endon
 ```
 
 The previous rules are conditionals that represent the following logic:
 
-IF %time%>%sunset DO power3 1 / IF %time%<%sunrise DO power3 1
+IF %time%>%sunset DO power1 1 / IF %time%<%sunrise DO power1 1
 
 ------------------------------------------------------------------------------
