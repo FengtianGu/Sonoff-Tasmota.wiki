@@ -136,6 +136,8 @@ The following examples will explain some use cases.
 
 [13. Toggle a Relay only when holding the button for 2 seconds](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
 
+[14. Sunlight Dependant Street Light](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#14-sunlight-dependant-street-light)
+
 ------------------------------------------------------------------------------
 
 #### 1. Prevent Wemos D1 mini load overcurrent
@@ -575,5 +577,17 @@ rule 1
 `rule on button1#state=3 do power1 2 endon` : When holding the button1 for 2 seconds it wil toggle relay 1 (state = 3 means HOLD)
 `on button1#state=2 do delay endon` : Do nothing when short pressing the button1 (state = 2 means TOGGLE)
 `rule 1` : To enable rules
+
+------------------------------------------------------------------------------
+
+#### 14. Sunlight Dependant Street Light
+
+Using Timers, can be set to turn on and off a light for iluminate a street/patio by night. But if the Sonoff Device has no power at the trigger time, then, when it powers up, the light will be off all night. So, as a failsafe, can be implemented a conditional control to be checked at Sonoff Startup with the following rules:
+
+```
+on Time#Initialized do backlog event checksunrise=%time%; event checksunset=%time% endon
+on event#checksunset>%sunset% do power3 1 endon
+on event#checksunrise<%sunrise% do power3 1 endon
+```
 
 ------------------------------------------------------------------------------
