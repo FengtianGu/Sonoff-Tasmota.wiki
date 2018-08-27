@@ -409,7 +409,7 @@ Inital Config:
 
 Inital config on console:
 
-* `switchmode1 3`  <- Use the switch1 as pushbutton (Then, using rules will disable the link between the button and the relay and the relay will be controlled by the rules and not by the button)
+* `switchmode1 3`  <- Use the switch1 as pushbutton (This will disable the link between the button and the relay and cause the relay to be controlled by rules only - you will need to create the rule(s) to use the relay when using this option)
 * `rule 1 `        <- turn on rules
 * `rule 4`        <- turn off one-shot rule
 * `teleperiod 60`  <- check temp every minute
