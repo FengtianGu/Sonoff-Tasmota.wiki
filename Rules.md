@@ -590,4 +590,8 @@ on event#checksunset>%sunset% do power3 1 endon
 on event#checksunrise<%sunrise% do power3 1 endon
 ```
 
+The previous rules are conditionals that represent the following logic:
+
+IF %time%>%sunset DO power3 1 / IF %time%<%sunrise DO power3 1
+
 ------------------------------------------------------------------------------
