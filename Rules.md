@@ -406,7 +406,7 @@ Inital Config:
 
 * Available physical button as **switch1**
 * **Relay1** will be used the controller
-* **Rules** must be used to control Relay so the pushbutton most only control **switch1** and not directly control the relay - For this we use switchmode1 3 as described below.
+* **Rules** must be used to control Relay so the pushbutton must only control **switch1** and not directly control the relay - For this we use switchmode1 3 as described below and create the necessary rules because the pushbutton control of the relay is only disabled when the rules are in place.
 
 Inital config on console:
 
