@@ -309,6 +309,9 @@ Rule1..3          | 2          | Toggle rules
 Rule1..3          | 4          | Disable one-shot detection (Perform commands as long as trigger is met)
 Rule1..3          | 5          | Enable one-shot detection (Perform commands once until trigger is not met)
 Rule1..3          | 6          | Toggle one-shot detection
+Rule1..3          | 8          | (6.1.1.12) Disable stop-on-error after exception restart functionality
+Rule1..3          | 9          | (6.1.1.12) Enable stop-on-error after exception restart functionality
+Rule1..3          | 10         | (6.1.1.12) Toggle stop-on-error after exception restart functionality
 Rule1..3          | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 Rule1..3          | +\<rule\>  | Append a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 Rule1..3          | \"         | Clear rule
