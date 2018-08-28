@@ -788,6 +788,9 @@ Fade            | 0 / off   | (default) Do not use fade
 Fade            | 1 / on    | Use fade
 HsbColor        |           | Show current Hue, Saturation and Brightness
 HsbColor        | \<hue\>,\<sat\>,\<bri\> | Set Hue, Saturation and Brightness
+HsbColor1       | \<hue\>   | Set Hue
+HsbColor2       | \<sat\>   | Set Saturation
+HsbColor3       | \<bri\>   | Set Brightness
 LedTable        |           | Show current Led table intensity correction state
 LedTable        | 0 / off   | (default) Do not use Led table for intensity correction
 LedTable        | 1 / on    | Use Led table for intensity correction
