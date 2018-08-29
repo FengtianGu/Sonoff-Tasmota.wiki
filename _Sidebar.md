@@ -31,7 +31,7 @@
 - [**Sensor Configuration**](Sensor-Configuration)
 - [**PowerOnState Configuration**](PowerOnState-Configuration)
 - [**SwitchMode/SwitchTopic**](Understanding-SwitchMode-and-SwitchTopic)
-- [**Button Multipress for Control**](Control-other-devices)
+- [**Button Multipress**](Control-other-devices)
 - [**Energy Saving**](Energy-Saving)
 - [**KNX Features**](KNX-Features)
 - [**Misc. Tips**](Tips)
