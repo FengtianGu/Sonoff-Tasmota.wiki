@@ -701,7 +701,6 @@ switchmode1 1
 
 rule1
 on Switch1#state=1 do backlog event checksunrise=%time%; event checksunset=%time% endon
-on Switch1#state=0 do Power1 off endon
 on event#checksunrise<%sunrise% do power1 1 endon
 on event#checksunset>%sunset% do power1 1 endon
 
