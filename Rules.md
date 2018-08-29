@@ -140,6 +140,7 @@ The following examples will explain some use cases.
 
 
 [15. Rule to enable a PIR Sensor only at night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#15-rule-to-enable-a-pir-sensor-only-at-night)
+
 ------------------------------------------------------------------------------
 
 #### 1. Prevent Wemos D1 mini load overcurrent
