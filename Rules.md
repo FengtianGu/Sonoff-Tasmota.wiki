@@ -1,4 +1,12 @@
-Starting with version 5.12.0l Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
+Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
+
+## Summary
+- [Introduction](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#introduction)
+- [Rule Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#commands)
+- [Rule Syntax](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#rule-syntax)
+   - [Trigger](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#trigger)
+   - [Command](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#command)
+- [Examples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ### Introduction
 
@@ -6,9 +14,11 @@ Rules expand the available functionality in Sonoff-Tasmota with user flexibility
 
 Using rules many issues can be resolved.
 
-### Commands
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
 
-To use rules the define USE_RULES has to be enabled in file user_config_override.h
+### Rule Commands
+
+**To use rules the define USE_RULES has to be enabled in file user_config_override.h**
 
 When enabled five new powerful commands are available.
 
@@ -19,6 +29,9 @@ When enabled five new powerful commands are available.
 - ``Mem`` provides persistent storage for up to five variables
 
 See the [commands description](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) for the correct syntax and options.
+
+
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
 
 ### Rule Syntax
 
@@ -39,6 +52,8 @@ Before 6.1.0 20180706, there was one buffer for all rule commands. To store a co
 Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of those buffers can be switched on and off individually. Instead of ``rule`` use  ``rule[123]``:
 
 ``rule1 on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
 
 #### Trigger
 
@@ -88,6 +103,8 @@ To trigger on a sensor at Teleperiod time only you may prefix the sensor with th
 
 ``<value>`` can be any number, text, %var1% - %var5%, %mem1% - %mem5%, %time%, %uptime%, %sunrise% or %sunset% to test the rule on.
 
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+
 #### Command
 
 A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
@@ -100,9 +117,12 @@ Special commands are the words ``var1`` until ``var5``. They provide a means to 
 
 In addition to %varx% other special commands are the words ``mem1`` until ``mem5``. They provide a means to store the trigger ``<value>`` in a variable ``%mem1%`` until ``%mem5%`` to be used in any rule. All variables will be initialized with stored strings from flash on program start. See example 5 below.
 
+
 #### Note
 
-Currently no ``if`` directive or nested rules are supported.
+**Currently no ``if`` directive or nested rules are supported.**
+
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
 
 ------------------------------------------------------------------------------
 
@@ -141,6 +161,9 @@ The following examples will explain some use cases.
 
 [15. Rule to enable a PIR Sensor only at night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#15-rule-to-enable-a-pir-sensor-only-at-night)
 
+
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+
 ------------------------------------------------------------------------------
 
 #### 1. Prevent Wemos D1 mini load overcurrent
@@ -159,6 +182,9 @@ Rule
 
 Result
 - When a user raises brightness to a level using more than 0.1A the rule kicks in and lowers the current by executing command ``Dimmer 10`` and changes the color to Red with command ``Color 10,0,0``.
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -185,6 +211,9 @@ Rule
 Result
 - When button 1 is pressed the rule kicks in and sends a MQTT message substituting variable ``%value%`` with the button state like ``cmnd/ring2/power 2``. When button 2 is pressed a MQTT message like ``cmnd/strip1/power 2`` will be sent.
 
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
 ------------------------------------------------------------------------------
 
 #### 3. Execute several commands when a Timer expires
@@ -205,6 +234,9 @@ Result
 
 If you want to have blink functionality define a rule like ``on clock#timer=5 do power 3 endon``
 
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
 ------------------------------------------------------------------------------
 
 #### 4. Usage of one-shot (once)
@@ -220,6 +252,9 @@ This creates a rule to publish MQTT commands whenever a Sonoff POW has current p
 Now the MQTT message will be sent once, and only once, while the condition is met. This is perfect for thermostat on/off depending on temperature, bathroom extractor fan on/off depending on humidity, workshop dust collector on/off depending on whether some dust-producing machine is running.
 
 It meets the 'hard thermostat' requests that have been common.
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -240,7 +275,10 @@ Rule
 Result
 - As a result of the ``tele-`` prefix the rules will be checked at TelePeriod time for sensor AM2301-12 Temperature and Humidity. The first rule will use the Temperature stored in ``%value%`` and save it in ``%var1%`` for future use. The second rule will use the Humidity stored in ``%value%`` and the Temperature stored in ``%var1%`` to compose a single MQTT message suitable for Domoticz. 
 
-Clever Dickies now finally have a way to send Temperatures from multiple DS18B20 to Domoticz
+Clever Dickies now finally have a way to send Temperatures from multiple DS18B20 to Domoticz.
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -268,6 +306,9 @@ Result
 - This time all lights configured with GroupTopic ``grouplight`` will change their brightness according to the potentiometer position.
 
 NOTE: You might want to execute command ``SaveData 2`` to reduce flash writes ;-)
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -330,6 +371,9 @@ Note that the following won't work:
 ``rule on event#setvar1 do backlog var1 %value%; power1 %var1% endon``
 
 Well at least not as you probably would expect. The var1 value used by the power1 command will be the value present before the backlog command is executed. This is so, because the rule will replace %var1% BEFORE the backlog commands are put in the backlog-log.
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -394,6 +438,9 @@ rule
 on tele-SI7021#temperature do backlog var1 %value%; add1 2; event sendtemp endon
 on event#sendtemp do publish stat/sonoff/temp %var1% endon
 ```
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -496,6 +543,9 @@ TIMERS:
 * With the above the timers can be used to control mem1 and add a schedule to when the thermostat will be enabled
 `rule2 on Clock#Timer=1 do mem 1 endon on Clock#Timer=2 do mem 0`
 
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
 ------------------------------------------------------------------------------
 
 #### 10. Simple Staircase Timer
@@ -516,6 +566,9 @@ TIMERS:
 ` on rules#timer=1 do power1 off endon`
 
  * After the ruletimer1 expires the ligth will be switched off (if you forgot to switch it off)
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -538,6 +591,9 @@ rule 1
 rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; power1 off endon on APDS9960#Ambient<%var1% do power1 on endon
 ```
 
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
 ------------------------------------------------------------------------------
 
 #### 12. Controlling Timers Enable from a Switch
@@ -553,6 +609,9 @@ rule on Switch1#state=1 do Timers 0 endon on Switch1#state=0 do Timers 1 endon
 Switchmode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
 
 If you don't set Switchmode1 or it is equal 0, it will only have Switch1#state=2 (toggle) and the previous rule will not work.
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -595,6 +654,9 @@ rule on switch1#state=3 do power1 2 endon on switch1#state=2 do delay endon
 rule 1
 ```
 
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
 ------------------------------------------------------------------------------
 
 #### 14. Rule to Make Sure Light is on at Night
@@ -614,6 +676,9 @@ on event#checksunrise<%sunrise% do power1 1 endon
 The previous rules are conditionals that represent the following logic:
 
 IF %time%>%sunset DO power1 1 / IF %time%<%sunrise DO power1 1
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
 
@@ -638,4 +703,10 @@ on event#checksunset>%sunset% do power1 1 endon
 rule1 1
 ```
 
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
 ------------------------------------------------------------------------------
+
+
+
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
