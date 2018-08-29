@@ -578,6 +578,16 @@ rule 1
 `on button1#state=2 do delay endon` : Do nothing when short pressing the button1 (state = 2 means TOGGLE) <br>
 `rule 1` : To enable rules
 
+**Another example but using switch instead of button:**
+
+```
+switchtopic1 0
+switchmode1 5
+setoption32 20
+rule on switch1#state=3 do power1 2 endon on switch1#state=2 do delay endon
+rule 1
+```
+
 ------------------------------------------------------------------------------
 
 #### 14. Rule to Make Sure Light is on at Night
