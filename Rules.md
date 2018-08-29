@@ -19,7 +19,7 @@ Rules expand the available functionality in Sonoff-Tasmota with user flexibility
 
 Using rules many issues can be resolved.
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ### Rule Commands
 
@@ -36,7 +36,7 @@ When enabled five new powerful commands are available.
 See the [commands description](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) for the correct syntax and options.
 
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ### Rule Syntax
 
@@ -58,7 +58,7 @@ Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of
 
 ``rule1 on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 #### Trigger
 
@@ -108,7 +108,7 @@ To trigger on a sensor at Teleperiod time only you may prefix the sensor with th
 
 ``<value>`` can be any number, text, %var1% - %var5%, %mem1% - %mem5%, %time%, %uptime%, %sunrise% or %sunset% to test the rule on.
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 #### Command
 
@@ -127,7 +127,7 @@ In addition to %varx% other special commands are the words ``mem1`` until ``mem5
 
 **Currently no ``if`` directive or nested rules are supported.**
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
 
@@ -167,7 +167,7 @@ The following examples will explain some use cases.
 [15. Rule to enable a PIR Sensor only at night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#15-rule-to-enable-a-pir-sensor-only-at-night)
 
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
 
@@ -720,4 +720,4 @@ rule1 1
    - %sunset%, %sunrise% added
 
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
