@@ -712,7 +712,7 @@ rule1 1
 ------------------------------------------------------------------------------
 
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ##### Changelog of Rules
 - 6.1.1.11:
