@@ -571,11 +571,11 @@ rule 1
 
 **Commands Explanation**
 
-`buttontopic 0` : (default) To not use topics for buttons
-`setoption1 1` : Allow only single, double and hold press button actions
-`setoption32 20` : Set key hold time from 0.1 to 10 seconds (20 = 2 seconds)
-`rule on button1#state=3 do power1 2 endon` : When holding the button1 for 2 seconds it wil toggle relay 1 (state = 3 means HOLD)
-`on button1#state=2 do delay endon` : Do nothing when short pressing the button1 (state = 2 means TOGGLE)
+`buttontopic 0` : (default) To not use topics for buttons <br>
+`setoption1 1` : Allow only single, double and hold press button actions <br>
+`setoption32 20` : Set key hold time from 0.1 to 10 seconds (20 = 2 seconds) <br>
+`rule on button1#state=3 do power1 2 endon` : When holding the button1 for 2 seconds it wil toggle relay 1 (state = 3 means HOLD) <br>
+`on button1#state=2 do delay endon` : Do nothing when short pressing the button1 (state = 2 means TOGGLE) <br>
 `rule 1` : To enable rules
 
 ------------------------------------------------------------------------------
