@@ -719,3 +719,5 @@ rule1 1
 - 6.1.1.11:
    - %sunset%, %sunrise% added
 
+
+[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
