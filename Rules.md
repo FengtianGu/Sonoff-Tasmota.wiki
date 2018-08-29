@@ -166,6 +166,7 @@ The following examples will explain some use cases.
 
 [15. Rule to enable a PIR Sensor only at night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#15-rule-to-enable-a-pir-sensor-only-at-night)
 
+[16. Using an external button with single press - double press and hold](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#16-using-an-external-button-with-single-press---double-press-and-hold)
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
@@ -711,6 +712,81 @@ rule1 1
 
 ------------------------------------------------------------------------------
 
+#### 16. Using an external button with single press - double press and hold
+
+
+You can have all 3 actions but only if defining your GPIO as button. In this case the double press will toggle the relay.
+
+There is also an [option](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices) to swap the actions of the **single press** and **double press**.
+
+So,
+
+**_BUTTON WITH 3 DIFFERENT ACTIONS_**
+
+- As an example:
+
+**_[ assuming gpio0 is configured as button1 ]_**
+
+And that you want:
+
+**single press**: Turn relay 1
+**double press**: send a mqtt message
+**hold 2 secs**: send another mqtt message
+
+```
+buttontopic 0
+setoption1 1
+setoption11 1
+setoption32 20
+rule on button1#state=3 do pubilsh cmnd/topicHOLD/power 2 endon on button1#state=2 do pubilsh cmnd/topicDOUBLEPRESS/power 2 endon
+rule 1
+```
+
+- Another example:
+
+**_[ assuming gpio0 is configured as button1 ]_**
+
+And that you want:
+
+**single press**: send a mqtt message
+**double press**: Turn relay 1
+**hold 2 secs**: send another mqtt message
+
+```
+buttontopic 0
+setoption1 1
+setoption11 0
+setoption32 20
+rule on button1#state=3 do pubilsh cmnd/topicHOLD/power 2 endon on button1#state=2 do pubilsh cmnd/topicSINGLEPRESS/power 2 endon
+rule 1
+```
+
+please note that `setoption11 0`.
+
+**_SWITCHS WITH 2 DIFFERENT ACTIONS_**
+
+**Switchs do not have double press feature**
+
+- Example:
+
+**_[ assuming gpio0 is configured as switch1 and that you have a pushbutton connected ]_**
+
+And that you want:
+
+**single press**: do nothing
+**hold 2 secs**: toggle relay 1
+
+```
+switchtopic1 0
+switchmode1 5
+setoption32 20
+rule on switch1#state=3 do power1 2 endon on switch1#state=2 do delay endon
+rule 1
+```
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
+------------------------------------------------------------------------------
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
