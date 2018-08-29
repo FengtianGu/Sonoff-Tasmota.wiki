@@ -37,3 +37,5 @@ If your standard topic at the sonoff touch is "light" and the topic at the ceili
 
 Taken from the discussion:
 [https://github.com/arendst/Sonoff-Tasmota/issues/200#issuecomment-343756826](https://github.com/arendst/Sonoff-Tasmota/issues/200#issuecomment-343756826)
+
+[Examples with Rules](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#16-using-an-external-button-with-single-press---double-press-and-hold)
