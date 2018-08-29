@@ -237,6 +237,7 @@ Timer\<x\>     | { ... }    | Set all or individual parameters following example
 Timers         |            | Show parameters of all 16 timers
 Timers         | 0          | Global Disable Timers
 Timers         | 1          | Global Enable Timers
+Timers         | 2          | Toggle Global Enable Timers Flag
 
 JSON Parameter | Value     | Description
 ---------------|-----------|-------------------------------------------------------------------------------
