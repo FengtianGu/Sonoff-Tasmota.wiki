@@ -138,6 +138,8 @@ The following examples will explain some use cases.
 
 [14. Rule to Make Sure Light is on at Night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#14-rule-to-make-sure-light-is-on-at-night)
 
+
+[15. Rule to enable a PIR Sensor only at night](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#15-rule-to-enable-a-pir-sensor-only-at-night)
 ------------------------------------------------------------------------------
 
 #### 1. Prevent Wemos D1 mini load overcurrent
@@ -611,5 +613,28 @@ on event#checksunrise<%sunrise% do power1 1 endon
 The previous rules are conditionals that represent the following logic:
 
 IF %time%>%sunset DO power1 1 / IF %time%<%sunrise DO power1 1
+
+------------------------------------------------------------------------------
+
+#### 15. Rule to enable a PIR Sensor only at night
+
+PreInfo:
+- PIR HC-SR501
+- GPIO14 09 Switch1 (Sonoff Basic)
+- Jumper outside ( [like this](https://user-images.githubusercontent.com/14855001/44810565-5c034480-abd2-11e8-893e-1be9302cb91e.jpg) )
+- Lat and Lng set in config
+
+Commands:
+```
+switchmode1 1
+
+rule1
+on Switch1#state=1 do backlog event checksunrise=%time%; event checksunset=%time% endon
+on Switch1#state=0 do Power1 off endon
+on event#checksunrise<%sunrise% do power1 1 endon
+on event#checksunset>%sunset% do power1 1 endon
+
+rule1 1
+```
 
 ------------------------------------------------------------------------------
