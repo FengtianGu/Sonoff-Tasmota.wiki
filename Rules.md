@@ -1,5 +1,9 @@
 Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
 
+**To use rules the `define USE_RULES` has to be enabled in file user_config_override.h**
+
+**Currently (checked v6.1.1) no ``if`` directive or nested rules are supported.**
+
 ## Summary
 - [Introduction](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#introduction)
 - [Rule Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#commands)
@@ -7,6 +11,7 @@ Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavi
    - [Trigger](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#trigger)
    - [Command](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#command)
 - [Examples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+- [Changelog of Rules](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#changelog-of-rules)
 
 ### Introduction
 
@@ -708,5 +713,9 @@ rule1 1
 ------------------------------------------------------------------------------
 
 
-
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#Summary)
+
+##### Changelog of Rules
+- 6.1.1.11:
+   - %sunset%, %sunrise% added
+
