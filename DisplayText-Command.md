@@ -2,8 +2,6 @@
 
 **The functionality described here is expected to be merged from https://github.com/arendst/Sonoff-Tasmota/pull/3472**
 
-# DisplayText Command
-
 The DisplayText command is used to display text as well as graphics and graphs on LCD, OLED and ePaper
 displays attached to tasmota. The command argument is a string that is by default printed on the screen
 but that can also contain embedded commands enclosed in brackets `[]`.
@@ -73,7 +71,7 @@ Example: for graph 1 with 4 X ticks and 3 Y ticks use `G785` (785 = 1 + 4*4 +3*2
 
 - g _n_:_v_ Adds a (float) value v to chart n
 
-== Notes about e-paper displays
+## Notes about e-paper displays
 
 E-paper displays have 2 operating modes: full update and partial update.
 While full update delivers a clean and sharp picture it has the disadvantage of taking several
@@ -84,7 +82,7 @@ To "whiten" the display it is therefore useful to perform a full update in regul
  
 Defines => USE_SOFTSPI, USE_DISPLAY_EPAPER29, USE_DISPLAY_EPAPER42
 
-== Hardware connections:
+## Hardware connections:
 
 I2C displays are connected in the usual manner and defined via tasmota pin selection.
 The I2C Adress must be given by `DisplayAdress XX`, e.g. 60, and the model set with `DisplayModel`
@@ -96,63 +94,66 @@ E-paper displays are connected via 3 wire SPI (CS, SCLK, MOSI) the other 3 Inter
 (DC, Reset, busy) may be left unconnected.
 The jumper on the circuit board of the display must be set to 3 wire SPI.
 
-== Examples
+## Examples
 
-// print Text at line
-// size 1 on line 1, column 1
-DisplayText [s1l1c1]Hallo how are you?
+Print Text at size 1 on line 1, column 1:
+```
+DisplayText [s1l1c1]Hello how are you?
+```
 
-// draw a rectangle and draw text inside with size2 and 7 chars padded with spaces
+Draw a rectangle and draw text inside with size 2 and 7 chars padded with spaces:
+```
 DisplayText [x85y95h130v30h-130v-30s2p7x90y100]37.25 C
+```
 
-// clear screen
+Clear screen:
+```
 DisplayText [z]
+```
 
-// draw rectangle from x,y with width and height
+Draw rectangle from x,y with width and height:
+```
 DisplayText [x50y50r200:100]
+```
 
-you can display local sensors via rules =>
+### Display local sensors using rules
 
-// show sensor values and time and separation line, whiten display every 60 minutes
-rule1 on tele-SHT3X-0x44#Temperature do DisplayText [f1p7x0y5]%value% C endon on tele-SHT3X-0x44#Humidity do DisplayText [f1p10x70y5]%value% %[x0y20h296x250y5t] endon on tele-BMP280#Pressure do DisplayText [f1p10x140y5]%value% hPa endon on Time#Minute|60 do DisplayText [Ii] endon
+Show sensor values, time and a separation line, whiten display every 60 minutes:
 
-// show 4 analog channels 
-rule1 on tele-ADS1115#A0 do DisplayText [s1p21c1l01]Analog1: %value% adc endon on tele-ADS1115#A1 do DisplayText [s1p21c1l3]Analog2: %value% adc endon on tele-ADS1115#A2 do DisplayText [s1p21c1l5]Analog3: %value% adc endon on tele-ADS1115#A3 do DisplayText [s1p21c1l7]Analog4: %value% adc endon
+`rule1 on tele-SHT3X-0x44#Temperature do DisplayText [f1p7x0y5]%value% C endon on tele-SHT3X-0x44#Humidity do DisplayText [f1p10x70y5]%value% %[x0y20h296x250y5t] endon on tele-BMP280#Pressure do DisplayText [f1p10x140y5]%value% hPa endon on Time#Minute|60 do DisplayText [Ii] endon`
 
-// show BME280 + SGP30
-rule1 on tele-BME280#Temperature do DisplayText [s1p21x0y0]Temp: %value% C endon on tele-BME280#Humidity do DisplayText [s1p21x0y10]Hum : %value% % endon on BME280#Pressure do DisplayText [s1p21x0y20]Prss: %value% hPa endon on tele-SGP30#TVOC do DisplayText [s1p21x0y30]TVOC: %value% ppb endon on tele-SGP30#eCO2 do DisplayText [s1p21x0y40]eCO2: %value% ppm [s1p0x0y50]Time: [x35y50t] endon
+Show 4 analog channels:
+`rule1 on tele-ADS1115#A0 do DisplayText [s1p21c1l01]Analog1: %value% adc endon on tele-ADS1115#A1 do DisplayText [s1p21c1l3]Analog2: %value% adc endon on tele-ADS1115#A2 do DisplayText [s1p21c1l5]Analog3: %value% adc endon on tele-ADS1115#A3 do DisplayText [s1p21c1l7]Analog4: %value% adc endon`
 
-or distant sensors via a broker script or on the distant device via rules and WebSend
+Show BME280 + SGP30:
+`rule1 on tele-BME280#Temperature do DisplayText [s1p21x0y0]Temp: %value% C endon on tele-BME280#Humidity do DisplayText [s1p21x0y10]Hum : %value% % endon on BME280#Pressure do DisplayText [s1p21x0y20]Prss: %value% hPa endon on tele-SGP30#TVOC do DisplayText [s1p21x0y30]TVOC: %value% ppb endon on tele-SGP30#eCO2 do DisplayText [s1p21x0y40]eCO2: %value% ppm [s1p0x0y50]Time: [x35y50t] endon`
 
+## Notes about display drivers:
 
-remarks and display drivers:
-
-Waveshare has 2 kinds of display controllers: with partial update and without partial update. The 2.9 inch driver is for partial update and should support also other waveshare partial update models with modified WIDTH and HEIGHT parameters
+Waveshare has 2 kinds of display controllers: with partial update and without partial update. The 2.9 inch driver is for partial update and should support also other waveshare partial update models with modified WIDTH and HEIGHT parameters.
 The 4.2 inch driver is a hack which makes the full update display behave like a partial update and should probably work with other full update displays.
 
-the drivers are subclasses of GFX library
-the class hirarchie is    LOWLEVEL :: Paint :: Renderer :: GFX
-GFX: library unmodified
-Renderer: the interface for Tasmota
-Paint: the modified pixel driver for epaper
-there are several virtual functions that can be subclassed down to LOWLEVEL.
+The drivers are subclasses of the Adafruit GFX library.
+The class hierarchy is `LOWLEVEL :: Paint :: Renderer :: GFX`, where:
+- `GFX`: unmodified Adafruit library
+- `Renderer`: the interface for Tasmota
+- `Paint`: the modified pixel driver for e-paper
+- there are several virtual functions that can be subclassed down to `LOWLEVEL`.
 
-The display dispatcher only does the class init call
-All other calls go to the Renderer class
+The display dispatcher only does the class init call.
+All other calls go to the `Renderer` class.
 
-In black and white displays a local ram buffer must be allocated bevor calling the driver
+In black and white displays a local ram buffer must be allocated before calling the driver.
 This must be set to zero on character or TFT color displays.
 
+To use the 400x300 e-paper display the Arduino library 2.4 or later must be used because it leaves much
+more RAM available than prior versions. This display requires 15k of RAM!
 
-Remark for the 400x300 epaper:
+About 28 k flash is used by these 4 drivers, the epd fonts use about 9k space, which can be if-def'd.
 
-This display requires 15k RAM which only fits when using the latest Arduino library because this lib leaves much more free ram than previous versions
-
-About 28 k flash is used by these 4 drivers, (epd fonts use about 9k  space. Can be ifdefd)
-
-SSD1306 = 1,15 k
-SH1106   = 1,18 k
-EPD42     = 2,57 k
-EPD29     = 2,1 k
-Display and Render class about 12 k
+- SSD1306 = 1,15 k
+- SH1106   = 1,18 k
+- EPD42     = 2,57 k
+- EPD29     = 2,1 k
+- Display and Render class about 12 k
 
