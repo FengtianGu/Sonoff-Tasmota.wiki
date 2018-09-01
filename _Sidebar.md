@@ -26,6 +26,7 @@
 - [**Button Functionality**](Button-usage)
 - [**MQTT Features**](MQTT-Features)
 - [**Supported Commands**](Commands)
+   - [**DisplayText command**](DisplayText-Command)
 - [**Using Rules**](Rules)
    - [**Example Rules**](Rules#examples)
 - [**Sensor Configuration**](Sensor-Configuration)
