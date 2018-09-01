@@ -124,7 +124,7 @@ indentation added for readability):
 rule1 on tele-SHT3X-0x44#Temperature do DisplayText [f1p7x0y5]%value% C endon
       on tele-SHT3X-0x44#Humidity do DisplayText [f1p10x70y5]%value% %[x0y20h296x250y5t] endon
       on tele-BMP280#Pressure do DisplayText [f1p10x140y5]%value% hPa endon
-      on Time#Minute|60 do DisplayText [Ii] endon
+      on Time#Minute|60 do DisplayText [Tt] endon
 ```
 
 Show 4 analog channels (line breaks and indentation added for readability):
