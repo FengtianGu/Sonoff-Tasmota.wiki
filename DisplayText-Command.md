@@ -118,15 +118,31 @@ DisplayText [x50y50r200:100]
 
 ### Display local sensors using rules
 
-Show sensor values, time and a separation line, whiten display every 60 minutes:
+Show sensor values, time and a separation line, whiten display every 60 minutes (line breaks and
+indentation added for readability):
+```
+rule1 on tele-SHT3X-0x44#Temperature do DisplayText [f1p7x0y5]%value% C endon
+      on tele-SHT3X-0x44#Humidity do DisplayText [f1p10x70y5]%value% %[x0y20h296x250y5t] endon
+      on tele-BMP280#Pressure do DisplayText [f1p10x140y5]%value% hPa endon
+      on Time#Minute|60 do DisplayText [Ii] endon
+```
 
-`rule1 on tele-SHT3X-0x44#Temperature do DisplayText [f1p7x0y5]%value% C endon on tele-SHT3X-0x44#Humidity do DisplayText [f1p10x70y5]%value% %[x0y20h296x250y5t] endon on tele-BMP280#Pressure do DisplayText [f1p10x140y5]%value% hPa endon on Time#Minute|60 do DisplayText [Ii] endon`
+Show 4 analog channels (line breaks and indentation added for readability):
+```
+rule1 on tele-ADS1115#A0 do DisplayText [s1p21c1l01]Analog1: %value% adc endon
+      on tele-ADS1115#A1 do DisplayText [s1p21c1l3]Analog2: %value% adc endon
+      on tele-ADS1115#A2 do DisplayText [s1p21c1l5]Analog3: %value% adc endon
+      on tele-ADS1115#A3 do DisplayText [s1p21c1l7]Analog4: %value% adc endon
+```
 
-Show 4 analog channels:
-`rule1 on tele-ADS1115#A0 do DisplayText [s1p21c1l01]Analog1: %value% adc endon on tele-ADS1115#A1 do DisplayText [s1p21c1l3]Analog2: %value% adc endon on tele-ADS1115#A2 do DisplayText [s1p21c1l5]Analog3: %value% adc endon on tele-ADS1115#A3 do DisplayText [s1p21c1l7]Analog4: %value% adc endon`
-
-Show BME280 + SGP30:
-`rule1 on tele-BME280#Temperature do DisplayText [s1p21x0y0]Temp: %value% C endon on tele-BME280#Humidity do DisplayText [s1p21x0y10]Hum : %value% % endon on BME280#Pressure do DisplayText [s1p21x0y20]Prss: %value% hPa endon on tele-SGP30#TVOC do DisplayText [s1p21x0y30]TVOC: %value% ppb endon on tele-SGP30#eCO2 do DisplayText [s1p21x0y40]eCO2: %value% ppm [s1p0x0y50]Time: [x35y50t] endon`
+Show BME280 + SGP30 (line breaks and indentation added for readability):
+```
+rule1 on tele-BME280#Temperature do DisplayText [s1p21x0y0]Temp: %value% C endon
+      on tele-BME280#Humidity do DisplayText [s1p21x0y10]Hum : %value% % endon
+      on BME280#Pressure do DisplayText [s1p21x0y20]Prss: %value% hPa endon
+      on tele-SGP30#TVOC do DisplayText [s1p21x0y30]TVOC: %value% ppb endon
+      on tele-SGP30#eCO2 do DisplayText [s1p21x0y40]eCO2: %value% ppm [s1p0x0y50]Time: [x35y50t] endon
+```
 
 ## Notes about display drivers:
 
