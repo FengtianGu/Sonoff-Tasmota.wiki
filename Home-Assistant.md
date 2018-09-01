@@ -541,3 +541,97 @@ Modified by @finity69x2 in [Support for Ifan02 #2839](https://github.com/arendst
       - medium
       - high
 ```
+
+# S31
+configuration.yaml
+```yaml
+switch:
+  - platform: mqtt
+    name: "s31_02"
+    state_topic: "stat/s31_02/POWER"
+    command_topic: "cmnd/s31_02/POWER"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    retain: false
+
+sensor:
+  - platform: mqtt
+    name: "s31_02 Voltage"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Voltage }}"
+    unit_of_measurement: "V"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+  - platform: mqtt
+    name: "s31_02 Current"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Current | round(2) }}"
+    unit_of_measurement: "A"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+  - platform: mqtt
+    name: "s31_02 Power"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Power }}"
+    unit_of_measurement: "W"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+  - platform: mqtt
+    name: "s31_02 Power Factor"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Factor }}"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+  - platform: mqtt
+    name: "s31_02 Energy Today"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Today }}"
+    unit_of_measurement: "kWh"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+  - platform: mqtt
+    name: "s31_02 Energy Yesterday"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Yesterday }}"
+    unit_of_measurement: "kWh"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+  - platform: mqtt
+    name: "s31_02 Energy Total"
+    state_topic: "tele/s31_02/SENSOR"
+    value_template: "{{ value_json['ENERGY'].Total }}"
+    unit_of_measurement: "kWh"
+    availability_topic: "tele/s31_02/LWT"
+    qos: 1
+    payload_available: "Online"
+    payload_not_available: "Offline"
+```
+
+groups.yaml
+```yaml
+Sonoff S31_02:
+  - switch.s31_02
+  - sensor.s31_02_voltage
+  - sensor.s31_02_current
+  - sensor.s31_02_power
+  - sensor.s31_02_power_factor
+  - sensor.s31_02_energy_today
+  - sensor.s31_02_energy_yesterday
+  - sensor.s31_02_energy_total
+```
