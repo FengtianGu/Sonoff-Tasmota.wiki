@@ -182,7 +182,7 @@ The Sonoff-Tasmota command could be initiated by a mosquitto mqtt pub command on
 
 HTU21 and BMP280 sensors connected to ``sonoff2`` send messages like:
 ```
-16:16:43 MQTT: tele/sonoff2/SENSOR = {"Time":"2017-02-12T16:16:43", "HTU21":{"Temperature":24.0, "Humidity":34.0}, "BMP280":{"Temperature":24.9, "Pressure":1032.5}}
+tele/sonoff2/SENSOR = {"Time":"2017-02-12T16:16:43", "HTU21":{"Temperature":24.0, "Humidity":34.0}, "BMP280":{"Temperature":24.9, "Pressure":1032.5}}
 ```
 Where the Pressure information would be made available to HA with
 ```yaml
