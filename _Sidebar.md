@@ -120,3 +120,6 @@
 
 **ESP32**
 - [**ESP32 port**](https://github.com/JacekDob/Sonoff-Tasmota)
+
+**Misc**
+- [**3D Printed Cases**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)
