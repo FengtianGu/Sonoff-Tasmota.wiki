@@ -335,6 +335,7 @@ SetOption12       | 1 / on     | Legacy save configuration in eeprom flash locat
 SetOption15       |            | Show current PWM control mode
 SetOption15       | 0 / off    | Allow Pwm command control
 SetOption15       | 1 / on     | (default) Disable Pwm command and allow control by Dimmer or Color commands
+SetOption52       | 1 / on     | (6.2.1.2) Append time offset from UTC to JSON messages
 Sleep             |            | Show current sleep state as 0 (Off) or duration of up to 250 mSec
 Sleep             | 0 / off    | (default) Turn sleep off
 Sleep             | 1..250     | Set sleep duration from 1 to 250 mSec to enable energy saving
@@ -646,6 +647,9 @@ SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
 SetOption33 | 1..250         | Set Sonoff Pow Max_Power_Retry from 1 to 250 
+SetOption50 |                | Reserved
+SetOption51 |                | Reserved
+SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
 
 
 ### Logging
