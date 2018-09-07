@@ -80,6 +80,8 @@ switch:
 
 If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
 
+**_Since Tasmota v6 Home Assistant Discovery defaults to "switch", to change this to "light" go to the console and type the following command: SetOption30 1 _**
+
 Further documentation on the Home Assistant `switch` and `light` components can be found here:
 
 https://home-assistant.io/components/switch.mqtt/
