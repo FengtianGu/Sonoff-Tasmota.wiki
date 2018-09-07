@@ -48,13 +48,13 @@ Once the hardware changes have been made or the Bridge is powered via a 3.3V pin
 **IMPORTANT:** In the Module configuration GPIO4 and GPIO5 must be left as **00 None**
 
 ## B1 to B0 helping tool.
-After learning how bit bucket works from here #23 I decided to prepare a python script to help calculate the right 'B0' message to send using 'RfRaw' command in Tasmota from the received 'B1' sniffing message (rename file from 'BitBucketConverter.txt' to 'BitBucketConverter.py'.
+After learning how bit bucket works from here [#23](https://github.com/Portisch/RF-Bridge-EFM8BB1/issues/23) this is a python script to help calculate the right 'B0' message to send using 'RfRaw' command in Tasmota from the received 'B1' sniffing message (rename file from 'BitBucketConverter.txt' to 'BitBucketConverter.py'.
 
-[Python Script](https://github.com/Portisch/RF-Bridge-EFM8BB1/issues/31)
+[Python Script](https://github.com/Portisch/RF-Bridge-EFM8BB1/files/2353034/BitBucketConverter.txt)
 
 In the command line give the 'B1' message string and the retries value (in decimal):
 i.e. BitBucketConverter.py "AA B1 04 07EB 0157 00FD 3EBC 010101010101101001010101101010100103 55" 20
 
 Command Line : "AA B1 04 07EB 0157 00FD 3EBC 010101010101101001010101101010100103 55" 20
-'RfRaw AAB01C041407EB015700FD3EBC01010101010110100101010110101010010355'
+Result: 'RfRaw AAB01C041407EB015700FD3EBC01010101010110100101010110101010010355'
  
