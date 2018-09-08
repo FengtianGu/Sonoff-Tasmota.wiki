@@ -17,6 +17,11 @@ Apply rosin to shaved wires. Solder tin to the flats on the module.(First put so
 ![](http://hosting.pilsfree.cz/chudy/s26/3.jpg)
 ![](http://hosting.pilsfree.cz/chudy/s26/4.jpg)
 
+Alternative solder points available for 3V3 and GND on the underside of the mainboard.  
+J1 - 3V3  
+J2 - GND  
+![](https://user-images.githubusercontent.com/1029851/45257726-a2ab2880-b3a2-11e8-9cb8-5cc1d49225b2.png)
+
 ## More information
 
 See issue [#2808](https://github.com/arendst/Sonoff-Tasmota/issues/2808) for user information
