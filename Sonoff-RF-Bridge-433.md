@@ -59,14 +59,21 @@ Command Line : "AA B1 04 07EB 0157 00FD 3EBC 01010101010110100101010110101010010
 Result: 'RfRaw AAB01C041407EB015700FD3EBC01010101010110100101010110101010010355'
 
 ## 'Raw sniffing' procedure.
-With Portisch suggestions I did the Following:
-In Tasmota console I sent:
+With Portisch suggestions I did the following:
+In Tasmota console I sent
+***
 22:58:44 CMD: **RfRaw AAB155**
-I received two consecutive messages.
+***
+I then received two consecutive messages.
+
 The first one tells you that you are using one of the new firmware commands
+***
 22:58:44 MQT: gvf/cega/bridge1/stat/RESULT = {"RfRaw":"ON"}
+***
 The second one tells that the EFM8BB1 RF chip new firmware accepts the command and enters raw sniffing mode ('A0' means 'ACK')
+***
 22:58:44 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AAA055"}}
+***
 
 After that I kept pushing one of the buttons in the remote.
 ***
@@ -94,11 +101,17 @@ After that I kept pushing one of the buttons in the remote.
 22:58:59 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AA B1 03 07F4 0123 37D2 010101010101101001010101101010100102 55"}}
 ***
 I received a sequence of messages. All starting with 'AA' then 'B1' and the last byte '55'
+
 The reason for pushing the remote button for several seconds is to get enough 'AA B1 ...... 55' sequences to select the best one to be transmitted back.
+
 Then I discarded the sequences with 'data values' not equal.
-In the example 'data values' are the '**010101010101101001010101101010100102**' string
+
+In the example 'data values' are the '**010101010101101001010101101010100102**' string.
+
 Notice that before that 'data values' string there are several 2 byte values (they are called 'buckets'); they are time values in microseconds. The number of 'buckets' is indicated in a previous byte (in the example a 3 or a 4).
+
 In the example I discarded the first message (it contains 4 buckets, whereas the rest have only 3 buckets).
 I then examined the values on the buckets in order to choose the message where more buckets where 'similar'.
 
 For example messages with '_**37D2**_' in the third bucket are good candidates. Messages with '_**0124**_' in the second bucket are also good candidates. First bucket values are very similar; '_**07F8**_' can be a good one.
+
