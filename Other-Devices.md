@@ -10,3 +10,4 @@ Other devices with ESP Chip and flashed with Tasmota
 - [YUNTONG Smart](YUNTONG-Smart)
 - [SM-SO301 Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)
 - [WK40 (Tuya tywe3s)](wk40)
+- [LA-WF3 Wifi Plug (TYWE2S) - Costco ](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
