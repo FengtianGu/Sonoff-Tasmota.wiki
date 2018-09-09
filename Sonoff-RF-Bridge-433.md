@@ -70,7 +70,6 @@ The second one tells that the EFM8BB1 RF chip new firmware accepts the command a
 
 After that I kept pushing one of the buttons in the remote.
 ***
-
 22:58:44 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AAA055"}}
 22:58:49 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AA B1 04 07F0 0128 00F2 3822 010101010101101001010101101010100103 55"}}
 22:58:49 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AA B1 03 07F9 0124 37DC 010101010101101001010101101010100102 55"}}
@@ -94,8 +93,7 @@ After that I kept pushing one of the buttons in the remote.
 22:58:59 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AA B1 03 07F9 0124 37C8 010101010101101001010101101010100102 55"}}
 22:58:59 MQT: gvf/cega/bridge1/tele/RESULT = {"RfRaw":{"Data":"AA B1 03 07F4 0123 37D2 010101010101101001010101101010100102 55"}}
 ***
-
-A received a sequence of messages. All starting with 'AA' then 'B1' and the last byte '55'
+I received a sequence of messages. All starting with 'AA' then 'B1' and the last byte '55'
 The reason for pushing the remote button for several seconds is to get enough 'AA B1 ...... 55' sequences to select the best one to be transmitted back.
 Then I discarded the sequences with 'data values' not equal.
 In the example 'data values' are the '**010101010101101001010101101010100102**' string
