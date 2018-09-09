@@ -59,7 +59,7 @@ Command Line : "AA B1 04 07EB 0157 00FD 3EBC 01010101010110100101010110101010010
 Result: 'RfRaw AAB01C041407EB015700FD3EBC01010101010110100101010110101010010355'
 
 ## 'Raw sniffing' procedure.
-Following Portisch suggestion I did the Following:
+With Portisch suggestions I did the Following:
 In Tasmota console I sent:
 22:58:44 CMD: **RfRaw AAB155**
 I received two consecutive messages.
