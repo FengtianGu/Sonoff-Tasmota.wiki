@@ -1,5 +1,8 @@
-Other devices with ESP Chip and flashed with Tasmota
+***
 
+### Other devices with ESP Chip and flashed with Tasmota
+
+***
 - [Lingan SWA1](Lingan-SWA1)
 - [Obi Socket](Obi-Socket)
 - [Powertec WIFI 3624-A Socket](Obi-Socket) (Same Hardware and setup as Obi-Socket)
