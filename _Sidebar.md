@@ -117,6 +117,7 @@
 - [**Time Proportioned Output support**](https://github.com/arendst/Sonoff-Tasmota/wiki/Time-Proportioned-Output-support)
 - [**PID Control with Sonoff Devices**](https://github.com/arendst/Sonoff-Tasmota/wiki/PID-Control-with-Sonoff-Devices)
 - [**Sensor-API**](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-API)
+- [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)
 
 **ESP32**
 - [**ESP32 port**](https://github.com/JacekDob/Sonoff-Tasmota)
