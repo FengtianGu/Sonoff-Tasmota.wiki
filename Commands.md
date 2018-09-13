@@ -351,7 +351,7 @@ Status            | 6          | Show MQTT information
 Status            | 7          | Show Real Time Clock information
 Status            | 8          | Show sensor information
 Status            | 9          | (Sonoff Pow only) Show Power thresholds
-Status            | 10         | Show sensor information
+Status            | 10         | Show sensor information (Retained for legacy reasons - equivalent to Status 8)
 Status            | 11         | Show power information equal to teleperiod state message
 Timezone          |            | Show current timezone
 Timezone          | -13..13    | Set timezone
