@@ -35,17 +35,15 @@ mqtt:
     topic: "tele/hass1/LWT"
     payload: "Online"
     qos: 1
-    retain: true
+    retain: false
   will_message:
     topic: "tele/hass1/LWT"
     payload: "Offline"
     qos: 1
-    retain: true
+    retain: false
 ```
 
 ## Switch
-
-As HA is non persistent it is important to configure Sonoff-Tasmota for sending retained power status messages to the broker. This is accomplished with the command ``PowerRetain On`` or ``cmnd/sonoff/PowerRetain On``.
 
 Add the device as a switch to HA by updating the configuration file.
 ```yaml
@@ -62,22 +60,6 @@ switch:
     payload_not_available: "Offline"
     retain: false
 ```
-### Update the configure of switch NECESSARY ONLY with v.5.9.1
-```yaml
-- platform: mqtt
-  name: "On/Off Sonoff"
-  state_topic: "stat/sonoff/RESULT"
-  value_template: '{{ value_json["POWER"] }}'
-  command_topic: "cmnd/sonoff/POWER"
-  availability_topic: "tele/sonoff/LWT"
-  qos: 1
-  payload_on: "ON"
-  payload_off: "OFF"
-  payload_available: "Online"
-  payload_not_available: "Offline"
-  retain: false
-```
-
 If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
 
 **Since Tasmota v6 Home Assistant Discovery defaults to "switch", to change this to "light" go to the console and type the following command: SetOption30 1 **
@@ -348,12 +330,8 @@ light:
 ## Sonoff B1
 https://community.home-assistant.io/t/sonoff-b1-led-wifi-bulb-template-error-in-log/28690/9
 
-So I have found a few issues with the current templates and retained messages making the B1 come on when reconnecting to the MQTT server, and generating errors in the HA log,  I worked out this is best approach:
-
-On the sonoff B1 its best to turn on PoweRetain so Homassistant can see the status when it first starts up, also SetOption 4 on so that the responses are the same as the commands, set the following using the sonoff web interface - Console or by sending it MQTT commands (eg cmnd/sonoffb1/PowerRetain on):
+You can set the following using the sonoff web interface - Console or by sending it MQTT commands
 ```
-PowerRetain on
-SetOption4 on
 Fade on (optional, but makes the transitions slower)
 Speed 5 (optional, but makes the transitions slower)
 ```
@@ -414,7 +392,7 @@ light:
     qos: 1
     payload_on: "ON"
     payload_off: "OFF"
-    retain: true
+    retain: false
 ```
 Additional example for Sonoff B1
 
@@ -433,7 +411,7 @@ light:
     qos: 1
     payload_on: "ON"
     payload_off: "OFF"
-    retain: true
+    retain: false
 ```
 
 ## AiLight
@@ -456,7 +434,7 @@ light:
     qos: 1
     payload_on: "ON"
     payload_off: "OFF"
-    retain: true
+    retain: false
 ```
 
 ## Led WS2812B
