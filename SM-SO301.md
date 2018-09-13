@@ -12,7 +12,7 @@ Model purchased (https://www.amazon.com/gp/product/B073GQWHRP). Other resellers 
 ![tywe3s_3](https://user-images.githubusercontent.com/3240875/43324698-669affd6-917a-11e8-8e06-c800741bfb68.png)
 ![chip_wires](https://user-images.githubusercontent.com/3240875/43324672-578ffcbc-917a-11e8-800c-f1d008ca3cf4.JPG)
 
-Hold GPIO0 during initial boot to flash. (TX pin to RX pin and RX pin to TX pin on USB flash adapter)
+Hold/Attach the GPIO0 wire/pin to ground during initial boot to flash. (TX pin to RX pin and RX pin to TX pin on USB flash adapter)
 
 ![img_20180726_184232](https://user-images.githubusercontent.com/3240875/43303089-d1873a68-9133-11e8-9dbd-f5fd332050be.jpg)
 ![tas_power1](https://user-images.githubusercontent.com/3240875/43324706-6d14d972-917a-11e8-9be3-b6f6f4ef4dcf.JPG)
