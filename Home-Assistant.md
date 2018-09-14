@@ -663,3 +663,60 @@ Sonoff S31_02:
   - sensor.s31_02_energy_yesterday
   - sensor.s31_02_energy_total
 ```
+
+# iFan02
+Combination of configs found in the support thread: 
+[Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)
+and Home Assistant forum: 
+[Sonoff IFan02 (Tasmota) MQTT Fan](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083)
+
+configuration.yaml
+```yaml
+fan:
+  - platform: mqtt  
+    name: "Pat Ceiling Fan"  
+    state_topic: "stat/ifan02_1/RESULT"
+    speed_state_topic: "stat/ifan02_1/RESULT"
+    state_value_template: >
+        {% if value_json.FanSpeed is defined %}
+          {% if value_json.FanSpeed == 0 -%}0{%- elif value_json.FanSpeed > 0 -%}2{%- endif %}
+        {% else %}
+          {% if states.fan.pat_ceiling_fan.state == 'off' -%}0{%- elif states.fan.pat_ceiling_fan.state == 'on' -%}2{%- endif %}
+        {% endif %}
+    speed_value_template: "{{ value_json.FanSpeed }}"
+    availability_topic: tele/ifan02_1/LWT
+    payload_available: Online
+    payload_not_available: Offline
+    speed_command_topic: "cmnd/ifan02_1/FanSpeed"
+    payload_low_speed: "1"
+    payload_medium_speed: "2"
+    payload_high_speed: "3"
+    command_topic: "cmnd/ifan02_1/FanSpeed"
+    payload_off: "0"
+    payload_on: "2"
+    qos: 1
+    retain: false
+    speeds:
+      - low
+      - medium
+      - high
+light:
+  - platform: mqtt
+    name: "Pat Ceiling Light"
+    command_topic: "cmnd/ifan02_1/power1"
+    state_topic: "stat/ifan02_1/POWER1"
+    availability_topic: tele/ifan02_1/LWT
+    payload_available: Online
+    payload_not_available: Offline
+    qos: 1
+    payload_off: "OFF"
+    payload_on: "ON"
+    retain: false
+```
+
+groups.yaml
+```yaml
+Pat Ceiling Fan:
+  - fan.pat_ceiling_fan
+  - light.pat_ceiling_light
+```
