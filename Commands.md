@@ -1027,3 +1027,12 @@ See http://www.lirc.org/ for more info.
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
 |         |  `"Temp": <17..30>}`                       |
 | SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
+
+### DFPlayer mini (MP3 Player)
+
+| Command | Payload                   | Description
+| --------|---------------------------|------------------------------------------------------
+| MP3Play |    \<number\>             | Play Track <Number>
+| MP3Volume |   0-100  | Set Volume
+| MP3Stop|                | Stop
+
