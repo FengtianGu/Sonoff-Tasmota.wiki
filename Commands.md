@@ -1037,5 +1037,5 @@ See http://www.lirc.org/ for more info.
 | MP3Pause|                | Pause
 | MP3Stop|                | Stop
 | MP3Volume |   0-100  | Set Volume
-| MP3Device |   1-3  | specify playback device, USB=1, SD-Card=2, default is 2 also after reset or power down/up
+| MP3Device |   1-2  | specify playback device, USB=1, SD-Card=2, default is 2 also after reset or power down/up
 | MP3EQ |   0-5  | specify the EQ(0/1/2/3/4/5), 0:Normal, 1:Pop, 2:Rock, 3:Jazz, 4:Classic, 5:Bass
