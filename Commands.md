@@ -1032,7 +1032,10 @@ See http://www.lirc.org/ for more info.
 
 | Command | Payload                   | Description
 | --------|---------------------------|------------------------------------------------------
-| MP3Play |    \<number\>             | Play Track <Number>
-| MP3Volume |   0-100  | Set Volume
+| MP3Track |    \<number\>             | Play Track <Number>
+| MP3Play |               | Play, works as a normal play on a real MP3 Player, starts at 001.mp3 file on the selected device.
+| MP3Pause|                | Pause
 | MP3Stop|                | Stop
-
+| MP3Volume |   0-100  | Set Volume
+| MP3Device |   1-3  | specify playback device, USB=1, SD-Card=2, default is 2 also after reset or power down/up
+| MP3EQ |   0-5  | specify the EQ(0/1/2/3/4/5), 0:Normal, 1:Pop, 2:Rock, 3:Jazz, 4:Classic, 5:Bass
