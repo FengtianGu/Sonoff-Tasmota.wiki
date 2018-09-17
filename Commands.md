@@ -725,13 +725,13 @@ PowerCal        | 1             | Set default calibration value for Power to (Po
 PowerCal        | \<value\>     | Set user calibration value for Power starting from 4000
 PowerDelta      | 0             | Disable reporting on power change
 PowerDelta      | 1             | Enable reporting on 80% power change
-PowerDelta      | \<percentage\> | Enable reporting on percentage power change
+PowerDelta      | \<percentage\> | Enable reporting on percentage power change to send an MQTT telemetry message
 PowerHigh       |               | Show current power high threshold value
 PowerHigh       | 0 / off       | (default) Disable power high threshold
-PowerHigh       | \<watt\>      | Set power high threshold value
+PowerHigh       | \<watt\>      | Set power high threshold value to send an MQTT telemetry message
 PowerLow        |               | Show current power low threshold value
 PowerLow        | 0 / off       | (default) Disable power low threshold
-PowerLow        | \<watt\>      | Set power low threshold value
+PowerLow        | \<watt\>      | Set power low threshold value to send an MQTT telemetry message
 PowerSet        | \<watt\>      | Auto-calibrate power to a target value
 SetOption21     | 1 / on        | Enable reporting Energy usage while power off
 SetOption33     |               | Show Sonoff Pow Max_Power_Retry value
