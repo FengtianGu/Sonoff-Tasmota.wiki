@@ -753,6 +753,7 @@ VoltRes         | 0..3          | Set Voltage Resolution
 WattRes         |               | Show current Power Resolution
 WattRes         | 0..3          | Set Power Resolution
 
+Note: Beside results initiated by a command (synchronious) you can get asynchronious results initiated by rule trigger, telemetry event, and other changed device related values. See https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#push-result-using-telemetry for further descriptions.
 
 ### WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome
 
