@@ -69,7 +69,7 @@ J2 goes to the relay board (Pins counted cw):
 5. +5V
 6. GND
 7. Relay 2
-8. Some kind of relay feedback.
+8. Buzzer, controlled by EFM8BB1
 
 J3 is a serial pinout, with the same pins as sonoff basic:
 1. VDD
@@ -176,7 +176,7 @@ P0,3 Button 1
 P0,4 Button 2
 P0,5 Button 3
 P0,6 SYN470R Data Out
-P0,7 Relay protection?
+P0,7 Buzzer
 P1,0 Led button 1
 P1,1 Led button 2
 P1,2 Led button 3
@@ -187,7 +187,7 @@ P1,6 ESP8285 EXT_RSTB (RESET)
 ```
 
 ## Known so far
-* When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress.
+* When pushing a button, the touch chip lift the power high to the EFM8BB1, and the EFM8BB1 chip ties the signal line for each button low, for the full duration of the keypress. Debouncing is not needed.
 * 433MHz remotes are compatible with the Tasmota firmware
 * DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
 * The relays state can be set on the GPIO's 12, 5 and 4.
