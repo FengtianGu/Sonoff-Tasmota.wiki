@@ -21,6 +21,7 @@
 - [**PlatformIO CLI**](PlatformIO-CLI)
 - [**Visual Studio Code**](Visual-Studio-Code)
 - [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
+- [**Node Red OTA server and firmware manager**](https://flows.nodered.org/flow/888b4cd95250197eb429b2f40d188185)
 
 **Usage**
 - [**Button Functionality**](Button-usage)
