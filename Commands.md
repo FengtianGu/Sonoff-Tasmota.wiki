@@ -689,9 +689,6 @@ Command         | Payload       | Description
 ----------------|---------------|----------------------------------------------------------
 AmpRes          |               | Show current Current Resolution
 AmpRes          | 0..3          | Set Current Resolution
-CurrentCal      |               | Show calibration value for Current
-CurrentCal      | 1             | Set default calibration value for Current to (Pow 3500, S31 chip value)
-CurrentCal      | \<value\>     | Set user calibration value for Current starting from 1100
 CurrentHigh     |               | Show current current high threshold value
 CurrentHigh     | 0 / off       | (default) Disable current high threshold
 CurrentHigh     | \<milliamps\> | Set current high threshold value
@@ -708,12 +705,6 @@ EnergyReset3    | 0..42500000   | ((P)Re)Set Energy Total in Wh
 FreqRes         |               | (6.2.1.5) Show current Frequency Resolution
 FreqRes         | 0..3          | (6.2.1.5) Set Frequency Resolution
 FrequencySet    | \<hertz\>     | (6.2.1.5) Auto-calibrate frequency to a target value
-HlwIcal         |               | replaced by CurrentCal
-HlwIset         |               | replaced by CurrentSet
-HlwPcal         |               | replaced by PowerCal
-HlwPset         |               | replaced by PowerSet
-HlwUcal         |               | replaced by VoltageCal
-HlwUset         |               | replaced by VoltageSet
 MaxPower        |               | Show current maximum power allowed setting
 MaxPower        | 0 / off       | Disable use maximum power monitoring
 MaxPower        | \<watt\>      | Set maximum allowed power
@@ -723,9 +714,6 @@ MaxPowerHold    | \<seconds\>   | Set time in seconds to stay over MaxPower befo
 MaxPowerWindow  |               | Show current time in seconds to stay power off before re-applying power up to 5 times
 MaxPowerWindow  | 1             | Set default time to 30 seconds to stay power off before re-applying power up to 5 times
 MaxPowerWindow  | \<seconds\>   | Set time in seconds to stay power off before re-applying power up to 5 times
-PowerCal        |               | Show calibration value for Power
-PowerCal        | 1             | Set default calibration value for Power to (Pow 12530, S31 chip value)
-PowerCal        | \<value\>     | Set user calibration value for Power starting from 4000
 PowerDelta      | 0             | Disable reporting on power change
 PowerDelta      | 1             | Enable reporting on 80% power change
 PowerDelta      | \<percentage\> | Enable reporting on percentage power change to send an MQTT telemetry message
@@ -741,9 +729,6 @@ SetOption33     |               | Show Sonoff Pow Max_Power_Retry value
 SetOption33     | 1..250        | Set Sonoff Pow Max_Power_Retry from 1 to 250 
 Status          | 8             | Show Power usage
 Status          | 9             | Show Power thresholds
-VoltageCal      |               | Show calibration value for Voltage
-VoltageCal      | 1             | Set default calibration value for Voltage to (Pow 1950, S31 chip value)
-VoltageCal      | \<value\>     | Set user calibration value for Voltage starting from 1000
 VoltageHigh     |               | Show current voltage high threshold value
 VoltageHigh     | 0 / off       | (default) Disable voltage high threshold
 VoltageHigh     | \<voltage\>   | Set voltage high threshold value
