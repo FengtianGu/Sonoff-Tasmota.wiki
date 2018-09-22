@@ -151,6 +151,10 @@ The following examples will explain some use cases.
 
 [8. Arithmetic Commands to be used with VARs](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#8-arithmetic-commands-to-be-used-with-vars)
 
+  [8.a. Sending the value of a sensor to MQTT only when a delta is reached](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
+
+  [8.b. Adjust the value of a sensor and send it by MQTT](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#8b-adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
+
 [9. Simple Thermostat Example](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#9-simple-thermostat-example)
 
 [10. Simple Staircase Timer](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10-simple-staircase-timer)
@@ -425,7 +429,7 @@ _(omitted values are taken as zero)_
 Usage: `SCALE1 15, 0, 100, 0, 1000`
 Result: `VAR1 = 150`
 
-* Example: Sending the value of a sensor to MQTT only when a delta is reached
+#### 8.a. Sending the value of a sensor to MQTT only when a delta is reached
 
 When it is needed that a sensor value is only sent when it changes a delta, can be solved applying the following rule example:
 
@@ -435,7 +439,7 @@ on SI7021#temperature>%var1% do backlog var1 %value%; publish stat/sonoff/temp %
 on SI7021#temperature<%var2% do backlog var2 %value%; publish stat/sonoff/temp %value%; var1 %value%; add1 2; sub2 2 endon
 ```
 
-* Example: Adjust the value of a sensor and send it by MQTT
+#### 8.b. Adjust the value of a sensor and send it by MQTT
 
 This example adds 2 degrees to the measured temperature and then sends that value to a MQTT topic.
 
