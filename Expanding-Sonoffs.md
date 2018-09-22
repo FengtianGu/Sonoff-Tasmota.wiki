@@ -59,8 +59,8 @@ See [SwitchMode and SwitchTopic](Understanding-SwitchMode-and-SwitchTopic) for m
 Instead of connecting a switch, you could connect a 4-pin 2.5mm jack, with the pins wired:
 * tip pin5 (GPIO14)
 * r1 no connection
-* r2 pin1 (3.3v)
-* r3 pin4 (ground)
+* r2 pin1 (ground)
+* r3 pin4 (3.3V)
 
 You can then plug a sensor into the jack like you would to a Sonoff TH10/TH16 and define what sensor you have connected to GPIO14
 
