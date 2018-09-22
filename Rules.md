@@ -1,8 +1,7 @@
 Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
 
-**To use rules the `define USE_RULES` has to be enabled in file user_config_override.h**
-
-**Currently (checked v6.1.1) no ``if`` directive or nested rules are supported.**
+_(To use rules the `define USE_RULES` has to be enabled in file user_config_override.h)_<br>
+_(Currently no ``if`` directive or nested rules are supported)_
 
 ## Summary
 - [Introduction](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#introduction)
