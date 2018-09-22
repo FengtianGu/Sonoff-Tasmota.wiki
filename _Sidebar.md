@@ -75,6 +75,7 @@
    - [**APDS-9960**](https://github.com/arendst/Sonoff-Tasmota/wiki/APDS-9960)
    - [**MCP23008/MCP23017**](https://github.com/arendst/Sonoff-Tasmota/wiki/MCP23008-MCP23017)
    - [**RDM6300**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-RDM6300)
+   - [**PCA9685 PWM Driver**](https://github.com/arendst/Sonoff-Tasmota/wiki/PCA9685)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
