@@ -43,6 +43,8 @@ mqtt:
     retain: false
 ```
 
+Retained messages explanation: [video](https://youtube.com/watch?v=31IyfM1gygo) 
+
 ## Switch
 
 Add the device as a switch to HA by updating the configuration file.
