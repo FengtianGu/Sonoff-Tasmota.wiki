@@ -43,6 +43,8 @@ The following devices are supported with Serial, Web and MQTT control:
 - [Hyleton-313 Smart Plug](Hyleton-313-Smart-Plug)
 - NodeMcu and Ledunia
 - [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
+- [Shelly 1](https://shelly.cloud/shelly1-open-source/)
+- [Shelly 2](https://shelly.cloud/shelly2/)
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
