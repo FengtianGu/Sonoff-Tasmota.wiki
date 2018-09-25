@@ -26,7 +26,7 @@ If you use "mcsMQTT", starting from ver 3.0.3+ it allows to create a device that
 
 If your interested in a FREE specific plug-in for Sonoff + Tasmota, then Instructions are [HERE](https://www.gen.net.uk/sonoff-homeseer) and you can install it from the Homeseer Plug-ins Manager, in Primary Technology as TasMQTT. 
 
-This plug-in takes care of two-way updates so wall switches update Homseer devices and homeseer changes update Sonoff devices. The plug-in also takes care of monitoring sonoff availability and optionally flags homeseer devices as offline so events can take that into consideration before making changes. When devices come back online Homeseer is updated with the current status of the devices. The plug-in has so far been tested extensively with the entire Sonoff Portfolio and as new devices become available we'll test those too. 
+This plug-in takes care of two-way updates so wall switches update Homseer devices and homeseer changes update Sonoff devices. The plug-in also takes care of monitoring sonoff availability and optionally flags homeseer devices as offline so events can take that into consideration before making changes. When devices come back online Homeseer is updated with the current status of the devices. The plug-in also supports Tasmota Sensors such as the Sonoff TH1 etc. The plug-in has so far been tested extensively with the entire Sonoff Portfolio and as new devices become available we'll test those too. 
 
 ![](https://www.gen.net.uk/images/External/TasMQTT1.png)
 
