@@ -35,10 +35,10 @@ If the jumper is set to 12V you will destroy your Shelly!
 
 ## Use rules to control shutter endpoints
 
-As the Shelly 2 contains energy monitoring you can use rules to power off the shutter when too much current is drawn at the end point. The below rule will power off both direction when the current becomes too high.
+As the Shelly 2 contains energy monitoring you can use rules to power off the shutter when too much current is drawn at the end point. The below rule will power off both directions when the current becomes more than 500mA.
 
 ```
-rule on energy#current>0.5 do backlog power1 0; power2 0 endon
+rule on energy#current>0.500 do backlog power1 0; power2 0 endon
 rule 1
 rule 5
 ```
