@@ -1,4 +1,4 @@
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly2_small_250a.png" width="250" align="right" />
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_small_250a.png" width="250" align="right" />
 
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 
@@ -15,4 +15,15 @@ The Gnd connection of the Shelly has a 50% chance of being connected to the live
 **Also do not connect any additional sensors to serial pins.**
 It can at least destroy your Shelly!
 
-## Serial Connection
+## Shelly 1 Serial Connection
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly1_pinout-800x433.jpg" height="250" />
+
+
+## Shelly 2 Serial Connection
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection.jpg" height="250" />
+
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
+
