@@ -35,6 +35,8 @@ If the jumper is set to 12V you will destroy your Shelly!
 
 ## Calibration
 
+Tasmota will disable logging after a restart as the communication between Tasmota and the Energy Monitoring chip is using the same serial interface. Make sure not to enable seriallog as it will interfere with the Energy Monitoring functionality.
+
 To calibrate the Energy monitoring feature connect a known load an execute the commands shown below. Assume an AC voltage of 240V, a resistive load of 60W and a line frequency of 50Hz. With a load of 60W the current should be 60W / 240V = 0.25A.
 ```
 FrequencySet 50.000
@@ -42,7 +44,7 @@ PowerSet 60.0
 VoltageSet 240.0
 CurrentSet 250.00
 ```
-Pause a few seconds between the commands as the communication between Tasmota and the Energy Monitoring chip is serial which can take up to 1.5 second to complete.
+Pause a few seconds between executing the commands as the communication between Tasmota and the Energy Monitoring chip is a serial interface which can take over a second to complete.
 
 ## Use rules to control shutter endpoints
 
