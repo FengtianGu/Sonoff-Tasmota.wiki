@@ -12,8 +12,11 @@ The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 **Do not connect AC power and the serial connection at the same time** 
 The Gnd connection of the Shelly has a 50% chance of being connected to the live AC wire. Connecting serial with your PC will fry your PC.
 
-**Also do not connect any additional sensors to serial pins.**
+**Do not connect any additional sensors to serial pins.**
 It can at least destroy your Shelly!
+
+**Check the correct jumper position before connecting AC power to Shelly 1.**
+If the jumper is set to 12V you will destroy your Shelly!
 
 ## Shelly 1 Serial Connection
 
