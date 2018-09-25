@@ -33,6 +33,17 @@ If the jumper is set to 12V you will destroy your Shelly!
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
+## Calibration
+
+To calibrate the Energy monitoring feature connect a known load an execute the commands shown below. Assume an AC voltage of 240V, a resistive load of 60W and a line frequency of 50Hz. With a load of 60W the current should be 60W / 240V = 0.25A.
+```
+FrequencySet 50.000
+PowerSet 60.0
+VoltageSet 240.0
+CurrentSet 250.00
+```
+Pause a few seconds between the commands as the communication between Tasmota and the Energy Monitoring chip is serial which can take up to 1.5 second to complete.
+
 ## Use rules to control shutter endpoints
 
 As the Shelly 2 contains energy monitoring you can use rules to power off the shutter when too much current is drawn at the end point. The below rule will power off both directions when the current becomes more than 500mA.
