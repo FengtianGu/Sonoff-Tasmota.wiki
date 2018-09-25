@@ -18,15 +18,26 @@ It can at least destroy your Shelly!
 **Check the correct jumper position before connecting AC power to Shelly 1.**
 If the jumper is set to 12V you will destroy your Shelly!
 
-## Shelly 1 Serial Connection
+# Shelly 1
+## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly1_pinout-800x433.jpg" height="250" />
 
 
-## Shelly 2 Serial Connection
+# Shelly 2
+## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection.jpg" height="250" />
 
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
+## Use rules to control shutter endpoints
+
+As the Shelly 2 contains energy monitoring rules can be used to power off the shutter when too much current is drawn at the end point. The below rule will power off one direction when the current becomes too high.
+
+```
+rule on energy#current>0.5 do backlog power1 0; power2 0 endon
+rule 1
+rule 5
+```
