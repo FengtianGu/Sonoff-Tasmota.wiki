@@ -6,6 +6,7 @@ The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 * Allterco Shelly 1 Shop: https://shelly.cloud/product/shelly-1-open-source/
 * Allterco Shelly 2 Product Page: https://shelly.cloud/shelly2/
 * Allterco Shelly 2 Shop: https://shelly.cloud/product/shelly-2/
+* Initial issue: https://github.com/arendst/Sonoff-Tasmota/issues/2789
 
 ## ⚠️️Special Shelly Attention   ⚠️️
 
