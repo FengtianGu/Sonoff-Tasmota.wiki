@@ -54,6 +54,7 @@
 - [**Sonoff iFan02**](Sonoff-iFan02)
 - [**Sonoff SC**](Sonoff-SC)
 - [**Shelly 1 and 2**](Shelly-1-and-2)
+- [**Wemos D1 R1 & R2**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-R1-&-R2)
 - [**Wemos D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
     - [**Flashing**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#flashing-wemos-with-tasmota)
     - [**Configure**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#generic-module)
