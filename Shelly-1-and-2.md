@@ -1,5 +1,7 @@
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly2_small_250a.png" width="250" align="right" />
 
+The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
+
 * Allterco Shelly 1 Product Page: https://shelly.cloud/shelly1-open-source/
 * Allterco Shelly 1 Shop: https://shelly.cloud/product/shelly-1-open-source/
 * Allterco Shelly 2 Product Page: https://shelly.cloud/shelly2/
