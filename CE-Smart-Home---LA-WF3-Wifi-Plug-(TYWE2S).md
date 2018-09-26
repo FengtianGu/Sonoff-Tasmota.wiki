@@ -17,9 +17,9 @@ https://www.costco.ca/Wi-Fi-Smart-Plug%2C-2-pack.product.100417575.html 24.99 CA
 
 ### Product 
 
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_01.png)
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_02.png)
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_03.png)
+![Package](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_01.png)
+![Internal](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_02.png)
+![Internal](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_03.png)
 
 ### Flashing
 GPIO0 Needs to be grounded in order to get into flashing mode.
@@ -27,10 +27,10 @@ GPIO0 Needs to be grounded in order to get into flashing mode.
 2. flash tasmota_minimal
 3. flash tasmota_full
 
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_08.png)
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_05.png)
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_04.png)
+![PCB Diagram](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_08.png)
+![PCB](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_05.png)
+![Pins](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_04.png)
 
 ### Module Configuration
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_06.png)
+![TASMOTA Configuration](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_06.png)
 
