@@ -171,6 +171,8 @@ The following examples will explain some use cases.
 
 [16. Using an external button with single press - double press and hold](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#16-using-an-external-button-with-single-press---double-press-and-hold)
 
+[17. Rule to enable or disable doorbell relay with HTTP call](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#17-rule-to-enable-or-disable-doorbell-relay-with-HTTP-call)
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
@@ -790,6 +792,66 @@ rule 1
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
+
+#### 17. Rule to enable or disable doorbell relay with HTTP call
+
+When you want to send MQTT messages ( we use domoticz in this example ) and choose when you want the relay (GPIO12) on or off, by simply sending HTTP commands to trigger an event.<br>
+
+In this example we're using rules.
+
+**Initial Config:**
+- PushButton Doorbell
+- GPIO14 12 Switch4 (Sonoff Basic)
+
+Connect the PushButton to GND and GPIO14 on your sonoff basic.<br>
+To be sure put a 4.7k resistor between VCC(3.3v) and GPIO14, this prevents ghost switching (capacitor is optional) See: [YouTube](https://www.youtube.com/watch?v=aq8_os6g13s)<br>
+_Dont forget to change the IDX value_
+
+**Commands:**
+```
+switchtopic 0
+switchmode4 2
+setoption0 0
+poweronstate 0
+var1 1
+
+rule1
+on event#doorbell do var1 %value% endon
+on switch4#state=1 do publish domoticz/in {"idx":11,"nvalue":1} endon
+on switch4#state=1 do power1 %var1% endon
+on switch4#state=0 do publish domoticz/in {"idx":11,"nvalue":0} endon
+on switch4#state=0 do power1 0 endon
+
+rule1 1
+```
+
+<br>**Usage:**<br>
+
+Now you can call the event using HTTP to turn off the relay ( GPIO12 ).
+```
+http://<tasmotaIP>/cm?cmnd=event%20doorbell=0
+```
+and to turn on the relay ( GPIO12 ) use this one below.
+```
+http://<tasmotaIP>/cm?cmnd=event%20doorbell=1
+```
+
+<br>If your tasmota device is password protected, which is most common then use the following HTTP commands instead.<br>
+Make sure you change tasmotaUsername and tasmotaPassword<br><br>
+Off:
+```
+http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=event%20doorbell=0
+```
+On:
+```
+http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=event%20doorbell=1
+```
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
+------------------------------------------------------------------------------
+
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
