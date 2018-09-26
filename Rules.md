@@ -18,6 +18,8 @@ Rules expand the available functionality in Sonoff-Tasmota with user flexibility
 
 Using rules many issues can be resolved.
 
+Rules can be added directly from the Tasmota Console or By MQTT or by HTTP as any other Tasmota Command.
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ### Rule Commands
