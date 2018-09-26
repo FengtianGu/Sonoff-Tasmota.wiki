@@ -22,10 +22,16 @@ https://www.costco.ca/Wi-Fi-Smart-Plug%2C-2-pack.product.100417575.html 24.99 CA
 ![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_03.png)
 
 ### Flashing and Configuration Pictures
-GPIO0 Need to be grounded in order to get into flashing mode:
+GPIO0 Needs to be grounded in order to get into flashing mode.
+Setup
+Module Type: Generic
+* GPIO12: relay
+* GPIO13: button
+* GPIO04: LED1 of 2-colour LED (I used "LED1i" in Tasmota)
+* GPIO05: LED2 of 2-colour LED
 
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_08.png)
-![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_05.png)
+![ESP PCB](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_08.png)
+![ESP PCB Photo](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_05.png)
 
 ![](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_04.png)
 
