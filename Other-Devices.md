@@ -6,9 +6,9 @@
 - [Lingan SWA1](Lingan-SWA1)
 - [Obi Socket](Obi-Socket)
 - [Powertec WIFI 3624-A Socket](Obi-Socket) (Same Hardware and setup as Obi-Socket)
-- [PowStro](PowStro)
-- [SmartHome](SmartHome)
-- [YUNTONG Smart](YUNTONG-Smart)
+- [PowStro](PowStro) - Sonoff Basic clone
+- [SmartHome](SmartHome) - Sonoff Basic clone
+- [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
 - [SM-PW701E Socket Board: TYWE3S](TYWE3S)
 - [WK30 (Tuya tywe3s)](wk30)
 - [LA-WF3 Wifi Plug (TYWE2S) - Costco ](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
