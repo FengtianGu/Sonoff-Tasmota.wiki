@@ -11,6 +11,7 @@
 - [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
 - [SM-PW701E Socket Board: TYWE3S](TYWE3S)
 - [WK30 (Tuya TYWE3S)](wk30)
+- [Hompie-SWS1-(Tuya-TYWE3S)](Hompie-SWS1-(Tuya-TYWE3S))
 - [LA-WF3 Wifi Plug (TYWE2S) - Costco ](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
 - [WiOn 50055 Indoor Wi-Fi Switch With USB](https://wionproducts.com/product/wion-indoor-wi-fi-switch-usb/) (Support for relay and switch only - no power monitoring yet. See status [here](https://github.com/arendst/Sonoff-Tasmota/issues/82).)
 - [SM-SO301 Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)
