@@ -5,7 +5,7 @@
 ***
 - [Lingan SWA1](Lingan-SWA1)
 - [Obi Socket](Obi-Socket)
-- [Powertec WIFI 3624-A Socket](Obi-Socket) (Same Hardware and setup as Obi-Socket)
+- [Powertec WIFI 3624-A Socket](Obi-Socket) (Same Hardware and setup as [Obi Socket](https://github.com/arendst/Sonoff-Tasmota/wiki/Obi-Socket))
 - [PowStro](PowStro) - Sonoff Basic clone
 - [SmartHome](SmartHome) - Sonoff Basic clone
 - [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
