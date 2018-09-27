@@ -1,4 +1,4 @@
-Very cheap outlet with USB-charger funtionality (supposed to deliver 2A, have to test this though) and real 16A relay:
+Very cheap outlet with USB-charger functionality (supposed to deliver 2A, have to test this though) and real 16A relay:
 
 [Winfuture price comparison](https://winfuture.de/preisvergleich/1417869601)
 
