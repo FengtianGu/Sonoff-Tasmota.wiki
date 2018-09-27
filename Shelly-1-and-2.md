@@ -20,12 +20,16 @@ It can at least destroy your Shelly!
 If the jumper is set to 12V you will destroy your Shelly!
 
 # Shelly 1
+An ESP8266 with 2MB flash single relay device the size of round 42mm.
+
 ## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly1_pinout-800x433.jpg" height="250" />
 
 
 # Shelly 2
+An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
+
 ## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection.jpg" height="250" />
