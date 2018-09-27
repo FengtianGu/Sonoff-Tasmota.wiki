@@ -1,6 +1,6 @@
 ## Wemos D1 Release 1 (R1) and Release 2 (R2)
 
-Here we will create information for the big brother of the [Wemos D1 mini](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini) which you can find here in the Wiki too.
+Here we will create information for the big brother of the Wemos D1 mini which can be found [here](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini) in the Wiki.
 
 ### R1 vs. R2 - The Difference
 - ...
