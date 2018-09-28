@@ -736,6 +736,8 @@ Pat Ceiling Fan:
 ```
 
 # Dimmer / PWM LED
+Change the brightness template entities to match your entity name.
+
 configuration.yaml
 ```yaml
 - platform: mqtt
