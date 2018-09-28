@@ -98,6 +98,7 @@
 - [**IP-Symcon**](IP-Symcon)
 - [**IOBroker**](https://github.com/arendst/Sonoff-Tasmota/issues/3769)
 - [**TasmoAdmin**](https://github.com/arendst/Sonoff-Tasmota/wiki/TasmoAdmin)
+- [**Alexa**](https://github.com/arendst/Sonoff-Tasmota/wiki/Alexa)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti---Smart-Home-mobile-app-for-Android-&-iOS)
 - [**NodeRed Examples**](https://github.com/arendst/Sonoff-Tasmota/wiki/NodeRed)
 - [**Securing your Setup**](Securing-your-IoT-from-hacking)
