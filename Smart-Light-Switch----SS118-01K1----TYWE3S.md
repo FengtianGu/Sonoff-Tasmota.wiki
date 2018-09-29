@@ -16,19 +16,20 @@ https://goo.gl/ZwZmjQ
 
 ### Product 
 
-![Package](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_01.png)
-![Internal](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_02.png)
-![Internal](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_03.png)
+![Package](https://github.com/willngton/Smarth_Plug_LA_WF3/blob/master/Switch_SS118_01.png)
+![Back](https://github.com/willngton/Smarth_Plug_LA_WF3/blob/master/Switch_SS118_02.png)
+![Internal](https://github.com/willngton/Smarth_Plug_LA_WF3/blob/master/Switch_SS118_03.png)
+![Internal](https://github.com/willngton/Smarth_Plug_LA_WF3/blob/master/Switch_SS118_04.png)
+
 
 ### Flashing
-GPIO0 Needs to be grounded in order to get into flashing mode.
+GPIO0 Needs to be grounded in order to get into programing mode.
 1. erase_flash
 2. flash tasmota_minimal
 3. flash tasmota_full
 
-![PCB Diagram](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_08.png)
-![PCB](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_05.png)
-![Pins](https://raw.githubusercontent.com/willngton/Smarth_Plug_LA_WF3/master/LA_WF3_04.png)
+
+![Pins](https://github.com/willngton/Smarth_Plug_LA_WF3/blob/master/Switch_SS118_05.png)
 
 ### Module Configuration
 ![TASMOTA Configuration](https://github.com/willngton/Smarth_Plug_LA_WF3/blob/master/Switch_SS118_06.png)
