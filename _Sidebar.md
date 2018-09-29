@@ -83,6 +83,7 @@
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
 - [**H801**](H801)
 - [**Arilux LC02**](Arilux-LC02)
+- [**SP108E LED controller (not supported yet)**](SP108E-LED-strip-controller)
 - [**Blitzwolf SHP2**](BlitzWolf-SHP2)
 - [**Other Devices**](Other-Devices)
 - [**retired**](others)
