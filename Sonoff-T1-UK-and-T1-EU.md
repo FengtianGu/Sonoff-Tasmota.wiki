@@ -139,6 +139,8 @@ Using a CP2102 USB to TTL connect RX->TX | TX->RX | 3.3v->3.3 | GND->GND
 
 To get this in flashing mode just connect the TTL to your computer and push the button Twice (2 Times). I have successfully flashed 6 of these using this method no hassle. If it fails, just press twice again and flash. 
 
+Verified: The above method of enabling flashing mode works first time, every time.
+
 ## Quick config
 
 After flashing and communication setup you might want to execute command ``SetOption13 1`` to configure the touch switches to only allow a single tap for quick response.
