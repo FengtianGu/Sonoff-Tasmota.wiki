@@ -2,10 +2,15 @@
 
 ### V3.1 Relay
 ![](https://user-images.githubusercontent.com/43306023/46289799-61193200-c58a-11e8-93a6-9f4d259c9c54.jpg)
+
+***
+
 ### V5.0 Relay
 ![](https://user-images.githubusercontent.com/43306023/46250630-1c34b480-c43f-11e8-9af9-9718ee243fe1.PNG)
 ### V5.0 Relay (PCB Backside)
 ![](https://user-images.githubusercontent.com/43306023/46289287-e865a600-c588-11e8-94e2-52c46209b50b.jpg)
+
+***
 
 ### Pinouts:
 **V3.1**
@@ -31,13 +36,19 @@ GPIO14 Relay2 ( High = Off)
 GPIO15 LED1  
 GPIO16 Relay2 ( High = On)  
 
-**Serial Connection**  
+***
+
+### Serial Connection  
 
 ![](https://user-images.githubusercontent.com/43306023/46314990-7ca52c80-c5cc-11e8-8e2c-6d355b71aebc.jpg)
 
 The only way to flashing the moduls you must soldering 3 wires to the RX/TX/GND pins from the ESP. The PCP have no serial pinout connector. For connecting the ground (GND) on a V5.0 Modul you can use one off the 2 GND pinout connectors from the PCB. For flashing the moduls enable the flashmode of the ESP, connect PIN4 (GPIO00) to GND.  
 
-**_!!! Don't flashing the modul when it connected to the main power. You brick the device and your computer or USB Port. Use a 3.3V flashing USB Adapter!!!_**
+***
+
+**_!!! Don't flashing the modul when it connected to the main power. You brick the device and your computer or USB Port. Use only a 3.3V USB Adapter for flashing!!!_**
+
+***
 
 ### Notes   
 
