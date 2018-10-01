@@ -12,12 +12,5 @@ V3.1
 *** work in progress
 
 V5.1
-GPIO00 Module Pin 4
-GPIO01 Module Pin 3
-GPIO04 Module Pin 2
-GPIO05 Module Pin 1
-GPIO12 Relay1 ( 1 = Off)
-GPIO13 Relay1 ( 1 = On)
-GPIO14 Relay2 ( 1 = Off)
-GPIO15 LED1
-GPIO16 Relay2 ( 1 = On)
+
+
