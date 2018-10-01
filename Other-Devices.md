@@ -17,4 +17,4 @@
 - [SM-SO301 Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)
 - [Smart Light Switch - SS118-01K1 Tuya-TYWE3S](https://github.com/arendst/Sonoff-Tasmota/wiki/Smart-Light-Switch----SS118-01K1----TYWE3S)
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
-- [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS Relay V3.1 & V5.1)
+- [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
