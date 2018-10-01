@@ -35,7 +35,9 @@ GPIO16 Relay2 ( High = On)
 
 ![](https://user-images.githubusercontent.com/43306023/46314990-7ca52c80-c5cc-11e8-8e2c-6d355b71aebc.jpg)
 
-The only way to flash the moduls you must soldering 3 wires to the RX/TX/GND pins from the ESP. The PCP have no serial pinout connector. For connecting the ground (GND) on a V5.0 Modul you can use one off the 2 GND pinout connectors from the PCB. For flashing the moduls enable the flashmode of the ESP, connect PIN4 (GPIO00) to GND. 
+The only way to flashing the moduls you must soldering 3 wires to the RX/TX/GND pins from the ESP. The PCP have no serial pinout connector. For connecting the ground (GND) on a V5.0 Modul you can use one off the 2 GND pinout connectors from the PCB. For flashing the moduls enable the flashmode of the ESP, connect PIN4 (GPIO00) to GND.  
+
+**_!!! Don't flashing the modul when it connected to the main power. You brick the device and your computer or USB Port. Use a 3.3V flashing USB Adapter!!!_**
 
 ### Notes   
 
