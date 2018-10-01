@@ -43,7 +43,7 @@ For use the V5.0 Modul with the "EXS Relay(s)" profile you must change the "Modu
 
 ![](https://user-images.githubusercontent.com/43306023/46262614-dd1c6700-c503-11e8-8fe7-6edd9726cbc6.PNG)  
 
-The output pins of the V5.0 are reversed on the PCB. You must use "out1" for Relay2 and "out2" for Relay1 !!! This is the only way for Support the Moduls with Tasmota. (thanks for this Note to Theo Arends)
+The output pins of the V5.0 are reversed on the PCB. You must use "out1" for Relay2 and "out2" for Relay1 !!! This is the only way for support the Moduls with Tasmota. (thanks for this Note to Theo Arends)
 
 
 
