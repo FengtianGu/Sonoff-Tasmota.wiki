@@ -25,11 +25,11 @@ GPIO00 Module Pin 4
 GPIO01 Module Pin 3  
 GPIO04 Module Pin 2  
 GPIO05 Module Pin 1  
-GPIO12 Relay2 ( High = Off)  
-GPIO13 Relay2 ( High = On)  
-GPIO14 Relay1 ( High = Off)  
+GPIO12 Relay1 ( High = Off)  
+GPIO13 Relay1 ( High = On)  
+GPIO14 Relay2 ( High = Off)  
 GPIO15 LED1  
-GPIO16 Relay1 ( High = On)  
+GPIO16 Relay2 ( High = On)  
 
 **Serial Connection**  
 
