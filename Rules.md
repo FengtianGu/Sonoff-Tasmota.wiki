@@ -93,6 +93,8 @@ Available triggers are:
 - ``Button2#State`` when a button input is changed
 - ``Switch1#State`` when a switch input is changed (note SwitchTopic=0 must be set for this to trigger)
 - ``Switch1#Boot`` occurs after Tasmota starts.
+- ``Dimmer#State`` when a the value for Dimmer is changed.
+- ``Dimmer#Boot`` occurs after Tasmota starts.
 - ``Analog#A0div10`` when the A0 input changes by more than 1% it provides a value between 0 and 100
 
 All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
