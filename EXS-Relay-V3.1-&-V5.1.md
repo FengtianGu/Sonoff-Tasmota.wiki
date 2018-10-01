@@ -12,7 +12,7 @@
 
 GPIO00 Module Pin 8  
 GPIO01 UART0_TXD Pin 2   
-GPIO02 Module Pin 7 
+GPIO02 Module Pin 7   
 GPIO03 UART0_RXD Pin 3  
 GPIO04 Module Pin 10  
 GPIO05 Module Pin 9  
