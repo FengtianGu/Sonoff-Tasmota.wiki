@@ -1,16 +1,49 @@
-### work in progress !!!
+## Flush Wifi Moduls with latching Relays
 
 ### V3.1 Relay
 ![](https://user-images.githubusercontent.com/43306023/46289799-61193200-c58a-11e8-93a6-9f4d259c9c54.jpg)
-### V5.1 Relay
+### V5.0 Relay
 ![](https://user-images.githubusercontent.com/43306023/46250630-1c34b480-c43f-11e8-9af9-9718ee243fe1.PNG)
-### V5.1 Relay (PCB Backside)
+### V5.0 Relay (PCB Backside)
 ![](https://user-images.githubusercontent.com/43306023/46289287-e865a600-c588-11e8-94e2-52c46209b50b.jpg)
 
 ### Pinouts:
-V3.1
-*** work in progress
+**V3.1**
 
-V5.1
+GPIO00 Module Pin 8  
+GPIO01 UART0_TXD Pin 2   
+GPIO02 Module Pin 7 
+GPIO03 UART0_RXD Pin 3  
+GPIO04 Module Pin 10  
+GPIO05 Module Pin 9  
+GPIO12 Relay1 (High = off)  
+GPIO13 Relay1 (High = on )
+
+**V5.0**
+
+GPIO00 Module Pin 4  
+GPIO01 Module Pin 3  
+GPIO04 Module Pin 2  
+GPIO05 Module Pin 1  
+GPIO12 Relay2 ( High = Off)  
+GPIO13 Relay2 ( High = On)  
+GPIO14 Relay1 ( High = Off)  
+GPIO15 LED1  
+GPIO16 Relay1 ( High = On)  
+
+**Serial Connection**  
+
+![](https://user-images.githubusercontent.com/43306023/46314990-7ca52c80-c5cc-11e8-8e2c-6d355b71aebc.jpg)
+
+The only way to flash the moduls you must soldering 3 wires to the RX/TX/GND pins from the ESP. The PCP have no serial pinout connector. For connecting the ground (GND) on a V5.0 Modul you can use one off the 2 GND pinout connectors from the PCB.  
+
+### Notes   
+
+For use the V5.0 Modul with the "EXS Relay(s)" profile you must change the "Module parameters" (see picture below)
+
+![](https://user-images.githubusercontent.com/43306023/46262614-dd1c6700-c503-11e8-8fe7-6edd9726cbc6.PNG)  
+
+The output pins of the V5.0 are reversed on the PCB. You must use "out1" for Relay2 and "out2" for Relay1 !!! This is the only way for Support the Moduls with Tasmota. (thanks for this Note to Theo Arends)
+
 
 
