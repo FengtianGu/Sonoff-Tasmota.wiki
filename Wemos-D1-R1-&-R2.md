@@ -10,8 +10,10 @@ for R2 are the 2x4 solder pins for the serial and I2C interface which is not on 
 techncal data/specifiactions are the same. SO as you see they look
 like an Arduino UNO inculding the stacks to mount different shields. Later i will give more information 
 over shields which i have tested and there are a lot of them. 
+
 Figure 1: WeMos D1 R1 vs. WeMos D1 R2
 
+![WeMos D1 R1 vs. WeMos D1 R2](https://github.com/mike2nl/sensors/blob/master/images/1%20vs%202%20500x200.jpg)
 
 ### Flashing with Arduino IDE (v1.8.5):
 - Both releases
