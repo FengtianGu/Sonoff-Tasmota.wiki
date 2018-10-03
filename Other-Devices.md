@@ -19,4 +19,4 @@
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
 
-[ESP8266MOD, ESP-12F](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-(Models:-ESP8266MOD-(by-AI-THINKER)-and-ESP-12F-(by-TUYA-L-N:-0026)))
+[Tuya (No-Name) Smart Plug with Esp8266mod and ESP-12F chips](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-(Models:-ESP8266MOD-(by-AI-THINKER)-and-ESP-12F-(by-TUYA-L-N:-0026)))
