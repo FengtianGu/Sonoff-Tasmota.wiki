@@ -1,6 +1,9 @@
 These are simple, No-Name smart plugs (I bought these at AliExpress). One of them has ESP8266MOD chip (by AI-THINKER), other one has ESP-12F chip (by TUYA L/N 0026). Both are actually same chips and are flashed the same way.
 
-(Photo coming shortly) 
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%201a.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%201b.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%201c.jpg?raw=true)
+
 
 You need to solder 5 wires:
 1. VCC (3.3V)
@@ -9,11 +12,16 @@ You need to solder 5 wires:
 4. Tx
 5. GPIO0
 
-(Photo coming shortly) 
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%201d.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%201e.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%202a.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%202b.jpg?raw=true)
 
 To put this chips into flash mode, we need to jump wire GPIO0 and GROUND, before you plug your USB adapter into computer. Release jump wire after couple of seconds. Red LED (bottom one) should slightly lit up. Now you can start flashing process.
 
-(Photo coming shortly) 
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%203a.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%203b.jpg?raw=true)
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%203c.jpg?raw=true)
 
 When flashing process is complete, you can unplug USB adapter. Your TUYA smart plug is TASMOTIZED.
 
@@ -26,6 +34,8 @@ After that, Termite should tell you, what IP address was assigned to your smart 
 Go into Configuration > Configure Module > Change to Generic (and click Save).
 After restart, go into Configuration > Configure Module and change GPIO's as on screen below.
 
-That's it, now your smart plug will flash both red and blue leds and smart plug button should respond to press.
+![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%204a.jpg?raw=true)
+
+That's it, now your smart plug will flash both red and blue leds and smart plug button should respond to presses.
 
 Special thanks to Travis Griggs for his help with flashing process (I based this tutorial on his own: [LINK](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)) 
