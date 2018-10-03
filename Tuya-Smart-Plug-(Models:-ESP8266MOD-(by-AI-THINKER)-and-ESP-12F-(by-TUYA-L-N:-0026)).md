@@ -2,7 +2,7 @@ These are simple, No-Name smart plugs (I bought these at AliExpress). One of the
 
 <Photo>
 
-You need to solder 5 wires all together:
+You need to solder 5 wires:
 1. VCC (3.3V)
 2. GND (GROUND)
 3. Rx
