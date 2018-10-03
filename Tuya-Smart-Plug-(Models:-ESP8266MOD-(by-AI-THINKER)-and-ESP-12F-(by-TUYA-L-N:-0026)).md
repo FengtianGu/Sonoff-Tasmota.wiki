@@ -21,7 +21,7 @@ When flashing process is complete, you can unplug USB adapter. Your TUYA smart p
 Now you can use Termite app, to load your router WiFi SSID and password using below commands:
 (just copy and paste all of it, but put your details in)
 
-> Backlog SSID1 YOUR_SSID_NAME; Password1 YOUR_WIFI_PASSWORD; MqttHost MQTT_INTERNAL_IP_ADDRESS; MqttUser MQTT_USER_NAME; MqttPassword MQTT_PASSWORD; Hostname tuya_sp1; MqttClient Tuya_SP1; GroupTopic tuya; Topic tuya_SP1; FriendlyName1 Tuya_SP1; Emulation 1
+> Backlog SSID1 YOUR_SSID_NAME; Password1 YOUR_WIFI_PASSWORD; MqttHost MQTT_INTERNAL_IP_ADDRESS; MqttUser MQTT_USER_NAME; MqttPassword MQTT_PASSWORD; GPIO2 56; GPIO12 21; GPIO13 17
 
 After that, Termite should tell you, what IP address was assigned to your smart plug. Put that IP address in your browser and you should see Tasmota GUI.
 Go into Configuration > Configure Module > Change to Generic (and click Save).
