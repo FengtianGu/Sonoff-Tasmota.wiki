@@ -28,4 +28,4 @@ After restart, go into Configuration > Configure Module and change GPIO's as on 
 
 That's it, now your smart plug will flash both red and blue leds and smart plug button should respond to press.
 
-Special thanks to Travis Griggs for his help with flashing process (I based this tutorial on his own: [LINK](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)
+Special thanks to Travis Griggs for his help with flashing process (I based this tutorial on his own: [LINK](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)) 
