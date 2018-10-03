@@ -1,9 +1,11 @@
 This is a controller for the WS2812 and similar LED chips (stripes). Prize is 13..15€ at ebay.
 It uses another controller (STM32F0) to control CLK and Data lines to the LEDs tripes.
 
-To run Tasmota on it, we need to modify the hardware (2 wires). See [**here**](SP108E-HardwareMod) for details.
+Warning: Construction zone.
 
-Other than that, the normal flash instruction for Tasmota do apply.
+To run Tasmota on it, we need to modify the hardware. See [**here**](SP108E-HardwareMod) for details.
+
+Currently not working, see HardwareMod for details: "Other than that, the normal flash instruction for Tasmota do apply."
 
 SP108E
 
