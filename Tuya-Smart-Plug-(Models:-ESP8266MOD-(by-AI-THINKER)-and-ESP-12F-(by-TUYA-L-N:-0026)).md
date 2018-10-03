@@ -20,7 +20,7 @@ When flashing process is complete, you can unplug USB adapter. Your TUYA smart p
 
 THIS IS OPTIONAL!!!
 You can now use Termite app, to load your router WiFi SSID and password using below commands:
-(just copy and paste all of it, but put your details in). In Termite setting, check your COM number, where adapter is plugged in and select 115200.
+(just copy and paste all of it, but put your details in). In Termite settings, check your COM number, where adapter is plugged in and select 115200.
 
 > Backlog SSID1 YOUR_SSID_NAME; Password1 YOUR_WIFI_PASSWORD; MqttHost MQTT_INTERNAL_IP_ADDRESS; MqttUser MQTT_USER_NAME; MqttPassword MQTT_PASSWORD; GPIO2 56; GPIO12 21; GPIO13 17
 
