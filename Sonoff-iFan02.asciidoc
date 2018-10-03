@@ -80,3 +80,10 @@ Credit to [finity](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-m
       - medium
       - high
 ```
+
+
+### Using hard wired push button switch attached to iFan02 GPIO to cycle speeds
+
+If anyone wants to setup a single push button switch attached to the GPIO3 Serial + ground In that will cycle through the speeds and turn off - after setting it in the configuration (GPIO3 to 11 Switch3) the console code is: 
+
+`rule1 on switch3#state do FanSpeed + endon`
