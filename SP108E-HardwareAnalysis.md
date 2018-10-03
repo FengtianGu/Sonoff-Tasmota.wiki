@@ -66,3 +66,6 @@ This is the simpler method, no cuts on the PCB required, just two additional wir
 
 See [**here**](SP108E-HardwareMod) for details.
 
+### Flashing prohibited
+Major problem right now is that IO0 is directly connected to VCC, so we cannot bring ESP-12 into flash mode.
+Working on a solution.
