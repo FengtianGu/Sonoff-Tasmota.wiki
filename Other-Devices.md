@@ -18,4 +18,4 @@
 - [Smart Light Switch - SS118-01K1 Tuya-TYWE3S](https://github.com/arendst/Sonoff-Tasmota/wiki/Smart-Light-Switch----SS118-01K1----TYWE3S)
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
-- [ESP8266MOD, ESP-12F](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-(Models:-ESP8266MOD-(by-AI-THINKER)-and-ESP-12F-(by-TUYA-L-N:-0026))
+[ESP8266MOD, ESP-12F](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-(Models:-ESP8266MOD-(by-AI-THINKER)-and-ESP-12F-(by-TUYA-L-N:-0026))
