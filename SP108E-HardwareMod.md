@@ -1,5 +1,7 @@
 Warning: Construction zone.
 
+Below is correct, but IO0 is directly connected to VCC, so we cannot bring ESP-12 into flash mode. Will check for some OTA mode that can be used.
+
 With just two additional wires we can use Tasmota with the SP108E.
 
 [**Analysis of the hardware**](SP108E-HardwareAnalysis)
