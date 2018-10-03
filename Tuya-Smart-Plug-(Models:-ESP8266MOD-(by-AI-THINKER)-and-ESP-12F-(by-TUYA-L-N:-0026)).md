@@ -1,6 +1,6 @@
 These are simple, No-Name smart plugs (I bought these at AliExpress). One of them has ESP8266MOD chip (by AI-THINKER), other one has ESP-12F chip (by TUYA L/N 0026). Both are actually same chips and are flashed the same way.
 
-<Photo>
+(Photo coming shortly) 
 
 You need to solder 5 wires:
 1. VCC (3.3V)
@@ -9,11 +9,11 @@ You need to solder 5 wires:
 4. Tx
 5. GPIO0
 
-<Photos>
+(Photo coming shortly) 
 
 To put this chips into flash mode, we need to jump wire GPIO0 and GROUND, before you plug your USB adapter into computer. Release jump wire after couple of seconds. Red LED (bottom one) should slightly lit up. Now you can start flashing process.
 
-<Photo>
+(Photo coming shortly) 
 
 When flashing process is complete, you can unplug USB adapter. Your TUYA smart plug is TASMOTIZED.
 
