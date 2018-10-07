@@ -27,6 +27,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [iTead Sonoff iFan02](http://sonoff.itead.cc/en/products/appliances/sonoff-ifan02)
 - [iTead Sonoff RF Bridge 433](http://sonoff.itead.cc/en/products/appliances/sonoff-rf-bridge-433)
 - [iTead Sonoff Dev](https://www.itead.cc/sonoff-dev.html)
+- [iTead Sonoff PSA Smart Switch Module](https://www.itead.cc/wiki/PSA_Smart_Switch_Module)
 - [iTead 1 Channel Switch 5V / 12V](https://www.itead.cc/smart-home/inching-self-locking-wifi-wireless-switch.html)
 - [iTead Motor Clockwise/Anticlockwise](https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html)
 - [Electrodragon IoT Relay Board](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
