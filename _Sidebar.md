@@ -53,6 +53,7 @@
 - [**Sonoff B1 / B1 R2**](Sonoff-B1-and-B1-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
 - [**Sonoff SC**](Sonoff-SC)
+- [**Sonoff PSA Smart Switch Module**](Sonoff-PSA)
 - [**Shelly 1 and 2**](Shelly-1-and-2)
 - [**Wemos D1 R1 & R2**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-R1-&-R2)
 - [**Wemos D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
