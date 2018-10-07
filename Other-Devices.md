@@ -3,7 +3,7 @@
 ### Other devices with ESP Chip and flashed with Tasmota
 
 ***
-- [CSL (aplic-WDP-303075)](CSL-(aplic-WDP-303075))
+- [CSL (aplic WDP 303075)](CSL-(aplic-WDP-303075))
 - [Lingan SWA1](Lingan-SWA1)
 - [Obi Socket](Obi-Socket)
 - [Powertec WIFI 3624-A Socket](Obi-Socket) (Same Hardware and setup as [Obi Socket](https://github.com/arendst/Sonoff-Tasmota/wiki/Obi-Socket))
