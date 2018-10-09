@@ -644,7 +644,7 @@ SetOption28 |                | Enable hex (0) or decimal (1) RF signal receive d
 SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
 SetOption30 | 0 / off        | (default) Automatic announcement as 'switch' for relays and 'light' for PWM in Home-Assistant MQTT discovery message.
 SetOption30 | 1 / on         | Enforce Home-Assistant discovery as 'light' platform also for relays.
-SetOption31 | 1 / on         | Disable wifi (once every second) and mqtt (once every 2 seconds) status information blink of wifi led
+SetOption31 | 1 / on         | Disable wifi down notification (once every second) and mqtt (once every 2 seconds) status information blink (blinkyblinky) of wifi led
 SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
