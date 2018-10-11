@@ -43,6 +43,7 @@ The following I2C sensors are supported using ``I2C SCL (5)`` and ``I2C SDA (6)`
 
 
 - BH1750 Ambient Light Intensity
+- DS3231 External RTC 
 - BMP180 Pressure and Temperature in group 3a
 - BMP280 Pressure and Temperature in group 3a
 - BME280 Pressure, Temperature and Humidity in group 3a
