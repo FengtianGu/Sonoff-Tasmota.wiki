@@ -303,6 +303,7 @@ Reset             | 1          | Reset sonoff parameters to user_config(_overrid
 Reset             | 2          | Erase flash, reset sonoff parameters to user_config(_override).h values and restart
 Reset             | 3          | Erase flash SDK parameters and restart
 Reset             | 4          | Reset sonoff parameters to user_config(_override).h values but retain wifi credentials and restart
+Reset             | 5          | Erase all flash from program end to end of physical flash and reset the parameters to what is configured in user_config(_override).h but retain wifi ssid's and passwords and then restart - Please note erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console.
 Restart           | 1          | Restart sonoff
 Restart           | 99         | Force restart sonoff without config save
 Rule1..3          |            | Show current rule and settings
