@@ -301,6 +301,7 @@ PwmRange          | 1          | Reset maximum PWM range to 1023
 PwmRange          | 255..1023  | Set maximum PWM range
 Reset             | 1          | Reset sonoff parameters to user_config(_override).h values and restart
 Reset             | 2          | Erase flash, reset sonoff parameters to user_config(_override).h values and restart
+Reset             | 4          | Reset sonoff parameters to user_config(_override).h values but retain wifi credentials and restart
 Restart           | 1          | Restart sonoff
 Restart           | 99         | Force restart sonoff without config save
 Rule1..3          |            | Show current rule and settings
