@@ -8,7 +8,7 @@ The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 * Allterco Shelly 2 Shop: https://shelly.cloud/product/shelly-2/
 * Initial issue: https://github.com/arendst/Sonoff-Tasmota/issues/2789
 
-## ⚠️️Special Shelly Attention   ⚠️️
+## ⚠️️Special Shelly Attention⚠️️
 
 **Do not connect AC power and the serial connection at the same time** 
 The Gnd connection of the Shelly has a 50% chance of being connected to the live AC wire. Connecting serial with your PC will fry your PC.
@@ -27,7 +27,7 @@ Shelly1 comes with a programming/debug header which can be used to flash Tasmota
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly1_pinout-800x433.jpg" height="250" />
 
-## **WARNING!**
+## **⚠️️WARNING⚠️️**
 Please note what version of the Shelly 1 you have (V1 or V2) The mains connections are different. For V1, the Line and Neutral are as shown in the image above. For V2 Shelly 1 switches, these two connections are **reversed**.
 
 # Shelly 2
