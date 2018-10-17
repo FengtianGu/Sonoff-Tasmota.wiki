@@ -113,7 +113,7 @@ LedState         | 4            | Show MQTT publications as a led blink
 LedState         | 5            | Show power state and MQTT publications as a led blink
 LedState         | 6            | Show all MQTT messages as a led blink
 LedState         | 7            | Show power state and MQTT messages as a led blink
-Power\<x\>       |              | Show current power state of relay\<x\> as On or Off
+Power\<x\>       |              | Show current power state of relay\<x\> as On or Off, also resetting its PulseTime\<x\> (see below)
 Power\<x\>       | 0 / off      | Turn relay\<x\> power Off
 Power\<x\>       | 1 / on       | Turn relay\<x\> power On
 Power\<x\>       | 2 / toggle   | Toggle power of relay\<x\>
