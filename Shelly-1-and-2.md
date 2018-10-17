@@ -28,7 +28,7 @@ Shelly1 comes with a programming/debug header which can be used to flash Tasmota
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly1_pinout-800x433.jpg" height="250" />
 
 ## **⚠️️WARNING⚠️️**
-Please note what version of the Shelly 1 you have (V1 or V2) The mains connections are different. For V1, the Line and Neutral are as shown in the image above. For V2 Shelly 1 switches, these two connections are **reversed**.
+Please note what version of the Shelly 1 you have (V1 or V2). The V2 user guide is [incorrect](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f). The mains connections are are as shown in the image above for both versions of the switch. The labels on the V2 switches are [wrong](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f)!
 
 # Shelly 2
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
