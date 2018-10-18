@@ -24,3 +24,5 @@ Make sure I2C sensor is enabled before compiling:
 This guide was tested with:
 
 ![Tasmota-Version for BE280](https://raw.githubusercontent.com/wasi54/MySonoff/master/Tasmota-Version-BME280.png)
+
+![Sensordata](https://raw.githubusercontent.com/wasi54/MySonoff/master/BME280-Tasmota-Sensordata.png)
