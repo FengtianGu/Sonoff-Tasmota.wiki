@@ -652,8 +652,8 @@ SetOption32 |                | Show current key hold time in 0.1 seconds
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 |                | Show Sonoff Pow Max_Power_Retry value
 SetOption33 | 1..250         | Set Sonoff Pow Max_Power_Retry from 1 to 250 
-SetOption50 |                | Reserved
-SetOption51 |                | Reserved
+SetOption50 |                | Same as Timers
+SetOption51 |                | Enable to view extra pins for ESP8285 in Module Config (Do not use this on ESP8266 devices)
 SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
 
 
