@@ -40,6 +40,7 @@
 
 **Devices - Additional Info**
 - [**Sonoff Basic**](Sonoff-Basic)
+    - [**Sonoff Basic with BME280](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
 - [**Sonoff SV**](Sonoff-SV)
 - [**Sonoff S20 Smart Socket**](Sonoff-S20-Smart-Socket)
 - [**Sonoff S26 Smart Socket**](Sonoff-S26-Smart-Socket)
