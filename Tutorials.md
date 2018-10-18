@@ -14,6 +14,7 @@
 * [BRUH Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w/videos)
 * [Burns Home Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
 * [Step to Step Tutorials - Hobbytronics Tutorials](https://hobbytronics.pk/blog/)
+* [DigiblurDIY - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC5ZdPKE2ckcBhljTc2R_qNA/videos)
 
 ### Advanced Guides
 
