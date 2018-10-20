@@ -19,3 +19,4 @@
 - [SM-SO301 Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
+- [WS03 LED Controller](https://github.com/arendst/Sonoff-Tasmota/wiki/WS03-(WS01-WS05)-LED-Controller)
