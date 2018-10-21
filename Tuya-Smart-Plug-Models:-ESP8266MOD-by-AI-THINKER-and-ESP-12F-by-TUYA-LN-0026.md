@@ -30,7 +30,7 @@ After that, Termite should tell you, what IP address was assigned to your smart 
 Go into Configuration > Configure Module > Change to Generic (and click Save).
 After restart, go into Configuration > Configure Module and change GPIO's as on screen below.
 
-You can change between D4 **GPIO2** 56 **LEDi1** and D4 **GPIO2** 52 **LED1** (Blue led on when device is on, or blue led on when device is off)
+You can change between D4 **GPIO2** 56 **LED1i** and D4 **GPIO2** 52 **LED1** (Blue led on when device is on, or blue led on when device is off)
 ![](https://github.com/cholek3/Test-repo/blob/master/Resize%20of%204a.jpg?raw=true)
 
 That's it, now your smart plug will flash both red and blue leds and smart plug button should respond to presses.
