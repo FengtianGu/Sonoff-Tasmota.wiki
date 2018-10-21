@@ -11,7 +11,7 @@ See [BME680 - Temperature, Humidity, Pressure and Gas Sensor](https://www.adafru
 
 Buy example:
 - [Adafruit](https://www.adafruit.com/product/3660)
-- [AliExpress](https://nl.aliexpress.com/item/CFsunbird-BME680-temperature-and-humidity-temperature-pressure-high-altitude-sensor/32852091387.html?spm=a2g0z.10010108.1000016.1.681262bcNmktSg&isOrigTitle=true)
+- [AliExpress](https://aliexpress.com/item/CFsunbird-BME680-temperature-and-humidity-temperature-pressure-high-altitude-sensor/32852091387.html)
 
 _Note: before the BME680 can be used with Tasmota, make sure it's enabled. To enable it, remove the forward slashes before this line before you compile and upload tasmota to your Wemos device._
 
