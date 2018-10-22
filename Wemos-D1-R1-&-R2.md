@@ -28,21 +28,34 @@ Figure 2: Additional Boards Manager URLs
 
 ![Additional Boards Manager URLs](https://github.com/mike2nl/sensors/blob/master/images/addtional%20urls.PNG)
 
-Second we will look at the Board Manager of Arduino IDE. As you can see in Figure 3 that the following
+Second we will look at the Boards Manager of Arduino IDE. As you can see in Figure 3 that the following
 things has to be installed. Possibile you have done this already together with the first installtion.
-_Open Tools -> Board Selection -> Board Manager_, then search for _esp8266 by ESP8266 Community_. 
+_Open Tools -> Board Selection -> Boards Manager_, then search for _esp8266 by ESP8266 Community_. 
 If you have fund it you will the same as in Figure 3. On the right side of that text you have searched
 for you can see the installed verion. Here in the sample it is 2.4.2. It is not installed you can make 
 a choice under _Select Version_. If you start a new installation you can use the version 2.4.2. It works
 very well with both releases of Wemos D1.
 
-Figure 3: Board Manager
+Figure 3: Boards Manager
 
-![Board Manager](https://github.com/mike2nl/sensors/blob/master/images/BoardsManager.png)
+![Boards Manager](https://github.com/mike2nl/sensors/blob/master/images/BoardsManager.png)
 
-- R1:
+- Settings to Flash a firmware for R1:
 
-- R2:
+Open Tools -> Board and select the _WeMos D1 R1_ board. For the release R1 see Figure 4, please.
+
+Figure 4: Arduino Settings Wemos D1 R1
+
+![Arduino Settings Wemos D1 R1](https://github.com/mike2nl/sensors/blob/master/images/arduino%20settings%20Wemos%20D1%20R1.png)
+
+- Settings to Flash a firmware for R2:
+
+Open Tools -> Board and select the _LOLIN(WEMOS) D1 R2 & mini_ board. And for the release R2 see Figure 5, please.
+
+Figure 5: 
+
+![Arduino Settings Wemos D1 R2](https://github.com/mike2nl/sensors/blob/master/images/arduino%20settings%20Wemos%20D1%20R2.png)
+
 
 ### Module Selection for Tasmota:
 - ...
