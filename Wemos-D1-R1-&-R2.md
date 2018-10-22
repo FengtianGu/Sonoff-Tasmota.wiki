@@ -15,8 +15,30 @@ Figure 1: WeMos D1 R1 vs. WeMos D1 R2
 
 ![WeMos D1 R1 vs. WeMos D1 R2](https://github.com/mike2nl/sensors/blob/master/images/1%20vs%202%20500x200.jpg)
 
-### Flashing with Arduino IDE (v1.8.5):
+### Settings in Arduino IDE (v1.8.7):
 - Both releases
+
+First we will check that the right json index file is chosen. For that open File -> Preferences.
+Search for "Additional Boards Manager URLs:" (Figure 2). There you have an input filed. If that field is empty
+add this to it via copy&paste: _http://arduino.esp8266.com/stable/package_esp8266com_index.json_.
+Then close that window by hitting the _OK_ button. If you have more then one link in that input field
+you have to use a comma after every link. So as done in Figure 2.
+
+Figure 2: Additional Boards Manager URLs
+
+![Additional Boards Manager URLs](https://github.com/mike2nl/sensors/blob/master/images/addtional%20urls.PNG)
+
+Second we will look at the Board Manager of Arduino IDE. As you can see in Figure 3 that the following
+things has to be installed. Possibile you have done this already together with the first installtion.
+_Open Tools -> Board Selection -> Board Manager_, then search for _esp8266 by ESP8266 Community_. 
+If you have fund it you will the same as in Figure 3. On the right side of that text you have searched
+for you can see the installed verion. Here in the sample it is 2.4.2. It is not installed you can make 
+a choice under _Select Version_. If you start a new installation you can use the version 2.4.2. It works
+very well with both releases of Wemos D1.
+
+Figure 3: Board Manager
+
+![Board Manager](https://github.com/mike2nl/sensors/blob/master/images/BoardsManager.png)
 
 - R1:
 
