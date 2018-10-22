@@ -24,6 +24,6 @@ In the Configuration -> Configure Module page, select the following:
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_bh1750_config_marked.jpg" width=300>
 
 ### Tasmota Main
-After reboot of the device the displays the DH1750 Illuminance.
+After reboot of the device the displays the BH1750 Illuminance.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_bh1750_main_marked.jpg" width=300>
