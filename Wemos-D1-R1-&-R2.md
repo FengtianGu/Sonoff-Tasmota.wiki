@@ -40,22 +40,28 @@ Figure 3: Boards Manager
 
 ![Boards Manager](https://github.com/mike2nl/sensors/blob/master/images/BoardsManager.png)
 
-- Settings to Flash a firmware for R1:
+- Settings to Flash a firmware on R1:
 
-Open Tools -> Board and select the _WeMos D1 R1_ board. For the release R1 see Figure 4, please.
+Open _Tools -> Board_ and select the _WeMos D1 R1_ board. For the settings of release R1 see Figure 4.
+Don't forget to select the right COM port so far your USB/Serial adapter is connected. Otherwise you
+can change this later after you have verified your code and you are ready to compile and flash. Then
+you have to connect your adapter and after the typical PING under Windows you can set your COM port.
 
 Figure 4: Arduino Settings Wemos D1 R1
 
 ![Arduino Settings Wemos D1 R1](https://github.com/mike2nl/sensors/blob/master/images/arduino%20settings%20Wemos%20D1%20R1.png)
 
-- Settings to Flash a firmware for R2:
+- Settings to Flash a firmware on R2:
 
-Open Tools -> Board and select the _LOLIN(WEMOS) D1 R2 & mini_ board. And for the release R2 see Figure 5, please.
+Open _Tools -> Board_ and select the _LOLIN(WEMOS) D1 R2 & mini_ board. And for the settings of 
+release R2 see Figure 5, please. Don't forget to set your COM port.
 
 Figure 5: 
 
 ![Arduino Settings Wemos D1 R2](https://github.com/mike2nl/sensors/blob/master/images/arduino%20settings%20Wemos%20D1%20R2.png)
 
+As you can see the settings are the same only the name of the board is different. Internal there
+some different settings but we dont need to know that. Arduino IDE does the work for you.
 
 ### Module Selection for Tasmota:
 - ...
