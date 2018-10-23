@@ -13,8 +13,8 @@ Link: [Tasmota Supported Sensors v1.0.0.4](https://github.com/mike2nl/sensors/bl
 - Word document with sensor images and possible with some extra information about wiring and/or 
 how to handle sesnors.
 
-Link: ...
+Link: ... (TBD)
 
 ### Sensor Quality
-- ...
+- ... (TBD)
 
