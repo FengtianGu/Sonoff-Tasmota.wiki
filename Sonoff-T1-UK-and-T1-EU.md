@@ -18,7 +18,7 @@ See below for verified way of flashing.
 
 ### Revisions
 Touch Board VER:1
-![](https://user-images.githubusercontent.com/29403034/33187392-5a4902e4-d089-11e7-9522-ab7e70301c58.jpg)
+![](https://user-images.githubusercontent.com/10469147/34905168-6128981a-f84b-11e7-9cf0-e0e4c3b0bd55.jpg)
 Touch Board VER:1.1
 ![](https://i.imgur.com/g8FBMPj.png)
 
