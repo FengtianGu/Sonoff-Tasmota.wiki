@@ -16,6 +16,12 @@ The Sonoff T1 UK with 1 to 3 gang is fully supported by Tasmota starting with ve
 
 See below for verified way of flashing.
 
+### Revisions
+Touch Board VER:1
+![](https://user-images.githubusercontent.com/29403034/33187392-5a4902e4-d089-11e7-9522-ab7e70301c58.jpg)
+Touch Board VER:1.1
+![](https://i.imgur.com/g8FBMPj.png)
+
 ## Sonoff T1 EU
 
 * Itead Product Page: http://sonoff.itead.cc/en/products/residential/sonoff-t1-eu
