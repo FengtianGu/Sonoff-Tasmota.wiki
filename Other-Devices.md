@@ -21,3 +21,4 @@
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
 - [WS03 LED Controller](https://github.com/arendst/Sonoff-Tasmota/wiki/WS03-(WS01-WS05)-LED-Controller)
 - [KMC 70008 Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KMC-70008-light-switch)
+- [KS-602S Smart Wifi Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KS-602S-Switch)
