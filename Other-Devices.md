@@ -20,3 +20,4 @@
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
 - [WS03 LED Controller](https://github.com/arendst/Sonoff-Tasmota/wiki/WS03-(WS01-WS05)-LED-Controller)
+- [KMC 70008 Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KMC-70008-light-switch)
