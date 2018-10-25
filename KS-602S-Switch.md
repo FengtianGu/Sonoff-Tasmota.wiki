@@ -29,3 +29,4 @@ Hold the button and plug in programmer.
 I flashed with Arduino IDE and Tasmota 6.2.1.
 
 Device works perfectly as a Sonoff Basic
+![](https://github.com/lvgeek/KS-602S/blob/master/images/IMG_0298.jpg)
