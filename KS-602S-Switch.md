@@ -18,6 +18,10 @@ RXD is connected to Transmit on your programmer
 TXD is connected to Receive on your programmer
 
 Of course Ground and 3.3vdc to power unit during flash.
+
+I did not solder the header to the board
+
+I was able to hold pressure while it flashed
 ![](https://github.com/lvgeek/KS-602S/blob/master/images/IMG_0289.jpg)
 
 Hold the button and plug in programmer.
