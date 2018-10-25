@@ -12,10 +12,15 @@ Unboxing:
 ![](https://github.com/lvgeek/KS-602S/blob/master/images/IMG_0287.jpg)
 
 Header is marked GND, RXD, TXD, 3V3.
-Make sure RXD is connected to Transmit on your programmer and TXD is connected to Receive.
-Of course Ground and 3.3vdc to power unit during download.
+RXD is connected to Transmit on your programmer
+ 
+TXD is connected to Receive on your programmer
+
+Of course Ground and 3.3vdc to power unit during flash.
 ![](https://github.com/lvgeek/KS-602S/blob/master/images/IMG_0289.jpg)
 
 Hold the button and plug in programmer.
+
 I flashed with Arduino IDE and Tasmota 6.2.1.
+
 Device works perfectly as a Sonoff Basic
