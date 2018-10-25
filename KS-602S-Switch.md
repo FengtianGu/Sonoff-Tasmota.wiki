@@ -1,6 +1,6 @@
 These Wi-Fi Smart Light Switches are essentually a sonoff basic in a decora wall switch
 
-![Amazon Link](https://www.amazon.com/gp/product/B079N83NS9/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
+[Amazon Link](https://www.amazon.com/gp/product/B079N83NS9/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1)
 
 Unboxing:
 
