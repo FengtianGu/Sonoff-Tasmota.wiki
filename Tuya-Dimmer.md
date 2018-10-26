@@ -6,13 +6,14 @@ As of version 6.2.1.16 Tuya Dimmer support was added as a device type.  There ar
 
 ### Oittm, Moes, etc US variants
 
-Product Links
-
-[Oittm](https://www.amazon.com/gp/product/B07D127YL5) 
-
-[Moes](https://www.amazon.com/gp/product/B07DRG19S6)
-
 Video Flashing and Setup Guide - https://www.youtube.com/watch?v=fyxxk2NrKG8
+
+Product Links:
+
+Oittm - https://www.amazon.com/gp/product/B07D127YL5
+
+Moes - https://www.amazon.com/gp/product/B07DRG19S6
+
 
 ### Flashing and GPIO Pins
 
