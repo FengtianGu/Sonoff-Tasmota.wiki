@@ -17,10 +17,11 @@ The Sonoff T1 UK with 1 to 3 gang is fully supported by Tasmota starting with ve
 See below for verified way of flashing.
 
 ### Revisions
-Touch Board VER:1
+#### Touch Board VER:1
 ![](https://user-images.githubusercontent.com/10469147/34905168-6128981a-f84b-11e7-9cf0-e0e4c3b0bd55.jpg)
-Touch Board VER:1.1
+#### Touch Board VER:1.1
 ![](https://i.imgur.com/g8FBMPj.png)
+Note there is not enough room with this reversion to fit a header pins on the programming port and still close the case.
 
 ## Sonoff T1 EU
 
