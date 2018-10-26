@@ -1,8 +1,13 @@
 ## Needed Hardware
 
 * One of the [supported ESP8266 modules](https://github.com/arendst/Sonoff-Tasmota/blob/master/README.md)
-* 3.3V FTDI USB-to-Serial Converter/Programmer ([example](https://www.sparkfun.com/products/9873)) or [RaspberryPi](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi)  
-Please note that there are FTDI programmers that can be switched between 3.3 V and 5 V for the data pins, but still provide 5V on the power pin. This might fry your devices. 
+* A really good quality USB-to-Serial Converter that can supply sufficient 3.3V to power the device (or a separate 3.3V power supply). 
+  * Beefy FTDI ([example](https://www.sparkfun.com/products/13746)) - this one should provide enough power to work correctly.
+  * CH340G based USB-Serial board ([example](https://www.spakrfun.com/products/14050) - many people have had good luck with these types of boards and the generic ones seem to work just fine.
+  * Basic FTDI USB-to-Serial Converter/Programmer ([example](https://www.sparkfun.com/products/9873)) - this works for some people but some people have trouble using this to power the device and flashing does not always work.  Using an external 3V3 supply might be necessary, since the FTDI part is only rated to supply 50mA and that is much less than the esp8266 requires.
+  * [RaspberryPi](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi) - this can work, but it is trickier to get to work and some people struggle with it.
+  * Or, start with a NodeMCU or Wemos D1, which have a built-in USB connector and can make learning how to flash much easier
+* Please note that there are some programmers that can be switched between 3.3 V and 5 V for the data pins, but still provide 5V on the power pin. This might fry your devices.  You **MUST** make sure both the **data** and **power** pins are set for 3.3V. 
 * Soldering iron and header pins
 
 ## Needed Software
