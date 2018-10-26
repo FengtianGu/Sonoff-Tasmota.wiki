@@ -11,8 +11,9 @@
 * Soldering iron and header pins
 
 ## Needed Software
+There are now binaries available to download and install.  Installing a binary is much easier than configuring PlatformIO or Arduino to build this project.  Look at the links on the right for [Esptool](https://github.com/arendst/Sonoff-Tasmota/wiki/Esptool) (under upload tools) for instructions on how to use it to flash a pre-built binary to your device.
 
-Use either of the following:
+If you need/want to modify the code or default settings, you can use either of the following:
 
 1. [PlatformIO](http://platformio.org) (all needed libraries and settings are pre-configured in [platformio.ini](https://github.com/arendst/Sonoff-Tasmota/blob/master/platformio.ini))
 
