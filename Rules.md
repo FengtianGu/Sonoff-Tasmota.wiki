@@ -164,7 +164,7 @@ The following examples will explain some use cases.
 
 [10. Simple Staircase Timer](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10-simple-staircase-timer)
 
-[10.a. Advanced PIR rules for Staircase](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10a-advanced-staircase-timer-example-for-wemos-d1-mini)
+[10.a. Advanced PIR rules for Staircase](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10a-advanced-pir-rules-for-staircase-for-wemos-d1-mini)
 
 [11. Energy Saving Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#11-energy-saving-smart-switch)
 
@@ -595,7 +595,7 @@ I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0
 
 PIR example: HR-SC501
 
-The Setting are:
+**The Setting are:**
 
 18 Generic
 
