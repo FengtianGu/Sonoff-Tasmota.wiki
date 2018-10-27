@@ -27,7 +27,7 @@ Attach the GPIO0 wire to ground during initial boot to flash.  A 3 pin header br
 ### Multiple manufacturers Touch (EU and US)
 
 Product Links:
-https://www.aliexpress.com/item/WiFi-LED-Dimmer-Switch-220V-110V-Dimming-Panel-Switch-Connected-To-Alexa-Google-Home-Voice-Control/32859257784.html?spm=2114.search0104.3.8.1ea29752CFoMfr&ws_ab_test=searchweb0_0,searchweb201602_2_10320_10065_10068_318_10547_319_317_10548_10696_10084_10083_10618_452_10304_10307_10820_532_10821_10302_204_10843_328_10059_10884_323_10887_100031_10319_320_321_322_10103,searchweb201603_55,ppcSwitch_0&algo_expid=872fbeb4-7c97-4a73-8f08-0e8abed78290-1&algo_pvid=872fbeb4-7c97-4a73-8f08-0e8abed78290
+https://www.aliexpress.com/item/WiFi-LED-Dimmer-Switch-220V-110V-Dimming-Panel-Switch-Connected-To-Alexa-Google-Home-Voice-Control/32859257784.html
 
 https://www.amazon.de/Lichtschalter-Fernbedienung-Timing-Funktion-%C3%9Cberlastschutz-Neutralleitung/dp/B07BKY1N9S/ref=sr_1_3?ie=UTF8&qid=1540645857&sr=8-3&keywords=wlan+dimmer
 
