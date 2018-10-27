@@ -590,7 +590,7 @@ TIMERS:
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
-#### 10.a. Advanced PIR rules for Staircase for Wemos D1 Mini
+#### 10.a. Advanced PIR rules for Staircase
 I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0
 
 PIR example: HR-SC501
