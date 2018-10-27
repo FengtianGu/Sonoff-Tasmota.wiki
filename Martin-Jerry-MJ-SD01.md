@@ -17,6 +17,8 @@ Pin 1 is labeled M1 in the silkscreen of the switch board. Here’s the back, I 
 
 On the other side of the board is an apparent test/programming header labeled CN1:
 
+![header](https://raw.githubusercontent.com/hank/tasmota-contrib/master/image2.png)
+
 From top to bottom on CN1 above, they are:
 
 | Pin        | Signal |
