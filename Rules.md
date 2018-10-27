@@ -588,6 +588,42 @@ TIMERS:
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
+#### 10. Advanced Staircase Timer Example for Wemos D1 Mini
+I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0
+The Setting are:
+18 Generic
+D1 WS2812
+D2 Switch1
+LDR on Wemos A0 (activated in user_config.h)
+
+and i type the following rules in the konsole:
+**Rules:**
+`switchmode1 1`
+`rule1 on analog#a0<400 do backlog rule3 0; rule2 1 endon on analog#a0>500 do backlog rule2 0; rule3 1 endon`
+`rule2 on switch1#state do backlog power1 1; ruletimer1 30 endon on rules#timer=1 do power1 off endon`
+`rule3 on switch1#state do power1 off endon`
+`rule1 1` (activate rule1)
+`rule1 6` (one shot detection)
+optional
+`rule2 4`
+`rule3 4`
+
+**Result:**
+
+`on analog#a0>400` disable rule3 and activate rule2
+
+`on analog#a0>500` disable rule2 and activate rule3
+
+ * rule2 activates the LEDs for ruletimer1 30 seconds on each trigger from PIR the ruletimer start again.
+
+`on rules#timer=1 do power1 off` The LEDs turn off after the ruletimer expires
+
+* rule3 is active on daylight and pipe the PIR signal in a power1 off signal. The LEDs stay off.
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
+------------------------------------------------------------------------------
 
 #### 11. Energy Saving Smart Switch
 
