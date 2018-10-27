@@ -164,7 +164,7 @@ The following examples will explain some use cases.
 
 [10. Simple Staircase Timer](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10-simple-staircase-timer)
 
-[10.a. Advanced PIR rules for Staircase](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10a-advanced-pir-rules-for-staircase-for-wemos-d1-mini)
+[10.a. Advanced PIR rules for Staircase](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10a-advanced-pir-rules-for-staircase)
 
 [11. Energy Saving Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#11-energy-saving-smart-switch)
 
