@@ -164,6 +164,8 @@ The following examples will explain some use cases.
 
 [10. Simple Staircase Timer](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10-simple-staircase-timer)
 
+  [10.a. Advance PIR rules for Staircase (https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
+
 [11. Energy Saving Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#11-energy-saving-smart-switch)
 
 [12. Controlling Timers Enable from a switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#12-controlling-timers-enable-from-a-switch)
@@ -588,8 +590,10 @@ TIMERS:
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
 ------------------------------------------------------------------------------
-#### 10. Advanced Staircase Timer Example for Wemos D1 Mini
+#### 10.a. Advanced Staircase Timer Example for Wemos D1 Mini
 I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0
+PIR example: HR-SC501
+
 The Setting are:
 18 Generic
 D1 WS2812
@@ -610,13 +614,16 @@ optional
 
 **Result:**
 
-`on analog#a0>400` disable rule3 and activate rule2
+`on analog#a0>400`
+disable rule3 and activate rule2
 
-`on analog#a0>500` disable rule2 and activate rule3
+`on analog#a0>500`
+disable rule2 and activate rule3
 
  * rule2 activates the LEDs for ruletimer1 30 seconds on each trigger from PIR the ruletimer start again.
 
-`on rules#timer=1 do power1 off` The LEDs turn off after the ruletimer expires
+`on rules#timer=1 do power1 off`
+The LEDs turn off after the ruletimer expires
 
 * rule3 is active on daylight and pipe the PIR signal in a power1 off signal. The LEDs stay off.
 
