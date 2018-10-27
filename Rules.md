@@ -164,7 +164,7 @@ The following examples will explain some use cases.
 
 [10. Simple Staircase Timer](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10-simple-staircase-timer)
 
-  [10.a. Advance PIR rules for Staircase (https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10a-advanced-staircase-timer-example-for-wemos-d1-mini)
+[10.a. Advanced PIR rules for Staircase](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#10a-advanced-staircase-timer-example-for-wemos-d1-mini)
 
 [11. Energy Saving Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#11-energy-saving-smart-switch)
 
@@ -601,15 +601,26 @@ D2 Switch1
 LDR on Wemos A0 (activated in user_config.h)
 
 and i type the following rules in the konsole:
+
 **Rules:**
+
 `switchmode1 1`
+
 `rule1 on analog#a0<400 do backlog rule3 0; rule2 1 endon on analog#a0>500 do backlog rule2 0; rule3 1 endon`
+
 `rule2 on switch1#state do backlog power1 1; ruletimer1 30 endon on rules#timer=1 do power1 off endon`
+
 `rule3 on switch1#state do power1 off endon`
+
 `rule1 1` (activate rule1)
+
 `rule1 6` (one shot detection)
+
+
 optional
+
 `rule2 4`
+
 `rule3 4`
 
 **Result:**
