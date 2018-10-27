@@ -38,7 +38,9 @@ https://www.amazon.de/Lichtschalter-Fernbedienung-Timing-Funktion-%C3%9Cberlasts
 The procedure is similar to above, additionally NRST must be connected to GND during flashing.
 
 #### Additional configuration
-`SetOption34 2`
+`SetOption34 2` (This sets the ID used to set the dim-level)
+
+_Hint: If power on/off works, but dimming doesn't you probably haven't set the correct ID_
 
 #### Optional/recommended configuration
 
