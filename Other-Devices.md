@@ -24,3 +24,4 @@
 - [KS-602S Smart Wifi Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KS-602S-Switch)
 - [Xenon SM-SW102-2 two-relay light switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Xenon-SM-SW102-2-two-relay-light-switch)
 - [meross MSS425 Smart Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/meross-MSS425)
+- [Martin Jerry MJ-SD01 Smart Dimmer](https://github.com/arendst/Sonoff-Tasmota/wiki/Martin-Jerry-MJ-SD01)
