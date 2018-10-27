@@ -40,7 +40,7 @@ The procedure is similar to above, additionally NRST must be connected to GND du
 #### Additional configuration
 `SetOption34 2` (This sets the ID used to set the dim-level)
 
-_Hint: If power on/off works, but dimming doesn't you probably haven't set the correct ID_
+_Hint: If power on/off works, but dimming doesn't, you probably haven't set the correct ID_
 
 #### Optional/recommended configuration
 
