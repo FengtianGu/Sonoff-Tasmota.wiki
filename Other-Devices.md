@@ -23,3 +23,4 @@
 - [KMC 70008 Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KMC-70008-light-switch)
 - [KS-602S Smart Wifi Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KS-602S-Switch)
 - [Xenon SM-SW102-2 two-relay light switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Xenon-SM-SW102-2-two-relay-light-switch)
+- [meross MSS425 Smart Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/MSS425)
