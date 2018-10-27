@@ -592,6 +592,7 @@ TIMERS:
 ------------------------------------------------------------------------------
 #### 10.a. Advanced Staircase Timer Example for Wemos D1 Mini
 I connect an LED Strip WS2812 on D1 and the PIR on D2 and a LDR on A0
+
 PIR example: HR-SC501
 
 The Setting are:
