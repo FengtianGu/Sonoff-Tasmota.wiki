@@ -39,5 +39,6 @@ The procedure is similar to above, additionally NRST must be connected to GND du
 #### Additional configuration
 `SetOption34 2`
 
-_optional/recommended_
+#### Optional/recommended configuration
+
 `LedState 0` (To only use the green LED for wifi/mqtt connectivity.)
