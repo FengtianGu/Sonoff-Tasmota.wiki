@@ -48,6 +48,8 @@ _Hint: If power on/off works, but dimming doesn't, you probably haven't set the 
 
 ### Charging Essentials (from Costco)
 
+The CE dimmer uses TYWE1S module. And it uses U1TX (GPIO15) and U1RX (GPIO13) to communicate between ESP8266 and MCU, no other GPIO is used in this device.
+
 Product Links:
 
 https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Dimmer-Light-Switch%2c-2-pack.product.100417574.html
