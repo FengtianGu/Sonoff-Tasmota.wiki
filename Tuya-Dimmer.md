@@ -45,3 +45,15 @@ _Hint: If power on/off works, but dimming doesn't, you probably haven't set the 
 #### Optional/recommended configuration
 
 `LedState 0` (To only use the green LED for wifi/mqtt connectivity.)
+
+### Charging Essentials (from Costco)
+
+Product Links:
+
+https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Dimmer-Light-Switch%2c-2-pack.product.100417574.html
+
+#### Flashing and GPIO Pins
+
+![tywe1s](https://user-images.githubusercontent.com/34905120/47533504-f524a380-d881-11e8-9b23-61c20074b06f.png)
+
+![CE Dimmer](https://user-images.githubusercontent.com/34905120/47618033-a30f9800-daa4-11e8-80b7-de041c57ab36.jpg)
