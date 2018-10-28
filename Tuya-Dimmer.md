@@ -57,3 +57,7 @@ https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Dimmer-Light-Switch%2c-2-pack.pr
 ![tywe1s](https://user-images.githubusercontent.com/34905120/47533504-f524a380-d881-11e8-9b23-61c20074b06f.png)
 
 ![CE Dimmer](https://user-images.githubusercontent.com/34905120/47618033-a30f9800-daa4-11e8-80b7-de041c57ab36.jpg)
+
+#### Additional configuration
+SetOption34 3
+![Settings](https://user-images.githubusercontent.com/34905120/47618112-9dff1880-daa5-11e8-919d-37bcf718a941.jpg)
