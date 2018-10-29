@@ -4,8 +4,6 @@ Alexa is a virtual assistance developed by Amazon. It's capable of recognizing v
 
 # How can I connect Sonoff devices to Alexa
 
-Right now Alexa isn't compatible with Sonoff Tasmota by itself. This is due to integrating with Alexa requires developing and creating a skill and also servers accessing to devices remotely. 
-
 At [Yeti](https://getyeti.co) we decided to add Tasmota devices as a supported brand. It's true that we still have a lot of work to do in order to improve the integration but, right now, it's useful for many users (That's what they reported) [See how to integrate Tasmota devices with Yeti](https://getyeti.co/posts/controlling-your-sonoff-tasmota-with-yeti)
 
 Recently, we released a [premium version of Yeti](https://getyeti.co/premium) This premium version open users to use Alexa capabilities to run charms they created in the app and then command Sonoff Tasmota devices.
