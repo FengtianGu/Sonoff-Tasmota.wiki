@@ -9,6 +9,10 @@
 
 ![Wirering BME280 with Sonoff BASIC](https://raw.githubusercontent.com/wasi54/MySonoff/master/DSCN4108.JPG)
 
+NOTE:   
+YOU NEED TO DISABLE SERIAL LOG COMPLETLY TO ALLOW SENSORS ON TX/RX PINS
+
+
 On Tasmota web interface go to „Configuration->Configure Module“ and set
 
 ![GPIO setting](https://raw.githubusercontent.com/wasi54/MySonoff/master/BME280-Tasmota-GPIO-Setting.png)
