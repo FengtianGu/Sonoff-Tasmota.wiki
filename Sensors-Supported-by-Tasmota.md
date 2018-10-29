@@ -11,7 +11,7 @@ on Tasmota and report it, please. Then we will look into it and add it.
 Link: [Tasmota Supported Sensors v1.0.0.5.xlsx](https://github.com/mike2nl/sensors/raw/master/documents/Tasmota_Supported_Sensors_v1.0.0.5.xlsx)
 
 - Word document with sensor images and possible with some extra information about wiring and/or 
-how to handle sesnors.
+how to handle sensors.
 
 Link: ... (TBD)
 
