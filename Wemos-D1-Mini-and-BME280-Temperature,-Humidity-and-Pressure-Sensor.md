@@ -14,11 +14,8 @@ _Note: before the BME280 can be used with Tasmota, make sure it's enabled. To en
 
 ***
 
-Since 2018-10-29 v6.1.2.21 you can use multiple BMP Sensors ([pr#4195](https://github.com/arendst/Sonoff-Tasmota/pull/4195))   
-(changes may coming up)
-```
-#define USE_BMP2X    // Enable BMP085/BMP180/BMP280/BME280 sensor (I2C address both 0x76 or 0x77) (+???k code)
-```
+Since 2018-10-29 v6.1.2.21 you can use multiple BMP Sensors ([9d981d8](https://github.com/arendst/Sonoff-Tasmota/commit/9d981d83e4dd01376f0b20ac5408bc7470c11600))   
+
 Limit is 2 BMP Sensors and you HAVE TO change the address of one sensor.   
 Than connect your Sensor SCL and SDA parallel to the device.  
 BME280 address change example:  
