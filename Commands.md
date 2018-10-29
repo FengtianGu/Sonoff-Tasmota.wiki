@@ -659,6 +659,7 @@ SetOption35 | 0..255         | Set mDNS startup delay from 0 to 255 seconds
 SetOption50 |                | Same as Timers
 SetOption51 |                | Enable to view extra pins for ESP8285 in Module Config (Do not use this on ESP8266 devices)
 SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
+SetOption53 |                | (6.3.0) Enable display of hostname and ip address in Gui
 
 
 ### Logging
