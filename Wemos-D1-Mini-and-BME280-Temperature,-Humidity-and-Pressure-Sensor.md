@@ -11,6 +11,22 @@ _Note: before the BME280 can be used with Tasmota, make sure it's enabled. To en
 #define USE_BMP   // Add I2C code for BMP085/BMP180/BMP280/BME280 sensor (+4k code)
 ```
 
+
+***
+
+Since 2018-10-29 v6.1.2.21 you can use multiple BMP Sensors ([pr#4195](https://github.com/arendst/Sonoff-Tasmota/pull/4195))   
+(changes may coming up)
+```
+#define USE_BMP2X    // Enable BMP085/BMP180/BMP280/BME280 sensor (I2C address both 0x76 or 0x77) (+???k code)
+```
+Limit is 2 BMP Sensors and you HAVE TO change the address of one sensor.   
+Than connect your Sensor SCL and SDA parallel to the device.  
+BME280 address change example:  
+<img title="bme280-2nd-address" src="https://user-images.githubusercontent.com/14855001/47621417-e3e4cc80-daf7-11e8-848b-aed744456fc0.png" width="150" height="auto">
+ 
+
+***
+
 ### Connecting the BME280 to a Wemos Mini D1
 
 | Wemos   | BME280 |
@@ -38,3 +54,5 @@ In the Configuration -> Configure Module page, select the following:
 After reboot of the device the displays temperature, humidity and pressure measured by the BME280.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_bme280_main_marked.jpg" width=300>
+<img src="https://user-images.githubusercontent.com/14855001/47621410-cd3e7580-daf7-11e8-91c4-a0db5bc87df5.png" width=300>
+<img src="https://user-images.githubusercontent.com/14855001/47621426-fa8b2380-daf7-11e8-8e47-37c76b0c7691.png" width=300>
