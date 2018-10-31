@@ -14,6 +14,12 @@ Oittm - https://www.amazon.com/gp/product/B07D127YL5
 
 Moes - https://www.amazon.com/gp/product/B07DRG19S6
 
+### Pics
+
+![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_0788.JPG)
+![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_1946.JPG)
+![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_4881.JPG)
+![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_8149.JPG)
 
 #### Flashing and GPIO Pins
 
