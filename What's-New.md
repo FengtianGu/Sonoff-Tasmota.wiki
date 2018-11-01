@@ -1,3 +1,9 @@
+### 20181030 - 6.3.0 - Release
+See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.3.0)
+
+### 20180905 - 6.2.1 - Release
+See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.2.1)
+
 ### 20180706 - 6.1.0 - Release
 This release expands the rule functionality with:
 - commands like ``Add``, ``Sub``, ``Mult`` and ``Scale`` allowing floating point arithmetic on sensor data.
