@@ -5,4 +5,4 @@ Because tasmota seems to have broken github's network page, it's very difficult 
 
 e.g. 
 
-[**btsimonh/Sonoff-Tasmota**](https://github.com/btsimonh/Sonoff-Tasmota/tree/esp32-dev-firsttest) - builds in platform.io on 2018-11-04
+[**btsimonh/Sonoff-Tasmota**](https://github.com/btsimonh/Sonoff-Tasmota/tree/esp32-dev-firsttest) - branch builds in platform.io on 2018-11-04
