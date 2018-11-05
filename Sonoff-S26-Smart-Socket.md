@@ -31,6 +31,17 @@ J2 - GND
 
 The blue LED should NOT be blinking when in Flash mode.
 
+## Storage/Memory
+
+Running Tasmota 6.1.1 the unit reports:
+
+|    Flash Size      | 1024kB |
+|--------------------|--------|
+| Program Flash Size | 1024kB |
+| Program Size       | 536kB  |
+| Free Program Space | 464kB  |
+| Free Memory        |  16kB  |
+
 ## More information
 
 See issue [#2808](https://github.com/arendst/Sonoff-Tasmota/issues/2808) for user information
