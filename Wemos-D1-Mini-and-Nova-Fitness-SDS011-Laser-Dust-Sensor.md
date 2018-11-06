@@ -23,11 +23,13 @@ See [Nova Fitness SDS011 PM2.5 PM10 Laser Dust Feinstaub Sensor](https://inovafi
 |GND   |GND   |
 |5V   |5V   |
 |RX (gpio03)   |TX   |
+|TX (gpio01)   |RX   |
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 1. **Module Type : 18 Generic**
-2. **RX (GPIO03 : 66 SDS0X1**
+2. **RX (GPIO03) Serial In : 101 SDS0X1 Tx**
+3. **TX (GPIO01) Serial Out : 70 SDS0X1 Rx**
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sds0x1_config_marked.jpg" width=300>
 
