@@ -31,6 +31,8 @@ In the Configuration -> Configure Module page, select the following:
 2. **RX (GPIO03) Serial In : 101 SDS0X1 Tx**
 3. **TX (GPIO01) Serial Out : 70 SDS0X1 Rx**
 
+_Readings are performed every 5 minutes (hardcoded value)._
+
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_sds0x1_config_marked.jpg" width=300>
 
 ### Tasmota Main
