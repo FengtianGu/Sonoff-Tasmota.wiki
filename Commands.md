@@ -639,7 +639,7 @@ SetOption20 | 1 / on         | Enable changing Dimmer value without turning powe
 SetOption21 | 1 / on         | Enable reporting Energy usage while power off
 SetOption22 |                | Reserved
 SetOption23 |                | Reserved
-SetOption24 | 0 / off        | (default) Set to 1 to display pressure unit as mmHg instead of hPa
+SetOption24 | 0 / off        | (default) 0 to show pressure in hPa, 1 to show pressure in mmHg
 SetOption25 |                | Reserved
 SetOption26 | 0 / off        | (default) Keep using POWER without postfix for single power devices
 SetOption26 | 1 / on         | Add postfix to all POWER messages
