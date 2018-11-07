@@ -1,0 +1,1 @@
+this is a clone of [BlitzWolf-SHP2](https://github.com/arendst/Sonoff-Tasmota/wiki/BlitzWolf-SHP2)
