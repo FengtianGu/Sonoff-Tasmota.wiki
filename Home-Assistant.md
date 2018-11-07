@@ -486,14 +486,18 @@ light:
       payload_available: "Online"
       payload_not_available: "Offline"
       optimistic: false
-      brightness_state_topic: "stat/led/Dimmer"
+      brightness_state_topic: "stat/led/RESULT"
       brightness_command_topic: "cmnd/led/Dimmer"
       brightness_value_template: "{{ value_json.Dimmer }}"
       brightness_scale: 100      
-      rgb_state_topic: "stat/led/Color"
+      rgb_state_topic: "stat/led/RESULT"
+      rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
       rgb_command_topic: "cmnd/led/Color2"
       rgb_command_mode: hex
       rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+      hs_state_topic: "stat/led/RESULT"
+      hs_command_topic: "cmnd/led/HsbColor"
+      hs_value_template: "{{ value_json.HSBColor | string | replace(',',' ') | truncate(8,false,'',0)  | replace(' ',',') }}"
       effect_state_topic: "stat/led/Scheme"
       effect_command_topic: "cmnd/led/Scheme"
       effect_value_template: "{{ value_json.Scheme }}"
