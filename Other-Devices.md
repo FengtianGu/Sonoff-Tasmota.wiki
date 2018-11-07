@@ -25,4 +25,4 @@
 - [Xenon SM-SW102-2 two-relay light switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Xenon-SM-SW102-2-two-relay-light-switch)
 - [meross MSS425 Smart Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/meross-MSS425)
 - [Martin Jerry MJ-SD01 Smart Dimmer](https://github.com/arendst/Sonoff-Tasmota/wiki/Martin-Jerry-MJ-SD01)
-- [Goland SP1](https://github.com/arendst/Sonoff-Tasmota/wiki/Goland-SP1)
+- [Gosund SP1](https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1)
