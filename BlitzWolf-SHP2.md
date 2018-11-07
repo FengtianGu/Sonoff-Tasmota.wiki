@@ -59,7 +59,7 @@ switch:
     command_topic: "cmnd/blitzwolf/POWER"
     payload_on: "ON"
     payload_off: "OFF"
-    retain: true
+    retain: false
   
 sensor:
   - platform: mqtt
