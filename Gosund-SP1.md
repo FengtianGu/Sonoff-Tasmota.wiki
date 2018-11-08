@@ -6,4 +6,4 @@ For more pictures see: https://www.bastelbunker.de/gosund-sp1-mit-tasmota/
 
 # Known Issue
 
-There is a newer hardware revision (v2.3) which is currently not supported out of the box. See https://github.com/arendst/Sonoff-Tasmota/issues/4297
+There is a newer hardware revision (v2.3) which is currently not supported out of the box. See https://github.com/arendst/Sonoff-Tasmota/issues/4297 -- Should be fixed: see latest development release.
