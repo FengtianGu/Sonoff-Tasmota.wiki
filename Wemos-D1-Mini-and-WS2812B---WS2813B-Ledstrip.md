@@ -1,5 +1,6 @@
 ## WS2813B versus WS2812B
-The newer version of ws2812b is the ws2813b, which has dual signal lines to prevent a led failure also consecutive leds fail. 
+The newer version of ws2812b is the ws2813b, which has dual signal lines to prevent a led failure also consecutive leds fail.
+
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/ws2813-vs-ws2812.png" width="500">
 
 ## Wemos D1 Mini - WS2813B schematic
