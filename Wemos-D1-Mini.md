@@ -61,6 +61,8 @@ Below a list of devices supported by Tasmota and Wemos
 
 - [Wemos D1 Mini and WS2812B RGB Shield](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-WS2812B-RGB-Shield)
 
+- [Wemos D1 Mini and WS2812B/WS2813B Ledstrip](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip)
+
 - [Wemos D1 Mini and VEML6070 UV Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-VEML6070-UV-Sensor)
 
 - [Wemos D1 Mini and BME280 Temperature, Humidity and Pressure Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor)
