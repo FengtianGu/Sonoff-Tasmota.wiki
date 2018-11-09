@@ -72,3 +72,17 @@ Below a list of devices supported by Tasmota and Wemos
 - [Wemos D1 Mini and Nova Fitness SDS011 Laser Dust Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor)
 
 - [Wemos D1 Mini and MH-Z19B CO2 Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
+
+- [Wemos D1 Mini and MPR121 I2C Proximity Capacitive Touch Sensor Controller](https://github.com/arendst/Sonoff-Tasmota/wiki/MPR121)
+
+- [Wemos D1 Mini and LM75AD I2C Temperature Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/LM75AD)
+
+- [Wemos D1 Mini and Broadcom Avago APDS-9960 Ambient Light and RGB Color Sensing, Proximity Sensing and Gesture Detection Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/APDS-9960)
+
+- [Wemos D1 Mini and Microchip MCP23008 / MCP23017 I2C GP INPUT](https://github.com/arendst/Sonoff-Tasmota/wiki/MCP23008-MCP23017)
+
+- [Wemos D1 Mini and RDM6300](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-RDM6300)
+
+- [Wemos D1 Mini and PCA9685: 16-channel, 12-bit PWM I²C-bus LED controller](https://github.com/arendst/Sonoff-Tasmota/wiki/PCA9685)
+
+- [Wemos D1 Mini and DS3231 External RTC](https://github.com/arendst/Sonoff-Tasmota/wiki/DS3231---External-RTC)
