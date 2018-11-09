@@ -10,7 +10,7 @@ RCWL-0516 microwave radar sensor module Human body induction switch module Intel
 4. block time, distance adjustable
 5. output 3.3V power supply
 
-See [RCWL-0516 Microwave Radar Sensor](https://ita.ovh/files/rcwl-0516.pdf) for more information.
+See [RCWL-0516 Microwave Radar Sensor](https://ita.ovh/files/rcwl-0516.pdf) and [Github RCWL-0516](https://github.com/jdesbonnet/RCWL-0516) for more information.
 
 Buy example: [RCWL 0516 Microwave Radar Sensor](https://aliexpress.com/item/RCWL-0516-microwave-radar-sensor-module-Human-body-induction-switch-module-Intelligent-sensor/32816228153.html)
 
