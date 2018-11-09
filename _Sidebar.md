@@ -65,6 +65,7 @@
     - [**DHT22 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
     - [**DHT11 Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
     - [**HC-SR501**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor)
+    - [**AM312**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor)
     - [**RCWL 0516**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
     - [**TSL2561**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
     - [**BH1750**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BH1750-Luminosity-Sensor)
