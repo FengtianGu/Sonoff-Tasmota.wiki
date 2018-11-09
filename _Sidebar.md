@@ -69,6 +69,7 @@
     - [**TSL2561**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
     - [**BH1750**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BH1750-Luminosity-Sensor)
     - [**WS2812B Shield**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-WS2812B-RGB-Shield)
+    - [**WS2812B/WS2813B Ledstrip**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip)
     - [**VEML6070**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-VEML6070-UV-Sensor)
     - [**BME280**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor)
     - [**BME680**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor)
