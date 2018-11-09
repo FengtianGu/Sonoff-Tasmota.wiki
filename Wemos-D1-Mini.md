@@ -53,6 +53,8 @@ Below a list of devices supported by Tasmota and Wemos
 
 - [Wemos D1 Mini and HC-SR501 PIR Motion Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor)
 
+- [Wemos D1 Mini and AM312 PIR Motion Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor)
+
 - [Wemos D1 Mini and RCWL 0516 Microwave Radar Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
 
 - [Wemos D1 Mini and TSL2561 Luminosity Sensor](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
