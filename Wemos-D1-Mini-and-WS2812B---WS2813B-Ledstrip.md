@@ -7,7 +7,9 @@ The newer version of ws2812b is the ws2813b, which has dual signal lines to prev
 Below the schematics to connect a Wemos to a WS2813B via a PNP emitter-follower.
 
 "_In order to prevent damage to the ESP GPIO pin.  It’s very easy to isolate your ESP8266 from the WS2813 5v supply voltage and provide a low impedance drive for the WS2813 bus at the same time, using a cheap, PNP transistor in emitter-follower configuration.  An emitter-follower is a non-inverting buffer, which provides a medium to high impedance on it’s input (so it doesn’t place any significant load on the GPIO pin) and presents a low impedance output (meaning it can drive more current than the ESP GPIO pin can alone). PNP Emitter Follower  Unlike the more traditional common-emitter transistor circuit, the emitter follower doesn’t amplify the input signal at all; in this circuit it is acting as a switch, but while the output from the GPIO is switching between 0v and 3v3, the output of the emitter-follower is switching between 0v and 5v.  Thus this simple circuit not only protects your ESP from damage, but also provides the correct voltage swing for the WS2812 data bus, too.  Almost any common, small-signal PNP transistor (2N3906, BC560) will work in this configuration; specific type is not too critical._" ~ [source](https://esp8266hints.wordpress.com/2018/04/14/driving-ws2812-led-strips-with-the-esp8266/)
- 
+
+_note: connect the ledstrip from both sides to the power supply_
+
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_ws2813b_schematic.png">
 
 ### Bill of materials
