@@ -497,7 +497,7 @@ light:
       rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
       hs_state_topic: "stat/led/RESULT"
       hs_command_topic: "cmnd/led/HsbColor"
-      hs_value_template: "{{ value_json.HSBColor | string | replace(',',' ') | truncate(8,false,'',0)  | replace(' ',',') }}"
+      hs_value_template: "{{ value_json.HSBColor.rsplit(',', 1)[0] }}"
       effect_state_topic: "stat/led/Scheme"
       effect_command_topic: "cmnd/led/Scheme"
       effect_value_template: "{{ value_json.Scheme }}"
