@@ -96,4 +96,5 @@ sensor:
 ## Known Issue
 There is a [newer hardware revision (v2.3)](https://github.com/arendst/Sonoff-Tasmota/issues/4303) which is **currently** not supported out of the box. It is flashable but not working correctly. 
 Should be fixed: See #4297 and latest development release. 
+
 (UPDATE: It seems configuring the module as _Teckin_ instead of _BlitzWolf SHP2_ works for this hardware revision. => needs validation.)
