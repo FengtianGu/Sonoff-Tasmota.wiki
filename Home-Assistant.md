@@ -162,11 +162,17 @@ sensor:
     state_topic: "tele/sonoff/SENSOR"
     value_template: "{{ value_json['DHT22'].Temperature }}"
     unit_of_measurement: "°C"
+    availability_topic: "tele/sonoff/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
   - platform: mqtt
     name: "Tele Humidity"
     state_topic: "tele/sonoff/SENSOR"
     value_template: "{{ value_json['DHT22'].Humidity }}"
     unit_of_measurement: "%"
+    availability_topic: "tele/sonoff/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
 ```
 This periodic interval can be changed using the ``TelePeriod`` command (see the wiki for the MQTT commands).
 
