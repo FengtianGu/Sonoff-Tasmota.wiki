@@ -26,3 +26,4 @@
 - [meross MSS425 Smart Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/meross-MSS425)
 - [Martin Jerry MJ-SD01 Smart Dimmer](https://github.com/arendst/Sonoff-Tasmota/wiki/Martin-Jerry-MJ-SD01)
 - [Gosund SP1](https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1)
+- [CNSKOU / CNSANKOU wall switches (Chinese Sonoff clones)](https://github.com/arendst/Sonoff-Tasmota/wiki/CNSKOU---CNSANKOU-wall-switches)
