@@ -4,6 +4,16 @@ This is a clone of [BlitzWolf-SHP2](https://github.com/arendst/Sonoff-Tasmota/wi
 
 For more pictures see: https://www.bastelbunker.de/gosund-sp1-mit-tasmota/
 
+# Calibration 
+
+if you have another (better) volt and power meter: in the web-interface -- console:
+Enter the (correct) reading with the following commands should increase the precision
+ 
+* VoltageSet [Volt]
+* PowerSet [Watt]
+
+You can use any consumer eg. a lamp or a pressing iron.
+
 # New Hardware Revision
 
 There is a newer hardware revision (v2.3) which is currently not supported out of the box. See https://github.com/arendst/Sonoff-Tasmota/issues/4297 -- Should be fixed: see latest development release.
