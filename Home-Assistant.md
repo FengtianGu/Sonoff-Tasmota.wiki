@@ -214,6 +214,21 @@ sensor:
     unit_of_measurement: "hPa"
 ```
 
+## WiFI RSSI Signal Strength
+
+Display the WiFi signal strength published from each telemetry message (default time is every 300 seconds).  Change the two topics below to your Tasmota device name.  It may not immediately show on your Home Assistant panel until the next telemetry message is published.
+
+```yaml
+  - platform: mqtt
+    state_topic: "tele/SNF-Washer/STATE"
+    name: "Washer Signal"
+    unit_of_measurement: "%"
+    value_template: "{{value_json['Wifi'].RSSI }}"
+    availability_topic: "tele/SNF-Washer/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+```
+
 ## Sonoff Pow Energy sensors
 
 ### Periodical updates
