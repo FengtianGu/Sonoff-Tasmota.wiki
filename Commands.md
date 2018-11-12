@@ -435,7 +435,7 @@ WebPassword      |             | Show current web server Admin password for user
 WebPassword      | 0           | Disable use of password
 WebPassword      | 1           | Reset password to value in `user_config.h` (`WEB_PASSWORD`)
 WebPassword      | \<pwd\>     | Set web server Admin password for user `WEB_USERNAME` (32 chars max)
-WebSend          | [\<host\>] \<command\> | Send command to host where host is hostname or IP address
+WebSend          | [\<host\>] \<command\> | Send command to host where host is hostname or IP address. If command start with a \\ it will be used as a link
 WebSend          | [\<host\>:\<port\>] \<command\> | Send command to host where host is hostname or IP address
 WebSend          | [\<host\>,\<user\>:\<password\>] \<command\> | Send command to host where host is hostname or IP address
 WebSend          | [\<host\>:\<port\>,\<user\>:\<password\>] \<command\> | Send command to host where host is hostname or IP address
