@@ -85,7 +85,7 @@ Defines => USE_SOFTSPI, USE_DISPLAY_EPAPER29, USE_DISPLAY_EPAPER42
 ## Hardware connections:
 
 I2C displays are connected in the usual manner and defined via tasmota pin selection.
-The I2C Adress must be given by `DisplayAdress XX`, e.g. 60, and the model set with `DisplayModel`
+The I2C Adress must be given by `DisplayAddress XX`, e.g. 60, and the model set with `DisplayModel`
 ,e.g. 2 for SSD1306.
 To permanently turn the display on set `DisplayDimmer 100`.
 Display rotation can be permanently set using `DisplayRotate X` (0-3).
