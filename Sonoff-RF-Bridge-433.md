@@ -18,7 +18,7 @@ As always, you need to access the serial interface. The **four serial pins** (3V
 
 Move the switch towards the 5-pin header, keep the button on the edge pressed and connect the serial programmer.
 
-After programming make sure to move the switch away from the 5-pin header to restore connection to the RF microcontroller.
+After programming make sure to move the switch away from the 5-pin header to restore connection to the RF microcontroller. Select module Sonoff Bridge!!!
 
 ## Operation
 
