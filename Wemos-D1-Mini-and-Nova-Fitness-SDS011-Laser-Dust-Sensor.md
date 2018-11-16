@@ -22,14 +22,14 @@ See [Nova Fitness SDS011 PM2.5 PM10 Laser Dust Feinstaub Sensor](https://inovafi
 |---|---|
 |GND   |GND   |
 |5V   |5V   |
-|RX (gpio03)   |TX   |
 |TX (gpio01)   |RX   |
+|RX (gpio03)   |TX   |
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
 1. **Module Type : 18 Generic**
-2. **RX (GPIO03) Serial In : 101 SDS0X1 Tx**
-3. **TX (GPIO01) Serial Out : 70 SDS0X1 Rx**
+2. **TX (GPIO01) Serial Out : 101 SDS0X1 Tx**
+3. **RX (GPIO03) Serial In : 70 SDS0X1 Rx**
 
 _Readings are performed every teleperiod seconds (Tasmota Default is 300 seconds = 5 min)._
 
