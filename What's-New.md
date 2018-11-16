@@ -1,5 +1,5 @@
 ### 20181105 - 6.3.0.3
-Swap TasmotaSerial hardware serial detection started  with TasmotaSerial v2.2.0. While keeping the hardware unchanged the Rx and Tx configuration parameters need to be reconfigured swapped to align TasmotaSerial single wire to two wire use. 
+TasmotaSerial hardware serial detection is swapped started with TasmotaSerial v2.2.0. While keeping the hardware connection unchanged the Rx and Tx configuration parameters need to be reconfigured swapped to align TasmotaSerial single wire to two wire use. 
 
 The following configuration will select Hardware Serial and will disable **user serial input**, SerialLog and force a sensor specific baudrate.
 
