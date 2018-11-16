@@ -1,3 +1,8 @@
+### 20181105 - 6.3.0.3
+Swap TasmotaSerial hardware serial detection started  with TasmotaSerial v2.2.0. While keeping the hardware unchanged the Rx and Tx configuration parameters need to be reconfigured swapped to align TasmotaSerial single wire to two wire use. For a PZem004T the correct hardware serial configuration is now:
+- **GPIO1** Serial Out  62 PZEM0XX Tx
+- **GPIO3** Serial In   63 PZEM004 Rx
+
 ### 20181030 - 6.3.0 - Release
 See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.3.0)
 
