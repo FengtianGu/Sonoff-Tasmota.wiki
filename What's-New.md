@@ -1,9 +1,21 @@
 ### 20181105 - 6.3.0.3
 Swap TasmotaSerial hardware serial detection started  with TasmotaSerial v2.2.0. While keeping the hardware unchanged the Rx and Tx configuration parameters need to be reconfigured swapped to align TasmotaSerial single wire to two wire use. 
 
-As example for a Pzem004T the correct hardware serial configuration is now:
-- **GPIO1** Serial Out  62 PZEM0XX Tx
-- **GPIO3** Serial In   63 PZEM004 Rx
+The following configuration will select Hardware Serial and will disable **user serial input**, SerialLog and force a sensor specific baudrate.
+
+Sensor       | GPIO1 (Tx)     | GPIO3 (Rx)     | Baudrate
+-------------|----------------|----------------|---------
+MHZ19(B)     | 60 MHZ Tx      | 61 MHZ Rx      | 9600
+PZEM004T     | 62 PZEM0XX Tx  | 63 PZEM004 Rx  | 9600
+SenseAir     | 64 SAir Tx     | 65 SAir Rx     | 9600
+PMS5003      | 69 PMS5003     | 00 None        | 9600
+NovaSds      | 101 SDS0X1 Tx  | 70 SDS0X1 Rx   | 9600
+SDM120       | 75 SDM120 Tx   | 76 SDM120 Rx   | 9600
+SDM630       | 77 SDM120 Tx   | 78 SDM120 Rx   | 9600
+PZEM014/016  | 62 PZEM0XX Tx  | 98 PZEM016 Rx  | 9600
+PZEM003/017  | 62 PZEM0XX Tx  | 99 PZEM017 Rx  | 9600
+MP3 Player   | 00 None        | 100 MP3 Player | 9600
+Tuya Dimmer  | 107 Tuya Tx    | 108 Tuya Rx    | 9600
 
 ### 20181030 - 6.3.0 - Release
 See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.3.0)
