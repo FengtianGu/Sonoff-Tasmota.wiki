@@ -1,6 +1,6 @@
 # FUTURE CAPABILITY
 
-**The functionality described here is expected to be merged from https://github.com/arendst/Sonoff-Tasmota/pull/3472**
+**The functionality described here is expected to be merged from https://github.com/arendst/Sonoff-Tasmota/pull/3748**
 
 The DisplayText command is used to display text as well as graphics and graphs on LCD, OLED and ePaper
 displays attached to tasmota. The command argument is a string that is by default printed on the screen
