@@ -29,4 +29,4 @@
 - [Gosund SP1](https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1)
 - [CNSKOU / CNSANKOU wall switches](https://github.com/arendst/Sonoff-Tasmota/wiki/CNSKOU---CNSANKOU-wall-switches) - Chinese Sonoff T1 clones
 - [SWB1 Wi-Fi Smart Power Strip](SWB1-Smart-Power-Strip)
-- [SK03 Outdoor Plug with Power Monitoring](https://github.com/arendst/Sonoff-Tasmota/wiki/SK-03-Outdoor-Smart-Plug-w--Power-Monitoring-(HLW8012-&-Tuya-Module))
+- [SK03 Outdoor Plug with Power Monitoring](https://github.com/arendst/Sonoff-Tasmota/wiki/SK03-Outdoor-Smart-Plug-w--Power-Monitoring-(HLW8012-&-Tuya-Module))
