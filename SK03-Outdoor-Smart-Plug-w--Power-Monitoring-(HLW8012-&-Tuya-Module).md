@@ -34,6 +34,7 @@ Hold/Attach the GPIO0 wire/pin to ground during initial boot to flash. (TX pin t
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-4.png)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-5.png)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-6.png)
+![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/tasmota_example.JPG)
 
 
 
