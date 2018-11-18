@@ -33,6 +33,9 @@ Please note what version of the Shelly 1 you have (V1 or V2). The V2 user guide 
 # Shelly 2
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
 
+## [Note](https://www.facebook.com/groups/1686781668087857/permalink/1833508573415165/?comment_id=1835925196506836&reply_comment_id=1836026566496699&comment_tracking=%7B%22tn%22%3A%22R1%22%7D)
+Dimitar Dimitrov (Shelly's Facebook board moderator) - "You can order Shelly2 without glued shells. You can glue later."
+
 ## Serial Connection
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection.jpg" height="250" />
