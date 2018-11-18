@@ -338,7 +338,7 @@ SetOption12       | 1 / on     | Legacy save configuration in eeprom flash locat
 SetOption15       |            | Show current PWM control mode
 SetOption15       | 0 / off    | Allow Pwm command control
 SetOption15       | 1 / on     | (default) Disable Pwm command and allow control by Dimmer or Color commands
-SetOption36       | 50         | (default) 0..255 milliseconds to tune main loop dynamic delay
+SetOption36       | 0..255     | (6.3.0.10) Set main loop delay in milliseconds for background tasks (50 = default)
 SetOption52       | 1 / on     | (6.2.1.2) Append time offset from UTC to JSON messages
 Sleep             |            | Show current sleep state as 0 (Off) or duration of up to 250 mSec
 Sleep             | 0 / off    | (default) Turn sleep off
