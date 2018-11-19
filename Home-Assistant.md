@@ -132,6 +132,39 @@ Edit `automations.yaml` and add:
         topic: "cmnd/sonoffs/power4"
         payload: ""
 ```
+
+## View the firmware version number of all your Tasmota devices
+
+Put one sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
+
+```
+sensor:
+  - platform: mqtt
+    name: "S20_Rock"
+    state_topic: "stat/S20Beta/STATUS2"
+    value_template: "{{value_json['StatusFWR'].Version }}"
+    qos: 0
+    availability_topic: "tele/S20Beta/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+```
+
+An automation is required to push the status 2 command.  One example is during an automation at Home Assistant startup which you can easily trigger again via the GUI manually.  
+
+This automation posts to the default "sonoffs" group topic.  Each device will send back their status 2 message along with the states of the relays.
+
+```
+- alias: "Tasmota state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/backlog"
+        payload: "status 2;power1 ;power2 ;power3 ;power4 ;power5 "
+```
+
 ## Sync auto discovered devices including power state
 
 When you use a partially dynamic configured environment without a persistant broker you have the risk that the data is running out out of sync when services are restarted. Use this to get all your (auto discovered) devices in sync including power state again after a reboot of one of service . 
