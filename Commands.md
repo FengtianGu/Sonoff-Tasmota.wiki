@@ -1020,8 +1020,8 @@ See http://www.lirc.org/ for more info.
 |         |  `"Bits": 1..32`          | bits are the required number of data bits or for PANASONIC the address.
 |         |  `"Data": 0x1..0xFFFFFFFF}` | data is the data frame as 32 bit hexadecimal.
 |         |                           |
-| IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi>",`       | Send IR remote control data to Toshiba
-|         |  `"Power": <0/1>,`                         | or Mitsubishi HVAC
+| IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi/LG>",`       | Send IR remote control data to Toshiba, Mitsubishi or LG HVAC
+|         |  `"Power": <0/1>,`                         | 
 |         |  `"Mode": "<Hot/Cold/Dry/Auto>",`          |
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
 |         |  `"Temp": <17..30>}`                       |
