@@ -137,7 +137,7 @@ Edit `automations.yaml` and add:
 
 Put one sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
 
-```
+```yaml
 sensor:
   - platform: mqtt
     name: "S20_Rock"
@@ -153,7 +153,7 @@ An automation is required to push the status 2 command.  One example is during a
 
 This automation posts to the default "sonoffs" group topic.  Each device will send back their status 2 message along with the states of the relays.
 
-```
+```yaml
 - alias: "Tasmota state on HA start-up"
   trigger:
     platform: homeassistant
@@ -169,7 +169,7 @@ This automation posts to the default "sonoffs" group topic.  Each device will se
 
 When you use a partially dynamic configured environment without a persistant broker you have the risk that the data is running out out of sync when services are restarted. Use this to get all your (auto discovered) devices in sync including power state again after a reboot of one of service . 
 
-``` 
+```yaml
 - alias: "Power state on HA start-up"
   trigger:
     platform: homeassistant
