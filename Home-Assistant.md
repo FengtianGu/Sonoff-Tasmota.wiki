@@ -581,23 +581,12 @@ light:
 Here is some code that will display the IP address of you newly flashed ESP8266
 if you have to change PROJECT name in user_config.h you must also change the script topic has to match it.
 
-The script
-```yaml
- get_sonoff_ip:
-  alias: Get Sonoff New IP (sonoff)
-  sequence:
-  - data:
-      topic: cmnd/sonoff/ipaddress
-    service: mqtt.publish
-```
-topic: cmnd/_the PROJECT NAME_/ipaddress
-
-now the sensor
+The sensor
 ```yaml
   - platform: mqtt
-    name: "SonOff IP"
-    state_topic: 'stat/#'
-    value_template: "{{ value_json.IPAddress1.split(' ')[1].replace('(','').replace(')','') }}"
+    name: "Sonoff IP"
+    state_topic: 'tele/sonoff/INFO2'
+    value_template: "{{ value_json.IPAddress }}"
 ```
 Put it into a group
 ```yaml
@@ -605,14 +594,13 @@ Put it into a group
     name: "Sonoff Tasmota"
     control: hidden
     entities:
+      - switch.sonoff
       - sensor.sonoff_ip
-      - script.get_sonoff_ip
 ```
 restart HA 
 plug in your newly flashed ESP8266 
-Click EXECUTE (in the new group) and it will display the IP address in the "Sonoff IP" sensor, don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
+It will display the IP address in the "Sonoff IP" sensor, don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
 
-I run this on wemos and sonoff flash with tasmota and it has not let me down.
 
 
 ## RF Codes from Sonoff-Bridge
