@@ -433,6 +433,8 @@ Password\<x\>    | \<pwd\>     | Set APx Wifi password (64 chars max) and restar
 SSId / SSId\<x\> |             | Show APx current Wifi SSId
 SSId / SSId\<x\> | 1           | Reset APx Wifi SSId to `user_config.h` (`STA_SSID1` or `STA_SSID2`) and restart
 SSId / SSId\<x\> | \<ssid\>    | Set APx Wifi SSId (32 chars max) and restart
+SetOption56      |             | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
+SetOption57      |             | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
 WebPassword      |             | Show current web server Admin password for user `WEB_USERNAME`
 WebPassword      | 0           | Disable use of password
 WebPassword      | 1           | Reset password to value in `user_config.h` (`WEB_PASSWORD`)
@@ -660,6 +662,9 @@ SetOption51 |                | Enable to view extra pins for ESP8285 in Module C
 SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
 SetOption53 |                | (6.3.0) Enable display of hostname and ip address in Gui
 SetOption54 | 1 / on         | (6.3.0.4) Apply SetOption20 setting to commands from Tuya device
+SetOption55 |                | (6.3.0.7) Enable Hass short discovery messages as allowed by Hass 0.81
+SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
+SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
 
 
 ### Logging
