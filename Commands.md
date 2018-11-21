@@ -1012,6 +1012,7 @@ Using IRsend as documented below it is possible to send the same IR code in deci
 ```
 IRsend {"Protocol":"NEC","Bits":32,"Data":2170978686}
 IRsend {"Protocol":"NEC","Bits":32,"Data":0x8166817E}
+IRsend 0,926,844,958,832,1798,868,902,848,900,870,900,852,908,918,958,794,934,874,928,1738,934,856,1764
 ```
 See http://www.lirc.org/ for more info.
 
@@ -1028,7 +1029,7 @@ See http://www.lirc.org/ for more info.
 |         |                           |
 |         | \<frequency\>,\<rawdata1\>,\<rawdata2\>,.. | Send IR remote control as RAW command.
 |         |                           |
-| IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi/LG>",`       | Send IR remote control data to Toshiba, Mitsubishi or LG HVAC
+| IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi/LG/Fujitsu>",` | Send IR remote control data to Toshiba, Mitsubishi, LG or Fujitsu HVAC
 |         |  `"Power": <0/1>,`                         | 
 |         |  `"Mode": "<Hot/Cold/Dry/Auto>",`          |
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
