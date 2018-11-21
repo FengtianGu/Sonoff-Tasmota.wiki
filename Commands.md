@@ -665,6 +665,7 @@ SetOption54 | 1 / on         | (6.3.0.4) Apply SetOption20 setting to commands f
 SetOption55 |                | (6.3.0.7) Enable Hass short discovery messages as allowed by Hass 0.81
 SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
 SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
+SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
 
 
 ### Logging
@@ -1025,12 +1026,15 @@ See http://www.lirc.org/ for more info.
 |         |  `"Bits": 1..32`          | bits are the required number of data bits or for PANASONIC the address.
 |         |  `"Data": 0x1..0xFFFFFFFF}` | data is the data frame as 32 bit hexadecimal.
 |         |                           |
+|         | \<frequency\>,\<rawdata1\>,\<rawdata2\>,.. | Send IR remote control as RAW command.
+|         |                           |
 | IRhvac  | `{"Vendor": "<Toshiba/Mitsubishi/LG>",`       | Send IR remote control data to Toshiba, Mitsubishi or LG HVAC
 |         |  `"Power": <0/1>,`                         | 
 |         |  `"Mode": "<Hot/Cold/Dry/Auto>",`          |
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
 |         |  `"Temp": <17..30>}`                       |
 | SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
+| SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
 
 ### DFPlayer mini (MP3 Player)
 
