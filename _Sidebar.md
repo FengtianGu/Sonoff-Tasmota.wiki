@@ -84,6 +84,7 @@
    - [**RDM6300**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-RDM6300)
    - [**PCA9685 PWM Driver**](https://github.com/arendst/Sonoff-Tasmota/wiki/PCA9685)
    - [**DS3231 External RTC**](https://github.com/arendst/Sonoff-Tasmota/wiki/DS3231---External-RTC)
+   - [**MGC3130**](MGC3130)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
