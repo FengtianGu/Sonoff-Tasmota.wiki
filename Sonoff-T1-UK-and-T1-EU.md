@@ -240,3 +240,5 @@ All the flashing pins are in the front top right corner (sorry about covering th
 * Stock baud rate: 74880
 * Relay pin: 0
 
+UPDATE 3: 
+## EU Model of 3-button T1, received direct from Sonoff China 2018-11-10. New PCB layout without (reset) button 4. Can be flashed via SonOta without problems (Press button #1 for several seconds until the wifi appears). For hardwired flashing: GND, TXD, RXD, and 3.3V connectors are located on the back side of the new PCB, clearly labeled but not longer adjacent to each other.
