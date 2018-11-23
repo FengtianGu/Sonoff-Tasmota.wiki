@@ -30,6 +30,8 @@ So, I will summarize the process and needed adoptions based on the above blog, p
 -> add the line (at the bottom):
 `enable_uart=1`
 
+4. Reboot your Pi
+
 
 # Wire RaspberryPi:
 Connect GND, RX->TX and TX->RX as shown below.
