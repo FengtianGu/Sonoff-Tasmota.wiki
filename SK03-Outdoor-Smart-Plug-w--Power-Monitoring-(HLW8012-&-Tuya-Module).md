@@ -9,7 +9,7 @@ As of firmware 6.3.0.11, the SK03 is available for use in the module configurati
 Information regarding the standard soldering and pinouts for the TYWE3S module:
 
 ![tywe3s_3](https://user-images.githubusercontent.com/3240875/43324698-669affd6-917a-11e8-8e06-c800741bfb68.png)
-![chip_wires](https://user-images.githubusercontent.com/3240875/43324672-578ffcbc-917a-11e8-800c-f1d008ca3cf4.JPG)
+![chip_wires](https://raw.githubusercontent.com/digiblur/TuyaDimmer-Tasmota/master/SK03_Outdoor_Flashing_Pinout.jpg)
 
 ```
   { "SK03 Outdoor",   // Outdoor smart plug with power monitoring HLW8012 chip - https://www.amazon.com/gp/product/B07CG7MBPV
