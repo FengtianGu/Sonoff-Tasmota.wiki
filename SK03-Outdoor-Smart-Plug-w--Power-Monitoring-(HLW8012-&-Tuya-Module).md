@@ -4,7 +4,7 @@ Pull the four rubber pads off the bottom to expose the screws and the unit opens
 
 digiblurDIY did a livestream showing this device, soldering and flashing process (split in two videos): https://www.youtube.com/watch?v=C5_BqptJA_w  and https://www.youtube.com/watch?v=ca7P9TR9r68
 
-As of this initial Wiki posting, the device is not included in Tasmota, you'll need to add the template below and compile it.  A pull request will be done to Tasmota soon.
+As of firmware 6.3.0.11, the SK03 is available for use in the module configuration. 
 
 Information regarding the standard soldering and pinouts for the TYWE3S module:
 
