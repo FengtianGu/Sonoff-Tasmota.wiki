@@ -31,7 +31,6 @@ Information regarding the standard soldering and pinouts for the TYWE3S module:
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-3.jpg)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-4.png)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-5.png)
-![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/SK03-6.png)
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/tasmota_example.JPG)
 
 
