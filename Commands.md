@@ -84,6 +84,7 @@ The following command tables are available:
 - [Sonoff RF Bridge 433](#sonoff-rf-bridge-433)
 - [Domoticz](#domoticz)
 - [IR remote control](#irremote)
+- [DFPlayer mini (MP3 Player)](#DFPlayer mini (MP3 Player))
 
 ### Main
 
