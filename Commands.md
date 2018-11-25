@@ -84,7 +84,7 @@ The following command tables are available:
 - [Sonoff RF Bridge 433](#sonoff-rf-bridge-433)
 - [Domoticz](#domoticz)
 - [IR remote control](#irremote)
-- [DFPlayer mini](#DFPlayer-mini)
+- [MP3 Player](#mp3-player)
 
 ### Main
 
@@ -1038,7 +1038,7 @@ See http://www.lirc.org/ for more info.
 | SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
 | SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
 
-### DFPlayer mini (MP3 Player)
+### MP3 Player
 
 | Command | Payload                   | Description
 | --------|---------------------------|------------------------------------------------------
