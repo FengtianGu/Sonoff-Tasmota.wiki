@@ -1040,7 +1040,7 @@ See http://www.lirc.org/ for more info.
 
 ### MP3 Player
 
-The MP3 Player driver is based on the one from DF Robot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299). All MP3 Players with the same Serial Control Command structure can be used.
+The MP3 Player driver is based on the one from DF Robot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299). All MP3 Players with the identical Serial Control Command structure can be used.
 
 | Command | Payload                   | Description
 | --------|---------------------------|------------------------------------------------------
