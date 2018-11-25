@@ -1040,7 +1040,7 @@ See http://www.lirc.org/ for more info.
 
 ### MP3 Player
 
-This MP3 Player is based on the one from DF Robot. They named it DFPlayer mini
+This MP3 Player is based on the one from DF Robot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299).
 
 | Command | Payload                   | Description
 | --------|---------------------------|------------------------------------------------------
