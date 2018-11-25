@@ -14,4 +14,4 @@ White:
 * D7 GPIO13 = 36 PWM4
 
 Green:
-* D5 GPIO14 = 34 PWM
+* D5 GPIO14 = 34 PWM2
