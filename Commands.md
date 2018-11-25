@@ -1040,6 +1040,8 @@ See http://www.lirc.org/ for more info.
 
 ### MP3 Player
 
+This MP3 Player is based on the one from DF Robot. They named it DFPlayer mini
+
 | Command | Payload                   | Description
 | --------|---------------------------|------------------------------------------------------
 | MP3Track |    \<number\>             | Play Track <Number>
