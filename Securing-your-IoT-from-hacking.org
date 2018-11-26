@@ -128,4 +128,14 @@ At the TASMOTA configuration, you need to enable to use the TLS Version. This is
 openssl s_client -connect localhost:8883 < /dev/null 2>/dev/null | openssl x509 -fingerprint -noout -in /dev/stdin
 #+END_EXAMPLE
 
+*Note:* The openssl output will most likely be a Colon separated fingerprint
+#+BEGIN_EXAMPLE 
+A5:02:FF:13:99:9F:8B:39:8E:F1:83:4F:11:23:65:0B:32:36:FC:07
+#+END_EXAMPLE
+
+Tasmota requires the fingerprint expressed as 20 space separated bytes
+#+BEGIN_EXAMPLE 
+A5 02 FF 13 99 9F 8B 39 8E F1 83 4F 11 23 65 0B 32 36 FC 07
+#+END_EXAMPLE
+
 Note that when you create your certificate, you should make sure to set the CN field to the value of MQTT_HOST. Setting your CN to a domain name but your MQTT_HOST to an IP address will cause the signature verification on the sonoff to fail.
