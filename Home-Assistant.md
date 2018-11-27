@@ -2,6 +2,7 @@
 
 [Home Assistant](https://home-assistant.io/) (HA) is an open-source home automation platform running on Python 3.
 
+## Hass configuration - General
 Configure HA by editing the file ``configuration.yaml`` to be found in folder ``.homeassistant`` at first installation.
 
 After every change to the configuration file you'll need to restart HA to make it aware of the changes. On my Debian Linux system I perform the command ``systemctl restart home-assistant``.
@@ -19,7 +20,7 @@ In the examples shown the Sonoff-Tasmota parameters are set:
 - ``PowerRetain`` = 1
 - ``TelePeriod`` = 300
 
-## MQTT broker
+## Hass configuration - MQTT broker
 
 As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) based you will need to configure Home Assistant to connect to an MQTT broker. 
 
@@ -61,7 +62,154 @@ The `retain` option plays an important role in persisting states over restarts a
 
 An in depth explanation about MQTT `retain` is available [in this video](https://youtube.com/watch?v=31IyfM1gygo).
 
-## Switch
+## Add devices to Home assistant - Automatic discovery
+MQTT device discovery
+To ease Home Assistant (and Domoticz #1731 and newer) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
+
+Automatic discovery is currently supported - and recommended - for:
+- Relay (Switch)
+- Light (LED dimmer)
+- Sensors
+- Button
+
+By executing command `SetOption19 On` this feature is enabled and a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
+This means ni user interaction is needed to add the device to Home Assistant.
+
+To disable this feature and get rid of the retained message execute command SetOption19 Off and the homeassistant topic is removed from the MQTT server.
+This will also remove the device from Home Assistant.
+
+## Add devices to Home assistant - Manual
+Instead of relying on automatic discovery, devices can be manually added to Home Assistant
+
+### Tip: Sync auto discovered devices including power state
+
+When you use a partially dynamic configured environment without a persistant broker you have the risk that the data is running out out of sync when services are restarted. Use this to get all your (auto discovered) devices in sync including power state again after a reboot of one of service . 
+
+```yaml
+- alias: "Power state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/SetOption19"
+        payload: "1"
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/state"
+        payload: "" 
+```
+
+### Tip: Pull state on start-up without retain option
+
+Edit `automations.yaml` and add:
+```yaml
+- alias: "Power state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/power1"
+        payload: ""
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/power2"
+        payload: ""
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/Power3"
+        payload: "" 
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/power4"
+        payload: ""
+```
+
+### Tip: View the firmware version number of all your Tasmota devices
+
+Put one sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
+
+```yaml
+sensor:
+  - platform: mqtt
+    name: "S20_Rock"
+    state_topic: "stat/S20Beta/STATUS2"
+    value_template: "{{value_json['StatusFWR'].Version }}"
+    qos: 0
+    availability_topic: "tele/S20Beta/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+```
+
+An automation is required to push the status 2 command.  One example is during an automation at Home Assistant startup which you can easily trigger again via the GUI manually.  
+
+This automation posts to the default "sonoffs" group topic.  Each device will send back their status 2 message along with the states of the relays.
+
+```yaml
+- alias: "Tasmota state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/backlog"
+        payload: "status 2;power1 ;power2 ;power3 ;power4 ;power5 "
+```
+
+### Tip: Get the IP address of a newly flashed Sonoff (ESP8266)
+Here is some code that will display the IP address of you newly flashed ESP8266
+if you have to change PROJECT name in user_config.h you must also change the script topic has to match it.
+
+The script
+
+```yaml	
+ get_sonoff_ip:	
+  alias: Get Sonoff New IP (sonoff)	
+  sequence:	
+  - data:	
+      topic: cmnd/sonoff/ipaddress	
+    service: mqtt.publish	
+```	
+topic: cmnd/_the PROJECT NAME_/ipaddress	
+ now the sensor
+```yaml
+  - platform: mqtt
+    name: "SonOff IP"
+    state_topic: 'stat/sonoff/RESULT'
+    value_template: "{{ value_json.IPAddress1.split(' ')[1].replace('(','').replace(')','') }}"
+```
+Put it into a group
+```yaml
+  sonoff:
+    name: "Sonoff Tasmota"
+    control: hidden
+    entities:
+      - script.get_sonoff_ip
+      - sensor.sonoff_ip
+```
+restart HA 
+plug in your newly flashed ESP8266 Click EXECUTE (in the new group) and It will display the IP address in the "Sonoff IP" sensor, don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
+
+### Tip: WiFI RSSI Signal Strength
+
+Display the WiFi signal strength published from each telemetry message (default time is every 300 seconds).  Change the two topics below to your Tasmota device name.  It may not immediately show on your Home Assistant panel until the next telemetry message is published.
+
+```yaml
+  - platform: mqtt
+    state_topic: "tele/SNF-Washer/STATE"
+    name: "Washer Signal"
+    unit_of_measurement: "%"
+    value_template: "{{value_json['Wifi'].RSSI }}"
+    availability_topic: "tele/SNF-Washer/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+```
+
+### Switch
 
 Add the device as a switch to HA by updating the configuration file.
 ```yaml
@@ -94,100 +242,9 @@ https://home-assistant.io/components/switch.mqtt/
 
 https://home-assistant.io/components/light.mqtt/
 
-## Discovery
-MQTT device discovery
-To ease Home Assistant (and Domoticz #1731) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
+### DHT22 sensor
 
-By executing command ```SetOption19 On``` this feature is enabled and after a forced reboot a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is send containing parameters used by Home Assistant to configure a switch or a light.
-
-So no user interaction is needed on Home Assistant.
-
-If you manage to let Home Assistant execute a script after it's restart containing a MQTT command like cmnd/your_light/state it will also use the current state of Tasmota without the use of the retain flag so hated by me.
-
-To disable this feature and get rid of the retained message execute command SetOption19 Off and after a forced reboot the homeassistant topic should have been removed from the MQTT server.
-
-## Power state on start-up without retain option
-
-Edit `automations.yaml` and add:
-```yaml
-- alias: "Power state on HA start-up"
-  trigger:
-    platform: homeassistant
-    event: start
-  action:
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/power1"
-        payload: ""
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/power2"
-        payload: ""
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/Power3"
-        payload: "" 
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/power4"
-        payload: ""
-```
-
-## View the firmware version number of all your Tasmota devices
-
-Put one sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
-
-```yaml
-sensor:
-  - platform: mqtt
-    name: "S20_Rock"
-    state_topic: "stat/S20Beta/STATUS2"
-    value_template: "{{value_json['StatusFWR'].Version }}"
-    qos: 0
-    availability_topic: "tele/S20Beta/LWT"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-```
-
-An automation is required to push the status 2 command.  One example is during an automation at Home Assistant startup which you can easily trigger again via the GUI manually.  
-
-This automation posts to the default "sonoffs" group topic.  Each device will send back their status 2 message along with the states of the relays.
-
-```yaml
-- alias: "Tasmota state on HA start-up"
-  trigger:
-    platform: homeassistant
-    event: start
-  action:
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/backlog"
-        payload: "status 2;power1 ;power2 ;power3 ;power4 ;power5 "
-```
-
-## Sync auto discovered devices including power state
-
-When you use a partially dynamic configured environment without a persistant broker you have the risk that the data is running out out of sync when services are restarted. Use this to get all your (auto discovered) devices in sync including power state again after a reboot of one of service . 
-
-```yaml
-- alias: "Power state on HA start-up"
-  trigger:
-    platform: homeassistant
-    event: start
-  action:
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/SetOption19"
-        payload: "1"
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/state"
-        payload: "" 
-```
-
-## DHT22 sensor
-
-### Periodical updates
+#### Periodical updates
 
 A DHT22 Temperature and Humidity sensor connected to a Sonoff TH10 will send at ``TelePeriod`` intervals the following information to the MQTT broker:
 ```
@@ -215,7 +272,7 @@ sensor:
 ```
 This periodic interval can be changed using the ``TelePeriod`` command (see the wiki for the MQTT commands).
 
-### Manual updates
+#### Manual updates
 
 Another means of sensor information retrieval from Sonoff-Tasmota is using the status command ``Status 10`` or ``cmnd/sonoff/status 10``. This would result in a message like:
 ```
@@ -237,7 +294,7 @@ sensor:
 ```
 The Sonoff-Tasmota command could be initiated by a mosquitto mqtt pub command on ``mosquitto_pub -h localhost -t 'cmnd/sonoff/status' -m '10'``
 
-## HTU and BMP I2C sensors
+### HTU and BMP I2C sensors
 
 HTU21 and BMP280 sensors connected to ``sonoff2`` send messages like:
 ```
@@ -253,24 +310,9 @@ sensor:
     unit_of_measurement: "hPa"
 ```
 
-## WiFI RSSI Signal Strength
+### Sonoff Pow Energy sensors
 
-Display the WiFi signal strength published from each telemetry message (default time is every 300 seconds).  Change the two topics below to your Tasmota device name.  It may not immediately show on your Home Assistant panel until the next telemetry message is published.
-
-```yaml
-  - platform: mqtt
-    state_topic: "tele/SNF-Washer/STATE"
-    name: "Washer Signal"
-    unit_of_measurement: "%"
-    value_template: "{{value_json['Wifi'].RSSI }}"
-    availability_topic: "tele/SNF-Washer/LWT"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-```
-
-## Sonoff Pow Energy sensors
-
-### Periodical updates
+#### Periodical updates
 
 A Sonoff Pow device called ``pow1`` will periodically send the following message:
 ```
@@ -324,7 +366,7 @@ sensor:
   value_template: '{{ value_json["Current"] }}'
   unit_of_measurement: "A"
 ```
-### Manual updates
+#### Manual updates
 
 The manual message retrieved with command ``Status 8`` or ``cmnd/pow1/status 8`` will show:
 ```
@@ -339,50 +381,92 @@ sensor:
     value_template: "{{ value_json.StatusPWR.Factor }}"
 ```
 
-## MagicHome Led Controller 
+### RGB Lights
+#### AiLight
 
-Configure the module as "34 MagicHome" and form the Console run `SetOption15 1`.
+Configure the module as "AiLight".
 
 ```yaml
 light:
-- platform: mqtt
-  name: magic
-  state_topic: "stat/sonoff/RESULT"
-  command_topic: "cmnd/sonoff/POWER"
-  state_value_template: "{{ value_json.POWER }}"
-  brightness_state_topic: "stat/sonoff/RESULT"
-  brightness_command_topic: "cmnd/sonoff/Dimmer"
-  brightness_scale: 100
-  brightness_value_template: "{{ value_json.Dimmer }}"
-  white_value_state_topic: "stat/sonoff/RESULT"
-  white_value_command_topic: "cmnd/sonoff/Channel4"
-  white_value_scale: 100
-  white_value_template: "{{ value_json.Channel[3] }}"
-  rgb_command_topic: "cmnd/sonoff/Color"
-  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
-  rgb_state_topic: "stat/sonoff/RESULT"
-  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
-  effect_state_topic: "stat/sonoff/RESULT"
-  effect_command_topic: "cmnd/sonoff/Scheme"
-  effect_list:
-    - 0
-    - 1
-    - 2
-    - 3
-    - 4
-  retain: false
-  qos: 1
-  payload_on: "ON"
-  payload_off: "OFF"
+  - platform: mqtt
+    name: 'Family room lamp'
+    state_topic: "stat/fr_lamp/POWER"
+    command_topic: "cmnd/fr_lamp/POWER"
+    brightness_state_topic: "stat/fr_lamp/DIMMER"
+    brightness_command_topic: "cmnd/fr_lamp/DIMMER"
+    brightness_value_template: "{{ value_json.brightness }}"
+    brightness_scale: 100
+    rgb_state_topic: "stat/fr_lamp/COLOR"
+    rgb_command_topic: "cmnd/fr_lamp/COLOR"
+    rgb_command_template: "{{ '%02x%02x%02x00' | format(red, green, blue) }}"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    retain: false
 ```
 
+#### Led WS2812B
 
-## Arilux LC02 
+Configure any of the pins of the module as "WS2812B" and on the Console run `SetOption15 1`.
 
-Configure the module as "18 Generic module" and form the Console run `SetOption15 1`.
+```yaml
+light:
+# LED WS2812b
+    - platform: mqtt
+      name: "TiraLed"
+      retain: false
+      state_topic: "stat/led/POWER"
+      command_topic: "cmnd/led/POWER"
+      availability_topic: "tele/led/LWT"
+      qos: 1
+      payload_on: "ON"
+      payload_off: "OFF"
+      payload_available: "Online"
+      payload_not_available: "Offline"
+      optimistic: false
+      brightness_state_topic: "stat/led/RESULT"
+      brightness_command_topic: "cmnd/led/Dimmer"
+      brightness_value_template: "{{ value_json.Dimmer }}"
+      brightness_scale: 100      
+      rgb_state_topic: "stat/led/RESULT"
+      rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
+      rgb_command_topic: "cmnd/led/Color2"
+      rgb_command_mode: hex
+      rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+      hs_state_topic: "stat/led/RESULT"
+      hs_command_topic: "cmnd/led/HsbColor"
+      hs_value_template: "{{ value_json.HSBColor.rsplit(',', 1)[0] }}"
+      effect_state_topic: "stat/led/Scheme"
+      effect_command_topic: "cmnd/led/Scheme"
+      effect_value_template: "{{ value_json.Scheme }}"
+      effect_list:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+```
 
+### RGBW Lights
+
+#### MagicHome Led Controller 
+
+Configure the module as "34 MagicHome" and from the Console run `SetOption15 1`.
+
+#### Arilux LC02 
+
+Configure the module as "18 Generic module" and from the Console run `SetOption15 1`.
 More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
 
+#### Configuration entry
 ```yaml
 light:
 - platform: mqtt
@@ -398,8 +482,7 @@ light:
   white_value_command_topic: "cmnd/sonoff/Channel4"
   white_value_scale: 100
   white_value_template: "{{ value_json.Channel[3] }}"
-  #Use Color2 to use actual dimmer value, Color set it to max when a new color is set
-  rgb_command_topic: "cmnd/sonoff/Color"
+  rgb_command_topic: "cmnd/sonoff/Color2"
   rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
   rgb_state_topic: "stat/sonoff/RESULT"
   rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
@@ -417,7 +500,9 @@ light:
   payload_off: "OFF"
 ```
 
-## Sonoff B1
+### RGBWW Lights
+
+#### Sonoff B1
 https://community.home-assistant.io/t/sonoff-b1-led-wifi-bulb-template-error-in-log/28690/9
 
 You can set the following using the sonoff web interface - Console or by sending it MQTT commands
@@ -504,115 +589,7 @@ light:
     retain: false
 ```
 
-## AiLight
-
-Configure the module as "AiLight".
-
-```yaml
-light:
-  - platform: mqtt
-    name: 'Family room lamp'
-    state_topic: "stat/fr_lamp/POWER"
-    command_topic: "cmnd/fr_lamp/POWER"
-    brightness_state_topic: "stat/fr_lamp/DIMMER"
-    brightness_command_topic: "cmnd/fr_lamp/DIMMER"
-    brightness_value_template: "{{ value_json.brightness }}"
-    brightness_scale: 100
-    rgb_state_topic: "stat/fr_lamp/COLOR"
-    rgb_command_topic: "cmnd/fr_lamp/COLOR"
-    rgb_command_template: "{{ '%02x%02x%02x00' | format(red, green, blue) }}"
-    qos: 1
-    payload_on: "ON"
-    payload_off: "OFF"
-    retain: false
-```
-
-## Led WS2812B
-
-Configure any of the pins of the module as "WS2812B" and on the Console run `SetOption15 1`.
-
-```yaml
-light:
-# LED WS2812b
-    - platform: mqtt
-      name: "TiraLed"
-      retain: false
-      state_topic: "stat/led/POWER"
-      command_topic: "cmnd/led/POWER"
-      availability_topic: "tele/led/LWT"
-      qos: 1
-      payload_on: "ON"
-      payload_off: "OFF"
-      payload_available: "Online"
-      payload_not_available: "Offline"
-      optimistic: false
-      brightness_state_topic: "stat/led/RESULT"
-      brightness_command_topic: "cmnd/led/Dimmer"
-      brightness_value_template: "{{ value_json.Dimmer }}"
-      brightness_scale: 100      
-      rgb_state_topic: "stat/led/RESULT"
-      rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
-      rgb_command_topic: "cmnd/led/Color2"
-      rgb_command_mode: hex
-      rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
-      hs_state_topic: "stat/led/RESULT"
-      hs_command_topic: "cmnd/led/HsbColor"
-      hs_value_template: "{{ value_json.HSBColor.rsplit(',', 1)[0] }}"
-      effect_state_topic: "stat/led/Scheme"
-      effect_command_topic: "cmnd/led/Scheme"
-      effect_value_template: "{{ value_json.Scheme }}"
-      effect_list:
-          - 0
-          - 1
-          - 2
-          - 3
-          - 4
-          - 5
-          - 6
-          - 7
-          - 8
-          - 9
-          - 10
-          - 11
-          - 12
-```
-
-## Get the IP address of a newly flash Sonoff (ESP8266)
-Here is some code that will display the IP address of you newly flashed ESP8266
-if you have to change PROJECT name in user_config.h you must also change the script topic has to match it.
-
-The script
-
-```yaml	
- get_sonoff_ip:	
-  alias: Get Sonoff New IP (sonoff)	
-  sequence:	
-  - data:	
-      topic: cmnd/sonoff/ipaddress	
-    service: mqtt.publish	
-```	
-topic: cmnd/_the PROJECT NAME_/ipaddress	
- now the sensor
-```yaml
-  - platform: mqtt
-    name: "SonOff IP"
-    state_topic: 'stat/sonoff/RESULT'
-    value_template: "{{ value_json.IPAddress1.split(' ')[1].replace('(','').replace(')','') }}"
-```
-Put it into a group
-```yaml
-  sonoff:
-    name: "Sonoff Tasmota"
-    control: hidden
-    entities:
-      - script.get_sonoff_ip
-      - sensor.sonoff_ip
-```
-restart HA 
-plug in your newly flashed ESP8266 Click EXECUTE (in the new group) and It will display the IP address in the "Sonoff IP" sensor, don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
-
-
-## RF Codes from Sonoff-Bridge
+### RF Codes from Sonoff-Bridge
 
 ```yaml
 binary_sensor:
@@ -625,7 +602,7 @@ binary_sensor:
     value_template: '{{ value_json.RfReceived.RfKey }}'
 ```
 
-# iFan02
+### iFan02
 
 From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
 
@@ -661,7 +638,7 @@ Modified by @finity69x2 in [Support for Ifan02 #2839](https://github.com/arendst
       - high
 ```
 
-# S31
+### S31
 configuration.yaml
 ```yaml
 switch:
@@ -755,7 +732,7 @@ Sonoff S31_02:
   - sensor.s31_02_energy_total
 ```
 
-# iFan02
+### iFan02
 Combination of configs found in the support thread: 
 [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)
 and Home Assistant forum: 
@@ -812,7 +789,7 @@ Pat Ceiling Fan:
   - light.pat_ceiling_light
 ```
 
-# Dimmer / PWM LED
+### Dimmer / PWM LED
 Change the brightness template entities to match your entity name.
 
 configuration.yaml
