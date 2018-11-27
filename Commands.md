@@ -399,6 +399,8 @@ Scale1..5         | v,fl,fh,tl,th | Scale a value from a low and high limit to a
 |                 | fh         | fromHigh: the upper bound of the value’s current range
 |                 | tl         | toLow: the lower bound of the value’s target range
 |                 | th         | toHigh: the upper bound of the value’s target range
+CalcRes           |               | Show current number of decimals used in commands ADD, SUB, MULT and SCALE
+CalcRes           | 0..7          | Set number of decimals (0 - 7) to be used in commands ADD, SUB, MULT and SCALE
 
 ### Wifi
 
