@@ -78,12 +78,9 @@ This means ni user interaction is needed to add the device to Home Assistant.
 To disable this feature and get rid of the retained message execute command SetOption19 Off and the homeassistant topic is removed from the MQTT server.
 This will also remove the device from Home Assistant.
 
-## Add devices to Home assistant - Manual
-Instead of relying on automatic discovery, devices can be manually added to Home Assistant
-
 ### Tip: Sync auto discovered devices including power state
 
-When you use a partially dynamic configured environment without a persistant broker you have the risk that the data is running out out of sync when services are restarted. Use this to get all your (auto discovered) devices in sync including power state again after a reboot of one of service . 
+When you use a partially dynamic configured environment without a persistent broker you have the risk that the device state is of sync when Home Assistant is restarted. Use this automation to get all your (auto discovered) devices in sync, including power state, when Home Assistant is started. 
 
 ```yaml
 - alias: "Power state on HA start-up"
@@ -101,8 +98,13 @@ When you use a partially dynamic configured environment without a persistant bro
         payload: "" 
 ```
 
-### Tip: Pull state on start-up without retain option
+## Add devices to Home assistant - Manual
+Instead of relying on automatic discovery, devices can be manually added to Home Assistant.
+The following section gives example for how to configure some typical device types.
 
+### Tip: Pull state on Home Assistant start-up without retain option
+
+#### Example 1
 Edit `automations.yaml` and add:
 ```yaml
 - alias: "Power state on HA start-up"
@@ -128,25 +130,12 @@ Edit `automations.yaml` and add:
         payload: ""
 ```
 
-### Tip: View the firmware version number of all your Tasmota devices
-
-Put one sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
-
-```yaml
-sensor:
-  - platform: mqtt
-    name: "S20_Rock"
-    state_topic: "stat/S20Beta/STATUS2"
-    value_template: "{{value_json['StatusFWR'].Version }}"
-    qos: 0
-    availability_topic: "tele/S20Beta/LWT"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-```
-
+#### Example 2
 An automation is required to push the status 2 command.  One example is during an automation at Home Assistant startup which you can easily trigger again via the GUI manually.  
 
 This automation posts to the default "sonoffs" group topic.  Each device will send back their status 2 message along with the states of the relays.
+
+Edit `automations.yaml` and add:
 
 ```yaml
 - alias: "Tasmota state on HA start-up"
@@ -158,6 +147,22 @@ This automation posts to the default "sonoffs" group topic.  Each device will se
       data:
         topic: "cmnd/sonoffs/backlog"
         payload: "status 2;power1 ;power2 ;power3 ;power4 ;power5 "
+```
+
+### Tip: View the firmware version number of a Tasmota device
+
+Add a sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
+
+```yaml
+sensor:
+  - platform: mqtt
+    name: "S20_Rock"
+    state_topic: "stat/S20Beta/STATUS2"
+    value_template: "{{value_json['StatusFWR'].Version }}"
+    qos: 0
+    availability_topic: "tele/S20Beta/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
 ```
 
 ### Tip: Get the IP address of a newly flashed Sonoff (ESP8266)
