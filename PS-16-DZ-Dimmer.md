@@ -83,6 +83,6 @@ AT+SETTING=enterESPTOUCH
 Send from ESP8266:
 AT+SETTING=enterESPTOUCH
 ```
-The sequence number is a 13 digits unix timestamp. The data after "bright" is the brightness. The maximum of the brightness is 100 and the minimum is 10.
+The sequence number is a 13 digits unix timestamp (in milliseconds). The data after "bright" is the brightness. The maximum of the brightness is 100 and the minimum is 10.
 There is one byte 0x1B at the end of each AT command.
 
