@@ -3,7 +3,7 @@ The Sonoff-Tasmota firmware provides three powerful man machine interfaces: **MQ
 
 ### MQTT
 
-MQTT is the recommended interaction interface. You can find all relevant details regarding MQTT in the [MQTT Essentials](http://www.hivemq.com/mqtt-essentials/) article series. You'll needse an MQTT broker in place and should utilize an independent [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools) for troubleshooting. Setting up the basic MQTT environment is out of the scope of this article.
+MQTT is the recommended interaction interface. You can find all relevant details regarding MQTT in the [MQTT Essentials](http://www.hivemq.com/mqtt-essentials/) article series. You'll need an MQTT broker in place and should utilize an independent [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools) for troubleshooting. Setting up the basic MQTT environment is out of the scope of this article.
 
 Please check the specific [MQTT Features](https://github.com/arendst/Sonoff-Tasmota/wiki/MQTT-Features) wiki page to learn more.
 
