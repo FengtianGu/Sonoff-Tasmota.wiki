@@ -638,7 +638,9 @@ SetOption14 | 0 / off        | (default) Set self-locking mode for all relays
 SetOption14 | 1 / on         | Set interlock mode for all relays 
 SetOption15 | 1 / on         | Disable Pwm command and allow control by Dimmer or Color commands
 SetOption16 | 1              | Switch Clock scheme leds from clock-wise to counter-clock-wise mode
-SetOption17 |                | Reserved
+SetOption17 |                | Show Color string as hex (0) or decimal (1) for a light with 5 channels
+SetOption17 | 0 / off        | Respond with hex color string for a light with 5 channels
+SetOption17 | 1 / on         | Respond with comma-separated decimal string for a light with 5 channels
 SetOption18 | 1 / on         | Enable signal light currently used with CO2 sensors only
 SetOption19 | 1 / on         | Enable Home-Assistant automatic discovery
 SetOption20 | 1 / on         | Enable changing Dimmer value without turning power on
