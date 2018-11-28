@@ -18,8 +18,8 @@ pin5 3.3V
 pin6 GND
 ```
 ## Communication between ESP8285 and N76E003
-```
 It uses AT command to communicate between ESP8285 and N76E003
+```
 Turn on the switch from ESP8266:
 Send from ESP8266
 AT+UPDATE="sequence":"1528335040032","switch":"on"
