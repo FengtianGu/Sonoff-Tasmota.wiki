@@ -221,7 +221,8 @@ Add the device as a switch to HA by updating the configuration file.
 switch:
   - platform: mqtt
     name: "Sonoff power"
-    state_topic: "stat/sonoff/POWER"
+    state_topic: "stat/sonoff/RESULT"
+    state_value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/sonoff/POWER"
     availability_topic: "tele/sonoff/LWT"
     qos: 1
@@ -393,7 +394,8 @@ configuration.yaml
 ```yaml
 - platform: mqtt
   name: "TuyaDimTest"
-  state_topic: "stat/TuyaDimTest/POWER"
+  state_topic: "stat/TuyaDimTest/RESULT"
+  state_value_template: "{{ value_json.POWER }}"
   command_topic: "cmnd/TuyaDimTest/POWER"
   availability_topic: "tele/TuyaDimTest/LWT"
   brightness_state_topic: "stat/TuyaDimTest/RESULT"
@@ -426,7 +428,8 @@ Configure the module as "AiLight".
 light:
   - platform: mqtt
     name: 'Family room lamp'
-    state_topic: "stat/fr_lamp/POWER"
+    state_topic: "stat/fr_lamp/RESULT"
+    state_value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/fr_lamp/POWER"
     brightness_state_topic: "stat/fr_lamp/DIMMER"
     brightness_command_topic: "cmnd/fr_lamp/DIMMER"
@@ -451,7 +454,8 @@ light:
     - platform: mqtt
       name: "TiraLed"
       retain: false
-      state_topic: "stat/led/POWER"
+      state_topic: "stat/led/RESULT"
+      state_value_template: "{{ value_json.POWER }}"
       command_topic: "cmnd/led/POWER"
       availability_topic: "tele/led/LWT"
       qos: 1
@@ -551,7 +555,8 @@ Speed 5 (optional, but makes the transitions slower)
 light:
   - platform: mqtt
     name: "Lounge lamp"
-    state_topic: "stat/sonoffb1/POWER"
+    state_topic: "stat/sonoffb1/RESULT"
+    state_value_template: "{{ value_json.POWER }}"
     state_value_template: "{{ value }}"
     command_topic: "cmnd/sonoffb1/POWER"
     brightness_state_topic: "stat/sonoffb1/DIMMER"
@@ -590,7 +595,8 @@ Configure the module as "Sonoff B1".
 light:
   - platform: mqtt
     name: 'Living room lamp'
-    state_topic: "stat/lr_lamp/POWER"
+    state_topic: "stat/lr_lamp/RESULT"
+    state_value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/lr_lamp/POWER"
     rgb_state_topic: "stat/lr_lamp/COLOR"
     rgb_command_topic: "cmnd/lr_lamp/COLOR"
@@ -612,7 +618,8 @@ light:
   - platform: mqtt
     name: "B1"
     command_topic: "cmnd/DEVb1/power"
-    state_topic: "stat/DEVb1/POWER"
+    state_topic: "stat/DEVb1/RESULT"
+    state_value_template: "{{ value_json.POWER }}"
     rgb_state_topic: "stat/DEVb1/color"
     rgb_command_topic: "cmnd/DEVb1/color"
     brightness_state_topic: "stat/DEVb1/dimmer"
@@ -680,7 +687,8 @@ configuration.yaml
 switch:
   - platform: mqtt
     name: "s31_02"
-    state_topic: "stat/s31_02/POWER"
+    state_topic: "stat/s31_02/RESULT"
+    state_value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/s31_02/POWER"
     availability_topic: "tele/s31_02/LWT"
     qos: 1
