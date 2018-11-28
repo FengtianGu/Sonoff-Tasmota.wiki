@@ -1,6 +1,10 @@
 https://www.amazon.de/gp/product/B0777BWS1P
 
-This is a clone of [BlitzWolf-SHP2](https://github.com/arendst/Sonoff-Tasmota/wiki/BlitzWolf-SHP2)
+There are three clones -- use the device type Teckin:
+
+*    Gosund SP1 (Version 2.3)
+*    Teckin
+*    BlitzWolf SHP2 (Version 2.3)
 
 For more pictures see: https://www.bastelbunker.de/gosund-sp1-mit-tasmota/
 
@@ -14,11 +18,7 @@ Enter the (correct) reading with the following commands should increase the prec
 
 You can use any consumer eg. a lamp or a pressing iron.
 
-# New Hardware Revision
-
-There is a newer hardware revision (v2.3) which is currently not supported out of the box. See https://github.com/arendst/Sonoff-Tasmota/issues/4297 -- Should be fixed: see latest development release.
-
-Details:
+# Details
 
 ![Board - copy from issues/4303](https://user-images.githubusercontent.com/644662/48126808-71f04e00-e282-11e8-89d4-603c9ffb8e26.png)
 
