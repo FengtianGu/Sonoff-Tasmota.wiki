@@ -48,7 +48,7 @@ AT+SEND=ok
 
 Change brightness to 44 from ESP8266:
 Send from ESP8266:
-AT+UPDATE="sequence":"1528335181502","bright":"44"
+AT+UPDATE="sequence":"1528335181502","bright":44
 Receive from MCU
 AT+RESULT="sequence":1528335181502"
 Send from ESP8266:
