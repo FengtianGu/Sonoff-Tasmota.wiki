@@ -26,6 +26,9 @@ Using this method allows you to flash a precompiled binary
 (images from https://github.com/martin-ger/ESP8266-WiFi-Socket)  
 
 ### GPIO Config
+
+**UPDATE: with Tasmota 6.3.0 you have fully monitoring support (Add support for OBI Power Socket (#1988, #3944))**
+
 ![Obi Socket GPIO Config](https://user-images.githubusercontent.com/36734573/36541304-c1b5a57c-17dd-11e8-884b-dcf22e985e6b.png)
 
 
