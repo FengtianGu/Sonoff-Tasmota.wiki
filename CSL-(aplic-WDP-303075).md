@@ -21,7 +21,9 @@ You need to solder a wire to the test-point on the TYWE2S  Module to be able to 
 ![ESP-Module](https://user-images.githubusercontent.com/24415462/46572635-b9d13c00-c989-11e8-8fd4-a8f6b28fddaa.png)
 
 ### GPIO Config
-**Power Monitoring will not work with that configuration... wait for software update in case you want to use it**
+Power Monitoring will not work with that configuration... wait for software update in case you want to use it
+
+**UPDATE: with Tasmota 6.3.0 you have fully monitoring support (Add support for CSL Aplic WDP 303075 Power Socket with Energy Monitoring (#3991, #3996))**
 
 ![generic_config](https://user-images.githubusercontent.com/24415462/46572853-1550f900-c98d-11e8-8ecc-317e314e3ade.PNG)
 
