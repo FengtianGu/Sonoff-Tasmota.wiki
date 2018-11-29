@@ -821,8 +821,8 @@ Scheme          | +         | Set next Scheme
 Scheme          | -         | Set previous Scheme
 SetOption15     |           | Show current PWM control mode
 SetOption15     | 0 / off   | Allow Pwm command control
-SetOption17     | 0 / off   | Respond with hex color string for a light with 5 channels
-SetOption17     | 1 / on    | Respond with comma-separated decimal string for a light with 5 channels
+SetOption17     | 0 / off   | Respond with hex color string
+SetOption17     | 1 / on    | Respond with comma-separated decimal string
 SetOption15     | 1 / on    | (default) Disable Pwm command and allow control by Dimmer or Color commands
 SetOption20     | 1 / on    | Enable changing Dimmer value without turning power on
 Speed           |           | Show current fade speed selection
