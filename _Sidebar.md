@@ -92,6 +92,7 @@
 - [**Arilux LC02**](Arilux-LC02)
 - [**SP108E LED controller**](SP108E-LED-strip-controller)
 - [**Blitzwolf SHP2**](BlitzWolf-SHP2)
+- [**Blitzwolf SHP6**](BlitzWolf-SHP6)
 - [**Tuya Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer)
 - [**PS-16-DZ Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/PS-16-DZ-Dimmer)
 - [**Armtronix Dimmers**](Armtronix-Dimmers)
