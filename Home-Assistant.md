@@ -195,7 +195,7 @@ switch:
   - platform: mqtt
     name: "Sonoff power"
     state_topic: "stat/sonoff/RESULT"
-    state_value_template: "{{ value_json.POWER }}"
+    value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/sonoff/POWER"
     availability_topic: "tele/sonoff/LWT"
     qos: 1
