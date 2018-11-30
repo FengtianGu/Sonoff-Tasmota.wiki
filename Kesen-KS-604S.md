@@ -5,8 +5,7 @@ While this ESP8266 device has a really attractive form factor and functionality 
 * [Ali Express](https://www.alibaba.com/product-detail/New-Design-2-way-Double-Power_60817067611.html?spm=a2700.7724857.normalList.54.4dfd645aBY3qAH) (10 minimum)
 * [Amazon](https://www.amazon.com/dp/B07JZ124FK)
 
-Pictures from PCB, please
-* [@digiblur](https://github.com/digiblur) - did you happen to capture any photos?
+Unfortunately, no pictures of the device internals were captured.
 
 Note: This is a Wiki, not a Forum
 * [@cheise](https://github.com/cheise) Thank you for your singular GitHub contribution to date. Your opinion is appreciated. Our reasoning was that a Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be of value to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
