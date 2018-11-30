@@ -6,7 +6,7 @@ While this ESP8266 device has a really attractive form factor and functionality 
 * [Amazon](https://www.amazon.com/dp/B07JZ124FK)
 
 Pictures from PCB, please
-    @digiblur - did you capture any photos?
+* @digiblur - did you capture any photos?
 
 Note: This is a Wiki, not a Forum
-    A Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be a benefit to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
+* A Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be a benefit to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
