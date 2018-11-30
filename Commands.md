@@ -672,7 +672,7 @@ SetOption55 |                | (6.3.0.7) Enable Hass short discovery messages as
 SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
 SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
 SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
-
+SetOption59 |                | (6.3.0.14) Change state topic from tele/STATE to stat/RESULT
 
 ### Logging
 
