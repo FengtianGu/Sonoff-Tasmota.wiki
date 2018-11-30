@@ -9,4 +9,4 @@ Pictures from PCB, please
 * [@digiblur](https://github.com/digiblur) - did you happen to capture any photos?
 
 Note: This is a Wiki, not a Forum
-* A Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be of value to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
+* [@cheise](https://github.com/cheise) A Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be of value to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
