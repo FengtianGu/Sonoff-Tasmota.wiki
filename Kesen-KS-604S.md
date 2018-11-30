@@ -9,4 +9,4 @@ Pictures from PCB, please
 * [@digiblur](https://github.com/digiblur) - did you happen to capture any photos?
 
 Note: This is a Wiki, not a Forum
-* [@cheise](https://github.com/cheise) Thank you for your singular GitHub contribution. It is appreciated. Our reasoning was that a Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be of value to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
+* [@cheise](https://github.com/cheise) Thank you for your singular GitHub contribution. Your opinion is appreciated. Our reasoning was that a Wiki is, in its most elemental, a website to either research a topic or contribute to one. We felt it would be of value to the TASMOTA community to list this device as having been attempted, although ultimately unsuccessful.
