@@ -1,4 +1,4 @@
-### SetOption36 - CPU Main loop target / CPU Power Management
+### SetOption36 - Dynamic Sleep (CPU Main loop target / CPU Power Management)
 
 The term CPU is used loosely here for the sake of making it easier to understand - When the term CPU is used it is actually referring to the ESP8266 SoC Micro Controller.
 
