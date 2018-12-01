@@ -1,6 +1,6 @@
 # Oittm Smart Plug
 
-Oittm provides a relatively cheap Wifi smart plug with an ESP8266, too.
+Oittm provides a relatively cheap Wifi smart plug with an ESP8266, too.  
 **TODO**: Examine the correct GPIO config for the button on the device!
 
 ![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-12.26.29-AM.png)
