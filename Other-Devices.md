@@ -32,3 +32,4 @@
 - [SK03 Outdoor Plug with Power Monitoring](https://github.com/arendst/Sonoff-Tasmota/wiki/SK03-Outdoor-Smart-Plug-w--Power-Monitoring-(HLW8012-&-Tuya-Module))
 - [OBI Socket 2](https://github.com/arendst/Sonoff-Tasmota/wiki/OBI-Socket-2)
 - [Kesen KS-604S Dual Outlet - FAIL](https://github.com/arendst/Sonoff-Tasmota/wiki/Kesen-KS-604S)
+- [Oittm Smart Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Oittm-Smart-Plug)
