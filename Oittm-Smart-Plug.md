@@ -3,15 +3,22 @@
 Oittm provides a relatively cheap Wifi smart plug with an ESP8266, too.
 **TODO**: Examine the correct GPIO config for the button on the device!
 
-
+![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-12.26.29-AM.png)
 
 To enable the flash mode of the ESP connect GPIO 0 to GND. The wires have to be soldered directly onto the ESP chip itself, it won't work otherwise.
 
 ## Opening the device
 
-Remove the small plastics caps on the back and unscrew the first two screws.
+Remove the small plastics caps on the back and unscrew the first two screws and then again the next ones
 
+![](https://dustplanet.de/wp-content/uploads/2018/12/IMG_8210.jpg)
+![](https://dustplanet.de/wp-content/uploads/2018/12/IMG_0443.jpg)
 
 ## PCB layout
 
+![](https://dustplanet.de/wp-content/uploads/2018/12/IMG_4920.jpeg)
+![](https://dustplanet.de/wp-content/uploads/2018/12/IMG_8727.jpeg)
+
 ## Web configuration
+
+![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-12.15.23-AM.png)
