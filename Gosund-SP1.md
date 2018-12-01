@@ -3,6 +3,7 @@ https://www.amazon.de/gp/product/B0777BWS1P
 There are three clones -- use the device type Teckin:
 
 *    Gosund SP1 (Version 2.3)
+     * Config: 55 Gosund SP1 v23
 *    Teckin
 *    BlitzWolf SHP2 (Version 2.3)
 
