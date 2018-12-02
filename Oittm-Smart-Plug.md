@@ -1,7 +1,6 @@
 # Oittm Smart Plug
 
 Oittm provides a relatively cheap Wifi smart plug with an ESP8266, too.  
-**TODO**: Examine the correct GPIO config for the button on the device!
 
 ![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-12.26.29-AM.png)
 
@@ -23,4 +22,6 @@ Remove the small plastics caps on the back and unscrew the first two screws and 
 
 ## Web configuration
 
-![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-12.15.23-AM.png)
+**If you want the blue LED instead of the red one, use `Led2i`
+
+![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-11.20.15-PM.png)
