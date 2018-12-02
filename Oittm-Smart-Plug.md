@@ -22,6 +22,6 @@ Remove the small plastics caps on the back and unscrew the first two screws and 
 
 ## Web configuration
 
-**If you want the blue LED instead of the red one, use `Led2i`**
+#### If you want the blue LED instead of the red one, use `Led2i`
 
 ![](https://dustplanet.de/wp-content/uploads/2018/12/Screen-Shot-2018-12-02-at-11.20.15-PM.png)
