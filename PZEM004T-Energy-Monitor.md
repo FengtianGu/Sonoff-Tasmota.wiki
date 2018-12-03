@@ -9,7 +9,7 @@ The PZEM-004T together with a Sonoff Basic provide a good clamp on energy monito
 - Power cable
 
 ## Preparation
-Install Tasmota on the Sonoff Basic and confirm it's functionality before connecting the PZEM-004T to it's serial interface.
+Install Tasmota on the Sonoff Basic and confirm it is functional before connecting the PZEM-004T to its serial interface.
 
 ## Hardware connections
 As the PZEM-004T expects 5V serial data and the Sonoff Basic only provides up to 3V3 the expected optocoupler input power of the PZEM-004T has to be reduced. This can be accomplished by soldering a 1k resistor between the joints shown below.
@@ -27,12 +27,12 @@ Connect the serial interface of the Sonoff Basic with the serial interface of th
 
 Cut the power cable in two and connect the input wires to both Sonoff Basic and PZEM-004T. Route one of the power output wires through the PZEM-004T core and connect the output wires to the Sonoff Basic output.
 
-As most parts are connected to AC try to fit the hardware in a solid enclosure.
+As most parts are connected to high voltage AC it is recommended to fit the hardware in a solid enclosure.
 
 ## Software configuration
 Configure the GPIO's for hardware serial connection as shown below.
 
-**IMPORTANT: If using the connections as following, the communication works in all cores due to Tasmota will use Hardware Serial. If the user wants to use another GPIOs for communication, Tasmota will emulate the serial interfase using software serial feature. This feature don't work using core 2.3.0 due to insuficient iRAM. To use software serial feature, please compile using core 2.4.2 or greater.**
+**IMPORTANT: If using the connections as following, the communication works in all cores due to Tasmota using hardware serial. If the user wants to use another GPIOs for communication, Tasmota will emulate a serial interface using software serial. This feature does not work using core 2.3.0 due to insufficient RAM. To use the software serial feature, please compile using core 2.4.2 or greater.**
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/pzem/pzem-tasmota.png" height="400" />
 
