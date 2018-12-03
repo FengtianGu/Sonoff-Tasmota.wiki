@@ -5,7 +5,7 @@
 
 
 ### New Board Layout
-Around 11.2018 Itead changed the layout of the Sonoff Basic [(Discussion #4515)](https://github.com/arendst/Sonoff-Tasmota/issues/4515).
+Around 11.2018 Itead changed the layout of the Sonoff Basic ([Discussion #4515](https://github.com/arendst/Sonoff-Tasmota/issues/4515)).
 The new board is labeled with "Sonoff RF R2 POWER V1.0"
 
 Its an ESP 8285 now with 1MB Flash.
