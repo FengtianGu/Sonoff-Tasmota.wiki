@@ -50,7 +50,7 @@
 - [**Sonoff RF Bridge 433**](Sonoff-RF-Bridge-433)
 - [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)
 - [**Sonoff Touch**](Sonoff-Touch)
-- [**Sonoff T1**](Sonoff-T1-UK,-T1-EU,-and-T1-US)
+- [**Sonoff T1**](Sonoff-T1-UK,-EU,-and-US)
 - [**Sonoff B1 / B1 R2**](Sonoff-B1-and-B1-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
 - [**Sonoff SC**](Sonoff-SC)
