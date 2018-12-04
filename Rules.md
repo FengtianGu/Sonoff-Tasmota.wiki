@@ -181,6 +181,8 @@ The following examples will explain some use cases.
 
 [17. Rule to enable or disable doorbell relay with HTTP call](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
 
+[18. Rule to force automatic reconnection to MQTT server via SD-DNS](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#18-rule-to-force-automatic-reconnection-to-MQTT-server-using-SD-DNS)
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
@@ -913,6 +915,37 @@ On:
 ```
 http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=event%20doorbell=1
 ```
+
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
+#### 18. Rule to force automatic reconnection to MQTT server via SD-DNS]
+
+In order to search for the MQTT server using SD-DNS service (a.k.a. Bonjour or Zero Network Configuration) the suggested configuration is to leave the MQTT Host field blank.
+
+The standard behavior of Tasmota is 
+
+- to search for _mqtt._tcp service
+- resolve that to the proper IP address
+- connect to it 
+- in case the connection is successful, retain the IP address and use that in the subsequent connections
+
+The above is not proper, though, in case you have a redundant MQTT (e.g., two MQTT server synchronized).
+In such case, when the active MQTT fails for any reason, the expected behavior is to achieve automatic reconnection to the other MQTT server.
+
+That can be easily configured defining the following rule on the device console:
+```
+rule1 1
+rule1 on Mqtt#Disconnected do MqttHost 0 endon
+```
+
+If the MqttHost field already contains an IP, you have to delete it using the web interface or the following MQTT command:
+
+```
+mosquitto_pub -h mqtt_server.local -t "cmnd/sonoff-0657/MqttHost" -m ''
+```
+
+
 
 
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
