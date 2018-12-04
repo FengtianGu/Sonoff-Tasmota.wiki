@@ -181,7 +181,7 @@ The following examples will explain some use cases.
 
 [17. Rule to enable or disable doorbell relay with HTTP call](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
 
-[18. Rule to force automatic reconnection to MQTT server via SD-DNS](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#18-rule-to-force-automatic-reconnection-to-mqtt-server-using-sd-dns)
+[18. Rule to force automatic reconnection to MQTT server via SD DNS](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#18-rule-to-force-automatic-reconnection-to-mqtt-server-using-sd-dns)
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
@@ -919,7 +919,7 @@ http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=ev
 
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
-#### 18. Rule to force automatic reconnection to MQTT server via SD-DNS
+#### 18. Rule to force automatic reconnection to MQTT server via SD DNS
 
 In order to search for the MQTT server using SD-DNS service (a.k.a. Bonjour or Zero Network Configuration) the suggested configuration is to leave the MQTT Host field blank.
 
