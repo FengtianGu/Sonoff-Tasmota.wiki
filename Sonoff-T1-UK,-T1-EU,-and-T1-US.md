@@ -34,7 +34,9 @@ Notes:
 
 The Sonoff T1 EU with 1 to 3 gang is fully supported by Tasmota starting with version 5.6.1.
 
-See below for verified way of flashing.
+### Revisions
+#### Touch Board VER:1.0
+![](https://camo.githubusercontent.com/0aad604a8b3ea4c035e72d1ea31049abfbd073d4/68747470733a2f2f692e696d6775722e636f6d2f6c4539735343672e6a7067)
 
 ## Sonoff T1 US
 
@@ -44,9 +46,11 @@ See below for verified way of flashing.
 
 The Sonoff T1 US with 1 to 3 gang was launched March 2018. Supported, at least 3 gang, at least with SonOTA.exe.
 
-## State of implementation
-** Follow support progress in this issue: https://github.com/arendst/Sonoff-Tasmota/issues/1424
+### Revisions
+#### REV 1.0
+![](https://photos.google.com/share/AF1QipMs-oiz7Oc3JT-OmE3ytsahrxS2J_FF_QO4toP4pp6YV0Aa-lIQOcdXEFLouafeJw/photo/AF1QipM6C4InfoQJISbHUwnDGz1fm27DgRpjS6bT8dOI?key=RUUzcVdnemQ2LU81aENGa2pnQTFJeGFnTTN5eHhB)
 
+## State of implementation
 ![Sonoff T1 Image](https://cdn.itead.cc/media/catalog/product/cache/1/thumbnail/160x160/9df78eab33525d08d6e5fb8d27136e95/s/o/sonoff_t1_000.jpg)
 
 Sonoff-T1 seems to be an evolution of Sonoff-Touch, and exists in one, two or three button variations and contains a 433MHz radio.
