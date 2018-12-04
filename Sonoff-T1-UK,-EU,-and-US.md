@@ -48,7 +48,8 @@ The Sonoff T1 US with 1 to 3 gang was launched March 2018. Supported, at least 3
 
 ### Revisions
 #### REV 1.0
-![](https://photos.google.com/share/AF1QipMs-oiz7Oc3JT-OmE3ytsahrxS2J_FF_QO4toP4pp6YV0Aa-lIQOcdXEFLouafeJw/photo/AF1QipM6C4InfoQJISbHUwnDGz1fm27DgRpjS6bT8dOI?key=RUUzcVdnemQ2LU81aENGa2pnQTFJeGFnTTN5eHhB)
+![](https://i.imgur.com/iA5N6GP.jpg)
+![](https://i.imgur.com/mhkjJVl.jpg)
 
 ## State of implementation
 ![Sonoff T1 Image](https://cdn.itead.cc/media/catalog/product/cache/1/thumbnail/160x160/9df78eab33525d08d6e5fb8d27136e95/s/o/sonoff_t1_000.jpg)
