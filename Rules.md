@@ -183,6 +183,8 @@ The following examples will explain some use cases.
 
 [18. Rule to force automatic reconnection to MQTT server via SD DNS](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#18-rule-to-force-automatic-reconnection-to-mqtt-server-via-sd-dns)
 
+[19. Rule to change distance to percentage](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#19-rule-to-change-distance-to-percentage)
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
@@ -946,7 +948,23 @@ mosquitto_pub -h mqtt_server.local -t "cmnd/sonoff-0657/MqttHost" -m ''
 ```
 
 
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
+------------------------------------------------------------------------------
+
+#### 19. Rule to change distance to percentage
+
+When measuring distance and you have the need to see it in percentage of distance.In the example 100% is everything below 69cm and 0% is everything above 128cm.
+This is used for showing fill percentage of a wood pellets storage.
+
+```
+rule
+on tele-SR04#distance do backlog var1 %value%; event checklimit=%value%; event senddistance endon
+on event#checklimit>128 do var1 128 endon
+on event#checklimit<69 do var1 68 endon
+on event#senddistance do backlog SCALE1 %var1%, 128, 69, 100, 0; event pubdata endon
+on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
+```
 
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
