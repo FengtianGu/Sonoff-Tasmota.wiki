@@ -954,7 +954,8 @@ mosquitto_pub -h mqtt_server.local -t "cmnd/sonoff-0657/MqttHost" -m ''
 
 #### 19. Rule to change distance to percentage
 
-When measuring distance and you have the need to see it in percentage of distance.In the example 100% is everything below 69cm and 0% is everything above 128cm.
+When measuring distance and you have the need to see it in percentage of distance.
+In the example 100% is everything below 69cm and 0% is everything above 128cm.
 This is used for showing fill percentage of a wood pellets storage.
 
 ```
