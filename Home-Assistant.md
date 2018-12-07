@@ -794,3 +794,33 @@ Pat Ceiling Fan:
   - fan.pat_ceiling_fan
   - light.pat_ceiling_light
 ```
+
+# Dimmer / PWM LED
+Change the brightness template entities to match your entity name.
+configuration.yaml
+```yaml
+- platform: mqtt
+  name: "TuyaDimTest"
+  state_topic: "stat/TuyaDimTest/POWER"
+  command_topic: "cmnd/TuyaDimTest/POWER"
+  availability_topic: "tele/TuyaDimTest/LWT"
+  brightness_state_topic: "stat/TuyaDimTest/RESULT"
+  brightness_command_topic: "cmnd/TuyaDimTest/Dimmer"
+  brightness_scale: 100
+  brightness_value_template: >
+    {% if value_json.Dimmer is defined %}
+      {{ value_json.Dimmer }}
+    {% else %}
+      {% if state_attr('light.tuyadimtest','brightness') == none %}
+        0
+      {% else %}
+        {{ state_attr('light.tuyadimtest','brightness') / 255 * 100 }}
+      {% endif %}
+    {% endif %}
+  qos: 1
+  payload_on: "ON"
+  payload_off: "OFF"
+  payload_available: "Online"
+  payload_not_available: "Offline"
+  retain: false
+```
