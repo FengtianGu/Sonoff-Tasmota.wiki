@@ -93,7 +93,7 @@ When Home Assistant is restarted this automation will cause all devices to post 
     - service: mqtt.publish
       data:
         topic: "cmnd/sonoffs/backlog"
-        payload: "power1 ;power2 ;power3 ;power4 ;power5 "
+        payload: "power1 ;power2 ;power3 ;power4 ;power5"
 ```
 
 
