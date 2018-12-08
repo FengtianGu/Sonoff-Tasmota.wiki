@@ -80,7 +80,7 @@ This means no user interaction is needed to add the device to Home Assistant.
 To disable this feature and get rid of the retained message execute command SetOption19 Off and the homeassistant topic is removed from the MQTT server.
 This will also remove the device from Home Assistant.
 
-### Tip: Sync auto discovered devices including power state (Custom Version with Result State Usage)
+### Tip: Sync auto discovered devices including power state (Version with POWER State Usage)
 
 When you use a partially dynamic configured environment without a persistent broker you have the risk that the device state is of sync when Home Assistant is restarted. Use this automation to get all your (auto discovered) devices in sync, including power state, when Home Assistant is started. 
 
@@ -97,7 +97,7 @@ When you use a partially dynamic configured environment without a persistent bro
 ```
 
 
-### Tip: Sync auto discovered devices including power state (Custom Version with Result State Usage)
+### Tip: Sync auto discovered devices including power state (Version with RESULT State Usage)
 
 When you use a partially dynamic configured environment without a persistent broker you have the risk that the device state is of sync when Home Assistant is restarted. Use this automation to get all your (auto discovered) devices in sync, including power state, when Home Assistant is started. 
 
