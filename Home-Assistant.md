@@ -118,7 +118,7 @@ When you use a partially dynamic configured environment without a persistent bro
 ```
 
 ## Add devices to Home assistant - Manual
-Instead of relying on automatic discovery, devices can be manually added to Home Assistant.
+Instead of relying on automatic discovery, devices can be manually added to Home Assistant.  One major advantage to this is the user maintains control of all aspects of the device.
 The following section gives example for how to configure some typical device types.
 
 ### Tip: Refresh state on Home Assistant start-up without retain option
@@ -206,7 +206,7 @@ Display the WiFi signal strength published from each telemetry message (default 
     payload_not_available: "Offline"
 ```
 
-### Manually add Switch
+### Switch
 
 Use POWER1, POWER2, etc when you are using a switch with more than one relay (if SetOption26 is on you will also use POWER1 even if only one relay exists)
 
@@ -226,7 +226,7 @@ switch:
     retain: false
 ```
 
-### Manually add Switch (Custom Version)
+### Switch (Custom Version)
 Configure the module, and on the Console run:
 `SetOption4 1`
 `SetOption59 1`
@@ -263,7 +263,7 @@ https://home-assistant.io/components/switch.mqtt/
 
 https://home-assistant.io/components/light.mqtt/
 
-### Manually add DHT22 sensor
+### DHT22 sensor
 
 #### Periodical updates
 
@@ -315,7 +315,7 @@ sensor:
 ```
 The Sonoff-Tasmota command could be initiated by a mosquitto mqtt pub command on ``mosquitto_pub -h localhost -t 'cmnd/sonoff/status' -m '10'``
 
-### Manually add HTU and BMP I2C sensors
+### HTU and BMP I2C sensors
 
 HTU21 and BMP280 sensors connected to ``sonoff2`` send messages like:
 ```
@@ -331,7 +331,7 @@ sensor:
     unit_of_measurement: "hPa"
 ```
 
-### Manually add Sonoff Pow Energy sensors
+### Sonoff Pow Energy sensors
 
 #### Periodical updates
 
@@ -402,7 +402,7 @@ sensor:
     value_template: "{{ value_json.StatusPWR.Factor }}"
 ```
 
-### Manually add Dimmer / PWM LED (As done by MQTT discovery)
+### Dimmer / PWM LED (As done by MQTT discovery)
 Configure the module, and on the Console run:
 `SetOption4 1`
 `SetOption15 1`
@@ -430,7 +430,7 @@ light:
     retain: false
 ```
 
-### Manually add Dimmer / PWM LED (Custom Suppress HA Errors Version)
+### Dimmer / PWM LED (Custom Suppress HA Errors Version)
 Change the brightness template entities to match your entity name.  This version will suppress the errors received due to the RESULT topic being sent without the Dimmer JSON payload.
 configuration.yaml
 ```yaml
@@ -460,7 +460,7 @@ configuration.yaml
   retain: false
 ```
 
-### Manually add RGB Lights
+### RGB Lights
 #### Any 3-channel PWM LED dimmer or AiLight
 Configure the module, and on the Console run:
 `SetOption4 1`
@@ -502,7 +502,7 @@ light:
     retain: false
 ```
 
-#### Manually add Led WS2812B
+#### Led WS2812B
 
 Configure any of the pins of the module as "WS2812B", and on the Console run:
 `SetOption4 1`
@@ -552,7 +552,7 @@ light:
     retain: false
 ```
 
-### Manually add RGBW Lights
+### RGBW Lights
 
 #### MagicHome Led Controller 
 
@@ -610,7 +610,7 @@ light:
     retain: false
 ```
 
-### Manually add RGBWW Lights
+### RGBWW Lights
 
 #### Sonoff B1, or any 5-channel LED dimmer
 Configure the module, and on the Console run:
@@ -676,7 +676,7 @@ binary_sensor:
     value_template: '{{ value_json.RfReceived.RfKey }}'
 ```
 
-### Manually add iFan02 - Example 1
+### iFan02 - Example 1
 
 From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
 
@@ -712,14 +712,70 @@ Modified by @finity69x2 in [Support for Ifan02 #2839](https://github.com/arendst
       - high
 ```
 
-### Manually add S31
+### iFan02 - Example 2
+Combination of configs found in the support thread: 
+[Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)
+and Home Assistant forum: 
+[Sonoff IFan02 (Tasmota) MQTT Fan](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083)
+
+configuration.yaml
+```yaml
+fan:
+  - platform: mqtt  
+    name: "Pat Ceiling Fan"  
+    state_topic: "stat/ifan02_1/RESULT"
+    speed_state_topic: "stat/ifan02_1/RESULT"
+    state_value_template: >
+        {% if value_json.FanSpeed is defined %}
+          {% if value_json.FanSpeed == 0 -%}0{%- elif value_json.FanSpeed > 0 -%}2{%- endif %}
+        {% else %}
+          {% if states.fan.pat_ceiling_fan.state == 'off' -%}0{%- elif states.fan.pat_ceiling_fan.state == 'on' -%}2{%- endif %}
+        {% endif %}
+    speed_value_template: "{{ value_json.FanSpeed }}"
+    availability_topic: tele/ifan02_1/LWT
+    payload_available: Online
+    payload_not_available: Offline
+    speed_command_topic: "cmnd/ifan02_1/FanSpeed"
+    payload_low_speed: "1"
+    payload_medium_speed: "2"
+    payload_high_speed: "3"
+    command_topic: "cmnd/ifan02_1/FanSpeed"
+    payload_off: "0"
+    payload_on: "2"
+    qos: 1
+    retain: false
+    speeds:
+      - low
+      - medium
+      - high
+light:
+  - platform: mqtt
+    name: "Pat Ceiling Light"
+    command_topic: "cmnd/ifan02_1/power1"
+    state_topic: "stat/ifan02_1/POWER1"
+    availability_topic: tele/ifan02_1/LWT
+    payload_available: Online
+    payload_not_available: Offline
+    qos: 1
+    payload_off: "OFF"
+    payload_on: "ON"
+    retain: false
+```
+
+groups.yaml
+```yaml
+Pat Ceiling Fan:
+  - fan.pat_ceiling_fan
+  - light.pat_ceiling_light
+```
+
+### S31 w/ Power Monitoring
 configuration.yaml
 ```yaml
 switch:
   - platform: mqtt
     name: "s31_02"
-    state_topic: "stat/s31_02/RESULT"
-    state_value_template: "{{ value_json.POWER }}"
+    state_topic: "stat/s31_02/POWER"
     command_topic: "cmnd/s31_02/POWER"
     availability_topic: "tele/s31_02/LWT"
     qos: 1
@@ -807,59 +863,3 @@ Sonoff S31_02:
   - sensor.s31_02_energy_total
 ```
 
-### Manually add iFan02 - Example 2
-Combination of configs found in the support thread: 
-[Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)
-and Home Assistant forum: 
-[Sonoff IFan02 (Tasmota) MQTT Fan](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083)
-
-configuration.yaml
-```yaml
-fan:
-  - platform: mqtt  
-    name: "Pat Ceiling Fan"  
-    state_topic: "stat/ifan02_1/RESULT"
-    speed_state_topic: "stat/ifan02_1/RESULT"
-    state_value_template: >
-        {% if value_json.FanSpeed is defined %}
-          {% if value_json.FanSpeed == 0 -%}0{%- elif value_json.FanSpeed > 0 -%}2{%- endif %}
-        {% else %}
-          {% if states.fan.pat_ceiling_fan.state == 'off' -%}0{%- elif states.fan.pat_ceiling_fan.state == 'on' -%}2{%- endif %}
-        {% endif %}
-    speed_value_template: "{{ value_json.FanSpeed }}"
-    availability_topic: tele/ifan02_1/LWT
-    payload_available: Online
-    payload_not_available: Offline
-    speed_command_topic: "cmnd/ifan02_1/FanSpeed"
-    payload_low_speed: "1"
-    payload_medium_speed: "2"
-    payload_high_speed: "3"
-    command_topic: "cmnd/ifan02_1/FanSpeed"
-    payload_off: "0"
-    payload_on: "2"
-    qos: 1
-    retain: false
-    speeds:
-      - low
-      - medium
-      - high
-light:
-  - platform: mqtt
-    name: "Pat Ceiling Light"
-    command_topic: "cmnd/ifan02_1/power1"
-    state_topic: "stat/ifan02_1/POWER1"
-    availability_topic: tele/ifan02_1/LWT
-    payload_available: Online
-    payload_not_available: Offline
-    qos: 1
-    payload_off: "OFF"
-    payload_on: "ON"
-    retain: false
-```
-
-groups.yaml
-```yaml
-Pat Ceiling Fan:
-  - fan.pat_ceiling_fan
-  - light.pat_ceiling_light
-```
