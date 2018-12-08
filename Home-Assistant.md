@@ -391,8 +391,8 @@ light:
     retain: false
 ```
 
-### Manually add Dimmer / PWM LED (Custom version)
-Change the brightness template entities to match your entity name.
+### Manually add Dimmer / PWM LED (Custom Suppress HA Errors Version)
+Change the brightness template entities to match your entity name.  This version will suppress the errors received due to the RESULT topic being sent without the Dimmer JSON payload.
 configuration.yaml
 ```yaml
 - platform: mqtt
