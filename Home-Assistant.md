@@ -190,6 +190,26 @@ Display the WiFi signal strength published from each telemetry message (default 
 ```
 
 ### Manually add Switch
+
+Use POWER1, POWER2, etc when you are using a switch with more than one relay (if SetOption26 is on you will also use POWER1 even if only one relay exists)
+
+Home Assistant `configuration.yaml`:
+```yaml
+switch:
+  - platform: mqtt
+    name: "Sonoff power"
+    state_topic: "stat/sonoff/POWER"
+    command_topic: "cmnd/sonoff/POWER"
+    availability_topic: "tele/sonoff/LWT"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    retain: false
+```
+
+### Manually add Switch (Custom Version)
 Configure the module, and on the Console run:
 `SetOption4 1`
 `SetOption59 1`
@@ -210,6 +230,8 @@ switch:
     payload_not_available: "Offline"
     retain: false
 ```
+
+
 If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
 
 If you are using a localized version (eg. de-DE) be sure to check the correct spelling and cases for the defines:
