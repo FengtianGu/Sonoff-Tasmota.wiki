@@ -93,7 +93,7 @@ When you use a partially dynamic configured environment without a persistent bro
     - service: mqtt.publish
       data:
         topic: "cmnd/sonoffs/backlog"
-        payload: "status 2;power1 ;power2 ;power3 ;power4 ;power5 "
+        payload: "power1 ;power2 ;power3 ;power4 ;power5 "
 ```
 
 
@@ -117,9 +117,8 @@ When you use a partially dynamic configured environment without a persistent bro
         payload: "" 
 ```
 
-## Add devices to Home assistant - Manual
-Instead of relying on automatic discovery, devices can be manually added to Home Assistant.  One major advantage to this is the user maintains control of all aspects of the device.
-The following section gives example for how to configure some typical device types.
+## Add devices to Home assistant
+Instead of relying on automatic discovery, devices can be manually added to Home Assistant.  One major advantage to manually device adds is the user maintains control of all aspects of the device configuration and usage.
 
 ### Tip: Refresh state on Home Assistant start-up without retain option
 
@@ -155,6 +154,20 @@ sensor:
     availability_topic: "tele/S20Beta/LWT"
     payload_available: "Online"
     payload_not_available: "Offline"
+```
+
+Automation to have each device to push out the firmware version on Home Assistant reboot.  Tip: The user can manually trigger this automation without a reboot during upgrades of devices.
+
+```yaml
+- alias: "Sonoff state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/STATUS"
+        payload: "2"
 ```
 
 ### Tip: Get the IP address of a newly flashed Sonoff (ESP8266)
