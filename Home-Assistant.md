@@ -17,7 +17,7 @@ In the examples shown the Sonoff-Tasmota parameters are set:
 - ``MqttHost`` = ``domus1``
 - ``MqttPort`` = 1883
 - ``Topic`` = ``sonoff``
-- ``PowerRetain`` = 0
+- ``PowerRetain`` = 1
 - ``TelePeriod`` = 300
 
 ## Hass configuration - MQTT broker
@@ -80,7 +80,24 @@ This means no user interaction is needed to add the device to Home Assistant.
 To disable this feature and get rid of the retained message execute command SetOption19 Off and the homeassistant topic is removed from the MQTT server.
 This will also remove the device from Home Assistant.
 
-### Tip: Sync auto discovered devices including power state
+### Tip: Sync auto discovered devices including power state (Custom Version with Result State Usage)
+
+When you use a partially dynamic configured environment without a persistent broker you have the risk that the device state is of sync when Home Assistant is restarted. Use this automation to get all your (auto discovered) devices in sync, including power state, when Home Assistant is started. 
+
+```yaml
+- alias: "Sonoff state on HA start-up"
+  trigger:
+    platform: homeassistant
+    event: start
+  action:
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/backlog"
+        payload: "status 2;power1 ;power2 ;power3 ;power4 ;power5 "
+```
+
+
+### Tip: Sync auto discovered devices including power state (Custom Version with Result State Usage)
 
 When you use a partially dynamic configured environment without a persistent broker you have the risk that the device state is of sync when Home Assistant is restarted. Use this automation to get all your (auto discovered) devices in sync, including power state, when Home Assistant is started. 
 
