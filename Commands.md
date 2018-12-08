@@ -468,6 +468,7 @@ ButtonRetain    | 1 / on         | Set ButtonTopic to Topic and enable MQTT reta
 ButtonTopic     |                | Show current MQTT button topic
 ButtonTopic     | 0 / off        | Disable use of MQTT button topic
 ButtonTopic     | 1              | Set MQTT button topic to Topic
+SwitchTopic     | 2              | Set MQTT button topic to compile time define `MQTT_BUTTON_TOPIC`
 ButtonTopic     | \<topic\>      | Set MQTT button topic (32 chars max)
 FullTopic       |                | Show current MQTT fulltopic string
 FullTopic       | 1              | Reset MQTT fulltopic to `user_config.h` (`MQTT_FULLTOPIC`) and restart
@@ -542,6 +543,7 @@ SwitchRetain    | 1 / on         | Set ButtonTopic to Topic and enable MQTT reta
 SwitchTopic     |                | Show current MQTT switch topic
 SwitchTopic     | 0 / off        | Disable use of MQTT switch topic
 SwitchTopic     | 1              | Set MQTT switch topic to Topic
+SwitchTopic     | 2              | Set MQTT switch topic to compile time define `MQTT_SWITCH_TOPIC`
 SwitchTopic     | \<topic\>      | Set MQTT switch topic (32 chars max)
 TelePeriod      |                | Show current telemetry period in seconds
 TelePeriod      | 0 / off        | Disable telemetry messages
@@ -667,11 +669,11 @@ SetOption51 |                | Enable to view extra pins for ESP8285 in Module C
 SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
 SetOption53 |                | (6.3.0) Enable display of hostname and ip address in Gui
 SetOption54 | 1 / on         | (6.3.0.4) Apply SetOption20 setting to commands from Tuya device
-SetOption55 |                | (6.3.0.7) Enable Hass short discovery messages as allowed by Hass 0.81
+SetOption55 |                | (6.3.0.7) Enable Hass short discovery messages as allowed by Hass 0.81+
 SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
 SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
 SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
-SetOption59 |                | (6.3.0.14) Change state topic from tele/STATE to stat/RESULT
+SetOption59 |                | (6.3.0.14) Send tele/STATE in addition to stat/RESULT for commands: `State`, `Power` and any command causing a light to be turned on.
 SetOption60 | 0 / 1          | (6.3.0.15) Configure Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep)
 
 ### Logging
