@@ -88,6 +88,6 @@ Erase the flash completely with the following command (substituting the COM port
 
 Once the erase is complete, reset your device back into programming mode and then upload the firmware using the following command
 
-esptool -cp COM3 -cb 115200 -bm dout -cf sonoff.bin -v
+`esptool -cp COM3 -cb 115200 -bm dout -cf sonoff.bin -v`
 
 
