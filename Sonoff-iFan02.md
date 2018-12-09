@@ -82,10 +82,24 @@ Credit to [finity](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-m
     payload_available: Online
     payload_not_available: Offline
     speeds:
-      - off
+      - 'off'
       - low
       - medium
       - high
+```
+
+### HomeAssistant MQTT switch config for fan light
+
+```
+  - platform: mqtt
+    name: "Dining room fan light"
+    command_topic: "cmnd/sonoff_MBR_fan/power"
+    state_topic: "stat/sonoff_MBR_fan/POWER1"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    retain: true
+    optimistic: false
 ```
 
 
