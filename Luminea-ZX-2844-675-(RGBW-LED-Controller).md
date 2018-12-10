@@ -35,7 +35,7 @@ See the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Ha
 
 ![](https://i.ibb.co/NtDnSQ4/JCDXSRGBW.jpg)
 
-The serial header (3.3V, RXD, TXD, GND) as well as GPIO0, GPIO2 and RESET (IO0, IO2, RST) are populated as test pads on the frontside of the PCB. You can easily add some solder to fix the wired during the flash process.
+The serial header (3.3V, RXD, TXD, GND) as well as GPIO0, GPIO2 and RESET (IO0, IO2, RST) are populated as test pads on the frontside of the PCB. You can easily add some solder to fix the wires during the flash process.
 
 To place the board into flashing mode, you will need to short IO0 to GND. This can remain shorted while flashing is in progress, but you will need to remove the short in order to boot the Tasmota firmware.
 
