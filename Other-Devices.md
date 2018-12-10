@@ -33,3 +33,4 @@
 - [OBI Socket 2](https://github.com/arendst/Sonoff-Tasmota/wiki/OBI-Socket-2)
 - [Kesen KS-604S Dual Outlet - FAIL](https://github.com/arendst/Sonoff-Tasmota/wiki/Kesen-KS-604S)
 - [Oittm Smart Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Oittm-Smart-Plug)
+- [Luminea-ZX-2844-675](https://github.com/arendst/Sonoff-Tasmota/wiki/Luminea-ZX-2844-675-(RGBW-LED-Controller))
