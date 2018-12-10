@@ -1,0 +1,41 @@
+# Luminea ZX-2844-675 
+
+also known as:
+* XS-RGBW-LedControl-V2.0.2
+* JCD XS-RGBW
+
+![](https://i.ibb.co/8xkFHMp/IMG-1424.jpg)
+
+sold by PEARL and amazon (i know know if they are available outside D-A-CH)
+* https://www.pearl.de/a-ZX2844-3103.shtml
+* https://www.amazon.de/Luminea-Zubeh%C3%B6r-Smarthome-LED-Strips-WLAN-Controller-spritzwassergesch%C3%BCtzt/dp/B074T11793
+
+## Hardware
+
+There is a [ESP8266EX](https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf) sitting on the backside. 4 PWM outputs are connected to drive the 4 output channels (RGB + W).
+Red is on GPIO14
+Green is on GPIO12
+Blue is on GPIO5
+White is on GPIO13
+
+You can configure it as a "generic module"
+
+And set the GPIO as follow:
+
+| Function | ESP8266 Pin | Channel |
+| -------- | ----------- | ------- |
+| R | GPIO 14 | PWM1 |
+| G | GPIO 12 | PWM2 |
+| B | GPIO 5 | PWM3 |
+| W | GPIO 13 | PWM4 |
+
+## Serial Connection
+
+See the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
+
+![](https://i.ibb.co/NtDnSQ4/JCDXSRGBW.jpg)
+
+The serial header (3.3V, RXD, TXD, GND) as well as GPIO0, GPIO2 and RESET (IO0, IO2, RST) are populated as test pads on the frontside of the PCB. You can easily add some solder to fix the wired during the flash process.
+
+To place the board into flashing mode, you will need to short IO0 to GND. This can remain shorted while flashing is in progress, but you will need to remove the short in order to boot the Tasmota firmware.
+
