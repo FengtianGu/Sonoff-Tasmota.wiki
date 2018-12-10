@@ -1,4 +1,4 @@
-# Luminea ZX-2844-675 
+# Luminea ZX-2844-* 
 
 also known as:
 * XS-RGBW-LedControl-V2.0.2
