@@ -17,7 +17,7 @@ In the examples shown the Sonoff-Tasmota parameters are set:
 - ``MqttHost`` = ``domus1``
 - ``MqttPort`` = 1883
 - ``Topic`` = ``sonoff``
-- ``PowerRetain`` = 1
+- ``PowerRetain`` = 0
 - ``TelePeriod`` = 300
 
 ## Hass configuration - MQTT broker
