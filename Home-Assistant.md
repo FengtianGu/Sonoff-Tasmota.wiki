@@ -20,6 +20,8 @@ In the examples shown the Sonoff-Tasmota parameters are set:
 - ``PowerRetain`` = 0
 - ``TelePeriod`` = 300
 
+* Note: If the power state needs to be persistent across Home Assistant reboots set the PowerRetain to 1.
+
 ## Hass configuration - MQTT broker
 
 As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) based you will need to configure Home Assistant to connect to an MQTT broker. 
