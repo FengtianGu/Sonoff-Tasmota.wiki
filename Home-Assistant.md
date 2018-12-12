@@ -226,25 +226,8 @@ Display the WiFi signal strength published from each telemetry message (default 
 
 ### Switch
 
-Use POWER1, POWER2, etc when you are using a switch with more than one relay (if SetOption26 is on you will also use POWER1 even if only one relay exists)
+Use POWER1, POWER2, etc when you are using a device with more than one relay (if SetOption26 is on you should also use POWER1 even if only one relay exists)
 
-Home Assistant `configuration.yaml`:
-```yaml
-switch:
-  - platform: mqtt
-    name: "Sonoff power"
-    state_topic: "stat/sonoff/POWER"
-    command_topic: "cmnd/sonoff/POWER"
-    availability_topic: "tele/sonoff/LWT"
-    qos: 1
-    payload_on: "ON"
-    payload_off: "OFF"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-    retain: false
-```
-
-### Switch (Custom Version)
 Configure the module, and on the Console run:
 `SetOption4 1`
 `SetOption59 1`
