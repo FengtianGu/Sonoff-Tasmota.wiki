@@ -331,162 +331,158 @@ configuration.yaml
 
 ### RGB Lights
 #### Any 3-channel PWM LED dimmer or AiLight
-Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
 
 Home Assistant `configuration.yaml`:
 ```yaml
 light:
   - platform: mqtt
-    name: "Light 1"
-    command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
-    state_value_template: "{{value_json.POWER}}"
-    availability_topic: "tele/light1/LWT"
-    brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
+    name: 'Family room lamp'
+    state_topic: "stat/fr_lamp/POWER"
+    command_topic: "cmnd/fr_lamp/POWER"
+    brightness_state_topic: "stat/fr_lamp/DIMMER"
+    brightness_command_topic: "cmnd/fr_lamp/DIMMER"
+    brightness_value_template: "{{ value_json.brightness }}"
     brightness_scale: 100
-    on_command_type: "brightness"
-    brightness_value_template: "{{value_json.Dimmer}}"
-    rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "tele/light1/STATE"
-    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
-    effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "tele/light1/STATE"
-    effect_value_template: "{{value_json.Scheme}}"
-    effect_list:
-      - 0
-      - 1
-      - 2
-      - 3
-      - 4
+    rgb_state_topic: "stat/fr_lamp/COLOR"
+    rgb_command_topic: "cmnd/fr_lamp/COLOR"
+    rgb_command_template: "{{ '%02x%02x%02x00' | format(red, green, blue) }}"
+    qos: 1
     payload_on: "ON"
     payload_off: "OFF"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-    qos: 1
     retain: false
 ```
 
 #### Led WS2812B
 
-Configure any of the pins of the module as "WS2812B", and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+Configure any of the pins of the module as "WS2812B"
 
 Home Assistant `configuration.yaml`:
 ```yaml
 light:
-  - platform: mqtt
-    name: "Light 1"
-    command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
-    state_value_template: "{{value_json.POWER}}"
-    availability_topic: "tele/light1/LWT"
-    brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
-    brightness_scale: 100
-    on_command_type: "brightness"
-    brightness_value_template: "{{value_json.Dimmer}}"
-    rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "tele/light1/STATE"
-    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
-    effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "tele/light1/STATE"
-    effect_value_template: "{{value_json.Scheme}}"
-    effect_list:
-      - 0
-      - 1
-      - 2
-      - 3
-      - 4
-      - 5
-      - 6
-      - 7
-      - 8
-      - 9
-      - 10
-      - 11
-      - 12
-    payload_on: "ON"
-    payload_off: "OFF"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-    qos: 1
-    retain: false
+# LED WS2812b
+    - platform: mqtt
+      name: "TiraLed"
+      retain: false
+      state_topic: "stat/led/POWER"
+      command_topic: "cmnd/led/POWER"
+      availability_topic: "tele/led/LWT"
+      qos: 1
+      payload_on: "ON"
+      payload_off: "OFF"
+      payload_available: "Online"
+      payload_not_available: "Offline"
+      optimistic: false
+      brightness_state_topic: "stat/led/RESULT"
+      brightness_command_topic: "cmnd/led/Dimmer"
+      brightness_value_template: "{{ value_json.Dimmer }}"
+      brightness_scale: 100      
+      rgb_state_topic: "stat/led/RESULT"
+      rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
+      rgb_command_topic: "cmnd/led/Color2"
+      rgb_command_mode: hex
+      rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+      hs_state_topic: "stat/led/RESULT"
+      hs_command_topic: "cmnd/led/HsbColor"
+      hs_value_template: "{{ value_json.HSBColor.rsplit(',', 1)[0] }}"
+      effect_state_topic: "stat/led/Scheme"
+      effect_command_topic: "cmnd/led/Scheme"
+      effect_value_template: "{{ value_json.Scheme }}"
+      effect_list:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
 ```
 
 ### RGBW Lights
 
 #### MagicHome Led Controller 
 
-Configure the module as "34 MagicHome", and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+```yaml
+light:
+- platform: mqtt
+  name: magic
+  state_topic: "stat/sonoff/RESULT"
+  command_topic: "cmnd/sonoff/POWER"
+  state_value_template: "{{ value_json.POWER }}"
+  brightness_state_topic: "stat/sonoff/RESULT"
+  brightness_command_topic: "cmnd/sonoff/Dimmer"
+  brightness_scale: 100
+  brightness_value_template: "{{ value_json.Dimmer }}"
+  white_value_state_topic: "stat/sonoff/RESULT"
+  white_value_command_topic: "cmnd/sonoff/Channel4"
+  white_value_scale: 100
+  white_value_template: "{{ value_json.Channel[3] }}"
+  rgb_command_topic: "cmnd/sonoff/Color"
+  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+  rgb_state_topic: "stat/sonoff/RESULT"
+  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
+  effect_state_topic: "stat/sonoff/RESULT"
+  effect_command_topic: "cmnd/sonoff/Scheme"
+  effect_list:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+  retain: false
+  qos: 1
+  payload_on: "ON"
+  payload_off: "OFF"
+```
 
 #### Arilux LC02 
 
-Configure the module as "18 Generic module", and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+Configure the module as "18 Generic module"
 
 More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
 
-Home Assistant `configuration.yaml`:
 ```yaml
 light:
-  - platform: mqtt
-    name: "Light 1"
-    command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
-    state_value_template: "{{value_json.POWER}}"
-    availability_topic: "tele/light1/LWT"
-    brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
-    brightness_scale: 100
-    on_command_type: "brightness"
-    brightness_value_template: "{{value_json.Dimmer}}"
-    white_value_state_topic: "tele/light1/STATE"
-    white_value_command_topic: "cmnd/light1/Channel4"
-    white_value_scale: 100
-    white_value_template: "{{ value_json.Channel[3] }}"
-    rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "tele/light1/STATE"
-    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
-    effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "tele/light1/STATE"
-    effect_value_template: "{{value_json.Scheme}}"
-    effect_list:
-      - 0
-      - 1
-      - 2
-      - 3
-      - 4
-    payload_on: "ON"
-    payload_off: "OFF"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-    qos: 1
-    retain: false
+- platform: mqtt
+  name: magic
+  state_topic: "stat/sonoff/RESULT"
+  command_topic: "cmnd/sonoff/POWER"
+  state_value_template: "{{ value_json.POWER }}"
+  brightness_state_topic: "stat/sonoff/RESULT"
+  brightness_command_topic: "cmnd/sonoff/Dimmer"
+  brightness_scale: 100
+  brightness_value_template: "{{ value_json.Dimmer }}"
+  white_value_state_topic: "stat/sonoff/RESULT"
+  white_value_command_topic: "cmnd/sonoff/Channel4"
+  white_value_scale: 100
+  white_value_template: "{{ value_json.Channel[3] }}"
+  #Use Color2 to use actual dimmer value, Color set it to max when a new color is set
+  rgb_command_topic: "cmnd/sonoff/Color"
+  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
+  rgb_state_topic: "stat/sonoff/RESULT"
+  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
+  effect_state_topic: "stat/sonoff/RESULT"
+  effect_command_topic: "cmnd/sonoff/Scheme"
+  effect_list:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+  retain: false
+  qos: 1
+  payload_on: "ON"
+  payload_off: "OFF"
 ```
 
-### RGBWW Lights
-
 #### Sonoff B1, or any 5-channel LED dimmer
-Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+
+https://community.home-assistant.io/t/sonoff-b1-led-wifi-bulb-template-error-in-log/28690/9
 
 You can set the following using the sonoff web interface - Console or by sending it MQTT commands
 ```
@@ -498,36 +494,79 @@ Home Assistant `configuration.yaml`:
 ```yaml
 light:
   - platform: mqtt
-    name: "Light 1"
-    command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
-    state_value_template: "{{value_json.POWER}}"
-    availability_topic: "tele/light1/LWT"
-    brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
+    name: "Lounge lamp"
+    state_topic: "stat/sonoffb1/POWER"
+    state_value_template: "{{ value }}"
+    command_topic: "cmnd/sonoffb1/POWER"
+    brightness_state_topic: "stat/sonoffb1/DIMMER"
+    brightness_command_topic: "cmnd/sonoffb1/Dimmer"
+    brightness_value_template: "{{ value_json.Dimmer }}"
     brightness_scale: 100
-    on_command_type: "brightness"
-    brightness_value_template: "{{value_json.Dimmer}}"
-    color_temp_command_topic: "cmnd/light1/CT"
-    color_temp_state_topic: "tele/light1/STATE"
-    color_temp_value_template: "{{value_json.CT}}"
-    rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "tele/light1/STATE"
-    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
-    effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "tele/light1/STATE"
-    effect_value_template: "{{value_json.Scheme}}"
+    rgb_state_topic: "stat/sonoffb1/COLOR"
+    rgb_command_topic: "cmnd/sonoffb1/Color"
+    rgb_command_template: "{{ '%02x%02x%02x0000' | format(red, green, blue) }}"
+    rgb_value_template: "{{ value_json.Color[0:2]|int(base=16) }},{{ value_json.Color[2:4]|int(base=16) }},{{ value_json.Color[4:6]|int(base=16) }}"
+    color_temp_state_topic: "stat/sonoffb1/CT"
+    color_temp_command_topic: "cmnd/sonoffb1/CT"
+    color_temp_value_template: "{{ value_json.CT }}"
+    effect_state_topic: "stat/sonoffb1/SCHEME"
+    effect_command_topic: "cmnd/sonoffb1/Scheme"
+    effect_value_template: "{{ value_json.Scheme }}"
     effect_list:
       - 0
       - 1
       - 2
       - 3
       - 4
-    payload_on: "ON"
-    payload_off: "OFF"
+    availability_topic: "tele/sonoffb1/LWT"
     payload_available: "Online"
     payload_not_available: "Offline"
+    qos: 0
+    payload_on: "ON"
+    payload_off: "OFF"
+    optimistic: false
+    retain: false
+```
+
+Configure the module as "Sonoff B1".
+
+```yaml
+light:
+  - platform: mqtt
+    name: 'Living room lamp'
+    state_topic: "stat/lr_lamp/POWER"
+    command_topic: "cmnd/lr_lamp/POWER"
+    rgb_state_topic: "stat/lr_lamp/COLOR"
+    rgb_command_topic: "cmnd/lr_lamp/COLOR"
+    rgb_command_template: "{{ '%02x%02x%02x0000' | format(red, green, blue) }}"
+    brightness_state_topic: "stat/lr_lamp/DIMMER"
+    brightness_value_template: "{{ value_json.brightness }}"
+    brightness_command_topic: "cmnd/lr_lamp/DIMMER"
+    brightness_scale: 100
+    color_temp_command_topic: "cmnd/lr_lamp/CT"
     qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
+    retain: false
+```
+
+Additional example for Sonoff B1
+
+```yaml
+light: 
+  - platform: mqtt
+    name: "B1"
+    command_topic: "cmnd/DEVb1/power"
+    state_topic: "stat/DEVb1/POWER"
+    rgb_state_topic: "stat/DEVb1/color"
+    rgb_command_topic: "cmnd/DEVb1/color"
+    brightness_state_topic: "stat/DEVb1/dimmer"
+    brightness_command_topic: "cmnd/DEVb1/dimmer"
+    color_temp_state_topic: "stat/DEVb1/CT"
+    color_temp_command_topic: "cmnd/DEVb1/CT"
+    qos: 1
+    payload_on: "ON"
+    payload_off: "OFF"
     retain: false
 ```
 
