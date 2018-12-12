@@ -251,7 +251,7 @@ Home Assistant `configuration.yaml`:
 switch:
   - platform: mqtt
     name: "Sonoff power"
-    state_topic: "stat/sonoff/RESULT"
+    state_topic: "tele/sonoff/STATE"
     value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/sonoff/POWER"
     availability_topic: "tele/sonoff/LWT"
@@ -429,11 +429,11 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "stat/light1/RESULT"
+    state_topic: "tele/light1/STATE"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "stat/light1/RESULT"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
@@ -489,19 +489,19 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "stat/light1/RESULT"
+    state_topic: "tele/light1/STATE"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "stat/light1/RESULT"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
     rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "stat/light1/RESULT"
+    rgb_state_topic: "tele/light1/STATE"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
     effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "stat/light1/RESULT"
+    effect_state_topic: "tele/light1/STATE"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
@@ -531,19 +531,19 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "stat/light1/RESULT"
+    state_topic: "tele/light1/STATE"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "stat/light1/RESULT"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
     rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "stat/light1/RESULT"
+    rgb_state_topic: "tele/light1/STATE"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
     effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "stat/light1/RESULT"
+    effect_state_topic: "tele/light1/STATE"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
@@ -593,23 +593,23 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "stat/light1/RESULT"
+    state_topic: "tele/light1/STATE"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "stat/light1/RESULT"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
-    white_value_state_topic: "stat/light1/RESULT"
+    white_value_state_topic: "tele/light1/STATE"
     white_value_command_topic: "cmnd/light1/Channel4"
     white_value_scale: 100
     white_value_template: "{{ value_json.Channel[3] }}"
     rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "stat/light1/RESULT"
+    rgb_state_topic: "tele/light1/STATE"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
     effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "stat/light1/RESULT"
+    effect_state_topic: "tele/light1/STATE"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
@@ -646,22 +646,22 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "stat/light1/RESULT"
+    state_topic: "tele/light1/STATE"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "stat/light1/RESULT"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
     color_temp_command_topic: "cmnd/light1/CT"
-    color_temp_state_topic: "stat/light1/RESULT"
+    color_temp_state_topic: "tele/light1/STATE"
     color_temp_value_template: "{{value_json.CT}}"
     rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "stat/light1/RESULT"
+    rgb_state_topic: "tele/light1/STATE"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
     effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "stat/light1/RESULT"
+    effect_state_topic: "tele/light1/STATE"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
