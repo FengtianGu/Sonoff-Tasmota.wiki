@@ -66,26 +66,9 @@ An in depth explanation about MQTT `retain` is available [in this video](https:/
 
 ## Add devices to Home Assistant - Automatic discovery
 MQTT device discovery
-To ease Home Assistant (and Domoticz #1731 and newer) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
+To ease Home Assistant (and Domoticz #1731 and newer) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.  For auto-discovery options go to the Home Assistant Auto Discovery [wiki page](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Assistant---Auto-Discovery)
 
-Automatic discovery is currently supported - and recommended - for:
-- Relay - Announced as Home Assistant `switch`
-- Light (LED dimmer) - Announced as Home Assistant `light`
-- Sensors - Announced as Home Assistant `sensor`
-- Button - Announced as Home Assistant `binary sensor`
-- Switch - Announced as Home Assistant `binary sensor`
-
-**Note: To show a relay as a Home Assistant "light" instead of as a "switch" either:**
- - In Tasmota console type the following command: `SetOption30 1`
- - Use Hass component https://www.home-assistant.io/components/light.switch/
-
-By executing command `SetOption19 On` this feature is enabled and a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
-This means no user interaction is needed to add the device to Home Assistant.
-
-To disable this feature and get rid of the retained message execute command SetOption19 Off and the homeassistant topic is removed from the MQTT server.
-This will also remove the device from Home Assistant.
-
-### Tip: Sync auto discovered devices including power state (Version with POWER State Usage)
+### Tip: Sync power states of the devices with the "sonoffs" group topic
 
 When Home Assistant is restarted this automation will cause all devices to post the power status of relays 1-5 in case a device state was changed during a reboot.  
 
@@ -100,50 +83,6 @@ When Home Assistant is restarted this automation will cause all devices to post 
         topic: "cmnd/sonoffs/backlog"
         payload: "power1 ;power2 ;power3 ;power4 ;power5"
 ```
-
-
-### Tip: Sync auto discovered devices including power state (Version with RESULT State Usage)
-
-When you use a partially dynamic configured environment without a persistent broker you have the risk that the device state is of sync when Home Assistant is restarted. Use this automation to get all your (auto discovered) devices in sync, including power state, when Home Assistant is started. 
-
-```yaml
-- alias: "Power state on HA start-up"
-  trigger:
-    platform: homeassistant
-    event: start
-  action:
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/SetOption19"
-        payload: "1"
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/state"
-        payload: "" 
-```
-
-## Add devices to Home assistant
-Instead of relying on automatic discovery, devices can be manually added to Home Assistant.  One major advantage to manually device adds is the user maintains control of all aspects of the device configuration and usage.
-
-### Tip: Refresh state on Home Assistant start-up without retain option
-
-An automation can be used to send `status` command.  One example is an automation at Home Assistant startup which you can also easily trigger again via the GUI manually.  
-
-#### Example
-Edit `automations.yaml` and add:
-```yaml
-- alias: "Power state on HA start-up"
-  trigger:
-    platform: homeassistant
-    event: start
-  action:
-    - service: mqtt.publish
-      data:
-        topic: "cmnd/sonoffs/state"
-        payload: ""
-```
-
-This automation posts to the default "sonoffs" group topic.  Each device will send back their status message which contains relay power and light status.
 
 ### Tip: View the firmware version number of a Tasmota device
 
@@ -243,43 +182,6 @@ switch:
     payload_not_available: "Offline"
     retain: false
 ```
-
-### Switch (Custom Version)
-Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption59 1`
-
-Home Assistant `configuration.yaml`:
-```yaml
-switch:
-  - platform: mqtt
-    name: "Sonoff power"
-    state_topic: "tele/sonoff/STATE"
-    value_template: "{{ value_json.POWER }}"
-    command_topic: "cmnd/sonoff/POWER"
-    availability_topic: "tele/sonoff/LWT"
-    qos: 1
-    payload_on: "ON"
-    payload_off: "OFF"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-    retain: false
-```
-
-
-If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
-
-If you are using a localized version (eg. de-DE) be sure to check the correct spelling and cases for the defines:
-  * 'D_ONLINE' for 'payload_available' 
-  * 'D_OFFLINE' for 'payload_not_available'
-  * 'D_ON' for 'payload_on'
-  * 'D_OFF' for 'payload_off'
-
-Further documentation on the Home Assistant `switch` and `light` components can be found here:
-
-https://home-assistant.io/components/switch.mqtt/
-
-https://home-assistant.io/components/light.mqtt/
 
 ### DHT22 sensor
 
@@ -382,29 +284,6 @@ sensor:
     unit_of_measurement: "A"
 ```
 
-#### Update the configure of sensor NECESSARY ONLY with v.5.9.1
-```yaml
-- platform: mqtt
-  name: "Energy"
-  state_topic: "tele/pow1/ENERGY"
-  value_template: '{{ value_json["Today"] }}'
-  unit_of_measurement: "kWh"
-- platform: mqtt
-  name: "Power"
-  state_topic: "tele/pow1/ENERGY"
-  value_template: '{{ value_json["Power"] }}'
-  unit_of_measurement: "W"
-- platform: mqtt
-  name: "Voltage"
-  state_topic: "tele/pow1/ENERGY"
-  value_template: '{{ value_json["Voltage"] }}'
-  unit_of_measurement: "V"
-- platform: mqtt
-  name: "Current"
-  state_topic: "tele/pow1/ENERGY"
-  value_template: '{{ value_json["Current"] }}'
-  unit_of_measurement: "A"
-```
 #### Manual updates
 
 The manual message retrieved with command ``Status 8`` or ``cmnd/pow1/status 8`` will show:
@@ -418,34 +297,6 @@ sensor:
     name: "Power Factor"
     state_topic: "stat/pow1/STATUS8"
     value_template: "{{ value_json.StatusPWR.Factor }}"
-```
-
-### Dimmer / PWM LED (As done by MQTT discovery)
-Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption59 1`
-
-Home Assistant `configuration.yaml`:
-```yaml
-light:
-  - platform: mqtt
-    name: "Light 1"
-    command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
-    state_value_template: "{{value_json.POWER}}"
-    availability_topic: "tele/light1/LWT"
-    brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
-    brightness_scale: 100
-    on_command_type: "brightness"
-    brightness_value_template: "{{value_json.Dimmer}}"
-    payload_on: "ON"
-    payload_off: "OFF"
-    payload_available: "Online"
-    payload_not_available: "Offline"
-    qos: 1
-    retain: false
 ```
 
 ### Dimmer / PWM LED (Custom Suppress HA Errors Version)
