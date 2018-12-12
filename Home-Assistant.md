@@ -69,12 +69,15 @@ MQTT device discovery
 To ease Home Assistant (and Domoticz #1731 and newer) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
 
 Automatic discovery is currently supported - and recommended - for:
-- Relay (Switch) - Announced as Home Assistant `switch`
+- Relay - Announced as Home Assistant `switch`
 - Light (LED dimmer) - Announced as Home Assistant `light`
 - Sensors - Announced as Home Assistant `sensor`
 - Button - Announced as Home Assistant `binary sensor`
+- Switch - Announced as Home Assistant `binary sensor`
 
-**To force announcing a relay/switch as a "light" go to the console and type the following command: `SetOption30 1` **
+**Note: To show a relay as a Home Assistant "light" instead of as a "switch" either:**
+ - In Tasmota console type the following command: `SetOption30 1`
+ - Use Hass component https://www.home-assistant.io/components/light.switch/
 
 By executing command `SetOption19 On` this feature is enabled and a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
 This means no user interaction is needed to add the device to Home Assistant.
