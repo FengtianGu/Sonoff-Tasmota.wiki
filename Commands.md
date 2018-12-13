@@ -1045,7 +1045,8 @@ See http://www.lirc.org/ for more info.
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
 |         |  `"Temp": <17..30>}`                       |
 | SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
-| SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
+| SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message. See 
+                                 https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483
 
 ### MP3 Player
 
