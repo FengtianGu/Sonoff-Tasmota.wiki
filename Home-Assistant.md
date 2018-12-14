@@ -8,10 +8,10 @@
 This page describes configuring Hass and Tasmota for MQTT device discovery.
 
 If you don't want to use this option, please refer to:
- - [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]] For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
- - [[Home Assistant - Manual Config (Legacy)|Home-Assistant-‐-Manual-Config-(Legacy)]] For older versions of Home Assistant or Sonoff-Tasmota
+ - [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]] - For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
+ - [[Home Assistant - Manual Config (Legacy)|Home-Assistant-‐-Manual-Config-(Legacy)]] - For older versions of Home Assistant or Sonoff-Tasmota
 
-Hass configuration not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` at first installation.
+Hass configuration not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` after installation and first start of Hass.
 
 Note: After every change to the configuration file you'll need to restart Hass to make it aware of the changes.
 This can be done either:
@@ -26,7 +26,9 @@ Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.i
 
 ### Configure an external broker
 To connect Hass to an external MQTT server, use Hass web UI:
+
 Configuration -> Integrations -> Set up a new Integration -> MQTT
+
 Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
 
 ### Configure the embedded broker
@@ -37,31 +39,31 @@ mqtt:
   password: hello
 ```
 
-Default username is `homeassistant` while port defaults to `1883`.
+Default username for the embedded broker is `homeassistant` while port defaults to `1883`.
 
 ## Add Tasmota devices to Home Assistant
-To ease Home Assistant configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.
-With MQTT device discovery, no user interaction or configuration file edit is needed.
+To ease Home Assistant configuration a feature called [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) is available.
+With MQTT discovery, no user interaction or configuration file edit is needed to add new devices to Hass.
 
 Automatic discovery is currently supported for:
 - Relay - Announced as Home Assistant `switch`
 - Light (LED dimmer) - Announced as Home Assistant `light`
   - To show a relay as a Home Assistant "light" instead of as a "switch" either:
     - In Tasmota console type the following command: `SetOption30 1`
-    - Use Hass component https://www.home-assistant.io/components/light.switch/
+    - Use Hass [light.switch](https://www.home-assistant.io/components/light.switch/) component
 - Sensor - Announced as Home Assistant `sensor`
 - Button - Announced as Home Assistant `binary sensor`
 - Switch - Announced as Home Assistant `binary sensor`
 
-For other type of devices, example entries for configuration.yaml is available in [[Home Assistant - Manual Config|Home Assistant - Manual Config]]
+For other type of devices, e.g iFan02, example entries for configuration.yaml is available in [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]]
 
 On each Tasmota device which should be automatically discovered by Hass, enter `SetOption19 1` in the web console.
  
-By executing command `SetOption19 1` this feature is enabled and a retained MQTT message starting with topic "homeassistant..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
-This means no user interaction is needed to add the device to Home Assistant.
+By executing command `SetOption19 1` the feature is enabled and a retained MQTT message starting with topic "homeassistant/..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
 
 To disable this feature and get rid of the retained message execute command SetOption19 0 and the homeassistant topic is removed from the MQTT server.
-This will also remove the device from Home Assistant.
+
+Note: This will also remove the device from Home Assistant.
 
 ## Setup Tasmota devices through Home Assistant
 All automatically discovered entities will show up under:
