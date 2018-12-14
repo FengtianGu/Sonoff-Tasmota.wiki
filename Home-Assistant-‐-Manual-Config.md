@@ -1,14 +1,14 @@
+[Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
+
 **Important:** The information on this page is related to:
  - Sonoff-Tasmota developement version built 2018-12-13 or later
  - Home Assistant 0.84.2 or later
 
-[Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
-
 ## Hass configuration - General
-This page describes configuring Hass and Tasmota without MQTT device discovery, with manual adding of each device to Hass.
-Configure HA by editing the file ``configuration.yaml`` to be found in folder ``.homeassistant`` at first installation.
+This page describes configuring Hass and Tasmota without MQTT device discovery, with manual configuration of each device to Hass.
+While [[automatic discovery|Home-Assistant-‐-Manual-Config]] is the recommended method an advantage of manually configuring device is the user maintains control of all aspects of the device configuration and usage.
 
-Hass configuration not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` at first installation.
+Hass configuration options not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` at first installation.
 
 Note: After every change to the configuration file you'll need to restart Hass to make it aware of the changes.
 This can be done either:
@@ -29,6 +29,12 @@ In the examples shown the following Sonoff-Tasmota parameters are set:
 - ``TelePeriod`` = 300
 
 * Note: If the power state needs to be persistent across Tasmota reboots set the PowerRetain to 1.
+
+If you are using a localized version (eg. de-DE) be sure to check the correct spelling and cases for the defines:
+  * 'D_ONLINE' for 'payload_available' 
+  * 'D_OFFLINE' for 'payload_not_available'
+  * 'D_ON' for 'payload_on'
+  * 'D_OFF' for 'payload_off'
 
 ## Hass configuration - MQTT broker
 
@@ -51,8 +57,7 @@ mqtt:
 
 Default username is `homeassistant` while port defaults to `1883`.
 
-## Manually add devices to Home assistant
-Instead of relying on automatic discovery, devices can be manually added to Home Assistant.  One major advantage to manually device adds is the user maintains control of all aspects of the device configuration and usage.
+## Tips
 
 ### Tip: Sync power state
 
@@ -164,13 +169,13 @@ sensor:
     payload_not_available: "Offline"
 ```
 
-### Switch
+## Configure Switches
+Use the [`switch.mqtt`](https://www.home-assistant.io/components/switch.mqtt/) component.
 
 Use POWER1, POWER2, etc when you are using a device with more than one relay (if SetOption26 is on you must also use POWER1 even if only one relay exists)
 
 Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption59 1`
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 ```yaml
 # Example configuration.yaml entry
@@ -189,21 +194,10 @@ switch:
     retain: false
 ```
 
+If you are using your Sonoff to control a light, you may want to use the Use the [`light.mqtt`](https://www.home-assistant.io/components/light.mqtt/) component. component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
 
-If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
-
-If you are using a localized version (eg. de-DE) be sure to check the correct spelling and cases for the defines:
-  * 'D_ONLINE' for 'payload_available' 
-  * 'D_OFFLINE' for 'payload_not_available'
-  * 'D_ON' for 'payload_on'
-  * 'D_OFF' for 'payload_off'
-
-Further documentation on the Home Assistant `switch` and `light` components can be found here:
-
-https://home-assistant.io/components/switch.mqtt/
-
-https://home-assistant.io/components/light.mqtt/
-
+## Configure Sensors
+Use the [`sensor.mqtt`](https://www.home-assistant.io/components/sensor.mqtt/) component.
 ### DHT22 sensor
 
 #### Periodical updates
@@ -325,11 +319,11 @@ sensor:
     value_template: "{{ value_json.StatusPWR.Factor }}"
 ```
 
+## Configure Lights
+Use the [`light.mqtt`](https://www.home-assistant.io/components/light.mqtt/) component.
 ### Dimmer / PWM LED
 Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption59 1`
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 ```yaml
 # Example configuration.yaml entry
@@ -356,10 +350,8 @@ light:
 ### RGB Lights
 #### Any 3-channel PWM LED dimmer or AiLight
 Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+`SetOption17 1` - This enabled decimal colors
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 ```yaml
 # Example configuration.yaml entry
@@ -398,10 +390,8 @@ light:
 #### Led WS2812B
 
 Configure any of the pins of the module as "WS2812B", and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+`SetOption17 1` - This enabled decimal colors
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 ```yaml
 # Example configuration.yaml entry
@@ -450,18 +440,14 @@ light:
 #### MagicHome Led Controller 
 
 Configure the module as "34 MagicHome", and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+`SetOption17 1` - This enabled decimal colors
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 #### Arilux LC02 
 
 Configure the module as "18 Generic module", and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+`SetOption17 1` - This enabled decimal colors
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
 
@@ -507,10 +493,8 @@ light:
 
 #### Sonoff B1, or any 5-channel LED dimmer
 Configure the module, and on the Console run:
-`SetOption4 1`
-`SetOption15 1`
-`SetOption17 1`
-`SetOption59 1`
+`SetOption17 1` - This enabled decimal colors
+`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 You can set the following using the sonoff web interface - Console or by sending it MQTT commands
 ```
@@ -556,8 +540,8 @@ light:
 ```
 
 
-### RF Codes from Sonoff-Bridge
-
+## Configure RF Codes from Sonoff-Bridge
+Use the [`binary_sensor.mqtt`](https://www.home-assistant.io/components/binary_sensor.mqtt/) component.
 ```yaml
 # Example configuration.yaml entry
 binary_sensor:
@@ -569,6 +553,9 @@ binary_sensor:
     state_topic: "tele/sonoff_bridge/RESULT"
     value_template: '{{ value_json.RfReceived.RfKey }}'
 ```
+
+## Configure iFan02
+Use the [`fan.mqtt`](https://www.home-assistant.io/components/fan.mqtt/) component.
 
 ### iFan02 - Example 1
 
@@ -608,7 +595,7 @@ fan:
       - high
 ```
 
-### iFan02 - Example 2
+### iFan02 - Example 2 - Group with Fan + Light
 Combination of configs found in the support thread: 
 [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)
 and Home Assistant forum: 
@@ -667,7 +654,7 @@ Pat Ceiling Fan:
   - light.pat_ceiling_light
 ```
 
-### S31 w/ Power Monitoring
+## Configure Sonoff S31 w/ Power Monitoring as group of switch + sensor
 Configure the module as Sonoff S31, and on the Console run:
 `SetOption4 1`
 `SetOption59 1`
