@@ -106,7 +106,7 @@
 - [**Domoticz - Automatic discovery**](Domoticz---Automatic-discovery)
 - [**Home Assistant - Automatic Discovery**](Home-Assistant)
 - [**Home Assistant - Manual configuration**](Home-Assistant-‐-Manual-Config)
-- [**Home Assistant - Manual configuration**]((Home-Assistant-‐-Manual-Config-(Legacy))
+- [**Home Assistant - Manual configuration (Legacy)**](Home-Assistant-‐-Manual-Config-(Legacy))
 - [**HomeBridge**](Homebridge)
 - [**HomeSeer**](HomeSeer)
 - [**IOBroker**](https://github.com/arendst/Sonoff-Tasmota/issues/3769)
