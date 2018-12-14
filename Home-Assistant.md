@@ -105,6 +105,7 @@ The device state will always be synced each TelePeriod (every 5 minutes by defau
 Use this automation to get all your (auto discovered) devices in sync, including power state, **immediately** after Home Assistant is (re)started.
 
 ```yaml
+# Example automations.yaml entry
 - alias: "Power state on HA start-up"
   trigger:
     platform: homeassistant
