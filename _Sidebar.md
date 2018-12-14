@@ -103,9 +103,9 @@
 **Home Automation Integration**
 - [**Alexa**](https://github.com/arendst/Sonoff-Tasmota/wiki/Alexa)
 - [**Domoticz - Manual configuaration**](Domoticz)
-- [**Domoticz - Automatic discovery**](Domoticz---Manual-Config)
-- [**Home Assistant - Auto Discovery**](Home-Assistant)
-- [**Home Assistant - Manual**](Home-Assistant---Auto-Discovery)
+- [**Domoticz - Automatic discovery**](Domoticz---Automatic-discovery)
+- [**Home Assistant - Automatic Discovery**](Home-Assistant)
+- [**Home Assistant - Manual configuration**](Home-Assistant-‐-Manual-Config)
 - [**HomeBridge**](Homebridge)
 - [**HomeSeer**](HomeSeer)
 - [**IOBroker**](https://github.com/arendst/Sonoff-Tasmota/issues/3769)
