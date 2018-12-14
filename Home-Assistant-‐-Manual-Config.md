@@ -44,11 +44,11 @@ As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) base
 Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#embedded-broker) which is easy to set up but you may want to opt for a [separate MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#run-your-own) instead for better stability. A popular choice for this is the open-source [Eclipse Mosquitto](https://mosquitto.org/).
 
 ### Configure an external broker
-To connect Hass to an external MQTT server, use Hass web UI:
+To connect Hass to an external MQTT server, use Hass web UI:\
 
-Configuration -> Integrations -> Set up a new Integration -> MQTT
+Configuration -> Integrations -> Set up a new Integration -> MQTT\
 
-Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
+Note: Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
 
 ### Configure the embedded broker
 
@@ -64,9 +64,9 @@ Default username for the embedded broker is `homeassistant` while port defaults 
 
 ### Tip: Sync power state
 
-If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.
+If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.\
 
-The device state will always be synced each TelePeriod (every 5 minutes by default).
+The device state will always be synced each TelePeriod (every 5 minutes by default).\
 Use this automation to get all your (auto discovered) devices in sync, including power state, **immediately** after Home Assistant is (re)started.
 
 ```yaml
