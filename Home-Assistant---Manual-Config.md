@@ -1,13 +1,21 @@
-(This information is related to Sonoff-Tasmota version 3.9.11 and up)
+**Important:** The information on this page is related to:
+ - Sonoff-Tasmota developement version built 2018-12-13 or later
+ - Home Assistant 0.84.2 or later
 
-[Home Assistant](https://home-assistant.io/) (HA) is an open-source home automation platform running on Python 3.
+[Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
 
 ## Hass configuration - General
+This page describes configuring Hass and Tasmota without MQTT device discovery, with manual adding of each device to Hass.
 Configure HA by editing the file ``configuration.yaml`` to be found in folder ``.homeassistant`` at first installation.
 
-After every change to the configuration file you'll need to restart HA to make it aware of the changes. On my Debian Linux system I perform the command ``systemctl restart home-assistant``.
+Hass configuration not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` at first installation.
 
-In the examples shown the Sonoff-Tasmota parameters are set:
+Note: After every change to the configuration file you'll need to restart Hass to make it aware of the changes.
+This can be done either:
+- Through the UI: Configuration -> General -> Server Management -> Restart
+- From command line: On a Debian Linux based system, use the command `sudo systemctl restart home-assistant`.
+
+In the examples shown the following Sonoff-Tasmota parameters are set:
 - ``MQTT_STATUS_OFF`` in ``user_config.h`` = ``OFF``
 - ``MQTT_STATUS_ON`` in ``user_config.h`` = ``ON``
 - ``SUB_PREFIX`` in ``user_config.h`` = ``cmnd``
@@ -20,7 +28,7 @@ In the examples shown the Sonoff-Tasmota parameters are set:
 - ``PowerRetain`` = 0
 - ``TelePeriod`` = 300
 
-* Note: If the power state needs to be persistent across Home Assistant reboots set the PowerRetain to 1.
+* Note: If the power state needs to be persistent across Tasmota reboots set the PowerRetain to 1.
 
 ## Hass configuration - MQTT broker
 
@@ -28,7 +36,13 @@ As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) base
 
 Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#embedded-broker) which is easy to set up but you may want to opt for a [separate MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#run-your-own) instead for better stability. A popular choice for this is the open-source [Eclipse Mosquitto](https://mosquitto.org/).
 
+### Configure an external broker
+To connect Hass to an external MQTT server, use Hass web UI:
+Configuration -> Integrations -> Set up a new Integration -> MQTT
+Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
+
 ### Configure the embedded broker
+
 ```yaml
 # Example configuration.yaml entry
 mqtt:
@@ -37,60 +51,37 @@ mqtt:
 
 Default username is `homeassistant` while port defaults to `1883`.
 
-### Configure an external broker
-In the following configuration example an external MQTT server is used with the hostname ``domus1``:
-```yaml
-mqtt:
-  broker: domus1
-  port: 1883
-  client_id: home-assistant-1
-  keepalive: 60
-  username: HAUSERNAME1
-  password: HAPASSWORD1
-  protocol: 3.1
-  birth_message:
-    topic: "tele/hass1/LWT"
-    payload: "Online"
-    qos: 1
-    retain: false
-  will_message:
-    topic: "tele/hass1/LWT"
-    payload: "Offline"
-    qos: 1
-    retain: false
-```
+## Manually add devices to Home assistant
+Instead of relying on automatic discovery, devices can be manually added to Home Assistant.  One major advantage to manually device adds is the user maintains control of all aspects of the device configuration and usage.
 
-The `retain` option plays an important role in persisting states over restarts and other disruptions. If you experience that states are out of sync you probably want to review your configuration.
+### Tip: Sync power state
 
-An in depth explanation about MQTT `retain` is available [in this video](https://youtube.com/watch?v=31IyfM1gygo).
+If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.
 
-## Add devices to Home Assistant - Automatic discovery
-MQTT device discovery
-To ease Home Assistant (and Domoticz #1731 and newer) configuration a feature called MQTT device discovery is made available for Tasmota switches and lights.  For auto-discovery options go to the Home Assistant Auto Discovery [wiki page](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Assistant---Auto-Discovery)
-
-There are pros and cons to using automatic discovery versus manual configuration.  Try both of them out and determine which is best for your needs.
-
-### Tip: Sync power states of the devices with the "sonoffs" group topic
-
-When Home Assistant is restarted this automation will cause all devices to post the power status of relays 1-5 in case a device state was changed during a reboot.  
+The device state will always be synced each TelePeriod (every 5 minutes by default).
+Use this automation to get all your (auto discovered) devices in sync, including power state, **immediately** after Home Assistant is (re)started.
 
 ```yaml
-- alias: "Sonoff state on HA start-up"
+# Example automations.yaml entry
+- alias: "Power state on HA start-up"
   trigger:
     platform: homeassistant
     event: start
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/backlog"
-        payload: "power1 ;power2 ;power3 ;power4 ;power5"
+        topic: "cmnd/sonoffs/state"
+        payload: "" 
 ```
+
+This automation posts to the default "sonoffs" group topic.  Each device will send back their status message which contains relay power and light status.
 
 ### Tip: View the firmware version number of a Tasmota device
 
 Add a sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
 
 ```yaml
+# Example configuration.yaml entry
 sensor:
   - platform: mqtt
     name: "S20_Rock"
@@ -105,6 +96,7 @@ sensor:
 Automation to have each device to push out the firmware version on Home Assistant reboot.  Tip: The user can manually trigger this automation without a reboot during upgrades of devices.
 
 ```yaml
+# Example automations.yaml entry
 - alias: "Sonoff state on HA start-up"
   trigger:
     platform: homeassistant
@@ -120,9 +112,10 @@ Automation to have each device to push out the firmware version on Home Assistan
 Here is some code that will display the IP address of you newly flashed ESP8266
 if you have to change PROJECT name in user_config.h you must also change the script topic has to match it.
 
-The script
+The script:
 
 ```yaml	
+# Example scripts.yaml entry
  get_sonoff_ip:	
   alias: Get Sonoff New IP (sonoff)	
   sequence:	
@@ -131,8 +124,11 @@ The script
     service: mqtt.publish	
 ```	
 topic: cmnd/_the PROJECT NAME_/ipaddress	
- now the sensor
+
+The sensor:
 ```yaml
+# Example configuration.yaml entry
+sensor:
   - platform: mqtt
     name: "SonOff IP"
     state_topic: 'stat/sonoff/RESULT'
@@ -140,6 +136,7 @@ topic: cmnd/_the PROJECT NAME_/ipaddress
 ```
 Put it into a group
 ```yaml
+# Example groups.yaml entry
   sonoff:
     name: "Sonoff Tasmota"
     control: hidden
@@ -155,6 +152,8 @@ plug in your newly flashed ESP8266 Click EXECUTE (in the new group) and It will 
 Display the WiFi signal strength published from each telemetry message (default time is every 300 seconds).  Change the two topics below to your Tasmota device name.  It may not immediately show on your Home Assistant panel until the next telemetry message is published.
 
 ```yaml
+# Example configuration.yaml entry
+sensor:
   - platform: mqtt
     state_topic: "tele/SNF-Washer/STATE"
     name: "Washer Signal"
@@ -167,13 +166,19 @@ Display the WiFi signal strength published from each telemetry message (default 
 
 ### Switch
 
-Use POWER1, POWER2, etc when you are using a switch with more than one relay (if SetOption26 is on you will also use POWER1 even if only one relay exists)
+Use POWER1, POWER2, etc when you are using a device with more than one relay (if SetOption26 is on you must also use POWER1 even if only one relay exists)
+
+Configure the module, and on the Console run:
+`SetOption4 1`
+`SetOption59 1`
 
 ```yaml
+# Example configuration.yaml entry
 switch:
   - platform: mqtt
     name: "Sonoff power"
-    state_topic: "stat/sonoff/POWER"
+    state_topic: "tele/sonoff/STATE"
+    value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/sonoff/POWER"
     availability_topic: "tele/sonoff/LWT"
     qos: 1
@@ -183,6 +188,21 @@ switch:
     payload_not_available: "Offline"
     retain: false
 ```
+
+
+If you are using your Sonoff to control a light, you may want to use the `light` component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
+
+If you are using a localized version (eg. de-DE) be sure to check the correct spelling and cases for the defines:
+  * 'D_ONLINE' for 'payload_available' 
+  * 'D_OFFLINE' for 'payload_not_available'
+  * 'D_ON' for 'payload_on'
+  * 'D_OFF' for 'payload_off'
+
+Further documentation on the Home Assistant `switch` and `light` components can be found here:
+
+https://home-assistant.io/components/switch.mqtt/
+
+https://home-assistant.io/components/light.mqtt/
 
 ### DHT22 sensor
 
@@ -194,6 +214,7 @@ tele/sonoff/SENSOR = {"Time":"2017-02-12T16:11:12", "DHT22":{"Temperature":23.9,
 ```
 To make the information visible in HA add the following lines to the configuration file.
 ```yaml
+# Example configuration.yaml entry
 sensor:
   - platform: mqtt
     name: "Tele Temperature"
@@ -222,6 +243,7 @@ stat/sonoff/STATUS10 {"StatusSNS":{"Time":"2017-02-11T18:06:05", "DHT22":{"Tempe
 ```
 The HA configuration would then look like this:
 ```yaml
+# Example configuration.yaml entry
 sensor:
   - platform: mqtt
     name: "Stat Temperature"
@@ -244,6 +266,7 @@ tele/sonoff2/SENSOR = {"Time":"2017-02-12T16:16:43", "HTU21":{"Temperature":24.0
 ```
 Where the Pressure information would be made available to HA with
 ```yaml
+# Example configuration.yaml entry
 sensor:
   - platform: mqtt
     name: "Tele Pressure"
@@ -262,6 +285,7 @@ tele/pow1/SENSOR = {"Time":"2018-02-14T21:51:31","ENERGY":{"Total":0.984,"Yester
 ```
 The HA configuration for Energy, Power, Voltage and Current would be:
 ```yaml
+# Example configuration.yaml entry
 sensor:
   - platform: mqtt
     name: "Energy"
@@ -293,6 +317,7 @@ stat/pow1/STATUS8 = {"StatusPWR":{"Yesterday":0.002, "Today":0.002, "Power":4, "
 ```
 The HA configuration for Power Factor would then be:
 ```yaml
+# Example configuration.yaml entry
 sensor:
   - platform: mqtt
     name: "Power Factor"
@@ -300,187 +325,192 @@ sensor:
     value_template: "{{ value_json.StatusPWR.Factor }}"
 ```
 
-### Dimmer / PWM LED (Custom Suppress HA Errors Version)
-Change the brightness template entities to match your entity name.  This version will suppress the errors received due to the RESULT topic being sent without the Dimmer JSON payload.
+### Dimmer / PWM LED
+Configure the module, and on the Console run:
+`SetOption4 1`
+`SetOption15 1`
+`SetOption59 1`
+
 ```yaml
-- platform: mqtt
-  name: "TuyaDimTest"
-  state_topic: "stat/TuyaDimTest/POWER"
-  command_topic: "cmnd/TuyaDimTest/POWER"
-  availability_topic: "tele/TuyaDimTest/LWT"
-  brightness_state_topic: "stat/TuyaDimTest/RESULT"
-  brightness_command_topic: "cmnd/TuyaDimTest/Dimmer"
-  brightness_scale: 100
-  brightness_value_template: >
-    {% if value_json.Dimmer is defined %}
-      {{ value_json.Dimmer }}
-    {% else %}
-      {% if state_attr('light.tuyadimtest','brightness') == none %}
-        0
-      {% else %}
-        {{ state_attr('light.tuyadimtest','brightness') / 255 * 100 }}
-      {% endif %}
-    {% endif %}
-  qos: 1
-  payload_on: "ON"
-  payload_off: "OFF"
-  payload_available: "Online"
-  payload_not_available: "Offline"
-  retain: false
+# Example configuration.yaml entry
+light:
+  - platform: mqtt
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
+    state_value_template: "{{value_json.POWER}}"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
+    brightness_scale: 100
+    on_command_type: "brightness"
+    brightness_value_template: "{{value_json.Dimmer}}"
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    qos: 1
+    retain: false
 ```
 
 ### RGB Lights
 #### Any 3-channel PWM LED dimmer or AiLight
+Configure the module, and on the Console run:
+`SetOption4 1`
+`SetOption15 1`
+`SetOption17 1`
+`SetOption59 1`
 
 ```yaml
+# Example configuration.yaml entry
 light:
   - platform: mqtt
-    name: 'Family room lamp'
-    state_topic: "stat/fr_lamp/POWER"
-    command_topic: "cmnd/fr_lamp/POWER"
-    brightness_state_topic: "stat/fr_lamp/DIMMER"
-    brightness_command_topic: "cmnd/fr_lamp/DIMMER"
-    brightness_value_template: "{{ value_json.brightness }}"
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
+    state_value_template: "{{value_json.POWER}}"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
-    rgb_state_topic: "stat/fr_lamp/COLOR"
-    rgb_command_topic: "cmnd/fr_lamp/COLOR"
-    rgb_command_template: "{{ '%02x%02x%02x00' | format(red, green, blue) }}"
-    qos: 1
+    on_command_type: "brightness"
+    brightness_value_template: "{{value_json.Dimmer}}"
+    rgb_command_topic: "cmnd/light1/Color2"
+    rgb_state_topic: "tele/light1/STATE"
+    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
+    effect_command_topic: "cmnd/light1/Scheme"
+    effect_state_topic: "tele/light1/STATE"
+    effect_value_template: "{{value_json.Scheme}}"
+    effect_list:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
     payload_on: "ON"
     payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    qos: 1
     retain: false
 ```
 
 #### Led WS2812B
 
-Configure any of the pins of the module as "WS2812B"
+Configure any of the pins of the module as "WS2812B", and on the Console run:
+`SetOption4 1`
+`SetOption15 1`
+`SetOption17 1`
+`SetOption59 1`
 
 ```yaml
+# Example configuration.yaml entry
 light:
-# LED WS2812b
-    - platform: mqtt
-      name: "TiraLed"
-      retain: false
-      state_topic: "stat/led/POWER"
-      command_topic: "cmnd/led/POWER"
-      availability_topic: "tele/led/LWT"
-      qos: 1
-      payload_on: "ON"
-      payload_off: "OFF"
-      payload_available: "Online"
-      payload_not_available: "Offline"
-      optimistic: false
-      brightness_state_topic: "stat/led/RESULT"
-      brightness_command_topic: "cmnd/led/Dimmer"
-      brightness_value_template: "{{ value_json.Dimmer }}"
-      brightness_scale: 100      
-      rgb_state_topic: "stat/led/RESULT"
-      rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
-      rgb_command_topic: "cmnd/led/Color2"
-      rgb_command_mode: hex
-      rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
-      hs_state_topic: "stat/led/RESULT"
-      hs_command_topic: "cmnd/led/HsbColor"
-      hs_value_template: "{{ value_json.HSBColor.rsplit(',', 1)[0] }}"
-      effect_state_topic: "stat/led/Scheme"
-      effect_command_topic: "cmnd/led/Scheme"
-      effect_value_template: "{{ value_json.Scheme }}"
-      effect_list:
-          - 0
-          - 1
-          - 2
-          - 3
-          - 4
-          - 5
-          - 6
-          - 7
-          - 8
-          - 9
-          - 10
-          - 11
-          - 12
+  - platform: mqtt
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
+    state_value_template: "{{value_json.POWER}}"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
+    brightness_scale: 100
+    on_command_type: "brightness"
+    brightness_value_template: "{{value_json.Dimmer}}"
+    rgb_command_topic: "cmnd/light1/Color2"
+    rgb_state_topic: "tele/light1/STATE"
+    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
+    effect_command_topic: "cmnd/light1/Scheme"
+    effect_state_topic: "tele/light1/STATE"
+    effect_value_template: "{{value_json.Scheme}}"
+    effect_list:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    qos: 1
+    retain: false
 ```
 
 ### RGBW Lights
 
 #### MagicHome Led Controller 
 
-```yaml
-light:
-- platform: mqtt
-  name: magic
-  state_topic: "stat/sonoff/RESULT"
-  command_topic: "cmnd/sonoff/POWER"
-  state_value_template: "{{ value_json.POWER }}"
-  brightness_state_topic: "stat/sonoff/RESULT"
-  brightness_command_topic: "cmnd/sonoff/Dimmer"
-  brightness_scale: 100
-  brightness_value_template: "{{ value_json.Dimmer }}"
-  white_value_state_topic: "stat/sonoff/RESULT"
-  white_value_command_topic: "cmnd/sonoff/Channel4"
-  white_value_scale: 100
-  white_value_template: "{{ value_json.Channel[3] }}"
-  rgb_command_topic: "cmnd/sonoff/Color"
-  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
-  rgb_state_topic: "stat/sonoff/RESULT"
-  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
-  effect_state_topic: "stat/sonoff/RESULT"
-  effect_command_topic: "cmnd/sonoff/Scheme"
-  effect_list:
-    - 0
-    - 1
-    - 2
-    - 3
-    - 4
-  retain: false
-  qos: 1
-  payload_on: "ON"
-  payload_off: "OFF"
-```
+Configure the module as "34 MagicHome", and on the Console run:
+`SetOption4 1`
+`SetOption15 1`
+`SetOption17 1`
+`SetOption59 1`
 
 #### Arilux LC02 
 
-Configure the module as "18 Generic module"
+Configure the module as "18 Generic module", and on the Console run:
+`SetOption4 1`
+`SetOption15 1`
+`SetOption17 1`
+`SetOption59 1`
 
 More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
 
 ```yaml
+# Example configuration.yaml entry
 light:
-- platform: mqtt
-  name: magic
-  state_topic: "stat/sonoff/RESULT"
-  command_topic: "cmnd/sonoff/POWER"
-  state_value_template: "{{ value_json.POWER }}"
-  brightness_state_topic: "stat/sonoff/RESULT"
-  brightness_command_topic: "cmnd/sonoff/Dimmer"
-  brightness_scale: 100
-  brightness_value_template: "{{ value_json.Dimmer }}"
-  white_value_state_topic: "stat/sonoff/RESULT"
-  white_value_command_topic: "cmnd/sonoff/Channel4"
-  white_value_scale: 100
-  white_value_template: "{{ value_json.Channel[3] }}"
-  #Use Color2 to use actual dimmer value, Color set it to max when a new color is set
-  rgb_command_topic: "cmnd/sonoff/Color"
-  rgb_command_template: "{{ '%02x%02x%02x' | format(red, green, blue)}}"
-  rgb_state_topic: "stat/sonoff/RESULT"
-  rgb_value_template: "{{(value_json.Channel[0]*2.55)|int}},{{(value_json.Channel[1]*2.55)|int}},{{(value_json.Channel[2]*2.55)|int}}"
-  effect_state_topic: "stat/sonoff/RESULT"
-  effect_command_topic: "cmnd/sonoff/Scheme"
-  effect_list:
-    - 0
-    - 1
-    - 2
-    - 3
-    - 4
-  retain: false
-  qos: 1
-  payload_on: "ON"
-  payload_off: "OFF"
+  - platform: mqtt
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
+    state_value_template: "{{value_json.POWER}}"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
+    brightness_scale: 100
+    on_command_type: "brightness"
+    brightness_value_template: "{{value_json.Dimmer}}"
+    white_value_state_topic: "tele/light1/STATE"
+    white_value_command_topic: "cmnd/light1/Channel4"
+    white_value_scale: 100
+    white_value_template: "{{ value_json.Channel[3] }}"
+    rgb_command_topic: "cmnd/light1/Color2"
+    rgb_state_topic: "tele/light1/STATE"
+    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
+    effect_command_topic: "cmnd/light1/Scheme"
+    effect_state_topic: "tele/light1/STATE"
+    effect_value_template: "{{value_json.Scheme}}"
+    effect_list:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+    payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    qos: 1
+    retain: false
 ```
 
-#### Sonoff B1, or any 5-channel LED dimmer
+### RGBWW Lights
 
-https://community.home-assistant.io/t/sonoff-b1-led-wifi-bulb-template-error-in-log/28690/9
+#### Sonoff B1, or any 5-channel LED dimmer
+Configure the module, and on the Console run:
+`SetOption4 1`
+`SetOption15 1`
+`SetOption17 1`
+`SetOption59 1`
 
 You can set the following using the sonoff web interface - Console or by sending it MQTT commands
 ```
@@ -489,81 +519,39 @@ Speed 5 (optional, but makes the transitions slower)
 ```
 
 ```yaml
+# Example configuration.yaml entry
 light:
   - platform: mqtt
-    name: "Lounge lamp"
-    state_topic: "stat/sonoffb1/POWER"
-    state_value_template: "{{ value }}"
-    command_topic: "cmnd/sonoffb1/POWER"
-    brightness_state_topic: "stat/sonoffb1/DIMMER"
-    brightness_command_topic: "cmnd/sonoffb1/Dimmer"
-    brightness_value_template: "{{ value_json.Dimmer }}"
+    name: "Light 1"
+    command_topic: "cmnd/light1/POWER"
+    state_topic: "tele/light1/STATE"
+    state_value_template: "{{value_json.POWER}}"
+    availability_topic: "tele/light1/LWT"
+    brightness_command_topic: "cmnd/light1/Dimmer"
+    brightness_state_topic: "tele/light1/STATE"
     brightness_scale: 100
-    rgb_state_topic: "stat/sonoffb1/COLOR"
-    rgb_command_topic: "cmnd/sonoffb1/Color"
-    rgb_command_template: "{{ '%02x%02x%02x0000' | format(red, green, blue) }}"
-    rgb_value_template: "{{ value_json.Color[0:2]|int(base=16) }},{{ value_json.Color[2:4]|int(base=16) }},{{ value_json.Color[4:6]|int(base=16) }}"
-    color_temp_state_topic: "stat/sonoffb1/CT"
-    color_temp_command_topic: "cmnd/sonoffb1/CT"
-    color_temp_value_template: "{{ value_json.CT }}"
-    effect_state_topic: "stat/sonoffb1/SCHEME"
-    effect_command_topic: "cmnd/sonoffb1/Scheme"
-    effect_value_template: "{{ value_json.Scheme }}"
+    on_command_type: "brightness"
+    brightness_value_template: "{{value_json.Dimmer}}"
+    color_temp_command_topic: "cmnd/light1/CT"
+    color_temp_state_topic: "tele/light1/STATE"
+    color_temp_value_template: "{{value_json.CT}}"
+    rgb_command_topic: "cmnd/light1/Color2"
+    rgb_state_topic: "tele/light1/STATE"
+    rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
+    effect_command_topic: "cmnd/light1/Scheme"
+    effect_state_topic: "tele/light1/STATE"
+    effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
       - 1
       - 2
       - 3
       - 4
-    availability_topic: "tele/sonoffb1/LWT"
+    payload_on: "ON"
+    payload_off: "OFF"
     payload_available: "Online"
     payload_not_available: "Offline"
-    qos: 0
-    payload_on: "ON"
-    payload_off: "OFF"
-    optimistic: false
-    retain: false
-```
-
-Configure the module as "Sonoff B1".
-
-```yaml
-light:
-  - platform: mqtt
-    name: 'Living room lamp'
-    state_topic: "stat/lr_lamp/POWER"
-    command_topic: "cmnd/lr_lamp/POWER"
-    rgb_state_topic: "stat/lr_lamp/COLOR"
-    rgb_command_topic: "cmnd/lr_lamp/COLOR"
-    rgb_command_template: "{{ '%02x%02x%02x0000' | format(red, green, blue) }}"
-    brightness_state_topic: "stat/lr_lamp/DIMMER"
-    brightness_value_template: "{{ value_json.brightness }}"
-    brightness_command_topic: "cmnd/lr_lamp/DIMMER"
-    brightness_scale: 100
-    color_temp_command_topic: "cmnd/lr_lamp/CT"
     qos: 1
-    payload_on: "ON"
-    payload_off: "OFF"
-    retain: false
-```
-
-Additional example for Sonoff B1
-
-```yaml
-light: 
-  - platform: mqtt
-    name: "B1"
-    command_topic: "cmnd/DEVb1/power"
-    state_topic: "stat/DEVb1/POWER"
-    rgb_state_topic: "stat/DEVb1/color"
-    rgb_command_topic: "cmnd/DEVb1/color"
-    brightness_state_topic: "stat/DEVb1/dimmer"
-    brightness_command_topic: "cmnd/DEVb1/dimmer"
-    color_temp_state_topic: "stat/DEVb1/CT"
-    color_temp_command_topic: "cmnd/DEVb1/CT"
-    qos: 1
-    payload_on: "ON"
-    payload_off: "OFF"
     retain: false
 ```
 
@@ -571,6 +559,7 @@ light:
 ### RF Codes from Sonoff-Bridge
 
 ```yaml
+# Example configuration.yaml entry
 binary_sensor:
   - platform: mqtt
     name: "Test RF bridge rfkey 1"
@@ -588,6 +577,8 @@ From @kbickar in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Ta
 Modified by @finity69x2 in [Support for Ifan02 #2839](https://github.com/arendst/Sonoff-Tasmota/issues/2839)`
 
 ```yaml
+# Example configuration.yaml entry
+fan:
 - platform: mqtt  
     name: "Sonoff Fan"
     command_topic: "cmnd/sonoff_fan/FanSpeed"
@@ -624,6 +615,7 @@ and Home Assistant forum:
 [Sonoff IFan02 (Tasmota) MQTT Fan](https://community.home-assistant.io/t/sonoff-ifan02-tasmota-mqtt-fan/64083)
 
 ```yaml
+# Example configuration.yaml entry
 fan:
   - platform: mqtt  
     name: "Pat Ceiling Fan"  
@@ -655,30 +647,38 @@ fan:
 light:
   - platform: mqtt
     name: "Pat Ceiling Light"
-    command_topic: "cmnd/ifan02_1/power1"
-    state_topic: "stat/ifan02_1/POWER1"
-    availability_topic: tele/ifan02_1/LWT
-    payload_available: Online
-    payload_not_available: Offline
+    state_topic: "tele/ifan02_1/STATE"
+    value_template: "{{ value_json.POWER }}"
+    command_topic: "cmnd/ifan02_1/POWER"
+    availability_topic: "tele/ifan02_1/LWT"
     qos: 1
-    payload_off: "OFF"
     payload_on: "ON"
+    payload_off: "OFF"
+    payload_available: "Online"
+    payload_not_available: "Offline"
     retain: false
 ```
 
 groups.yaml
 ```yaml
+# Example groups.yaml entry
 Pat Ceiling Fan:
   - fan.pat_ceiling_fan
   - light.pat_ceiling_light
 ```
 
 ### S31 w/ Power Monitoring
+Configure the module as Sonoff S31, and on the Console run:
+`SetOption4 1`
+`SetOption59 1`
+
 ```yaml
+# Example configuration.yaml entry
 switch:
   - platform: mqtt
-    name: "s31_02"
-    state_topic: "stat/s31_02/POWER"
+    name: "s31_02 power"
+    state_topic: "tele/s31_02/STATE"
+    value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/s31_02/POWER"
     availability_topic: "tele/s31_02/LWT"
     qos: 1
@@ -765,4 +765,3 @@ Sonoff S31_02:
   - sensor.s31_02_energy_yesterday
   - sensor.s31_02_energy_total
 ```
-
