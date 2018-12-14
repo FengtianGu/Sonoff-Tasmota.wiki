@@ -55,9 +55,19 @@ Automatic discovery is currently supported for:
 
 For other type of devices, e.g iFan02, example entries for configuration.yaml is available in [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]]
 
-On each Tasmota device which should be automatically discovered by Hass, enter `SetOption19 1` in the web console.
+On each Tasmota device which should be automatically discovered by Hass, enter the following commands in the web console:\
+`SetOption19 1` - Enables MQTT discovery
+`SetOption55 1` - Enables [abbreviations and base topic](https://www.home-assistant.io/docs/mqtt/discovery/)
  
 By executing command `SetOption19 1` the feature is enabled and a retained MQTT message starting with topic "homeassistant/..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
+
+#### Important:
+To keep MQTT discovery messages short, "base topic" feature is used.\
+This feature is not compatible with the default Tasmota topic `prefix/topic/COMMAND`, e.g. `cmnd/sonoff/POWER`\
+The topic will automatically be changed to `topic/prefix/COMMAND`, e.g. `sonoff/cmnd/POWER`\
+If you want to use a custom `fulltopic`, it MUST end with `%prefix%/` or it will be overwritten with `topic/prefix/COMMAND`.\
+This is an example of an allowed `fulltopic`: `tasmota/%topic%/%prefix%/`.
+
 
 To disable this feature and get rid of the retained message execute command SetOption19 0 and the homeassistant topic is removed from the MQTT server.
 
