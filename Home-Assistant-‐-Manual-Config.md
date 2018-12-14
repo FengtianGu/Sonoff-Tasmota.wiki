@@ -469,7 +469,7 @@ light:
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
     white_value_state_topic: "tele/light1/STATE"
-    white_value_command_topic: "cmnd/light1/Channel4"
+    white_value_command_topic: "cmnd/light1/White"
     white_value_scale: 100
     white_value_template: "{{ value_json.Channel[3] }}"
     rgb_command_topic: "cmnd/light1/Color2"
