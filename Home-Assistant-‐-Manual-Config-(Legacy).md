@@ -345,7 +345,7 @@ light:
 
 ### RGB Lights
 #### Any 3-channel PWM LED dimmer or AiLight
-Configure the module, and on the Console run:
+Configure the module, and on the Console run:\
 `SetOption17 1` - This enabled decimal colors
 
 ```yaml
@@ -384,7 +384,7 @@ light:
 
 #### Led WS2812B
 
-Configure any of the pins of the module as "WS2812B", and on the Console run:
+Configure any of the pins of the module as "WS2812B", and on the Console run:\
 `SetOption17 1` - This enabled decimal colors
 
 ```yaml
@@ -433,9 +433,8 @@ light:
 
 #### MagicHome Led Controller 
 
-Configure the module as "34 MagicHome", and on the Console run:
+Configure the module as "34 MagicHome", and on the Console run:\
 `SetOption17 1` - This enabled decimal colors
-`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 #### Arilux LC02 
 
@@ -485,7 +484,7 @@ light:
 ### RGBWW Lights
 
 #### Sonoff B1, or any 5-channel LED dimmer
-Configure the module, and on the Console run:
+Configure the module, and on the Console run:\
 `SetOption17 1` - This enabled decimal colors
 
 You can set the following using the sonoff web interface - Console or by sending it MQTT commands
@@ -647,9 +646,8 @@ Pat Ceiling Fan:
 ```
 
 ## Configure Sonoff S31 w/ Power Monitoring as group of switch + sensor
-Configure the module as Sonoff S31, and on the Console run:
+Configure the module as Sonoff S31, and on the Console run:\
 `SetOption4 1`
-`SetOption59 1`
 
 ```yaml
 # Example configuration.yaml entry
