@@ -44,7 +44,9 @@ Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.i
 
 ### Configure an external broker
 To connect Hass to an external MQTT server, use Hass web UI:
+
 Configuration -> Integrations -> Set up a new Integration -> MQTT
+
 Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
 
 ### Configure the embedded broker
