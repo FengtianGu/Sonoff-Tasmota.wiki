@@ -77,8 +77,8 @@ Use this automation to get all your devices in sync, including power state, afte
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/backlog"
-        payload: "power1 ;power2 ;power3 ;power4 ;power5"
+        topic: "cmnd/sonoffs/state"
+        payload: ""
 ```
 
 This automation posts to the default "sonoffs" group topic.  Each device will send back their status message which contains relay power and light status.
