@@ -25,11 +25,9 @@ As Sonoff-Tasmota is [MQTT](https://www.home-assistant.io/components/mqtt/) base
 Home Assistant comes with an [embedded MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#embedded-broker) which is easy to set up but you may want to opt for a [separate MQTT broker](https://www.home-assistant.io/docs/mqtt/broker#run-your-own) instead for better stability. A popular choice for this is the open-source [Eclipse Mosquitto](https://mosquitto.org/).
 
 ### Configure an external broker
-To connect Hass to an external MQTT server, use Hass web UI:
-
-Configuration -> Integrations -> Set up a new Integration -> MQTT
-
-Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
+To connect Hass to an external MQTT server, use Hass web UI:\
+Configuration -> Integrations -> Set up a new Integration -> MQTT\
+Note: Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
 
 ### Configure the embedded broker
 
@@ -42,7 +40,7 @@ mqtt:
 Default username for the embedded broker is `homeassistant` while port defaults to `1883`.
 
 ## Add Tasmota devices to Home Assistant
-To ease Home Assistant configuration a feature called [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) is available.
+To ease Home Assistant configuration a feature called [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/) is available.\
 With MQTT discovery, no user interaction or configuration file edit is needed to add new devices to Hass.
 
 Automatic discovery is currently supported for:
@@ -66,8 +64,8 @@ To disable this feature and get rid of the retained message execute command SetO
 Note: This will also remove the device from Home Assistant.
 
 ## Setup Tasmota devices through Home Assistant
-All automatically discovered entities will show up under:
-Configuration -> Integrations -> Configured -> MQTT
+All automatically discovered entities will show up under:\
+Configuration -> Integrations -> Configured -> MQTT\
 The entities are grouped by hardware, example for a Sonoff T1 2CH:
 
 ![image](https://user-images.githubusercontent.com/14281572/50019947-bf27b400-ffd4-11e8-98b5-4bd5ef848cf1.png)
@@ -83,7 +81,7 @@ Note: Lights currently show up under "Entities without devices", this will be fi
 ## Tips
 ### Tip: Make all Tasmota devices be automatically discovered
 
-If you want all your devices to be found by Home Assistant, add an automation which will enable SetOption19 for all devices.
+If you want all your devices to be found by Home Assistant, add an automation which will enable SetOption19 for all devices.\
 The automation below will be triggered each time Hass is (re)started and can also be triggered manually through the UI
 
 ```yaml
@@ -101,9 +99,8 @@ The automation below will be triggered each time Hass is (re)started and can als
 
 ### Tip: Sync power state
 
-If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.
-
-The device state will always be synced each TelePeriod (every 5 minutes by default).
+If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.\
+The device state will always be synced each TelePeriod (every 5 minutes by default).\
 Use this automation to get all your (auto discovered) devices in sync, including power state, **immediately** after Home Assistant is (re)started.
 
 ```yaml
