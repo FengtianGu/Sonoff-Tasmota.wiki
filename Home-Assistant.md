@@ -8,8 +8,8 @@
 This page describes configuring Hass and Tasmota for MQTT device discovery.
 
 If you don't want to use this option, please refer to:
- - [[Home Assistant - Manual Config|Home Assistant - Manual Config]] For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
- - [[Home Assistant - Manual Config (Legacy)|Home Assistant - Manual Config (Legacy)]] For older versions of Home Assistant or Sonoff-Tasmota
+ - [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]] For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
+ - [[Home Assistant - Manual Config (Legacy)|Home-Assistant-‐-Manual-Config-(Legacy)]] For older versions of Home Assistant or Sonoff-Tasmota
 
 Hass configuration not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` at first installation.
 
