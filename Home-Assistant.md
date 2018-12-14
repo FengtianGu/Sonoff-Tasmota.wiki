@@ -1,18 +1,22 @@
-**Important:** This information is related to:
+[Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
+
+**Important:** The information on this page is related to:
  - Sonoff-Tasmota developement version built 2018-12-13 or later
  - Home Assistant 0.84.2 or later
 
-[Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
-
 ## Hass configuration - General
 This page describes configuring Hass and Tasmota for MQTT device discovery.
+
 If you don't want to use this option, please refer to:
-[[Home Assistant - Manual Config|Home Assistant - Manual Config]] For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
-[[Home Assistant - Manual Config (Legacy)|Home Assistant - Manual Config (Legacy)]] For older versions of Home Assistant or Sonoff-Tasmota
+ - [[Home Assistant - Manual Config|Home Assistant - Manual Config]] For Home Assistant 0.84.2 or later together with Sonoff-Tasmota developement version built 2018-12-13 or later
+ - [[Home Assistant - Manual Config (Legacy)|Home Assistant - Manual Config (Legacy)]] For older versions of Home Assistant or Sonoff-Tasmota
 
-Hass configuration not exposed in the UI is done by editing the file ``configuration.yaml`` which is found in folder ``.homeassistant`` at first installation.
+Hass configuration not exposed in the UI is done by editing the file `configuration.yaml` which is found in folder `.homeassistant` at first installation.
 
-Note: After every change to the configuration file you'll need to restart HA to make it aware of the changes. On a Debian Linux based system, use the command ``sudo systemctl restart home-assistant``.
+Note: After every change to the configuration file you'll need to restart Hass to make it aware of the changes.
+This can be done either:
+- Through the UI: Configuration -> General -> Server Management -> Restart
+- From command line: On a Debian Linux based system, use the command `sudo systemctl restart home-assistant`.
 
 ## Hass configuration - MQTT broker
 
@@ -58,6 +62,21 @@ This means no user interaction is needed to add the device to Home Assistant.
 
 To disable this feature and get rid of the retained message execute command SetOption19 0 and the homeassistant topic is removed from the MQTT server.
 This will also remove the device from Home Assistant.
+
+## Setup Tasmota devices through Home Assistant
+All automatically discovered entities will show up under:
+Configuration -> Integrations -> Configured -> MQTT
+The entities are grouped by hardware, example for a Sonoff T1 2CH:
+
+![image](https://user-images.githubusercontent.com/14281572/50019947-bf27b400-ffd4-11e8-98b5-4bd5ef848cf1.png)
+
+By clicking on one of the entities, and then on the cog wheel, name in Hass and `entity_id` can be customized:
+
+![image](https://user-images.githubusercontent.com/14281572/50020005-f4cc9d00-ffd4-11e8-9881-b04ed6e85468.png)
+![image](https://user-images.githubusercontent.com/14281572/50020040-09109a00-ffd5-11e8-8026-74293753783a.png)
+
+Note: Lights currently show up under "Entities without devices", this will be fixed in Hass 0.85 [#19013](https://github.com/home-assistant/home-assistant/pull/19013)
+
 
 ## Tips
 ### Tip: Make all Tasmota devices be automatically discovered
