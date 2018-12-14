@@ -58,7 +58,7 @@ mqtt:
   password: hello
 ```
 
-Default username is `homeassistant` while port defaults to `1883`.
+Default username for the embedded broker is `homeassistant` while port defaults to `1883`.
 
 ## Tips
 
