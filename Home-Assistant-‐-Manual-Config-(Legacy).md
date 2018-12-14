@@ -5,7 +5,7 @@
  - Old Home Assistant versions: prior to 0.84.2
 
 ## Hass configuration - General
-This page describes configuring Hass and Tasmota without MQTT device discovery, with manual configuration of each device in Hass.
+This page describes configuring Hass and Tasmota **without **MQTT device discovery, with manual configuration of each device in Hass.
 
 While [[automatic discovery|Home-Assistant-‐-Manual-Config]] is the recommended method, an advantage of manually configuring device is the user maintains control of all aspects of the device configuration and usage.
 
