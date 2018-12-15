@@ -254,9 +254,9 @@ All the flashing pins are in the front top right corner (sorry about covering th
 * For hardwired flashing: GND, TXD, RXD, and 3.3V connectors are located on the back side of the new PCB, clearly labeled but not longer adjacent to each other.
 
 ## US Model: Sonoff T1-US 3C (3-button or 3Gang), The jump-wire method to enter the flash mode:
-1- jump the wire as attached picture
-2- While keeping the wires connected, plug the FTDI USB to the computer
-3- wait for 1 to 2 seconds then release the jump-wire
-4- You can start flashing the Sonoff T1-US 3C.
-https://user-images.githubusercontent.com/36041520/50041600-25bad980-008a-11e9-840b-86e431c12968.jpg
+* jump the wire as attached picture
+* While keeping the wires connected, plug the FTDI USB to the computer
+* wait for 1 to 2 seconds then release the jump-wire
+* You can start flashing the Sonoff T1-US 3C.
+![](https://user-images.githubusercontent.com/36041520/50041600-25bad980-008a-11e9-840b-86e431c12968.jpg)
 
