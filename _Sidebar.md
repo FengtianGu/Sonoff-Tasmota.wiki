@@ -102,9 +102,9 @@
 
 **Home Automation Integration**
 - [**Alexa**](https://github.com/arendst/Sonoff-Tasmota/wiki/Alexa)
-- [**Domoticz - Manual configuaration**](Domoticz)
-- [**Domoticz - Automatic discovery**](Domoticz---Automatic-discovery)
-- [**Home Assistant - Automatic Discovery**](Home-Assistant)
+- [**Domoticz**](Domoticz)
+  - [**Automatic discovery**](Domoticz---Automatic-discovery)
+- [**Home Assistant**](Home-Assistant)
   - [**Manual configuration**](Home-Assistant-‐-Manual-Config)
   - [**Manual configuration (Legacy)**](Home-Assistant-‐-Manual-Config-(Legacy))
 - [**HomeBridge**](Homebridge)
