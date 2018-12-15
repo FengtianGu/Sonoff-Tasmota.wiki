@@ -21,8 +21,7 @@ You should also make sure, that there is no traction on the cable. Fix the cable
 * GPIO12 = RELAIS
 * GPIO13 = LED1
 
-The GPIO2 as User configurable input is implemented in the Sonoff Basic Device Template from
->= V6.3.0.15 (http://thehackbox.org/tasmota/sonoff.bin)
+The GPIO2 as User configurable input is implemented in the Sonoff Basic Device Template from V6.3.0.15 (http://thehackbox.org/tasmota/sonoff.bin)
 
 [<img src="https://camo.githubusercontent.com/7ee22f14cc707c04fa8ac357e4dd2a05da63852e/68747470733a2f2f7331352e64697265637475706c6f61642e6e65742f696d616765732f3138313132382f76653971673936382e6a7067" width="200" alt="label">
 ](https://camo.githubusercontent.com/7ee22f14cc707c04fa8ac357e4dd2a05da63852e/68747470733a2f2f7331352e64697265637475706c6f61642e6e65742f696d616765732f3138313132382f76653971673936382e6a7067)
