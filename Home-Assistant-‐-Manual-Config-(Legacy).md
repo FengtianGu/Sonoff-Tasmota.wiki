@@ -346,7 +346,7 @@ light:
 ### RGB Lights
 #### Any 3-channel PWM LED dimmer or AiLight
 Configure the module, and on the Console run:\
-`SetOption17 1` - This enabled decimal colors
+`SetOption17 1` - This enables decimal colors
 
 ```yaml
 # Example configuration.yaml entry
@@ -385,7 +385,7 @@ light:
 #### Led WS2812B
 
 Configure any of the pins of the module as "WS2812B", and on the Console run:\
-`SetOption17 1` - This enabled decimal colors
+`SetOption17 1` - This enables decimal colors
 
 ```yaml
 # Example configuration.yaml entry
@@ -434,12 +434,12 @@ light:
 #### MagicHome Led Controller 
 
 Configure the module as "34 MagicHome", and on the Console run:\
-`SetOption17 1` - This enabled decimal colors
+`SetOption17 1` - This enables decimal colors
 
 #### Arilux LC02 
 
 Configure the module as "18 Generic module", and on the Console run:
-`SetOption17 1` - This enabled decimal colors
+`SetOption17 1` - This enables decimal colors
 
 More info how to configure the GPIO [Arilux LC02](https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC02)
 
@@ -485,7 +485,7 @@ light:
 
 #### Sonoff B1, or any 5-channel LED dimmer
 Configure the module, and on the Console run:\
-`SetOption17 1` - This enabled decimal colors
+`SetOption17 1` - This enables decimal colors
 
 You can set the following using the sonoff web interface - Console or by sending it MQTT commands
 ```
