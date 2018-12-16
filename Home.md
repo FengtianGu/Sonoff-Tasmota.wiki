@@ -46,6 +46,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [Allterco Shelly 2 with Energy Monitoring](https://shelly.cloud/shelly2/)
 - NodeMcu and Ledunia
 - [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
+- [OBI Wifi Stecker Schuko] (https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706)
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
