@@ -4,6 +4,8 @@ There are three clones -- use the device type Teckin:
 
 *    Gosund SP1 (Version 2.3)
      * Config: 55 Gosund SP1 v23
+*    Gosund SP1 (Version 2.4)
+     * sames as with Version 2.3: Config: 55 Gosund SP1 v23
 *    Teckin
 *    BlitzWolf SHP2 (Version 2.3)
 
