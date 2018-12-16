@@ -1,4 +1,4 @@
-### Were to buy
+### Where to buy
 As shown in the name the Wifi Socket is only available in the OBI Diy-Warehouse. You can also buy it in the [OBI online-store](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706) 
 
 ### Connection
