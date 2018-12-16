@@ -57,7 +57,7 @@ Automatic discovery is currently supported for:
 For other type of devices, e.g iFan02, example entries for configuration.yaml is available in [[Home Assistant - Manual Config|Home-Assistant-‐-Manual-Config]]
 
 On each Tasmota device which should be automatically discovered by Hass, enter the following commands in the web console:\
-`SetOption19 1` - Enables MQTT discovery
+`SetOption19 1` - Enables MQTT discovery\
 `SetOption55 1` - Enables [abbreviations and base topic](https://www.home-assistant.io/docs/mqtt/discovery/)
  
 By executing command `SetOption19 1` the feature is enabled and a retained MQTT message starting with topic "homeassistant/..", as defined in user_config.h HOME_ASSISTANT_DISCOVERY_PREFIX, is sent containing parameters used by Home Assistant to automatically configure a device.
@@ -105,6 +105,10 @@ The automation below will be triggered each time Hass is (re)started and can als
     - service: mqtt.publish
       data:
         topic: "cmnd/sonoffs/SetOption19"
+        payload: "1"
+    - service: mqtt.publish
+      data:
+        topic: "cmnd/sonoffs/SetOption55"
         payload: "1"
 ```
 
