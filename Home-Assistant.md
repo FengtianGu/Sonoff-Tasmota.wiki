@@ -35,6 +35,7 @@ Note: Make sure to tick the "Enable discovery" option to enable MQTT device disc
 # Example configuration.yaml entry
 mqtt:
   password: hello
+  discovery: true
 ```
 
 Default username for the embedded broker is `homeassistant` while port defaults to `1883`.
