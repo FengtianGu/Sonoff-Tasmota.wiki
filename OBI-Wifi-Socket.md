@@ -1,6 +1,11 @@
 ### Where to buy
 As shown in the name the Wifi Socket is only available in the OBI Diy-Warehouse. You can also buy it in the [OBI online-store](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706) 
 
+### Open the socket
+Opening the socket is kind of difficult. If you have one of the [Tri-Wing screwdrivers](https://www.amazon.de/dp/B00154ZYV0/ref=asc_df_B00154ZYV057501798/?tag=googshopde-21&creative=22398&creativeASIN=B00154ZYV0&linkCode=df0&hvadid=214366492459&hvpos=1o1&hvnetw=g&hvrand=5060839556356521171&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044260&hvtargid=pla-420556387190&th=1&psc=1)
+it is much more easier. If you haven't got use a normal head screwdriver. Be careful not damaging your hand with it.
+> Tipp: Afterwards use normal cross screws to close the casing.
+
 ### Connection
 | ESP | Programmer |
 |-----|------------|
