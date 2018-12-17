@@ -11,7 +11,7 @@ Download Esptool Source code from https://github.com/espressif/esptool/releases 
 Go to the known folder and install Esptool with command ``python setup.py install``.
 
 ## Download Tasmota
-Download the latest Tasmota release firmware file *sonoff.bin* from https://github.com/arendst/Sonoff-Tasmota/releases to a known folder. A second source is [thehackbox](http://thehackbox.org/tasmota/release/) This source can be used for OTA.
+Download the latest Tasmota release firmware file [sonoff.bin](https://github.com/arendst/Sonoff-Tasmota/releases) to a known folder. A second source is [thehackbox](http://thehackbox.org/tasmota/release/) This source can be used for OTA.
 
 ## Upload Tasmota
 
