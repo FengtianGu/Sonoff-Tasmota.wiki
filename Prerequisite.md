@@ -13,6 +13,8 @@
 ## Needed Software
 **There are binaries available to download and install.**  Installing a binary is much easier than configuring PlatformIO or Arduino to build this project. Just follow the link [Esptool](https://github.com/arendst/Sonoff-Tasmota/wiki/Esptool) for instructions how to use it to flash a pre-built binary to your device. The binaries are in [release section](https://github.com/arendst/Sonoff-Tasmota/releases) or can be downloaded from [thehackbox](http://thehackbox.org/tasmota/release/)
 
+**For most applications, it is not necessary to create your own version!**
+
 If you need/want to modify the code or default settings, you can use either of the following:
 
 1. [PlatformIO](http://platformio.org) (all needed libraries and settings are pre-configured in [platformio.ini](https://github.com/arendst/Sonoff-Tasmota/blob/master/platformio.ini))
