@@ -93,7 +93,7 @@ Note: Lights currently show up under "Entities without devices", this will be fi
 ## Tips
 ### Tip: Make all Tasmota devices be automatically discovered
 
-If you want all your devices to be found by Home Assistant, add an automation which will enable SetOption19 for all devices.\
+If you want all your devices to be found by Home Assistant, add an automation which will enable `SetOption19` and `SetOption55` for all devices.\
 The automation below will be triggered each time Hass is (re)started and can also be triggered manually through the UI
 
 ```yaml
