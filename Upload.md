@@ -30,6 +30,29 @@ There's now also a script with which you can flash your freshly bought unmodifie
 
 For further details see: https://github.com/mirko/SonOTA
 
+## Esptool
+
+This method allows you to flash the pre-built release binaries directly onto the device. You will need the latest version of the [esptool.py](https://github.com/espressif/esptool) tool.
+
+0. Boot into flash mode.
+1. Backup the flash
+
+```
+esptool.py read_flash 0x00000 0x100000 sonoff-backup.bin
+```
+
+2. Reboot into flash mode and Erase the flash
+
+```
+esptool.py erase_flash
+```
+
+3. Reboot into flash mode and Install the new image
+
+```
+esptool.py write_flash --flash_size 1MB --flash_mode dout 0x00000 sonoff.bin
+```
+
 ----
 
 ## Device Configuration
