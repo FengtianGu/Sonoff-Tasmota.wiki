@@ -25,7 +25,6 @@
 - [esptool usage](#esptool-usage)
   - Clear flash completly
   - [PlatformIO + esptool](#platformio--esptool)
-- [Device does not respond/freeze for short time (with MQTT on)](#device-does-not-respondfreeze-for-short-time-with-mqtt-on)
 - [Device keeps restarting ( after changing Config over MQTT )](#device-keeps-restarting--after-changing-config-over-mqtt-)
 - [Disconnects and Reconnects](#disconnects-and-reconnects) 
 	- MQTT Log, already connected, no service found
@@ -332,26 +331,6 @@ After this you can use the same commands as above:
 2. esptool --port COM5 erase_flash
 3. esptool --port COM5 write_flash --flash_mode dout --flash_size 1MB 0x0 firmware.bin
 
-## Device does not respond/freeze for short time (with MQTT on)
-
-The default library that is being used to make the TCP connection to the MQTT server has a 5 second timeout, during which the firmware is stuck and can do nothing else (including switching the relay locally)
-
-When the connection fails, the firmware can then operate locally for a little bit until it attempts a new connection.
-
-Note that if it has no network connection at all, this problem doesn't happen, because it detects it doesn't have a network to try and connect over, and local operation can work without delays.
-
-
-**FIX**: change to MQTT_TASMOTAMQTT library within the my_user_config.h file
-
-    /*-------------------------------------------------------------------------------------------*\
-     * Select ONE of possible three MQTT library types below
-    \*-------------------------------------------------------------------------------------------*/
-      // Default MQTT driver for both non-TLS and TLS connections. Blocks network if MQTT server is unavailable.
-    //#define MQTT_LIBRARY_TYPE      MQTT_PUBSUBCLIENT   // Use PubSubClient library
-      // Alternative MQTT driver does not block network when MQTT server is unavailable. No TLS support
-    #define MQTT_LIBRARY_TYPE      MQTT_TASMOTAMQTT    // Use TasmotaMqtt library (+4k4 code, +4k mem) - non-TLS only
-      // Alternative MQTT driver does not block network when MQTT server is unavailable. No TLS support
-    //#define MQTT_LIBRARY_TYPE      MQTT_ESPMQTTARDUINO // Use (patched) esp-mqtt-arduino library (+4k8 code, +4k mem) - non-TLS only
 
 ## Disconnects and Reconnects
 
