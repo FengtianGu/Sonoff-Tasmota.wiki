@@ -15,7 +15,7 @@
 	- RSSI low after update
 - [Relay clicks/LED flashes at 1 sec interval](#relay-clicksled-flashes-at-1-sec-interval)
 - [Running out of memory](#running-out-of-memory)
-- [Config problems (can cause boot loops, items set in user_config to not appear, etc)](#config-problems-can-cause-boot-loops-items-set-in-user_config-to-not-appear-etc)
+- [Config problems (can cause boot loops, items set in my_user_config to not appear, etc)](#config-problems-can-cause-boot-loops-items-set-in-user_config-to-not-appear-etc)
 	- [CFG_HOLDER explained](#cfg_holder-explained)
 - [Flashing Issues](#flashing-issues)
 	- [Flashing is failing under MacOS High Sierra](#flashing-is-failing-under-macos-high-sierra)
@@ -173,7 +173,7 @@ The only fix for this is to recompile the firmware and disable features you don'
 
 Known large features are webserver and TLS, but other things to consider disabling if you don't need them are emulation support, domoticz support, ws8212 support
 
-## Config problems (can cause boot loops, items set in user_config to not appear, etc)
+## Config problems (can cause boot loops, items set in my_user_config to not appear, etc)
 
 By default, this firmware tries to preserve the existing config (to support automated updates via OTA upgrades), but various things can happen that cause the existing config to be a problem.
 
@@ -185,21 +185,21 @@ place,it assumes that the existing config is valid. If it doesn't find the right
 value, it assumes that this is not an upgrade and takes the compiled-in config  
 data and writes it out to the config area.
 
-There are multiple ways to force the config to what's set in user_config to recover a system.
+There are multiple ways to force the config to what's set in my_user_config to recover a system.
 
 1. hold button1 down for 40 seconds
 2. issue a reset command (``reset 1`` via the web console, ``/cmnd/sonoff/reset 1`` via mqtt)
-3. change the value of CFG_HOLDER in user_config and re-flash the device (CFG_HOLDER is a 0xYYYYDDMM setup. Just change it to today. Any future updates should not be hindered by that).
+3. change the value of CFG_HOLDER in my_user_config and re-flash the device (CFG_HOLDER is a 0xYYYYDDMM setup. Just change it to today. Any future updates should not be hindered by that).
 
 ### CFG_HOLDER explained
 **In short**: The CFG_HOLDER is the place where the config is stored on your device.
-The Device checks if a config is saved in this CFG_HOLDER (value from the user_config.h and always loads this if exists.
-=> wont load new applied configs in your user_config.h
+The Device checks if a config is saved in this CFG_HOLDER (value from the my_user_config.h and always loads this if exists.
+=> wont load new applied configs in your my_user_config.h
 
 To get the new config on your device, you need to change the CFG_HOLDER.
 BUT: You should always try to stay on the default CFG_HOLDER, to reach this, you need to flash two times
 
-- change your config in the user_config.h or better user_config_override.h
+- change your config in the my_user_config.h or better user_config_override.h
 - change the CFG_HOLDER +1 or -1 is enough (e.g. 0x20161208)
 - flash
 - change the CFG_HOLDER back to default ( 0x20161209 )
@@ -209,17 +209,17 @@ After this, your new config is saved in the default CFG_HOLDER on your device.
 
 This is necessery to avoid loosing your config if you update to a new firmware by using the pre-build images or if you forget to change the CFG_HOLDER to your custom one if you build the firmware yourself.
 
-**How CFG_HOLDER works**: The config of your Tasmota is stored in an area of the flash memory (flash config area or _FCA_). Using a new device (where Tasmota firmware runs the first time) the FCA does not contain a Tasmota configuration so on the very first start of Tasmota it uses your settings from _user_config.h_ or _user_config_override.h_ and copy this into the FCA.
-To prevent that the following Tasmota starts will overwrite your FCA settings again (e.g. because you has changed some things using commands) the FCA will be marked by a header value to indicate not copy the values from _user_config.h_/_user_config_override.h_ again. This header becomes the value from CFG_HOLDER.
+**How CFG_HOLDER works**: The config of your Tasmota is stored in an area of the flash memory (flash config area or _FCA_). Using a new device (where Tasmota firmware runs the first time) the FCA does not contain a Tasmota configuration so on the very first start of Tasmota it uses your settings from _my_user_config.h_ or _user_config_override.h_ and copy this into the FCA.
+To prevent that the following Tasmota starts will overwrite your FCA settings again (e.g. because you has changed some things using commands) the FCA will be marked by a header value to indicate not copy the values from _my_user_config.h_/_user_config_override.h_ again. This header becomes the value from CFG_HOLDER.
 
-On every start the device compares the header of FCA with the CFG_HOLDER from your source code and only if this header value is not identical, Tasmotat will copy the data from user_config.h/user_config_override.h to flash settings area - this is normaly only the case on a fresh device or if you has changed the CFG_HOLDER value.
+On every start the device compares the header of FCA with the CFG_HOLDER from your source code and only if this header value is not identical, Tasmotat will copy the data from my_user_config.h/user_config_override.h to flash settings area - this is normaly only the case on a fresh device or if you has changed the CFG_HOLDER value.
 
-**Summarize**: To force Tasmota to overwrite current (valid or invalid) settings in FCA with your settings from _user_config.h_/_user_config_override.h_ you can
+**Summarize**: To force Tasmota to overwrite current (valid or invalid) settings in FCA with your settings from _my_user_config.h_/_user_config_override.h_ you can
 - change CFG_HOLDER value once, compile, reflash device (as described above). To avoid overwriting settings by new versions don't forget etiher
   - repeat the step above using original CFG_HOLDER value
   - or never forget to change CFG_HOLDER value for even all upcoming version to your value
-- or use the [Management](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) command `Reset 1` or `Reset 2` after changes in your _user_config.h_/_user_config_override.h_ without the need to double reflash your device and/or double change your CFG_HOLDER value:
-  - change values in _user_config.h_/_user_config_override.h_
+- or use the [Management](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) command `Reset 1` or `Reset 2` after changes in your _my_user_config.h_/_user_config_override.h_ without the need to double reflash your device and/or double change your CFG_HOLDER value:
+  - change values in _my_user_config.h_/_user_config_override.h_
   - leave CFG_HOLDER as is
   - start your device and push command `Reset 1` or `Reset 2`
 
@@ -341,7 +341,7 @@ When the connection fails, the firmware can then operate locally for a little bi
 Note that if it has no network connection at all, this problem doesn't happen, because it detects it doesn't have a network to try and connect over, and local operation can work without delays.
 
 
-**FIX**: change to MQTT_TASMOTAMQTT library within the user_config.h file
+**FIX**: change to MQTT_TASMOTAMQTT library within the my_user_config.h file
 
     /*-------------------------------------------------------------------------------------------*\
      * Select ONE of possible three MQTT library types below
@@ -399,7 +399,7 @@ Read also:
 ## Logs
 The logs are available via syslog, the web console, or the serial port.
 
-The default logging level is set in user_config* and is set separately for each log destination
+The default logging level is set in my_user_config* and is set separately for each log destination
 The higher the log level is set, the more information is logged.
 
 ### Syslog
