@@ -66,13 +66,13 @@ With some wifi routers (i.e. Linksys with DD-WRT), you may have conflicts with t
 
 * For anyone having wifi problems, please try:
 
-Erase all flash using esptool.py and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins from http://thehackbox.org/tasmota/.
+Erase all flash using esptool.py or esptool.exe and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins from http://thehackbox.org/tasmota/.
 
 This approach has solved most of the issues. Sometimes this is due to a bad flashing, a bad OTA or invalid data that remains in the flash where the SDK memory is.
 
 * For anyone having mqtt disconnections, please try:
 
-Erase all flash using esptool.py and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins with core v2.5.0 from http://thehackbox.org/tasmota/020500/.
+Erase all flash using esptool.py or esptool.exe and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins with core v2.5.0 from http://thehackbox.org/tasmota/020500/.
 
 * For anyone having mqtt disconnections with core v2.5.0, please try in the console:
 
