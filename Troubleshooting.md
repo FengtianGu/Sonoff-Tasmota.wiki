@@ -1,13 +1,13 @@
 
 
 
-### Common issues (in no particular order):
+# Common issues (in no particular order):
 
 
-- [Wifi stops working](#wifi-stops-working)
-- [Wifi does not connect](#wifi-does-not-connect)
+- [Wifi Stops Working](#wifi-stops-working)
+- [Wifi Does Not Connect](#wifi-does-not-connect)
 	- mainly on a freshly flashed device 
-- [WIFI Issues (FW > 5.12.x), ExpressIf Versions](#wifi-issues-fw--512x-expressif-versions)
+- [WIFI Issues, Arduino Core and SDK](#wifi-issues-arduino-core-versions-and-expressif-sdk)
 	- WebUI unresponsive
 	- Energy saving
 	- Alexa "Device does not respond"
@@ -39,7 +39,7 @@
 
 
 
-## Wifi stops working
+## Wifi Stops Working
 There have been many reports of wifi no longer working when it was working for a while.
 
 Every time this has been reported, it's ended up being a hardware or interference problem.
@@ -50,58 +50,115 @@ We've also seen reports then when a specific LED light bulb was hooked up near o
 
 All you can really do is check the solder joints, move them around (try hooking up different loads), and if all else fails, replace the units.
 
-### Wifi does not connect
+## Wifi Does Not Connect
 If your device does not connect to your Wifi, its mostly causing by special chars or white spaces in your SSID or Password of your wifi. Remove them and try again.
 
 (Dont forget to change the CFG_HOLDER => [CFG_HOLDER explained](#cfg_holder-explained) ) 
 
 With some wifi routers (i.e. Linksys with DD-WRT), you may have conflicts with the 5GHz radio. Don't choose _"Mixed"_ option. Select _"AC/N-Mixed"_ instead. Moreover, you probably should disconnect 5GHz radio during the configuration process.
 
-## WIFI Issues (FW > 5.12.x), ExpressIf Versions
-By releasing the firmware 5.12, the new ExpressIf library 2.4.0 is being used by default.
-
-For now, there are several issues known for this Version:
-- 2.4.0)
-	- HUE Emulation still bugged ([Issue & Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536))
-	 - WIFI Disconnects flooding Router Logs
-	- WebUI very unresponsive (cuz of Wifi DC ?)
-	- Devices often does not respond to Alexa (cuz of Wifi DC ?)
-		=> Seems its the sleep/wifi_light_sleep, but its saves alot of money (see [Wiki Energy Saving](https://github.com/arendst/Sonoff-Tasmota/wiki/Energy-Saving)).
-	- WIFI RSSI going down by 10-20%
-
-- upcoming 2.4.1)
-	- Devices still freeze with wifi_light_sleep (tested with latest git)
-	- Energy saving for WIFI is disabled! [#2559](https://github.com/arendst/Sonoff-Tasmota/issues/2559)
-
-- While 2.3.0 Version is working fine
-	- Alexa working
-  - Energy saving working
-  - Stable WIFI connection
-
-Conclusion:
-Change to the 2.3.0 Library and see if it fix your problems.
-
-HowTo Change:
-Atom&PlatformIO:
-Locate the platformio.ini file in the project directory of TASMOTA
-Change the following:
-
-    [common] ; ************************************************************
-    ; *** Esp8266 core for Arduino version
-    platform = espressif8266@1.5.0  ; v2.3.0
-    ;platform = espressif8266@1.6.0  ; v2.4.0
-    ;platform = espressif8266@1.7.0  ; v2.4.1
-    ;platform = espressif8266
 
 
-You can see the ExpressIf Version on the Tasmota WebUI under the Information Menu entry:
-Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
 
 
-See also:
-- [#2689, Web Interface not available](https://github.com/arendst/Sonoff-Tasmota/issues/2689)
-- [#2673, Less wifi sensibility with latest firmware](https://github.com/arendst/Sonoff-Tasmota/issues/2673)
-- [#2611, ](https://github.com/arendst/Sonoff-Tasmota/issues/2611)
+
+## WIFI Issues, Arduino Core Versions and Expressif SDK
+
+* For anyone having wifi problems, please try:
+
+Erase all flash using esptool.py and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins from http://thehackbox.org/tasmota/.
+
+This approach has solved most of the issues. Sometimes this is due to a bad flashing, a bad OTA or invalid data that remains in the flash where the SDK memory is.
+
+* For anyone having mqtt disconnections, please try:
+
+Erase all flash using esptool.py and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins with core v2.5.0 from http://thehackbox.org/tasmota/020500/.
+
+* For anyone having mqtt disconnections with core v2.5.0, please try in the console:
+
+`sleep 0`
+
+* If any of the previous solutions don't work in your network please use latest Tasmota version with core v2.3.0:
+
+http://thehackbox.org/tasmota/release/020300/
+
+* If stills have issues, you should look into your wifi network:
+
+Check the wifi channels availability and noise with an android app like WIFI ANALYZER, and disable Auto Channel in your wifi router and select any wifi channel that is not very congested in your area.
+Disable Wifi Repeaters and Mesh Networks.
+Check wifi signal in your device
+
+### Arduino Core differences
+
+Arduino Core (open source) are the core libraries for ESP8266/ESP8285 chips to make them Arduino Framework Compatible. This Core is programmed on top of the Espressif SDK (closed source).
+
+You can see the Arduino Core Version and the Expressif SDK Version on the Tasmota WebUI under the Information Menu entry.
+Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
+
+* 2.3.0
+  - All Tasmota features works
+  - Modem Sleep works to save energy (see [Wiki Energy Saving](https://github.com/arendst/Sonoff-Tasmota/wiki/Energy-Saving))
+  - WEB UI is slow
+  - Low Ram Available - Not much features can be enabled at once (sensors, etc)
+  - It has the Krack Vulnerability
+  - Software Serial can produce a restart exception (not enough RAM) if several features are enabled. (So, in this case only hardware serial will work - TX and RX pins)
+  - Most Wifi Repeaters produces conflicts and disconnections
+  - Mesh Networks are not supported
+  - Some Routers of brands Ubiquity and Fritzbox produces conflicts and disconnections
+  - If the wifi router has auto channel it is reliably managed the channel's jump by this core
+
+* 2.4.0:
+  - This core has several bugs and produces wifi disconnections. Do not use.
+
+* 2.4.1:
+  - This core has several bugs and produces wifi disconnections. Do not use.
+
+* 2.4.2: (By releasing the firmware 6.4.0, the Arduino Core used is v2.4.2 by default)
+  - All Tasmota features works except Alexa that needs a [patch](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) in the core (in the precompiled bins this patch is included)
+  - Modem Sleep don't works but Tasmota has a CPU dynamic sleep to save energy, so it is not a big issue for this core
+  - WEB UI is faster
+  - Serial Software exceptions of 2.3.0 are solved
+  - Krack Vulnerability is solved.
+  - More RAM is available
+  - Firmware is a little bigger in size
+  - Most Wifi Repeaters produces conflicts and disconnections
+  - Mesh Networks are not supported
+  - Some Routers of brands Ubiquity and Fritzbox produces conflicts and disconnections
+  - If the wifi router has auto channel, it is not very reliable how it is managed the channel's jump by this core. Use Fixed Channels in the router instead.
+
+* 2.5.0:
+  - All Tasmota features
+  - Modem Sleep works to save energy (see [Wiki Energy Saving](https://github.com/arendst/Sonoff-Tasmota/wiki/Energy-Saving))
+  - Alexa works
+  - WEB UI is faster
+  - Serial Software exceptions of 2.3.0 are solved
+  - Krack Vulnerability is solved.
+  - Much More RAM is available compared to 2.4.2
+  - Firmware is a little bigger in size compared to 2.4.2
+  - Most Wifi Repeaters don't produces conflicts or disconnections
+  - Mesh Networks are supported
+  - Most Routers of brands Ubiquity and Fritzbox don't produces conflicts or disconnections
+  - If the wifi router has auto channel, it is not very reliable how it is managed the channel change by this core. Use Fixed Channels in the router instead.
+
+
+
+
+
+### How To Change Core in Atom&PlatformIO:
+Locate the platformio.ini file in the project directory of TASMOTA and delete the ; in front of the core you want and add ; to the rest of core options
+
+```
+[core_active]
+; Select one core set for platform and build_flags
+;platform                  = ${core_2_3_0.platform}
+;build_flags               = ${core_2_3_0.build_flags}
+platform                  = ${core_2_4_2.platform}
+build_flags               = ${core_2_4_2.build_flags}
+;platform                  = ${core_2_5_0.platform}
+;build_flags               = ${core_2_5_0.build_flags}
+;platform                  = ${core_stage.platform}
+;build_flags               = ${core_stage.build_flags}
+```
 
 
 ## Relay clicks/LED flashes at 1 sec interval
