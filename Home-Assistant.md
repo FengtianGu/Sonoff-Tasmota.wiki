@@ -106,11 +106,11 @@ The automation below will be triggered each time Hass is (re)started and can als
   action:
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/SetOption19"
+        topic: "cmnd/sonoffs/SetOption55"
         payload: "1"
     - service: mqtt.publish
       data:
-        topic: "cmnd/sonoffs/SetOption55"
+        topic: "cmnd/sonoffs/SetOption19"
         payload: "1"
 ```
 
