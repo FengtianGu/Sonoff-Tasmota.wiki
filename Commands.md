@@ -672,7 +672,7 @@ SetOption54 | 1 / on         | (6.3.0.4) Apply SetOption20 setting to commands f
 SetOption55 |                | (6.3.0.7) Enable Hass short discovery messages as allowed by Hass 0.81+
 SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
 SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
-SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message
+SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message [Description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)
 SetOption59 |                | (6.3.0.14) Send tele/STATE in addition to stat/RESULT for commands: `State`, `Power` and any command causing a light to be turned on.
 SetOption60 | 0 / 1          | (6.3.0.15) Configure Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep)
 
