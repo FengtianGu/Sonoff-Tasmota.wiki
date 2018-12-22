@@ -89,6 +89,7 @@ By clicking on one of the entities, and then on the cog wheel, name in Hass and 
 
 Note1: Lights currently show up under "Entities without devices", this will be fixed in Hass 0.85 [#19013](https://github.com/home-assistant/home-assistant/pull/19013)\
 Note2: After changing `entity_id` Hass must be restarted, this will be fixed in Hass 0.85 [#19414](https://github.com/home-assistant/home-assistant/pull/19414)
+Note3: This will only work when setting `SetOption55 1`
 
 
 ## Tips
