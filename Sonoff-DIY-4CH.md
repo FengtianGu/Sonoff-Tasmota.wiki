@@ -35,6 +35,8 @@ Restart the module.
 
 ### GPIO9 & GPIO10
 
+<img alt="Sonoff DIY 4CH SetOption51" src="https://github.com/Gtis69/arendst.github.io/blob/master/media/Sonoff_DIY_4CH_Option51.jpg" width="50%" />
+
 To use GPIO9 and GPIO10 of the ESP8285, open the consol and enter => "SetOption51 on".
 
 Restart the module.
