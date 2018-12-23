@@ -70,6 +70,8 @@
 - [**SP108E LED controller**](SP108E-LED-strip-controller)
 - [**Tuya Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer)
 - [**OBI Socket**](OBI-Wifi-Socket)
+- [**OBI Socket 2**](OBI-Wifi-Socket-2)
+- [**OBI Socket IP44 (Black)**](OBI-Wifi-Socket-IP44)
 - [**Wemos D1 R1 & R2**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-R1-&-R2)
 - [**Wemos D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
     - [**Flashing**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#flashing-wemos-with-tasmota)
