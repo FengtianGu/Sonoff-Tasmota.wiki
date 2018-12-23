@@ -45,5 +45,6 @@ Restart the module.
 * GPIO 5 => relay 2 (22)
 * GPIO 4 => relay 3 (23)
 * GPIO 15 => relay 4 (24)
+* GPIO 13 => LED 1 (52)
 
 ===== PICTURE Sonoff_DIY_4CH_parameters =====
