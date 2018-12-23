@@ -1,4 +1,4 @@
-**Sonoff 4CH**
+**Sonoff DIY 4CH**
 
 * Itead Shop: https://www.itead.cc/psf-b85.html
 * Itead Wiki: https://www.itead.cc/wiki/PSF-B85
@@ -7,7 +7,7 @@ The Sonoff DIY 4CH is based on the ESP8285.
 
 ## Serial Connection
 
-### Sonoff 4CH
+### Sonoff DIY 4CH
 
 Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
 
