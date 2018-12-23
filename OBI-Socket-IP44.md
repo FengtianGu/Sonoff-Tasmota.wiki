@@ -1,3 +1,5 @@
+# **THIS PAGE IS UNDER CONSTRUCTION!!!**
+
 ### Overview
 This WiFi socket is a cheap outdoor alternative to the popular low-cost [indoor WiFi socket](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706) from the German Diy-warehouse OBI.
 It is equipped with a ESP-WROOM-02 module. Sadly, there is no programming pin header and (in my case) it is kind of tricky to get the module into programming state (see below). You'll need some soldering skills to attach the programming wires.
