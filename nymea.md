@@ -17,7 +17,7 @@ More information about nymea can be found at [the nymea website](https://nymea.i
 # Configuring Sonoff/Tasmota devices for use with nymea
 ## Requirements
 * A working nymea installation (see nymea wiki for install instructions)
-* A Sonoff-Tasmota devices connected to the same network as nymea:core
+* A Sonoff-Tasmota device connected to the same network as nymea:core
 
 Once those above requirements are met, use nymea:app to add the sonoff device. Depending how you've set it up it will appear as a switch or light bulb in nymea.
 
