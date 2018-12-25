@@ -65,3 +65,12 @@ rule on energy#current>0.500 do backlog power1 0; power2 0 endon
 rule 1
 rule 5
 ```
+
+## Ghost switching
+The shelly 2 inputs appear to notoriously susceptible to interference. Therefore ghost switching can happen.
+
+You might want to experiment with the switch debounce delay. It is set to 50 milliseconds by default.
+
+Use command `switchdebounce 100` to change it to a less sensitive value, which might work better. The value can change up to 1000 milliseconds.
+
+Some issues were reported for this topic. You can have a look at the following search query: https://github.com/arendst/Sonoff-Tasmota/issues?utf8=%E2%9C%93&q=ghost+shelly
