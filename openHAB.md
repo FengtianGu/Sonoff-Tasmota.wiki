@@ -28,6 +28,8 @@ The screenshot of an openHAB Sitemap below features a few Sonoff modules for lig
 **Highly recommended:** If you are new to openHAB + MQTT, go through this tutorial: <br>
 ⇨ [MQTT Binding - Getting Started 101](https://community.openhab.org/t/mqtt-binding-v1-11-getting-started-101/33958)
 
+----
+
 If not done yet, you first need to **install and activate** the [MQTTv1](https://www.openhab.org/addons/bindings/mqtt1/)/[MQTTv2](https://www.openhab.org/addons/bindings/mqtt/)&ast;, the [MQTT action](https://www.openhab.org/addons/actions/mqtt/) and the [JsonPath transformation](https://www.openhab.org/addons/transformations/jsonpath/), e.g. via the openHAB Paper UI Add-ons section.
 
 **&ast; MQTTv1 vs. MQTTv2 Binding Info:**
