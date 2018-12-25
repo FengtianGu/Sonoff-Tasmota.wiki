@@ -15,15 +15,15 @@ These changes result in below table
 | 0       | 0        | 0        | toggle relay | ditto       | Reset      | ditto used for Dual relay 2 |
 | 0       | 0        | = topic  | send MQTT msg:<br>cmnd/\<topic\>/POWER ON\|OFF| toggle relay | Reset 1  | double press backup for MQTT failure |      
 | 0       | 0        | <> topic | send MQTT msg:<br>cmnd/\<non-topic\>/POWER TOGGLE | toggle relay                   | Reset 1                     | double press backup for MQTT failure |
-|---------|----------|----------|--------------|-------------|------------|-----------------------------|
+| | | | | | | |
 | 1       | 0        | 0        | toggle relay                  | ditto                          | discarded                   | ditto used for Dual relay 2          |
 | 1       | 0        | = topic  | send MQTT msg:<br>cmnd/\<topic\>/POWER ON\|OFF| toggle relay                   | send MQTT msg: cmnd/\<topic\>/POWER HOLD | double press backup for MQTT failure |
 | 1       | 0        | \<\> topic | Send MQTT msg:<br>cmnd/\<non-topic\>/POWER TOGGLE| toggle relay                   | send MQTT msg: cmnd/\<non-topic\>/POWER HOLD | double press backup for MQTT failure |
-|---------|----------|----------|--------------|-------------|------------|-----------------------------|
+| | | | | | | |
 | 0       | 1        | 0        | toggle relay                  | ditto                          | Reset 1                     | ditto used for Dual relay 2          |
 | 0       | 1        | = topic  | toggle relay                  | send MQTT msg:<br>cmnd/\<topic\>/POWER ON\|OFF | Reset 1                     | single press for MQTT failure        |
 | 0       | 1        | \<\> topic | toggle relay                  | send MQTT msg:<br>cmnd/\<non-topic\>/POWER TOGGLE | Reset 1                     | single press for MQTT failure        |
-|---------|----------|----------|--------------|-------------|------------|-----------------------------|
+| | | | | | | |
 | 1       | 1        | 0        | toggle relay                  | ditto                          | discarded                   | ditto used for Dual relay 2          |
 | 1       | 1        | = topic  | toggle relay                  | send MQTT msg:<br>cmnd/\<topic\>/POWER ON\|OFF | send MQTT msg: cmnd/\<topic\>/POWER HOLD | single press for MQTT failure        |
 | 1       | 1        | <> topic | toggle relay                  | send MQTT msg:<br>cmnd/\<non-topic\>/POWER TOGGLE | send MQTT msg:<br>cmnd/\<non-topic\>/POWER HOLD | single press for MQTT failure        |
