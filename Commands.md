@@ -203,8 +203,8 @@ SetOption8        | 1 / fahrenheit | Set Temperature to Fahrenheit
 SetOption18       |                | Show Signal Light state - currently used with CO2 sensors only
 SetOption18       | 0 / off        | (default) Disable signal light
 SetOption18       | 1 / on         | Enable signal light
-TempRes           |                | Show current Temperature Resolution
-TempRes           | 0..3           | Set Temperature Resolution
+TempRes           |                | Show current Temperature Resolution (decimal points)
+TempRes           | 0..3           | Set Temperature Resolution (decimal points)
 TempUnit          |                | Replaced by SetOption8
 VoltRes           |                | Show current Voltage Resolution
 VoltRes           | 0..3           | Set Voltage Resolution
