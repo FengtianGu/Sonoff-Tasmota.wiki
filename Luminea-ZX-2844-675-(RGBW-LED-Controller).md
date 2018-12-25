@@ -27,7 +27,7 @@ And set the GPIO as follow:
 | R | GPIO 14 | PWM1 |
 | G | GPIO 12 | PWM2 |
 | B | GPIO 5 | PWM3 |
-| W | GPIO 13 | PWM4 |
+| W | GPIO 0 | PWM4 |
 
 ## Serial Connection
 
