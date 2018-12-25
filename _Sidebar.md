@@ -117,7 +117,7 @@
 - [**IP-Symcon**](IP-Symcon)
 - [**NodeRed Examples**](https://github.com/arendst/Sonoff-Tasmota/wiki/NodeRed)
 - [**nymea**](https://github.com/arendst/Sonoff-Tasmota/wiki/nymea)
-- [**OpenHAB**](openHAB)
+- [**openHAB**](openHAB)
 - [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
 - [**TasmoAdmin**](https://github.com/arendst/Sonoff-Tasmota/wiki/TasmoAdmin)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti---Smart-Home-mobile-app-for-Android-&-iOS)
