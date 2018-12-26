@@ -25,7 +25,7 @@
 
 **Usage**
 - [**Supported Commands**](Commands)
-   - [**DisplayText command**](DisplayText-Command)
+   - [**Display Commands**](Display-Commands)
 - [**Buttons and Switches**](Buttons-and-Switches)
   - [**Button Functionality**](Button-usage)
   - [**Button Multipress**](Control-other-devices)
