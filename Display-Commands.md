@@ -1,21 +1,71 @@
-# FUTURE CAPABILITY
+# Display Commands
+
+The display driver supports the following commands:
+
+Command          | Payload      | Description
+-----------------|--------------|---------------------------------------------------------------------------
+Display          |              | Show current display setting as JSON string
+DisplayAddress   |   0..255     | Set display module address
+DisplayDimmer    |   0..100     | Set display luminosity (only 8x8 Matrix, for the other display it switch the display on [&gt; 0] or off [=0])
+DisplayMode      |   0..5       | Set display mode, for details see [DisplayMode Command](#displaymode-command) below
+DisplayModel     |   1..5       | Set display model, for details see [DisplayModel Command](#displaymodel-command) below 
+DisplayRefresh   |   1..7       | Set time (in seconds) to update predefined content when using `DisplayMode` &ne; `0`
+DisplayCols      |   1..44      | Set number of display columns
+DisplayRows      |   1..32      | Set number of display rows
+DisplaySize      |   1..4       | Set display scale-up size (only OLED SSD 1306 and TFT ILI9341)
+DisplayFont      |   1..4       | (currently unsupported)
+DisplayRotate    |   0..3       | Set display rotation (0=0°, 1=90°, 2=180°, 3=270°)
+DisplayText      |   ([])Text   | Display Text. [] are an optional prefix and contains display control commands, for details see [DisplayText Command](displaytext-command) below.
+
+
+## DisplayMode Command
+
+The display driver is able to display predefined setups of text or user defined text. To display user defined
+text using `DisplayText` command set `DisplayMode` to `0` (or also `1` for Matrix).
+
+The modes 1 to 5 are predfined displaying the following content (depends on display type):
+
+DisplayMode | LCD Display          | OLED Display                      | TFT Display
+------------|----------------------|-----------------------------------|----------------------------
+0           | DisplayText          | DisplayText                       | DisplayText
+1           | Time/Date            | Time/Date                         | Time/Date
+2           | Local sensors        | Local sensors                     | Local sensors
+3           | MQTT and Time/Date   | Local sensors and Time/Date       | Local sensors and Time/Date
+4           | Local sensors        | MQTT and local sensors            | MQTT and local sensors
+5           | MQTT and Time/Date   | MQTT, local sensors and Time/Date | MQTT, local sensors and Time/Date
+
+
+## DisplayModel Command
+
+Using `DisplayModel` you set the display type you have connected to your Tasmota driven device:
+
+DisplayModel | Display type
+-------------|----------------------------------------------
+1            | I2C LCD Display (default addresses 0x27, 0x3F)
+2            | OLED 128x32/128x64 with SSD 1306 controller (default addresses 0x3C, 0x3D)
+3            | 8x8 Dot-Matrix
+4            | TFT LCD Display ILI9341
+5            | E-Paper Display
+
+
+## DisplayText Command
 
 **The functionality described here is expected to be merged from https://github.com/arendst/Sonoff-Tasmota/pull/3748**
 
-The DisplayText command is used to display text as well as graphics and graphs on LCD, OLED and ePaper
-displays attached to tasmota. The command argument is a string that is by default printed on the screen
-but that can also contain embedded commands enclosed in brackets `[]`.
+The `DisplayText` command is used to display text as well as graphics and graphs on LCD, OLED and ePaper
+displays attached to tasmota. The command argument is a string that is printed on the display at the current position.
+The string can be prefixed by embedded controll commands enclosed in brackets `[]`.
 
-In order to use the DisplayText command the DisplayMode must be set to zero or other modes must be disabled
+In order to use the `DisplayText` command the `DisplayMode` must be set to `0` (or optional `1` on LCD displays) or other modes must be disabled
 before compilation with `#undef USE_DISPLAY_MODES1TO5`.
 
-## Command list
+### DisplayText Control Commands
 
 In the list below _p_ stands for parameter and may be a number from 1 to n digits.
 On monochrome graphics displays things are drawn into a local frame buffer and send to the display either
 via the `d` command or automatically at the end of the command.
 
-### Positioning
+#### Positioning
 
 - l _p_ = sets a character line to print at
 - c _p_ = sets a character column to print at
@@ -25,7 +75,7 @@ via the `d` command or automatically at the end of the command.
 Text is printed at the last provided position, either l or y for the vertical position,
 and either x or x for the horizontal position. Neither x nor y are advanced/updated after printing text.
 
-### Line primitives
+#### Line primitives
 
 - h _p_ = draws a horizontal line with length _p_ (x is advanced)
 - v _p_ = draws a vertical line with length _p_ (y is advanced)
@@ -35,7 +85,7 @@ and either x or x for the horizontal position. Neither x nor y are advanced/upda
 - r _p_:_p_ = draws a rectangle with _p_ with and _p_ height
 - R _p_:_p_ = draws a filled rectangle with _p_ with and _p_ height
 
-### Miscellaneous
+#### Miscellaneous
 
 - z = clear the display
 - i = (re)init the display (in e-paper mode with partial update)
@@ -50,7 +100,7 @@ and either x or x for the horizontal position. Neither x nor y are advanced/upda
 - f _p_ = set font (1=12, 2=24,(opt 3=8)) if font==0 the classic GFX font is used
 - C _p_ = set color (0,1) for black or white (later for color displays index colors)
 
-### Line chart
+#### Line chart
 
 Up to 4 line charts may be defined.
 
@@ -71,7 +121,7 @@ Example: for graph 1 with 4 X ticks and 3 Y ticks use `G785` (785 = 1 + 4*4 +3*2
 
 - g _n_:_v_ Adds a (float) value v to chart n
 
-## Notes about e-paper displays
+### Notes about e-paper displays
 
 E-paper displays have 2 operating modes: full update and partial update.
 While full update delivers a clean and sharp picture it has the disadvantage of taking several
@@ -172,4 +222,3 @@ About 28 k flash is used by these 4 drivers, the epd fonts use about 9k space, w
 - EPD42     = 2,57 k
 - EPD29     = 2,1 k
 - Display and Render class about 12 k
-
