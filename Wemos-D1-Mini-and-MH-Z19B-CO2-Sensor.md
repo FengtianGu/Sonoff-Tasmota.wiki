@@ -53,7 +53,7 @@ After reboot of the device the MHZ-19B measurements are shown.
 
 Measure range can be selected with command:
 
-sensor15 1000 for 1000 ppm range
-sensor15 2000 for 2000 ppm range
-sensor15 3000 for 3000 ppm range
-sensor15 5000 for 5000 ppm range
+* sensor15 1000 for 1000 ppm range
+* sensor15 2000 for 2000 ppm range
+* sensor15 3000 for 3000 ppm range
+* sensor15 5000 for 5000 ppm range
