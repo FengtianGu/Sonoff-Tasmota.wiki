@@ -33,15 +33,15 @@ Operating current < 18mA average
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following for Wemos D1 mini:
 1. **Module Type:** 18 Generic
-2. **TX GPIO1 Serial Out:** 61 MHZ Rx
-3. **RX GPIO3 Serial In:** 60 MHZ Tx
+2. **TX GPIO1 Serial Out:** 60 MHZ Tx
+3. **RX GPIO3 Serial In:** 61 MHZ Rx
 
 ![](https://i.imgur.com/nlgI2lM.jpg)
 
 For Sonoff Basic:
 1. **Module Type:** 01 Sonoff Basic
-2. **GPIO01** 61 MHZ Rx
-3. **GPIO03** 60 MHZ Tx
+2. **GPIO01** 60 MHZ Tx
+3. **GPIO03** 61 MHZ Rx
 
 ![](https://user-images.githubusercontent.com/24528715/43370428-273fe96c-937f-11e8-9a6c-66144cec5ffc.png)
 
