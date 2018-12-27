@@ -36,7 +36,7 @@ In the Configuration -> Configure Module page, select the following for Wemos D1
 2. **TX GPIO1 Serial Out:** 60 MHZ Tx
 3. **RX GPIO3 Serial In:** 61 MHZ Rx
 
-![](https://i.imgur.com/nlgI2lM.jpg)
+![](https://user-images.githubusercontent.com/24528715/50478370-119fa200-09d1-11e9-912d-f58ac3779ca5.png)
 
 For Sonoff Basic:
 1. **Module Type:** 01 Sonoff Basic
