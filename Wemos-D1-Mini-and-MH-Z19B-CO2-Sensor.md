@@ -43,7 +43,8 @@ For Sonoff Basic:
 2. **GPIO01** 60 MHZ Tx
 3. **GPIO03** 61 MHZ Rx
 
-![](https://user-images.githubusercontent.com/24528715/43370428-273fe96c-937f-11e8-9a6c-66144cec5ffc.png)
+![](https://user-images.githubusercontent.com/24528715/50478262-9807b400-09d0-11e9-8659-000eca113802.png)
+
 
 ### Tasmota Main
 After reboot of the device the MHZ-19B measurements are shown.
