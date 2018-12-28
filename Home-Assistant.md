@@ -1,8 +1,7 @@
 [Home Assistant](https://home-assistant.io/) (Hass) is an open-source home automation platform running on Python 3.
 
 **Important:** The information on this page is related to:
- - Sonoff-Tasmota development version 6.4.0.**3** (2018-12-22) or later
-   - **Version 6.4.0 will NOT work**
+ - Sonoff-Tasmota release 6.4.1
  - Home Assistant 0.84.2 or later
 
 ## Hass configuration - General
