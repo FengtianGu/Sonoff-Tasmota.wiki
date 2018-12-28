@@ -40,7 +40,10 @@ _Note: Use the correct serial connection as per your version of the Raspberry Pi
 
 
 # Wire RaspberryPi:
-Connect GND, RX->TX and TX->RX as shown below.
+Connect GND, RX->TX and TX->RX as shown below. 
+
+You may need to provide external 3.3.v power to the sonoff. (I tried using a raspberry pi zero with an old power supply and it did not provide enough power for the pi and the sonoff.) See sigmdels website above for a wiring diagram.
+
 **Do not connect 3,3V yet!**
 
 https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html
@@ -50,7 +53,6 @@ https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html
 
 This is how it looks in real-life 😆
 ![Wiring2](https://user-images.githubusercontent.com/19333006/40923782-ffa98f82-6815-11e8-80e2-98856bdccf39.jpg)
-
 
 # Flashing the firmware
 1. Erase flash memory:
