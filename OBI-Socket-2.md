@@ -7,7 +7,7 @@ New cheap socket from German Hardware Store, based on ESP-WROOM-02 with 2MB Flas
 The only way to flashing the modul you must soldering 4 wires to the RX/TX/3V3/GND pins from the ESP. The PCB have no serial pinout connector. For flashing the modul enable the flashmode of the ESP, connect GPIO 0 to GND.
 
 ***
-**_!!! DO NOT try to flash the modul when it is connected to the main power. You WILL brick or destroy the device and your computer or USB Port. Use only a 3.3V USB Adapter for flashing!!!_**
+**_!!! DO NOT try to flash the module when it is connected to the main power. You WILL brick or destroy the device and your computer or USB Port. Use only a 3.3V USB Adapter for flashing!!!_**
 
 ***
 ## PCB serial pinouts
