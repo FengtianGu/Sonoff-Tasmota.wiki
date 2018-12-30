@@ -100,27 +100,6 @@ and either x or x for the horizontal position. Neither x nor y are advanced/upda
 - f _p_ = set font (1=12, 2=24,(opt 3=8)) if font==0 the classic GFX font is used
 - C _p_ = set color (0,1) for black or white (later for color displays index colors)
 
-#### Line chart
-
-Up to 4 line charts may be defined.
-
-- G _n_:_xp_:_yp_:_xs_:_ys_:_t_:_ymax_:_ymin_ = defines a line chart, where:
-  - _n_ = chart number (0-3) + optional ticks (see below)
-  - _xp_ = x position
-  - _yp_ = y position
-  - _xs_ = x size
-  - _ys_ = y size
-  - _t_ = time in minutes for total chart
-  - _ymin_ = float chart minimum y
-  - _ymax_ = float chat maximum y
-
-Ticks may be defined by adding tick numbers to the first parameter _n_:
-- Add 4 times the number of x ticks desired
-- Add 256 times the number of y ticks desired
-Example: for graph 1 with 4 X ticks and 3 Y ticks use `G785` (785 = 1 + 4*4 +3*256).
-
-- g _n_:_v_ Adds a (float) value v to chart n
-
 ### Notes about e-paper displays
 
 E-paper displays have 2 operating modes: full update and partial update.
