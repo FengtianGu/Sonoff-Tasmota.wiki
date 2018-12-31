@@ -22,6 +22,8 @@ For convenient access to the programming pins, you can solder jump wires to the 
 After successfully reprogramming the module, you can fold the wires into the socket in case of further tinkering.
 ![img_20181223_190322b](https://user-images.githubusercontent.com/33325587/50388258-e7b85800-0710-11e9-876b-c4d3adb52751.jpg)
 
+( Note: Same PCB as OBI Socket 2 ! )
+
 ### Entering programming mode
 Connect GPIO0 to GND before connecting power to enable flash mode!
 
