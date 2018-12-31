@@ -977,6 +977,7 @@ on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
 ##### Changelog of Rules
 - 6.1.1.11:
    - %sunset%, %sunrise% added
-
+- 6.4.1.2
+   - %timestamp%, %timestamp% added
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
