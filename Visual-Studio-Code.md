@@ -27,7 +27,7 @@ Easy compilation can be performed from the icons at the bottom of the VSC screen
 
 ## Upload Tasmota
 
-Enable desired options in _patformio.ini_ for serial upload like:
+Enable desired options in _platformio.ini_ for serial upload like:
 ```
 ; *** Upload Serial reset method for Wemos and NodeMCU
 upload_port = COM5
