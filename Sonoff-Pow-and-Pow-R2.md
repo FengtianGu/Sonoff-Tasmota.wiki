@@ -11,7 +11,7 @@ The Gnd connection of the Pow is connected to the live AC wire. Connecting seria
 
 **DO NOT CONNECT ANY SENSOR TO THESE DEVICES.** Only use them as designed. 
 
-**The GPIOs on the Pow are connected to AC power**, therefore it is not possible to add sensors to the Pow. 
+**The GPIOs on the Pow are connected to AC power**, therefore it is not possible to safely add sensors  to the Pow / Pow R2. 
 
 **The AC connection between Pow and Pow R2 is different**, so be careful when you perform an in-place replacement.
 - **Pow R2**: Lo-E-E-Li-N-N = LineOut-EarthOut-EarthIn-LineIn-NeutralOut-NeutralIn
