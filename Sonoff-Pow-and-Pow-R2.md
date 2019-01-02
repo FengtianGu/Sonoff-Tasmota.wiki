@@ -7,12 +7,11 @@
 ## ⚠️️Special Pow Attention   ⚠️️
 
 **Do not connect AC power and the serial connection at the same time** 
-The Gnd connection of the Pow has a 50% chance of being connected to the live AC wire. Connecting serial with your PC will fry your PC.
+The Gnd connection of the Pow is connected to the live AC wire. Connecting serial with your PC will fry your PC and will electrocute you. 
 
-**Also do not connect any additional sensors to serial pins until you are 100% sure.**
-It can at least destroy your Pow!
+**DO NOT CONNECT ANY SENSOR TO THESE DEVICES.** Only use them as designed. 
 
-**The GPIOs on the Pow might be connected to AC power**, therefore it is not possible to add sensors to the Pow. 
+**The GPIOs on the Pow are connected to AC power**, therefore it is not possible to add sensors to the Pow. 
 
 **The AC connection between Pow and Pow R2 is different**, so be careful when you perform an in-place replacement.
 - **Pow R2**: Lo-E-E-Li-N-N = LineOut-EarthOut-EarthIn-LineIn-NeutralOut-NeutralIn
