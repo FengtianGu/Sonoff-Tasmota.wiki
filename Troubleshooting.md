@@ -318,7 +318,7 @@ Using the latest esptool supported by espressif makes this process "rather" easy
   - Connect your device to a known serial port (say COM5)
   - Hold the push button and apply 3V3 power to the device from the USB/serial connecting device (ie FTDI)
   - Erase the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
-3. Optional Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
+3. Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
 
 ## PlatformIO + esptool
 With the Command Prompt execute:
