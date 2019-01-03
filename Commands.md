@@ -669,6 +669,7 @@ SetOption51 |                | Enable to view extra pins for ESP8285 in Module C
 SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
 SetOption53 |                | (6.3.0) Enable display of hostname and ip address in Gui
 SetOption54 | 1 / on         | (6.3.0.4) Apply SetOption20 setting to commands from Tuya device
+SetOption55 | 0 / off        | (6.4.1.5) 0/1 to disable/enable mDNS (off = default)
 SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
 SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
 SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message [Description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)
