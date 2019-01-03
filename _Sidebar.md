@@ -62,6 +62,7 @@
 - [**Arilux LC02**](Arilux-LC02)
 - [**Armtronix Dimmers**](Armtronix-Dimmers)
 - [**Blitzwolf SHP2**](BlitzWolf-SHP2)
+- [**Blitzwolf SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
 - [**Blitzwolf SHP6**](BlitzWolf-SHP6)
 - [**H801**](H801)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
