@@ -663,7 +663,6 @@ SetOption31 | 1 / on         | Disable wifi down notification (once every second
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 | 1..250         | Set Sonoff Pow Max_Power_Retry from 1 to 250 
 SetOption34 | 0..255         | Set Tuya dimmer device id from 0 to 255 
-SetOption35 | 0..255         | Set mDNS startup delay in seconds (0 = default) 
 SetOption50 |                | Same as Timers
 SetOption51 |                | Enable to view extra pins for ESP8285 in Module Config (Do not use this on ESP8266 devices)
 SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
