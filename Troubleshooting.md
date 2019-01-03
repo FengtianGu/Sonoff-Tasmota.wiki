@@ -307,18 +307,18 @@ TX->TX RX->RX this then allowed me to upload the sketch.
 Maybe because of: https://vilimpoc.org/blog/2016/05/03/esptool-ck-esp8266-and-ftdi-bug-hunting/
 
 ## esptool usage
-Clearing the configuration flash area can also solve unbootable systems. Using the latest esptool supported by espressif makes this process "rather" easy.
+Erasing flash can also solve issues with unbootable instable systems.
+Using the latest esptool supported by espressif makes this process "rather" easy.
 
 1. Go to https://github.com/espressif/esptool and read the README.md regarding installing esptool which comes down to
   - Install python 2.7.x for your operating system from https://www.python.org/
   - Open a command prompt and install pyserial with command<br/> ``pip install pyserial``
   - Install esptool with command<br/> ``pip install esptool``
-2. Clear the Tasmota configuration flash area
+2. Erase Flash 
   - Connect your device to a known serial port (say COM5)
   - Hold the push button and apply 3V3 power to the device from the USB/serial connecting device (ie FTDI)
-  - Open a command prompt and execute command<br/> ``esptool.py --port COM5 erase_region 0x0F4000 0x008000``
-3. Optional Clear the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
-4. Optional Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
+  - Erase the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
+3. Optional Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
 
 ## PlatformIO + esptool
 With the Command Prompt execute:
@@ -327,9 +327,8 @@ With the Command Prompt execute:
 3. pip install esptool
 
 After this you can use the same commands as above:
-1. esptool --port COM5 erase_region 0x0F4000 0x008000
-2. esptool --port COM5 erase_flash
-3. esptool --port COM5 write_flash --flash_mode dout --flash_size 1MB 0x0 firmware.bin
+1. esptool --port COM5 erase_flash
+2. esptool --port COM5 write_flash --flash_mode dout --flash_size 1MB 0x0 firmware.bin
 
 
 ## Disconnects and Reconnects
