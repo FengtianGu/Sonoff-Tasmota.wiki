@@ -7,7 +7,7 @@ its was I first thing I Tasmota so it only had 5.10.0b Had a Idea can I do a lon
 
 Now go into the Console
 
-we to change the switchmode
+we need to change the switchmode
 
 as we want to change switch1
 
@@ -59,7 +59,7 @@ In the light section
     payload_off: "OFF"
 ```
 now we add a sensor to read the command_topic
-
+but as it a sensor we put it into the state_topic  
 in the sensor section
 ```
   - platform: mqtt
