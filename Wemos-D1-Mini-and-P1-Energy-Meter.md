@@ -6,7 +6,14 @@ In this example the Kaifa MA105C meter is used and might work with other meters 
 
 The transistor makes sure that the RxD signal is converted and inverted to 3.3v 
 
+## Tasmota Configuration
+
+In the Configuration -> Configure Module page, select the following:
+
+* Module Type : 18 Generic
+
 ## Tasmota commands
+From the web console set the serial delimiter to 10 (newline). This makes tasmota publish each string of the telegram separately to mqtt. 
 
 ```SerialDelimiter 10```
 
