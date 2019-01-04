@@ -126,5 +126,7 @@ I also have a Lamp in to workshop I want that to come when then workshop light i
 I could used the light.toggle when I wrote this I did not know that
 it WORKS so don't fix what is not broken
 
+Also could used Rules (still getting head around it)
+
 NOW when I long PRESS the garage light the workshop light toggle and then if it nite time the workshop lamp toggle also
 
