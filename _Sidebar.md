@@ -152,6 +152,6 @@
 - [**ESP32 port**](ESP32-port)
 
 **Misc**
-- [**3D Printed Cases**]
+- **3D Printed Cases**
     - [**Thingiverse**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)
     - [**Yeggi**](https://www.yeggi.com/q/sonoff/)
