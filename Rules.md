@@ -96,6 +96,8 @@ Available triggers are:
 - ``Dimmer#State`` when a the value for Dimmer is changed.
 - ``Dimmer#Boot`` occurs after Tasmota starts.
 - ``Analog#A0div10`` when the A0 input changes by more than 1% it provides a value between 0 and 100
+- ``VARx#State`` when a the value for a Variable is changed.
+- ``MEMx#State`` when a the value for a Persistent Variable is changed.
 
 All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
 
