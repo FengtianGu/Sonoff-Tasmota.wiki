@@ -30,7 +30,7 @@
   - [**Button Functionality**](Button-usage)
   - [**Button Multipress**](Control-other-devices)
   - [**Remote Button**](Control-a-Sonoff-using-a-remote-button)
-  - [**Long Press**](Long-Press)
+  - [**Long Press (with HA Automations)**](Long-Press)
 - [**Energy Saving**](Energy-Saving)
 - [**KNX Features**](KNX-Features)
 - [**MQTT Features**](MQTT-Features)
