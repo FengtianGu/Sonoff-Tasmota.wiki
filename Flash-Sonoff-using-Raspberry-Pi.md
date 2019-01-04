@@ -4,7 +4,7 @@ All is basically described here, but it is a little outdated:
 https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html
 
 So, I will summarize the process and needed adoptions based on the above blog, please refer there for a more detailed explanation ;)
-User feedback it doesnt work with RPi 3B+ ([Failure with Pi3B+](https://github.com/arendst/Sonoff-Tasmota/issues/4807)) If someone managed please update wiki 
+User feedback it doesnt work with RPi 3B+ ([issue #4807](https://github.com/arendst/Sonoff-Tasmota/issues/4807)) If someone managed please update wiki 
 
 # Preparation of the Raspberry:
 1. Install esptool (pip needed) 
