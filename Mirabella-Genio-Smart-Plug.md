@@ -10,4 +10,5 @@ I was able to flash using my [prefered flashing method](https://www.youtube.com/
 Once flashed, the config is just like the [Tuya plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-Models-ESP8266MOD-by-AI-THINKER-and-ESP-12F-by-TUYA-LN-0026)
 
 ![config settings](https://i.ibb.co/khNDTvV/settings.png)
+
 hope this helps anyone looking at these products!
