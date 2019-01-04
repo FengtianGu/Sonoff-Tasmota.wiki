@@ -435,6 +435,7 @@ Password\<x\>    | \<pwd\>     | Set APx Wifi password (64 chars max) and restar
 SSId / SSId\<x\> |             | Show APx current Wifi SSId
 SSId / SSId\<x\> | 1           | Reset APx Wifi SSId to `user_config.h` (`STA_SSID1` or `STA_SSID2`) and restart
 SSId / SSId\<x\> | \<ssid\>    | Set APx Wifi SSId (32 chars max) and restart
+SetOption55      | 0 / off     | (6.4.1.5) 0/1 to disable/enable mDNS (off = default)
 SetOption56      |             | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
 SetOption57      |             | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
 WebPassword      |             | Show current web server Admin password for user `WEB_USERNAME`
