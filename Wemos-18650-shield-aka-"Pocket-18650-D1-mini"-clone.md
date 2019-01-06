@@ -1,4 +1,4 @@
-This board is available on [Aliexpress](https://www.aliexpress.com/item/WeMos-D1-Esp-Wroom-02-Motherboard-ESP8266-Mini-WiFi-Nodemcu-Module-18650-Battery/32824587872.html)and Banggood, and uses the ESP-WROOM-02.
+This board is available on [Aliexpress](https://www.aliexpress.com/item/WeMos-D1-Esp-Wroom-02-Motherboard-ESP8266-Mini-WiFi-Nodemcu-Module-18650-Battery/32824587872.html) and Banggood, and uses the ESP-WROOM-02.
 
 ![](https://github.com/ethan4/assets/raw/master/For-WeMos-D1-Esp-Wroom-02-Motherboard-ESP8266-Mini-WiFi-Nodemcu-Module-18650-Battery.jpg_640x640.jpg)
 ![](https://github.com/ethan4/assets/raw/master/pocket_layout1.png)
