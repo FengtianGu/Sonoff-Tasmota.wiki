@@ -4,7 +4,8 @@
 
 ## Attention: Please use development firmware >=6.4.1.7 
 
-For further infos see [Issue](https://github.com/arendst/Sonoff-Tasmota/issues/4727)
+Device needs exact calibration with a load >=60 Watt to gain good results!
+For further infos see [Issue #4727](https://github.com/arendst/Sonoff-Tasmota/issues/4727)
 
 ## Serial Connection
 
