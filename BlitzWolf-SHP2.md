@@ -1,4 +1,5 @@
 * Product Page: [https://www.blitzwolf.com/Wifi-Smart-Socket-EU-p-244.html](https://www.blitzwolf.com/Wifi-Smart-Socket-EU-p-244.html)
+or sold under this brand [gosund-sp1](https://www.gosund.store/)
 
 ## Serial Connection
 
