@@ -90,3 +90,5 @@ Below a list of devices supported by Tasmota and Wemos
 - [Wemos D1 Mini and PCA9685: 16-channel, 12-bit PWM I²C-bus LED controller](https://github.com/arendst/Sonoff-Tasmota/wiki/PCA9685)
 
 - [Wemos D1 Mini and DS3231 External RTC](https://github.com/arendst/Sonoff-Tasmota/wiki/DS3231---External-RTC)
+
+- [Wemos D1 Mini and AZ Instrument 7798 CO2 Meter Datalogger](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
