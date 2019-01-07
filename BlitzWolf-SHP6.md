@@ -1,6 +1,7 @@
 [[https://raw.githubusercontent.com/wiki/RTurala/Sonoff-Tasmota/images/BlitzWolf-SHP6/BW-SHP6-01.jpg|BlitzWolf SHP6]]
 
 * Product page: [BlitzWolf® BW-SHP6 - 2300W EU WIFI Smart Socket](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)
+same device is sold under name Gosund SP111
 
 ## Attention: Please use development firmware >=6.4.1.7 
 
