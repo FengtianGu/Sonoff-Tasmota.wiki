@@ -77,3 +77,6 @@ You might want to experiment with the switch debounce delay. It is set to 50 mil
 Use command `switchdebounce 100` to change it to a less sensitive value, which might work better. The value can change up to 1000 milliseconds.
 
 Some issues were reported for this topic. You can have a look at the following search query: https://github.com/arendst/Sonoff-Tasmota/issues?utf8=%E2%9C%93&q=ghost+shelly
+
+## Pullup or no pullup
+The shelly 2 inputs may or may not need pullups for SW1 and SW2 to work correctly. Refer to the following issue: https://github.com/arendst/Sonoff-Tasmota/issues/4841
