@@ -20,7 +20,7 @@
 - [**PlatformIO**](PlatformIO)
 - [**PlatformIO CLI**](PlatformIO-CLI)
 - [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
-- [**SonOTA**](SonOTA)
+- [**SonOTA (outdated)**](SonOTA)
 - [**Visual Studio Code**](Visual-Studio-Code)
 
 **Usage**
