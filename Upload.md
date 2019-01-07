@@ -24,12 +24,6 @@ See the upload section from [Arduino IDE](https://github.com/arendst/Sonoff-Tasm
 
 Continue at ["First Steps"](https://github.com/arendst/Sonoff-Tasmota/wiki/Initial-Configuration) and be sure to check out the instructions to [connect additional sensors](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration).
 
-## Sonoff factory OTA Mechanism (experimental)
-
-There's now also a script with which you can flash your freshly bought unmodified Sonoff device via the original internal OTA upgrade mechanism provided by the Itead firmware. No need to open and solder header pins, no need for a serial programmer.
-
-For further details see: https://github.com/mirko/SonOTA
-
 ## Esptool
 
 This method allows you to flash the pre-built release binaries directly onto the device. You will need the latest version of the [esptool.py](https://github.com/espressif/esptool) tool.
