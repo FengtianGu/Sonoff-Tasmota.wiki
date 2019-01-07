@@ -94,5 +94,5 @@ sensor:
     value_template: '{{ value_json["ENERGY"]["Factor"] }}'
 ```
 
-## Known Issue
-There is a [newer hardware revision (v2.3)](https://github.com/arendst/Sonoff-Tasmota/issues/4303) which is supported too. Use development release. See also https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1
+## Attention
+There is a [newer hardware revision (v2.3)](https://github.com/arendst/Sonoff-Tasmota/issues/4303) which is supported too. Use latest release. See also https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1
