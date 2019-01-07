@@ -80,6 +80,9 @@ Some issues were reported for this topic. You can have a look at the following s
 
 ## Pullup or no pullup
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2pullup.png" width="250" align="right" />
-The shelly 2 inputs may or may not need pullups for SW1 and SW2 to work correctly. Default state is pullups enabled. To disable pullups either use command SetOption62 1 or select the option from the GUI.
+The shelly 2 inputs may or may not need pullups for SW1 and SW2 to work correctly. Default state is pullups enabled.
+
+To disable pullups either use command SetOption62 1 or select the option from the GUI.
+
 Refer to the following issue: https://github.com/arendst/Sonoff-Tasmota/issues/4841
 
