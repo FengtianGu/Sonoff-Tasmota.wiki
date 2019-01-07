@@ -2,6 +2,8 @@
 
 * Product page: [BlitzWolf® BW-SHP6 - 2300W EU WIFI Smart Socket](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)
 
+## Attention: Please use development firmware >=6.4.1.7 For further infos see [Issue](https://github.com/arendst/Sonoff-Tasmota/issues/4727)
+
 ## Serial Connection
 
 Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
