@@ -95,7 +95,4 @@ sensor:
 ```
 
 ## Known Issue
-There is a [newer hardware revision (v2.3)](https://github.com/arendst/Sonoff-Tasmota/issues/4303) which is **currently** not supported out of the box. It is flashable but not working correctly. 
-Should be fixed: See #4297 and latest development release. 
-UPDATE: Configuring the module as _Teckin_ instead of _BlitzWolf SHP2_ works for this hardware revision. => this document needs to be updated with the alternative board + wiring (from issue #4303) . 
-See also https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1
+There is a [newer hardware revision (v2.3)](https://github.com/arendst/Sonoff-Tasmota/issues/4303) which is supported too. Use development release. See also https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1
