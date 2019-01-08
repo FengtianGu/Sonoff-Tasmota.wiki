@@ -137,7 +137,7 @@ There are 10 available variables in Tasmota, ``var1`` ``var2`` ``var3`` ``var4``
 
 The ``[value]`` of a ``var[x]``/``mem[x]`` can be:
 - any number
-- text
+- any text
 - %var1% - %var5%
 - %mem1% - %mem5%- 
 - %time%
