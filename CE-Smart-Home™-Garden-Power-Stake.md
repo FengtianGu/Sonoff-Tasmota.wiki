@@ -9,7 +9,7 @@ This 6-outlet outdoor garden power stake is controlled by a standard ESP-12 chip
 |         RX | TX                 |
 |        GND | GND                |
 
-The button is not connected to `D0`, so you will need to shunt `D0`/`GPIO0` to GND to enable programming mode. You may need to briefly shunt RESET to GND in order to initiate connections to the device during the flashing process.
+The button is not connected to `D0`, so you will need to shunt `D0`/`GPIO0` to GND to enable programming mode. You may need to briefly shunt RESET to GND in order to initiate connections to the device.
 
 ### Internal Device Image
 [[https://github.com/untergeek/shared_images/blob/master/devices/powerstake/powerstake_esp12s.jpg|alt=PowerStake Pinout]]
