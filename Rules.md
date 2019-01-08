@@ -65,11 +65,11 @@ Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of
 
 A trigger consists of one of either:
 ```
-<SensorName>#<ValueName>
-<SensorName>#<ValueName>=<value>
-<SensorName>#<ValueName><<value>
-<SensorName>#<ValueName>><value>
-Tele-<SensorName>#<ValueName>
+[SensorName]#[ValueName]
+[SensorName]#[ValueName]=[value]
+[SensorName]#[ValueName]<[value]
+[SensorName]#[ValueName]>[value]
+Tele-[SensorName]#[ValueName]
 ```
 
 Available triggers are:
