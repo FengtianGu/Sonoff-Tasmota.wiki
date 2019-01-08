@@ -23,7 +23,8 @@ This device has now been added to the [dev release](https://github.com/arendst/S
     0,                  // GPIO15
     0,
     0                   // ADC0 A0 Analog input
-  },```
+  },
+```
 
 
 ### Programming
