@@ -99,8 +99,14 @@ Available triggers are:
 - ``VARx#State`` when a the value for a Variable is changed.
 - ``MEMx#State`` when a the value for a Persistent Variable is changed.
 
-All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message like:
+#### Sensors
+All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message. The format is:
+```
+Tele-[SensorName]#[ValueName]
+```
+Example triggers are:
 
+- ``Tele-AM2301#Temperature``triggers on the Teleperiod time for the sensor AM2301.
 - ``Dsb18b20#Temperature<20`` whenever the temperature of sensor DSB18B20 is below 20 degrees
 - ``AM2301-12#Humidity=55.5`` whenever the hunidity of sensor AM2301-12 equals 55.5 %
 - ``INA219#Current>0.100`` whenever the current drawn is more than 0.1A
@@ -113,21 +119,42 @@ Devices using RfReceived (Sonoff Bridge) or IrReceived are also supported based 
 
 To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
-``[value]`` can be any number, text, %var1% - %var5%, %mem1% - %mem5%, %time%, %uptime%, %sunrise% or %sunset% to test the rule on.
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 #### Command
 
-A command is any available command including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
+A command is any available command listed in the [command list](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands) ,including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
 
-for one rule several commands can be combined with backlog and separated by ``";"``: (see [backlog](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#using-backlog) 
+To accomplish a rule with one trigger with several commands, you can use the ``backlog`` command and separated by a ``";"``: (see [backlog](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#using-backlog)) 
 
+For example
 ``on [trigger1] do backlog [command1];[command2] ... endon``
 
-Special commands are the words ``var1`` until ``var5``. They provide a means to store the trigger ``<value>`` in a variable ``%var1%`` until ``%var5%`` to be used in any rule. All variables will be empty strings on program start. See example 5 below.
+#### Variables and Mems
 
-In addition to %varx% other special commands are the words ``mem1`` until ``mem5``. They provide a means to store the trigger ``<value>`` in a variable ``%mem1%`` until ``%mem5%`` to be used in any rule. All variables will be initialized with stored strings from flash on program start. See example 5 below.
+There are 10 available variables in Tasmota, ``var1`` ``var2`` ``var3`` ``var4`` ``var5`` and ``mem1`` ``mem2`` ``mem3`` ``mem4`` ``mem5``. They provide a means to store the trigger ``[value]`` in a string ``var1`` until ``var5`` or ``mem1`` until ``mem5`` to be used in any rule. All ``var`` will be empty strings when the program starts except for ``mem``. The value of ``mem`` persists after a reboot.
+
+The ``[value]`` of a ``var[x]``/``mem[x]`` can be:
+- any number
+- text
+- %var1% - %var5%
+- %mem1% - %mem5%- 
+- %time%
+- %uptime%
+- %sunrise%
+- %sunset%
+
+To set the value for ``var[x]`` and ``mem[x]`` you use the command ``var[x] [value]``.
+The ``[value]`` can also be the value of a trigger. You can do this with ``%value%``
+
+Example:
+
+- ``on AM2301#Temperature do var2=%value% endon`` sets var2 to the temperature of the sensor AM230
+- ``on Event#temp do var4=%var2% endon`` sets var4 to var2's value
+- ``on Rules#Timer=1 do Mem2=%time% endon`` sets Mem2 to the current time
+
+See example 5 [below](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#5-use-of-variables-and-tele-). 
 
 
 #### Note
