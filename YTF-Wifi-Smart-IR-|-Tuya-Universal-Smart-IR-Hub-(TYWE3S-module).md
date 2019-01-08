@@ -1,5 +1,5 @@
-YTF: https://www.amazon.com/gp/product/B07H46LJZK
-Tuya: https://www.aliexpress.com/item/Tuya-universal-Smart-IR-Hub-remote-control-Voice-Control-AC-TV-Work-With-Alexa-Google-Home/32951202513.html
+* YTF: https://www.amazon.com/gp/product/B07H46LJZK
+* Tuya: https://www.aliexpress.com/item/a/32951202513.html
 
 This device has now been added to the [dev release](https://github.com/arendst/Sonoff-Tasmota/commit/c5f68235700b4447198a9508b709c3e254676114#diff-ddfd77b547e11c4b59fa0d20fddd7f94R1679).
 
