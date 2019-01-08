@@ -36,3 +36,4 @@
 - [Luminea-ZX-2844-675](https://github.com/arendst/Sonoff-Tasmota/wiki/Luminea-ZX-2844-675-(RGBW-LED-Controller))
 - [Mirabella Genio](Mirabella-Genio-Smart-Plug)
 - [KingArt N1](https://github.com/arendst/Sonoff-Tasmota/wiki/KingArt)
+- [CE Smart Home™ Garden Power Stake](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home™-Garden-Power-Stake)
