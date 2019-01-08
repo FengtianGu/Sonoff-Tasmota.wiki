@@ -11,6 +11,7 @@
 - [SmartHome](SmartHome) - Sonoff Basic clone
 - [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
 - [SM-PW701E Socket Board: TYWE3S](TYWE3S)
+- [YTF Wifi Smart IR / Tuya Universal IR (TYWE3S)](YTF-Wifi-Smart-IR-%7C-Tuya-Universal-Smart-IR-Hub-(TYWE3S-module))
 - [WK30 (Tuya TYWE3S)](wk30)
 - [Hompie-SWS1-(Tuya-TYWE3S)](Hompie-SWS1-(Tuya-TYWE3S))
 - [Smart Light Switch - SS118-01K1 Tuya-TYWE3S](https://github.com/arendst/Sonoff-Tasmota/wiki/Smart-Light-Switch----SS118-01K1----TYWE3S)
