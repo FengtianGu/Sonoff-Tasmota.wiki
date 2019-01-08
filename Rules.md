@@ -102,7 +102,7 @@ Available triggers are:
 #### Sensors
 All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message. The format is:
 ```
-Tele-[SensorName]#[ValueName]
+[SensorName]#[ValueName]
 ```
 Example triggers are:
 
