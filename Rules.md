@@ -43,21 +43,21 @@ See the [commands description](https://github.com/arendst/Sonoff-Tasmota/wiki/Co
 
 A rule is using the following syntax:
 
-``on <trigger> do <command> endon``
+``on [trigger] do [command] endon``
 
 Rules can be concatenated and have to be on one line:
 
-``on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+``on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
 
 Spaces after **on**, around **do** and before **endon** are mandatory. A rule is **not** case sensitive.
 
 Before 6.1.0 20180706, there was one buffer for all rule commands. To store a complete set of commands in the flash memory buffer the ``rule`` keyword can be used:
 
-``rule on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+``rule on [trigger1] do <command> endon on [trigger2] do [command] endon ...``
 
 Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of those buffers can be switched on and off individually. Instead of ``rule`` use  ``rule[123]``:
 
-``rule1 on <trigger1> do <command> endon on <trigger2> do <command> endon ...``
+``rule1 on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
@@ -113,7 +113,7 @@ Devices using RfReceived (Sonoff Bridge) or IrReceived are also supported based 
 
 To trigger on a sensor at Teleperiod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
-``<value>`` can be any number, text, %var1% - %var5%, %mem1% - %mem5%, %time%, %uptime%, %sunrise% or %sunset% to test the rule on.
+``[value]`` can be any number, text, %var1% - %var5%, %mem1% - %mem5%, %time%, %uptime%, %sunrise% or %sunset% to test the rule on.
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
@@ -123,7 +123,7 @@ A command is any available command including command Backlog. A command paramete
 
 for one rule several commands can be combined with backlog and separated by ``";"``: (see [backlog](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#using-backlog) 
 
-``on <trigger1> do backlog <command1>;<comand2> ... endon``
+``on [trigger1] do backlog [command1];[command2] ... endon``
 
 Special commands are the words ``var1`` until ``var5``. They provide a means to store the trigger ``<value>`` in a variable ``%var1%`` until ``%var5%`` to be used in any rule. All variables will be empty strings on program start. See example 5 below.
 
