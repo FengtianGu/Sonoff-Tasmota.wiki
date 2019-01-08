@@ -2,7 +2,7 @@
 ### Connection
 This 6-outlet outdoor garden power stake is controlled by a standard ESP-12 chip connected to a single relay, meaning that all 6 outlets are on or off simultaneously. It also has a mains switch, a manual relay trigger button, and an LED indicator.
 
-|Programmer  | Power Stake.       |
+|Programmer  | Power Stake        |
 |------------|--------------------|
 |        3V3 | VCC                |
 |         TX | RX                 |
