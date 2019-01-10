@@ -104,6 +104,7 @@
    - [**DS3231 External RTC**](https://github.com/arendst/Sonoff-Tasmota/wiki/DS3231---External-RTC)
    - [**MGC3130**](MGC3130)
    - [**AZ7798**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
+   - [**PN532**](https://github.com/arendst/Sonoff-Tasmota/wiki/PN532)
 - [**Other Devices**](Other-Devices)
 - [**retired**](others)
 
