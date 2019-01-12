@@ -50,7 +50,6 @@ esptool.py --port COM3 erase_flash
 Flash Tasmota.
 
 ### Step 9
-Configure Tasmota
 Select the correct configuration under **Configuration -> Configure Module**
 
 **Module Type:** BlitzWolf SHP
