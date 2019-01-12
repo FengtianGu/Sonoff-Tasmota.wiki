@@ -20,7 +20,7 @@
 - [**PlatformIO**](PlatformIO)
 - [**PlatformIO CLI**](PlatformIO-CLI)
 - [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
-- [**SonOTA (outdated)**](SonOTA-(outdated))
+- [**SonOTA (outdated)**](SonOTA---Espressif2Arduino---Tasmota-without-compiling)
 - [**Visual Studio Code**](Visual-Studio-Code)
 
 **Usage**
