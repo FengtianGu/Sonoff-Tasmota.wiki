@@ -53,6 +53,8 @@ Flash Tasmota.
 Select the correct configuration under **Configuration -> Configure Module**
 
 **Module Type:** BlitzWolf SHP
+[[Tasmota SHP6 Configurationhttps://i.imgur.com/UCs6ASh.png)
+
 
 
 ## Other photos
