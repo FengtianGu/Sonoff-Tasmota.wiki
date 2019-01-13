@@ -4,7 +4,8 @@
 This device has now been added to the [dev release](https://github.com/arendst/Sonoff-Tasmota/commit/c5f68235700b4447198a9508b709c3e254676114#diff-ddfd77b547e11c4b59fa0d20fddd7f94R1679).
 
 ### Config
-```{ "YTF-Universal",
+```
+{ "YTF-Universal",
     0,                  // GPIO0
     0,                  // GPIO1
     0,                  // GPIO2
