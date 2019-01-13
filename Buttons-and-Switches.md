@@ -10,7 +10,7 @@ The Tasmota software distinguishes between "Button" and "Switch" in the followin
    - Supports single-click, double-click and long press actions
    - Supports special action, e.g. factory reset, WIFI setup etc if the button is pressed repeatedly or held for a long time
  - Switch
-   - Suitable for [mechanical push-button] https://en.wikipedia.org/wiki/Push-button, [touch button](https://en.wikipedia.org/wiki/Touch_switch) and [mechanical toggle switch](https://en.wikipedia.org/wiki/Switch#Toggle_switch)
+   - Suitable for [mechanical push-button](https://en.wikipedia.org/wiki/Push-button), [touch button](https://en.wikipedia.org/wiki/Touch_switch) and [mechanical toggle switch](https://en.wikipedia.org/wiki/Switch#Toggle_switch)
 
 # Button configuration
 < under construction >
