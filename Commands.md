@@ -469,7 +469,7 @@ ButtonRetain    | 1 / on         | Set ButtonTopic to Topic and enable MQTT reta
 ButtonTopic     |                | Show current MQTT button topic
 ButtonTopic     | 0 / off        | Disable use of MQTT button topic
 ButtonTopic     | 1              | Set MQTT button topic to Topic
-SwitchTopic     | 2              | Set MQTT button topic to compile time define `MQTT_BUTTON_TOPIC`
+ButtonTopic     | 2              | Set MQTT button topic to compile time define `MQTT_BUTTON_TOPIC`
 ButtonTopic     | \<topic\>      | Set MQTT button topic (32 chars max)
 FullTopic       |                | Show current MQTT fulltopic string
 FullTopic       | 1              | Reset MQTT fulltopic to `user_config.h` (`MQTT_FULLTOPIC`) and restart
