@@ -12,6 +12,12 @@ I got few named Smart Plugs on Amazon with same internal parts.
 - no need to disassemble PCBs
 - test mode works with 5 or 3.3 V (relais also works)
 
+**Disassemble**
+* take off the lead with 2 screws
+* put small cross screwdriver **inside** 220V plug connector, there are 2 screws 
+* free the antenna from plastic (no need to disconnect)
+* pull of PCB from the case
+
 **Important build flags.**
 * in Platformio for tasmota flag change from 1MB to 8MB is needed, otherwise flash fails.
 
