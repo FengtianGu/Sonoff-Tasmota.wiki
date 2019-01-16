@@ -88,20 +88,20 @@ The following command tables are available:
 
 ### Main
 
-Command          | Payload      | Description
------------------|--------------|---------------------------------------------------------------------------
+Command          | Payload      | Description                                                               | Min. Version
+-----------------|--------------|---------------------------------------------------------------------------|-------------
 BlinkCount       |              | Show current BlinkCount
 BlinkCount       | 0            | Blink many times before restoring power state
 BlinkCount       | 1..32000     | Set how many blinks before restoring power state
 BlinkTime        |              | Show current BlinkTime in 0.1 seconds
 BlinkTime        | 2..3600      | Set BlinkTime with 0.1 seconds increment
-ButtonDebounce   |              | (6.1.1.12) Show current button debounce time in ms
-ButtonDebounce   | 40..1000     | (6.1.1.12) Set button debounce time in ms
+ButtonDebounce   |              | Show current button debounce time in ms                                   | 6.1.1.12
+ButtonDebounce   | 40..1000     | Set button debounce time in ms                                            | 6.1.1.12
 FanSpeed         |              | (iFan02 only) Show current fan speed
 FanSpeed         | 0 / off      | (iFan02 only) Turn fan Off
 FanSpeed         | 1..3         | (iFan02 only) Set fan speed
-FanSpeed         | +            | (6.1.1.4) (iFan02 only) Increment fan speed
-FanSpeed         | -            | (6.1.1.4) (iFan02 only) Decrement fan speed
+FanSpeed         | +            | (iFan02 only) Increment fan speed                                         | 6.1.1.4
+FanSpeed         | -            | (iFan02 only) Decrement fan speed                                         | 6.1.1.4
 LedPower         |              | Show current led power state as On or Off
 LedPower         | 0 / off      | Turn led AND LedState Off
 LedPower         | 1 / on       | Turn led On AND LedState Off
