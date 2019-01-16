@@ -59,7 +59,8 @@ Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of
 
 ``rule1 on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
 
-6.3.0.15 - Added ``BREAK`` as an alternative ENDON that will stop the execution for the triggers that follow.
+###6.3.0.15 - Added ``BREAK`` as an alternative ``ENDON``
+``BREAK`` will stop the execution for the triggers that follow.
 
 If a rule that ends with BREAK, is triggered, then, the following triggers of that rule will not be executed. This allows to simulate ``IF..ELSEIF..ELSE..ENDIF``
 Example:
