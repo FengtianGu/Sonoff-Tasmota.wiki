@@ -262,8 +262,8 @@ Action         | 3         | Blink output using parameters BlinkCount and BlinkT
 
 ### Management
 
-Command           | Payload    | Description
-------------------|------------|-------------------------------------------------------------------------------
+Command           | Payload    | Description                                                                   | Min. Version
+------------------|------------|-------------------------------------------------------------------------------|-------------
 Backlog           |            | Abort backlog if active
 Backlog           | \<cmnds\>  | List of commands to be executed in sequence separated by a ;
 ButtonRestrict    |            | Replaced by SetOption1
@@ -339,8 +339,8 @@ SetOption12       | 1 / on     | Legacy save configuration in eeprom flash locat
 SetOption15       |            | Show current PWM control mode
 SetOption15       | 0 / off    | Allow Pwm command control
 SetOption15       | 1 / on     | (default) Disable Pwm command and allow control by Dimmer or Color commands
-SetOption52       | 1 / on     | (6.2.1.2) Append time offset from UTC to JSON messages
-SetOption60 | 0 / 1          | (6.3.0.15) Configure Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep)
+SetOption52       | 1 / on     | Append time offset from UTC to JSON messages                                  | 6.2.1.2
+SetOption60       | 0 / 1      | Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep) | 6.3.0.15
 Sleep             |            | Show current sleep state as 0 (Off) or duration of up to 250 mSec
 Sleep             | 0 / off    | Turn sleep off
 Sleep             | 1..250     | Set sleep duration from 1 to 250 mSec to enable energy saving (default=50)
