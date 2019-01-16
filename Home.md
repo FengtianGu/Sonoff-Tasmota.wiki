@@ -50,6 +50,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706)
 - [OBI Wifi Stecker Schuko weiß (Rev.2)](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-weiss/p/4077806)
 - [SmartPlug AISIRER, AVATAR with POW](https://github.com/arendst/Sonoff-Tasmota/wiki/SmartPlug-with-POW-(AISIRER,-AVATAR))
+- [SmartPlug NEO COOLCAM NAS WR01W](https://github.com/arendst/Sonoff-Tasmota/wiki/NEO-COOLCAM-NAS-WR01W)
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
