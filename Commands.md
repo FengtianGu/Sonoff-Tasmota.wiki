@@ -151,8 +151,8 @@ SetOption26      | 1 / on       | Add postfix to all POWER messages
 SetOption31      | 1 / on       | Disable wifi (once every second) and mqtt (once every 2 seconds) status information blink of wifi led
 SetOption32      |              | Show current key hold time in 0.1 seconds
 SetOption32      | 1..100       | Set key hold time from 0.1 to 10 seconds
-SwitchDebounce   |              | (6.1.1.12) Show current switch debounce time in ms
-SwitchDebounce   | 40..1000     | (6.1.1.12) Set button switch time in ms
+SwitchDebounce   |              | Show current switch debounce time in ms                                   | 6.1.1.12
+SwitchDebounce   | 40..1000     | Set button switch time in ms                                              | 6.1.1.12
 SwitchMode\<x\>  |              | Show current external switch mode
 SwitchMode\<x\>  | 0            | (default) Set switch mode to TOGGLE
 SwitchMode\<x\>  | 1            | Set switch mode to FOLLOW (0 = Off, 1 = On)
@@ -314,9 +314,9 @@ Rule1..3          | 2          | Toggle rules
 Rule1..3          | 4          | Disable one-shot detection (Perform commands as long as trigger is met)
 Rule1..3          | 5          | Enable one-shot detection (Perform commands once until trigger is not met)
 Rule1..3          | 6          | Toggle one-shot detection
-Rule1..3          | 8          | (6.1.1.12) Disable stop-on-error after exception restart
-Rule1..3          | 9          | (6.1.1.12) Enable stop-on-error after exception restart
-Rule1..3          | 10         | (6.1.1.12) Toggle stop-on-error after exception restart
+Rule1..3          | 8          | Disable stop-on-error after exception restart                                 | 6.1.1.12
+Rule1..3          | 9          | Enable stop-on-error after exception restart                                  | 6.1.1.12
+Rule1..3          | 10         | Toggle stop-on-error after exception restart                                  | 6.1.1.12
 Rule1..3          | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 Rule1..3          | +\<rule\>  | Append a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
 Rule1..3          | \"         | Clear rule
@@ -389,7 +389,7 @@ Var1..5           | \"         | Clear value
 Add1..5           |            | Show current temporary data in Var1..5
 Add1..5           | \<value\>  | Add a value to a variable Var1..5
 Sub1..5           |            | Show current temporary data in Var1..5
-Sub1..5           | \<value\>  | Substract a value to a variable Var1..5
+Sub1..5           | \<value\>  | Subtract a value to a variable Var1..5
 Mult1..5          |            | Show current temporary data in Var1..5
 Mult1..5          | \<value\>  | Multiply a value to a variable Var1..5
 Scale1..5         |            | Show current temporary data in Var1..5
@@ -404,8 +404,8 @@ CalcRes           | 0..7          | Set number of decimals (0 - 7) to be used in
 
 ### Wifi
 
-Command          | Payload     | Description
------------------|-------------|-------------------------------------------------------------------------------
+Command          | Payload     | Description                                                                   | Min. Version
+-----------------|-------------|-------------------------------------------------------------------------------|-------------
 AP               |             | Show current selected Wifi Access Point (AP)
 AP               | 0           | Switch to other Wifi Access Point (AP)
 AP               | 1           | Select Wifi Access Point 1 (AP)
@@ -435,9 +435,9 @@ Password\<x\>    | \<pwd\>     | Set APx Wifi password (64 chars max) and restar
 SSId / SSId\<x\> |             | Show APx current Wifi SSId
 SSId / SSId\<x\> | 1           | Reset APx Wifi SSId to `user_config.h` (`STA_SSID1` or `STA_SSID2`) and restart
 SSId / SSId\<x\> | \<ssid\>    | Set APx Wifi SSId (32 chars max) and restart
-SetOption55      | 0 / off     | (6.4.1.5) 0/1 to disable/enable mDNS (off = default)
-SetOption56      |             | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
-SetOption57      |             | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
+SetOption55      | 0 / off     | 0/1 to disable/enable mDNS (off = default)                                    | 6.4.1.5
+SetOption56      |             | Enable wifi network scan to select strongest signal on restart                | 6.3.0.10
+SetOption57      |             | Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected | 6.3.0.10
 WebPassword      |             | Show current web server Admin password for user `WEB_USERNAME`
 WebPassword      | 0           | Disable use of password
 WebPassword      | 1           | Reset password to value in `user_config.h` (`WEB_PASSWORD`)
@@ -480,8 +480,8 @@ GroupTopic      | \<grouptopic\> | Set MQTT group topic (32 chars max) and resta
 MqttClient      |                | Show current MQTT client
 MqttClient      | 1              | Reset MQTT client to `user_config.h` (`MQTT_CLIENT_ID`) and restart
 MqttClient      | \<client\>     | Set MQTT client (32 chars max) and restart. May use wildcard %06X to be replaced by last six characters of MAC address
-MqttFingerprint |                | (  TLS only) Show current fingerprint
-MqttFingerprint | \<print\>      |   (TLS only) Set current fingerprint as 20 space separated bytes (59 chars max)
+MqttFingerprint |                | (TLS only) Show current fingerprint
+MqttFingerprint | \<print\>      | (TLS only) Set current fingerprint as 20 space separated bytes (59 chars max)
 MqttHost        |                | Show current MQTT host
 MqttHost        | 0              | Clear MQTT host field and allow mDNS to find MQTT host
 MqttHost        | 1              | Reset MQTT host to `user_config.h` (`MQTT_HOST`) and restart
@@ -604,8 +604,8 @@ SSerialSend3    | \<text\>       | Replace escape characters and send text to So
 
 ### SetOption Overview
 
-Command     | Payload        | Description
-------------|----------------|--------------------------------------------------------------
+Command     | Payload        | Description                                                  | Min. Version
+------------|----------------|--------------------------------------------------------------|-------------
 SetOption0  |                | Show current Save power changes state
 SetOption0  | 1 / on         | (default) Save power changes and set relay after restart
 SetOption0  | 0 / off        | Do not save power changes and do not set relay after restart
@@ -666,15 +666,15 @@ SetOption33 | 1..250         | Set Sonoff Pow Max_Power_Retry from 1 to 250
 SetOption34 | 0..255         | Set Tuya dimmer device id from 0 to 255 
 SetOption50 |                | Same as Timers
 SetOption51 |                | Enable to view extra pins for ESP8285 in Module Config (Do not use this on ESP8266 devices)
-SetOption52 | 1 / on         | (6.2.1.2) Append time offset from UTC to JSON messages
-SetOption53 |                | (6.3.0) Enable display of hostname and ip address in Gui
-SetOption54 | 1 / on         | (6.3.0.4) Apply SetOption20 setting to commands from Tuya device
-SetOption55 | 0 / off        | (6.4.1.5) 0/1 to disable/enable mDNS (off = default)
-SetOption56 |                | (6.3.0.10) Enable wifi network scan to select strongest signal on restart
-SetOption57 |                | (6.3.0.10) Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected
-SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message [Description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)
-SetOption59 |                | (6.3.0.14) Send tele/STATE in addition to stat/RESULT for commands: `State`, `Power` and any command causing a light to be turned on.
-SetOption60 | 0 / 1          | (6.3.0.15) Configure Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep)
+SetOption52 | 1 / on         | Append time offset from UTC to JSON messages                 | 6.2.1.2
+SetOption53 |                | Enable display of hostname and ip address in GUI             | 6.3.0
+SetOption54 | 1 / on         | Apply SetOption20 setting to commands from Tuya device       | 6.3.0.4
+SetOption55 | 0 / off        | 0/1 to disable/enable mDNS (off = default)                   | 6.4.1.5
+SetOption56 |                | Enable wifi network scan to select strongest signal on restart | 6.3.0.10
+SetOption57 |                | Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected | 6.3.0.10
+SetOption58 |                | Enable IR Raw data received in JSON message [Description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483) | 6.3.0.11
+SetOption59 |                | Send tele/STATE in addition to stat/RESULT for commands: `State`, `Power` and any command causing a light to be turned on. | 6.3.0.14
+SetOption60 | 0 / 1          | Configure Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep) | 6.3.0.15
 
 ### Logging
 
@@ -708,8 +708,8 @@ WebLog          | 4         | Show all messages
 
 ### Sonoff Pow, Sonoff S31, Shelly2 and Pzem004T
 
-Command         | Payload       | Description
-----------------|---------------|----------------------------------------------------------
+Command         | Payload       | Description                                              | Min. Version
+----------------|---------------|----------------------------------------------------------|-------------
 AmpRes          |               | Show current Current Resolution
 AmpRes          | 0..3          | Set Current Resolution
 CurrentHigh     |               | Show current current high threshold value
@@ -725,9 +725,9 @@ EnergyReset     |               | Show Energy Total, Yesterday and Today
 EnergyReset1    | 0..42500      | ((P)Re)Set Energy Today in Wh
 EnergyReset2    | 0..42500      | ((P)Re)Set Energy Yesterday in Wh
 EnergyReset3    | 0..42500000   | ((P)Re)Set Energy Total in Wh
-FreqRes         |               | (6.2.1.5) Show current Frequency Resolution
-FreqRes         | 0..3          | (6.2.1.5) Set Frequency Resolution
-FrequencySet    | \<hertz\>     | (6.2.1.5) Auto-calibrate frequency to a target value
+FreqRes         |               | Show current Frequency Resolution                        | 6.2.1.5
+FreqRes         | 0..3          | Set Frequency Resolution                                 | 6.2.1.5
+FrequencySet    | \<hertz\>     | Auto-calibrate frequency to a target value               | 6.2.1.5
 MaxPower        |               | Show current maximum power allowed setting
 MaxPower        | 0 / off       | Disable use maximum power monitoring
 MaxPower        | \<watt\>      | Set maximum allowed power
