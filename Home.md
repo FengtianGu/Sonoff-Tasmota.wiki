@@ -49,6 +49,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
 - [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706)
 - [OBI Wifi Stecker Schuko weiß (Rev.2)](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-weiss/p/4077806)
+- [SmartPlug AISIRER, AVATAR with POW](https://github.com/arendst/Sonoff-Tasmota/wiki/SmartPlug-with-POW-(AISIRER,-AVATAR))
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
