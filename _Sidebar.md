@@ -15,13 +15,14 @@
 **Upload tools**
 - [**Arduino IDE**](Arduino-IDE)
 - [**Esptool**](Esptool)
-- [**Node Red OTA server and firmware manager**](https://flows.nodered.org/flow/888b4cd95250197eb429b2f40d188185)
-- [**OTA over SCP**](OTA-over-SCP)
 - [**PlatformIO**](PlatformIO)
 - [**PlatformIO CLI**](PlatformIO-CLI)
+- [**Visual Studio Code**](Visual-Studio-Code)
+- [**Node Red OTA server and firmware manager**](https://flows.nodered.org/flow/888b4cd95250197eb429b2f40d188185)
+- [**OTA over SCP**](OTA-over-SCP)
 - [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
 - [**SonOTA (outdated)**](SonOTA---Espressif2Arduino---Tasmota-without-compiling)
-- [**Visual Studio Code**](Visual-Studio-Code)
+- [**TuyOTA**](TuyOTA)
 
 **Usage**
 - [**Supported Commands**](Commands)
