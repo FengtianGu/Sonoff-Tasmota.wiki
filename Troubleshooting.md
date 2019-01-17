@@ -85,7 +85,9 @@ http://thehackbox.org/tasmota/release/020300/
 
 Check the wifi channels availability and noise with an android app like WIFI ANALYZER, and disable Auto Channel in your wifi router and select any wifi channel that is not very congested in your area.
 Disable Wifi Repeaters and Mesh Networks.
-Check wifi signal in your device
+Check wifi signal in your device.
+
+The same Mesh may be stable in one area and lead to unwanted Tasmota reconnects in other areas, presumably when the signals of access points overlap with similar strength. If disabling Mesh Networks is not an option, then keeping the network busy, e.g. by issuing a Ping from another host every 20 seconds has helped to avoid the reconnects.
 
 ### Arduino Core differences
 
