@@ -1,6 +1,6 @@
 Placeholder page for now.
 
-Teckin SP23s bought from Amazon UK Jan 2019 flashed successfully and need the  Sonoff BlitzWolf SHP2 configuration.
+Teckin SP23s (marked V1.2) bought from Amazon UK Jan 2019 flashed successfully and need the  Sonoff BlitzWolf SHP2 configuration.
 
 Might need voltage calibration
 
