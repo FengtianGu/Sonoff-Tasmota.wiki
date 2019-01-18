@@ -11,6 +11,8 @@ https://github.com/SynAckFin/TuyOTA
 
 To get tasmota and is fully functional using the BlitzWolf SHP2 config.
 
+Consider this risky until more users report supported! (I have tested on 2 devices with success.)
+
 Will  update later with images and formatting!
 
 https://imgur.com/a/stdhc4c
