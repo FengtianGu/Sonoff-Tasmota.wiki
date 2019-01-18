@@ -71,6 +71,7 @@
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
 - [**PS-16-DZ Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/PS-16-DZ-Dimmer)
 - [**SP108E LED controller**](SP108E-LED-strip-controller)
+- [**Teckin SP23**](https://github.com/arendst/Sonoff-Tasmota/wiki/Teckin-SP23)
 - [**Tuya Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer)
 - [**OBI Socket**](OBI-Wifi-Socket)
 - [**OBI Socket 2**](OBI-Socket-2)
