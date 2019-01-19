@@ -8,7 +8,7 @@ Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/
 ### Step 1.
 
 Be sure it is **NOT** plugged in!
-Remove the 4 triangle screws. Triangular 2.3mm Screwdriver required!
+Remove the 4 triangle screws. Triangular 2.3mm Screwdriver required (a Torx T6 works well too)!
 ![Triangle screws](https://user-images.githubusercontent.com/25499089/43945385-354fab6c-9c82-11e8-9d13-d405102a96bd.png)
 
 ### Step 2.
