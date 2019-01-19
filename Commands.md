@@ -264,8 +264,8 @@ Action         | 3         | Blink output using parameters BlinkCount and BlinkT
 
 Command           | Payload    | Description                                                                   | Min. Version
 ------------------|------------|-------------------------------------------------------------------------------|-------------
-Backlog           |            | Abort backlog if active
-Backlog           | \<cmnds\>  | List of commands to be executed in sequence separated by a ;
+Backlog           |            | Abort backlog if active                                                       | 5.3.0
+Backlog           | \<cmnds\>  | List of commands to be executed in sequence separated by a ;                  | 5.3.0
 ButtonRestrict    |            | Replaced by SetOption1
 Delay             |            | Reset backlog delay to 0.2 seconds
 Delay             | 2..3600    | Set delay between two backlog commands with 0.1 seconds increment
