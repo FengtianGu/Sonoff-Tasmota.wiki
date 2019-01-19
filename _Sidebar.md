@@ -76,6 +76,7 @@
 - [**OBI Socket**](OBI-Wifi-Socket)
 - [**OBI Socket 2**](OBI-Socket-2)
 - [**OBI Socket IP44 (Black)**](OBI-Wifi-Socket-IP44)
+- [**Burnett Smart Socket**](Burnett-BN-K01)
 - [**Wemos D1 R1 & R2**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-R1-&-R2)
 - [**Wemos D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
     - [**Flashing**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini#flashing-wemos-with-tasmota)
