@@ -186,7 +186,7 @@ EnergyRes         |                | Show current Energy Resolution
 EnergyRes         | 0..5           | Set Energy Resolution
 HumRes            |                | Show current Humidity Resolution
 HumRes            | 0..3           | Set Humidity Resolution
-Ina219Mode        |                | replaced by command Sensor13
+SetOption13       |                | Replaces Ina219Mode command
 PressRes          |                | Show current Pressure Resolution
 PressRes          | 0..3           | Set Pressure Resolution
 Sensor13          |                | Show current Ina219 Calibration Mode
@@ -205,7 +205,7 @@ SetOption18       | 0 / off        | (default) Disable signal light
 SetOption18       | 1 / on         | Enable signal light
 TempRes           |                | Show current Temperature Resolution (decimal points)
 TempRes           | 0..3           | Set Temperature Resolution (decimal points)
-TempUnit          |                | Replaced by SetOption8
+SetOption8        |                | Replaces TempUnit command
 VoltRes           |                | Show current Voltage Resolution
 VoltRes           | 0..3           | Set Voltage Resolution
 WattRes           |                | Show current Power Resolution
@@ -266,7 +266,7 @@ Command           | Payload    | Description                                    
 ------------------|------------|-------------------------------------------------------------------------------|-------------
 Backlog           |            | Abort backlog if active                                                       | 5.3.0
 Backlog           | \<cmnds\>  | List of commands to be executed in sequence separated by a ;                  | 5.3.0
-ButtonRestrict    |            | Replaced by SetOption1 ([See Doublepress & Hold](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold))
+SetOption1        |            | Replaces ButtonRestrict ([See Double press & Hold](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold))
 Delay             |            | Reset backlog delay to 0.2 seconds
 Delay             | 2..3600    | Set delay between two backlog commands with 0.1 seconds increment
 Emulation         |            | Show current emulation state
@@ -288,8 +288,8 @@ Mem1..5           | \"         | Clear value
 Modules           |            | Show available modules by name and index
 Module            |            | Show active module by name and index
 Module            | \<index\>  | Switch to selected module and restart
-Mqtt              |            | Replaced by SetOption3
-OtaUrl            |            | Show current otaurl
+SetOption3        |            | Replaces Mqtt command
+OtaUrl            |            | Show current OTAURL
 OtaUrl            | 1          | Reset otaurl to user_config(_override).h value (`OTA_URL`)
 OtaUrl            | \<url\>    | Set otaurl (100 chars max)
 Pwm               |            | Show current PWM setting for enabled channels
@@ -326,11 +326,10 @@ SaveData          |            | Save parameter changes and show current state a
 SaveData          | 0 / off    | Save parameter changes only manually
 SaveData          | 1 / on     | (default) Save parameter changes every second
 SaveData          | \<sec\>    | Save parameter changes between every 2 and 3600 seconds
-SaveState         |            | Replaced by SetOption0
-SetOption0        |            | Show current Save power changes state
+SetOption0        |            | Show current Save power changes state (replaces SaveState command)
 SetOption0        | 1 / on     | (default) Save power changes and set relay after restart
 SetOption0        | 0 / off    | Do not save power changes and do not set relay after restart
-SetOption1        |            | Show current button multi press mode
+SetOption1        |            | Show current button [multi press mode](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices)
 SetOption1        | 0 / off    | (default) Allow all button actions
 SetOption1        | 1 / on     | Allow only single, double and hold press button actions
 SetOption12       |            | Show current configuration flash usage option
@@ -493,7 +492,7 @@ MqttPassword    | \<pswrd\>      | Set MQTT password (32 chars max) and restart
 MqttPort        |                | Show current MQTT port
 MqttPort        | 1              | Reset MQTT port to `user_config.h` (`MQTT_PORT`) and restart
 MqttPort        | \<port\>       | Set MQTT port between 2 and 32766 and restart
-MqttResponse    |                | Replaced by SetOption4
+SetOption4      |                | Replaces MqttResponse command
 MqttRetry       |                | Show current MQTT connection retry timer in seconds
 MqttRetry       | 10             | (default) Set MQTT connection retry timer in seconds
 MqttRetry       | 10..32000      | Set MQTT connection retry timer in seconds
@@ -553,7 +552,7 @@ TelePeriod      | \<secs\>       | Set telemetry period between 10 and 3600 seco
 Topic           |                | Show current MQTT topic
 Topic           | 1              | Reset MQTT topic to `user_config.h` (`MQTT_TOPIC`) and restart
 Topic           | \<topic\>      | Set MQTT topic (32 chars max) AND button topic and restart
-Units           |                | Replaced by SetOption2
+SetOption2      |                | Replaces Units command
 
 
 ### Serial Bridge
