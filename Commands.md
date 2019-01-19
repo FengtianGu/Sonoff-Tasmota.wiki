@@ -273,7 +273,7 @@ Emulation         |            | Show current emulation state
 Emulation         | 0 / off    | Disable emulation
 Emulation         | 1          | Enable Belkin WeMo emulation for Alexa
 Emulation         | 2          | Enable Hue Bridge emulation for Alexa
-Event             | \<event\>  | Execute an event to trigger a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
+Event             | \<event\>  | Execute an event to trigger a rule as [documented](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules)
 FriendlyName      |            | Show friendly name as used by emulation
 FriendlyName\<x\> |            | Show friendly name as used by emulation
 FriendlyName\<x\> | 1          | Reset friendly name to user_config(_override).h value (`FRIENDLY_NAME`)
@@ -317,8 +317,8 @@ Rule1..3          | 6          | Toggle one-shot detection
 Rule1..3          | 8          | Disable stop-on-error after exception restart                                 | 6.1.1.12
 Rule1..3          | 9          | Enable stop-on-error after exception restart                                  | 6.1.1.12
 Rule1..3          | 10         | Toggle stop-on-error after exception restart                                  | 6.1.1.12
-Rule1..3          | \<rule\>   | Define a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
-Rule1..3          | +\<rule\>  | Append a rule as documented https://github.com/arendst/Sonoff-Tasmota/wiki/Rules
+Rule1..3          | \<rule\>   | Define a rule as [documented](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules)
+Rule1..3          | +\<rule\>  | Append a rule as [documented](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules)
 Rule1..3          | \"         | Clear rule
 RuleTimer1..8     |            | Show current RuleTimer in seconds
 RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds (max. 32766 seconds)
@@ -763,7 +763,7 @@ VoltRes         | 0..3          | Set Voltage Resolution
 WattRes         |               | Show current Power Resolution
 WattRes         | 0..3          | Set Power Resolution
 
-Note: Beside results initiated by a command (synchronious) you can get asynchronious results initiated by rule trigger, telemetry event, and other changed device related values. See https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#push-result-using-telemetry for further descriptions.
+Note: Beside results initiated by a command (synchronious) you can get asynchronious results initiated by rule trigger, telemetry event, and other changed device related values. See [????](https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#push-result-using-telemetry) for further descriptions.
 
 ### WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome
 
@@ -1023,10 +1023,10 @@ IRsend {"Protocol":"NEC","Bits":32,"Data":2170978686}
 IRsend {"Protocol":"NEC","Bits":32,"Data":0x8166817E}
 IRsend 0,926,844,958,832,1798,868,902,848,900,870,900,852,908,918,958,794,934,874,928,1738,934,856,1764
 ```
-See http://www.lirc.org/ for more info.
+See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information.
 
-| Command | Payload                   | Description
-| --------|---------------------------|------------------------------------------------------
+| Command | Payload                   | Description                                          | Min. Version
+| --------|---------------------------|------------------------------------------------------|-------------
 | IRsend  |                           | Send IR remote control as JSON encapsulated command.
 |         | `{"Protocol": "<proto>",` | \<proto\> is NEC, SONY, RC5, RC6, DISH, JVC, PANASONIC or SAMSUNG
 |         |  `"Bits": 1..32`          | bits are the required number of data bits or for PANASONIC the address.
@@ -1044,20 +1044,20 @@ See http://www.lirc.org/ for more info.
 |         |  `"FanSpeed": "<1/2/3/4/5/Auto/Silence>",` |
 |         |  `"Temp": <17..30>}`                       |
 | SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
-| SetOption58 |                | (6.3.0.11) Enable IR Raw data received in JSON message. See https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483
+| SetOption58 |                | Enable IR Raw data received in JSON message. See [TASMOTA Issue #2116 (comment)](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483) | 6.3.0.11
 
 ### MP3 Player
 
 The MP3 Player driver is based on the one from DF Robot. They named it [DFPlayer mini](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299). All MP3 Players with the identical Serial Control Command structure can be used.
 
-| Command | Payload                   | Description
-| --------|---------------------------|------------------------------------------------------
-| MP3Track |    \<number\>             | Play Track <Number>
-| MP3Play |               | Play, works as a normal play on a real MP3 Player, starts at 001.mp3 file on the selected device.
-| MP3Pause|                | Pause
-| MP3Stop|                | Stop
-| MP3Volume |   0-100  | Set Volume
-| MP3Device |   1-2  | specify playback device, USB=1, SD-Card=2, default is 2 also after reset or power down/up
-| MP3EQ |   0-5  | specify the EQ(0/1/2/3/4/5), 0:Normal, 1:Pop, 2:Rock, 3:Jazz, 4:Classic, 5:Bass
-| MP3DAC |   0/1  | set dac, 1=off, 0=on, DAC is turned on (0) by default
-| MP3Reset |       | reset the mp3 player for a fresh and default restart of it
+| Command   | Payload                   | Description
+| ----------|---------------------------|------------------------------------------------------
+| MP3Track  |    \<number\>             | Play Track <Number>
+| MP3Play   |                           | Play, works as a normal play on a real MP3 Player, starts at 001.mp3 file on the selected device.
+| MP3Pause  |                           | Pause
+| MP3Stop   |                           | Stop
+| MP3Volume |   0-100                   | Set Volume
+| MP3Device |   1-2                     | specify playback device, USB=1, SD-Card=2, default is 2 also after reset or power down/up
+| MP3EQ     |   0-5                     | specify the EQ(0/1/2/3/4/5), 0:Normal, 1:Pop, 2:Rock, 3:Jazz, 4:Classic, 5:Bass
+| MP3DAC    |   0/1                     | set dac, 1=off, 0=on, DAC is turned on (0) by default
+| MP3Reset  |                           | reset the mp3 player for a fresh and default restart of it
