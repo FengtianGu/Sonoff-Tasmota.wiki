@@ -2,7 +2,7 @@
 
 Alexa is a virtual assistance developed by Amazon. It's capable of recognizing voice commands so you can interact with Alexa and have access to their powerful actions using Skills. 
 
-# How can I connect Sonoff devices to Alexa
+# How can I connect Tasmota devices to Alexa
 
 Just enable a Emulation. The device will be found in Alexa App
 (Belkin is for one relais, HueEmulation for >1 relais)
