@@ -11,7 +11,7 @@ To open take a very small screwdrive to pull out the six feets. Don't remove the
 ### Flashing
 The device will not work with the current (Jan. 2019) standard tasmota version, because the watchdog awakes. I got it running when changing IwIP Variant to "v1.4 Higher Bandwidth" in arduino 1.8.8. I didn't get it running with platformio.
 
-You'll have to connect GPIO0 manually, the switch is connected to GPIO1. It marked the pin in the picture. Because the TYWE2S has 2mm pitch, I made a little adapter to 2,54mm pitch. Then it can easy soldered to the first four pins.
+You'll have to connect GPIO0 manually, the switch is connected to GPIO1. It marked the pin in the picture. Because the TYWE2S has 2mm pitch, I made a little adapter to 2,54mm pitch. Then it can easy soldered to the first four pins. From left to right 3,3V, Gnd, Rx, Tx.
 
 ![anschluss](https://user-images.githubusercontent.com/3671232/51432804-253fd080-1c3e-11e9-9030-80a459afe06e.jpg)
 
