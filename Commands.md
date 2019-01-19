@@ -266,7 +266,7 @@ Command           | Payload    | Description                                    
 ------------------|------------|-------------------------------------------------------------------------------|-------------
 Backlog           |            | Abort backlog if active                                                       | 5.3.0
 Backlog           | \<cmnds\>  | List of commands to be executed in sequence separated by a ;                  | 5.3.0
-ButtonRestrict    |            | Replaced by SetOption1
+ButtonRestrict    |            | Replaced by SetOption1 ([See Doublepress & Hold](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold))
 Delay             |            | Reset backlog delay to 0.2 seconds
 Delay             | 2..3600    | Set delay between two backlog commands with 0.1 seconds increment
 Emulation         |            | Show current emulation state
