@@ -38,3 +38,4 @@
 - [Mirabella Genio](Mirabella-Genio-Smart-Plug)
 - [KingArt N1](https://github.com/arendst/Sonoff-Tasmota/wiki/KingArt)
 - [CE Smart Home™ Garden Power Stake](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home™-Garden-Power-Stake)
+- [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) Tuya based Compact US Socket. Flashed using [TuyOTA](https://github.com/SynAckFin/TuyOTA). [Configuration](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455781870)
