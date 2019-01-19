@@ -46,3 +46,7 @@ The process for building the firmware for the Burnett BN-K01 is basically the sa
 ## Flash the Firmware
 
 Hold the button when you connect the VCC and GND to make the ESP8285 boot into flash mode. After it boots, you no longer need to hold it.
+
+## Configure
+
+After you flashed and booted the Burnett BN-K01, just set config it as Sonoff S2x, then it will work.
