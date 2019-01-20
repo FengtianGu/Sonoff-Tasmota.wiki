@@ -138,6 +138,7 @@
 - [**MQTT Overview**](MQTT-Overview)
 - [**Modified Kaku**](Modify-KaKu-to-WKaKu-Power-Socket)
 - [**PZEM004T Energy Monitor**](PZEM004T-Energy-Monitor)
+- [**PZEM004T Energy Monitor - US 240V**](US-240V-Clothes-Dryer-PZEM004T-Energy-Monitor)
 - [**IR Extension**](https://github.com/altelch/SonoffIR "IR extension")
 - [**S20 sensor**](https://github.com/arendst/Sonoff-Tasmota/issues/670)
 - [**Wiring additional things to a module**](Expanding-Sonoffs)
