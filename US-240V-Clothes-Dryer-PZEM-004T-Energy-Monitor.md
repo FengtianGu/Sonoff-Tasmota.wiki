@@ -24,6 +24,7 @@ Connect the serial interface of the HW-655 with the serial interface of the PZEM
 
 
 As most parts are connected to high voltage AC it is recommended to fit the hardware in a solid enclosure.
+
 <img src="https://user-images.githubusercontent.com/34340210/50610462-123caa80-0ea1-11e9-9c52-e9ff7722b9a8.jpg" height="400" /><br>
 
 ## Software configuration
