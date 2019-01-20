@@ -1,4 +1,5 @@
-<img src="https://user-images.githubusercontent.com/34340210/50610479-19fc4f00-0ea1-11e9-8238-d46a93850a32.jpg" height="400" />
+<img src="https://user-images.githubusercontent.com/34340210/50610479-19fc4f00-0ea1-11e9-8238-d46a93850a32.jpg" height="400" /><br>
+
 The PZEM-004T together with a HW-655 Relay provide a good clamp-on energy monitor for a 240V clothes dryer.
 
 ## Parts needed
@@ -15,15 +16,15 @@ The PZEM-004T together with a HW-655 Relay provide a good clamp-on energy monito
 Install TASMOTA ([requires 2.4.2 ESP Core or higher](https://github.com/arendst/Sonoff-Tasmota/wiki/What's-New#20181105---6303)) on the ESP-01 and confirm it is functional before connecting the PZEM-004T to its serial interface.
 
 ## Hardware connections
-<img src="https://user-images.githubusercontent.com/34340210/51444410-2536e380-1cc5-11e9-8989-b181c2851863.png" height="400" />
+<img src="https://user-images.githubusercontent.com/34340210/51444410-2536e380-1cc5-11e9-8989-b181c2851863.png" height="400" /><br>
 
 Connect the serial interface of the HW-655 with the serial interface of the PZEM-004T.
 
-<img src="https://user-images.githubusercontent.com/34340210/50610473-1668c800-0ea1-11e9-9af6-463a04c79692.jpg" height="400" />
+<img src="https://user-images.githubusercontent.com/34340210/50610473-1668c800-0ea1-11e9-9af6-463a04c79692.jpg" height="400" /><br>
 
 
 As most parts are connected to high voltage AC it is recommended to fit the hardware in a solid enclosure.
-<img src="https://user-images.githubusercontent.com/34340210/50610462-123caa80-0ea1-11e9-9c52-e9ff7722b9a8.jpg" height="400" />
+<img src="https://user-images.githubusercontent.com/34340210/50610462-123caa80-0ea1-11e9-9c52-e9ff7722b9a8.jpg" height="400" /><br>
 
 ## Software configuration
 Configure the GPIO's for hardware serial connection as shown below.
