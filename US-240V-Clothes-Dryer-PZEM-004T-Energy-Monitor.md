@@ -2,14 +2,14 @@
 The PZEM-004T together with a HW-655 Relay provide a good clamp-on energy monitor for a 240V clothes dryer.
 
 ## Parts needed
-[Circuit Box](https://www.lowes.com/pd/CARLON-1-Gang-Blue-Plastic-Interior-New-Work-Standard-Switch-Outlet-Wall-Electrical-Box/3286106)
-[3-prong Dryer Electrical Cord](https://smile.amazon.com/gp/product/B002RL9JB6)
-[3-prong Dryer Receptacle](https://smile.amazon.com/gp/product/B000BQSU8C)
-[PZEM-004T](https://www.aliexpress.com/item/AC-Digital-Multifunction-Meter-Watt-Power-Volt-Amp-Current-Test-Module-PZEM-004T-For-Arduino-TTL/32840804812.html?spm=a2g0s.9042311.0.0.68b94c4drsAK0r)
-[HW-655 w/ ESP-01](https://www.aliexpress.com/item/ESP8266-5V-WiFi-relay-module-Things-smart-home-remote-control-switch-phone-APP/32771859308.html)
-[ESHION SPSD-5S AC-DC 5V Buck Converter](https://smile.amazon.com/gp/product/B01F9ZQ2YS)
-[4-pin Serial Connector](https://www.aliexpress.com/item/10Set-4Pin-JST-XH-Connectors-Plug-2-54mm-1007-26AWG-With-100mm-150mm-200mm-300mm-Length/32883270859.html?spm=a2g0s.9042311.0.0.68b94c4drsAK0r)
-DuPont Connectors & 22 AWG wire
+* [Circuit Box](https://www.lowes.com/pd/CARLON-1-Gang-Blue-Plastic-Interior-New-Work-Standard-Switch-Outlet-Wall-Electrical-Box/3286106)
+* [3-prong Dryer Electrical Cord](https://smile.amazon.com/gp/product/B002RL9JB6)
+* [3-prong Dryer Receptacle](https://smile.amazon.com/gp/product/B000BQSU8C)
+* [PZEM-004T](https://www.aliexpress.com/item/AC-Digital-Multifunction-Meter-Watt-Power-Volt-Amp-Current-Test-Module-PZEM-004T-For-Arduino-TTL/32840804812.html?spm=a2g0s.9042311.0.0.68b94c4drsAK0r)
+* [HW-655 w/ ESP-01](https://www.aliexpress.com/item/ESP8266-5V-WiFi-relay-module-Things-smart-home-remote-control-switch-phone-APP/32771859308.html)
+* [ESHION SPSD-5S AC-DC 5V Buck Converter](https://smile.amazon.com/gp/product/B01F9ZQ2YS)
+* [4-pin Serial Connector](https://www.aliexpress.com/item/10Set-4Pin-JST-XH-Connectors-Plug-2-54mm-1007-26AWG-With-100mm-150mm-200mm-300mm-Length/32883270859.html?spm=a2g0s.9042311.0.0.68b94c4drsAK0r)
+* DuPont Connectors & 22 AWG wire
 
 ## Preparation
 Install TASMOTA ([requires 2.4.2 ESP Core or higher](https://github.com/arendst/Sonoff-Tasmota/wiki/What's-New#20181105---6303)) on the ESP-01 and confirm it is functional before connecting the PZEM-004T to its serial interface.
