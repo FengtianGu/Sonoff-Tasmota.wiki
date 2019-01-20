@@ -13,7 +13,9 @@ Another way to flash is soldering 4 wires to the bottom side of the PCB as descr
 
 ***
 
-Note: Sonoff-Tasmota v6.4.1 doesn't fully support this socket yet. See https://github.com/arendst/Sonoff-Tasmota/issues/4829 for details.
+Note: Sonoff-Tasmota v6.4.1 doesn't fully support this socket yet. See https://github.com/arendst/Sonoff-Tasmota/issues/4829 for details. 
+
+If you want the green wifi led to work, please use latest development version. You can either use "Obi Socket 2 Type (61)" - with wifi led "off" or use "Generic (18)" for manually override. See https://github.com/arendst/Sonoff-Tasmota/issues/4567 for details.
 
 ## PCB serial pinouts
 ![PCB](https://user-images.githubusercontent.com/43306023/49151886-7e137c80-f311-11e8-99d6-c51c55699d9d.JPG)
