@@ -106,7 +106,7 @@ LedPower         |              | Show current led power state as On or Off
 LedPower         | 0 / off      | Turn led AND LedState Off
 LedPower         | 1 / on       | Turn led On AND LedState Off
 LedState         |              | Show current led state as 0 to 7
-LedState         | 0 / off      | Disable use of LED as much as possible (Also use setoption31 1 if you don't want blinking led when there is no wifi/mqtt)
+LedState         | 0 / off      | Disable use of LED as much as possible (Use `Backlog LEDPower 0; SetOption31 1` to disable blinking LED when Wi-Fi/MQTT is not connected)
 LedState         | 1 / on       | Show power state on led (inverted for Sonoff Touch)
 LedState         | 2            | Show MQTT subscriptions as a led blink
 LedState         | 3            | Show power state and MQTT subscriptions as a led blink
@@ -148,7 +148,7 @@ SetOption15      | 0 / off      | Command PWM control
 SetOption15      | 1 / on       | (default) command Color/Dimmer control to PWM RGB(CW) leds
 SetOption26      | 0 / off      | (default) Keep using POWER without postfix for single power devices
 SetOption26      | 1 / on       | Add postfix to all POWER messages
-SetOption31      | 1 / on       | Disable wifi (once every second) and mqtt (once every 2 seconds) status information blink of wifi led
+SetOption31      | 1 / on       | Disable Wi-Fi LED status information blinking (blinkyblinky) for Wi-Fi (once every second) and MQTT (once every 2 seconds) connection problems. LEDPower must be set to 0 | 6.2.0
 SetOption32      |              | Show current key hold time in 0.1 seconds
 SetOption32      | 1..100       | Set key hold time from 0.1 to 10 seconds
 SwitchDebounce   |              | Show current switch debounce time in ms                                   | 6.1.1.12
@@ -659,7 +659,7 @@ SetOption28 |                | Enable hex (0) or decimal (1) RF signal receive d
 SetOption29 |                | Enable hex (0) or decimal (1) IR signal receive data representation
 SetOption30 | 0 / off        | (default) Automatic announcement as 'switch' for relays and 'light' for PWM in Home Assistant MQTT discovery message.
 SetOption30 | 1 / on         | Enforce Home Assistant discovery as 'light' platform also for relays.
-SetOption31 | 1 / on         | Disable wifi down notification (once every second) and mqtt (once every 2 seconds) status information blink (blinkyblinky) of wifi led
+SetOption31 | 1 / on         | Disable Wi-Fi LED status information blinking (blinkyblinky) for Wi-Fi (once every second) and MQTT (once every 2 seconds) connection problems. LEDPower must be set to 0 | 6.2.0
 SetOption32 | 1..100         | Set key hold time from 0.1 to 10 seconds
 SetOption33 | 1..250         | Set Sonoff Pow Max_Power_Retry from 1 to 250 
 SetOption34 | 0..255         | Set Tuya dimmer device id from 0 to 255 
