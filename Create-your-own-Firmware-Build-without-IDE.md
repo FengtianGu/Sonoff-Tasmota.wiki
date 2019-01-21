@@ -1,5 +1,3 @@
-# Create your own Firmware Build without IDE
-
 PlatformIO is not just an IDE.
 In fact, all its features are accessible from the command line, and the IDE is a convenience wrapper layer around it.
 
