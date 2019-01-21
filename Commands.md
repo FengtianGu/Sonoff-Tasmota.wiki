@@ -106,7 +106,7 @@ LedPower         |              | Show current led power state as On or Off
 LedPower         | 0 / off      | Turn led AND LedState Off
 LedPower         | 1 / on       | Turn led On AND LedState Off
 LedState         |              | Show current led state as 0 to 7
-LedState         | 0 / off      | Disable use of LED as much as possible
+LedState         | 0 / off      | Disable use of LED as much as possible (Also use setoption31 1 if you don't want blinking led when there is no wifi/mqtt)
 LedState         | 1 / on       | Show power state on led (inverted for Sonoff Touch)
 LedState         | 2            | Show MQTT subscriptions as a led blink
 LedState         | 3            | Show power state and MQTT subscriptions as a led blink
