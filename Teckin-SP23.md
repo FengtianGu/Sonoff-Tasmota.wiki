@@ -1,4 +1,3 @@
-# Teckin SP23
 
 The Teckin SP23 is wifi enabled smart plug with the ability to remotely monitor power consumption and turn devices on and off.
 
