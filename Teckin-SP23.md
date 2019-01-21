@@ -11,7 +11,7 @@ The uses an ESP8266EX and is capable of switching up to 16 amps at 250 VAC.
 
 ## How to flash:
 
-No hardware preparation is required to flash if you are confident about having the same version and can easily be flashed following the procedure detailed at https://github.com/SynAckFin/TuyOTA
+No hardware preparation is required to flash if you are confident about having the same version and can easily be flashed following the procedure detailed at [**here**](https://github.com/SynAckFin/TuyOTA/wiki/Walkthrough) using https://github.com/SynAckFin/TuyOTA
 
 This results in a fully functional device when using the BlitzWolf SHP2 config.
 
