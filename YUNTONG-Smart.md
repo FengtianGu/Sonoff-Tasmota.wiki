@@ -2,12 +2,14 @@
 * can be flashed to Tasmota
 * PIN assignment:
 
-*  Plus Minus
-*  TX   RX
-*  G4   G5
-*  G0   ?
-*  ?    15
-*  14   2
-*  ?    ?
+    PCB Antenna End:
+TOP Layer - Bottom Layer
+EN          TOUT
+IO14        IO12
+IO13        IO15
+IO0         IO2
+IO4         IO5
+RX          TX
+VCC         GND
 
-Is there a picture somewhere of these pins?  It is very unclear on the board which way round this is.
+The clone are based on the ESP-03S - [User manual](https://fccid.io/2AKBPESP8266-S3/User-Manual/User-Manual-3594791.iframe)
