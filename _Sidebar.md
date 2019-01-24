@@ -22,7 +22,7 @@
 - [**OTA over SCP**](OTA-over-SCP)
 - [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
 - [**SonOTA (outdated)**](SonOTA---Espressif2Arduino---Tasmota-without-compiling)
-- [**TuyOTA**](TuyOTA)
+- [**Tuya OTA**](TuyOTA)
 
 **Usage**
 - [**Supported Commands**](Commands)
