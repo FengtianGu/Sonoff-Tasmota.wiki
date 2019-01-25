@@ -17,6 +17,6 @@ Tuya devices are sold under several brands - recognizable by that they are out o
 
 * [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) video walkthrough
 * [TuyOTA](https://github.com/SynAckFin/TuyOTA/wiki/Walkthrough) walkthrough
-* [Mock Tuya Cloud](https://github.com/kueblc/mocktuyacloud) A general purpose framework for interacting with Tuya devices without the Tuya operated cloud.
-* [Tuya API](https://github.com/codetheweb/tuyapi) A library for communicating with devices that use the Tuya cloud network.
+* [Mock Tuya Cloud](https://github.com/kueblc/mocktuyacloud) - A general purpose framework for interacting with Tuya devices without the Tuya operated cloud.
+* [Tuya API](https://github.com/codetheweb/tuyapi) - A library for communicating with devices that use the Tuya cloud network.
 
