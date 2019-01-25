@@ -102,6 +102,11 @@ FanSpeed         | 0 / off      | (iFan02 only) Turn fan Off
 FanSpeed         | 1..3         | (iFan02 only) Set fan speed
 FanSpeed         | +            | (iFan02 only) Increment fan speed                                         | 6.1.1.4
 FanSpeed         | -            | (iFan02 only) Decrement fan speed                                         | 6.1.1.4
+Interlock        |              | Show current relay interlock mode and group selection(s)                  | 6.4.1.11
+Interlock        | 0 / off      | (default) Set self-locking mode for all relays                            | 6.4.1.11
+Interlock        | 1 / on       | Set interlock mode for selected relays                                    | 6.4.1.11
+Interlock        | 1,2 3,4      | Select relays 1 and 2 and 3 and 4 in an two interlock groups              | 6.4.1.11
+Interlock        | 1,2,3        | Select relays 1, 2 and 3 in one interlock group                           | 6.4.1.11
 LedPower         |              | Show current led power state as On or Off
 LedPower         | 0 / off      | Turn led AND LedState Off
 LedPower         | 1 / on       | Turn led On AND LedState Off
@@ -140,9 +145,9 @@ SetOption11      | 1 / on       | Button single and double press functionality s
 SetOption13      |              | Show current button single press only state
 SetOption13      | 0 / off      | (default) Enable button single, multi-press and hold
 SetOption13      | 1 / on       | Enable button single press only for immediate response. Disable by holding 4 x SetOption32
-SetOption14      |              | Show current relay switch mode
-SetOption14      | 0 / off      | (default) Set self-locking mode for all relays
-SetOption14      | 1 / on       | Set interlock mode for all relays 
+SetOption14      |              | Show current relay switch mode (deprecated since 6.4.1.11 - See Interlock)
+SetOption14      | 0 / off      | (default) Set self-locking mode for all relays (deprecated since 6.4.1.11 - See Interlock)
+SetOption14      | 1 / on       | Set interlock mode for all relays (deprecated since 6.4.1.11 - See Interlock)
 SetOption15      |              | Show current LED control
 SetOption15      | 0 / off      | Command PWM control
 SetOption15      | 1 / on       | (default) command Color/Dimmer control to PWM RGB(CW) leds
@@ -635,9 +640,9 @@ SetOption12 | 1 / on         | Legacy save configuration in eeprom flash locatio
 SetOption13 |                | Show current button single press only state
 SetOption13 | 0 / off        | (default) Enable button single, multi-press and hold
 SetOption13 | 1 / on         | Enable button single press only for immediate response. Disable by holding 4 x SetOption32
-SetOption14 |                | Show current relay switch mode
-SetOption14 | 0 / off        | (default) Set self-locking mode for all relays
-SetOption14 | 1 / on         | Set interlock mode for all relays 
+SetOption14 |                | Show current relay switch mode (deprecated since 6.4.1.11 - See Interlock)
+SetOption14 | 0 / off        | (default) Set self-locking mode for all relays (deprecated since 6.4.1.11 - See Interlock)
+SetOption14 | 1 / on         | Set interlock mode for all relays (deprecated since 6.4.1.11 - See Interlock)
 SetOption15 |                | Show current PWM control mode
 SetOption15 | 0 / off        | Allow Pwm command control
 SetOption15 | 1 / on         | (default) Disable Pwm command and allow control by Dimmer or Color commands
