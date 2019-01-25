@@ -604,6 +604,8 @@ SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
 SSerialSend     | \<text\>       | Send text to Software Serial port ending with "\n"
 SSerialSend2    | \<text\>       | Send text to Software Serial port
 SSerialSend3    | \<text\>       | Replace escape characters and send text to Software Serial port
+SSerialSend4    | \<binary\>     | Send binary data to Software serial port
+SSerialSend5    | \<hextext\>    | Send hex text to Software serial port
 
 
 ### SetOption Overview
