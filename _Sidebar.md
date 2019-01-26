@@ -69,6 +69,7 @@
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
 - [**MagicHome LED controller**](MagicHome-LED-strip-controller)
+- [**MagicHome LED(ESP8285)**](MagicHome-with-ESP8285)
 - [**PS-16-DZ Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/PS-16-DZ-Dimmer)
 - [**SP108E LED controller**](SP108E-LED-strip-controller)
 - [**Teckin SP23**](https://github.com/arendst/Sonoff-Tasmota/wiki/Teckin-SP23)
