@@ -344,11 +344,11 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
+    state_topic: "tele/light1/RESULT"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
+    brightness_state_topic: "tele/light1/RESULT"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
@@ -372,19 +372,19 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
+    state_topic: "tele/light1/RESULT"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
+    brightness_state_topic: "tele/light1/RESULT"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
     rgb_command_topic: "cmnd/light1/Color2"
-    rgb_state_topic: "tele/light1/STATE"
+    rgb_state_topic: "tele/light1/RESULT"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
     effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "tele/light1/STATE"
+    effect_state_topic: "tele/light1/RESULT"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
@@ -404,7 +404,6 @@ light:
 
 Configure any of the pins of the module as "WS2812B", and on the Console run:\
 `SetOption17 1` - This enables decimal colors\
-`SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
 
 ```yaml
 # Example configuration.yaml entry
@@ -412,11 +411,11 @@ light:
   - platform: mqtt
     name: "Light 1"
     command_topic: "cmnd/light1/POWER"
-    state_topic: "tele/light1/STATE"
+    state_topic: "stat/light1/RESULT"
     state_value_template: "{{value_json.POWER}}"
     availability_topic: "tele/light1/LWT"
     brightness_command_topic: "cmnd/light1/Dimmer"
-    brightness_state_topic: "tele/light1/STATE"
+    brightness_state_topic: "stat/light1/RESULT"
     brightness_scale: 100
     on_command_type: "brightness"
     brightness_value_template: "{{value_json.Dimmer}}"
@@ -424,7 +423,7 @@ light:
     rgb_state_topic: "tele/light1/STATE"
     rgb_value_template: "{{value_json.Color.split(',')[0:3]|join(',')}}"
     effect_command_topic: "cmnd/light1/Scheme"
-    effect_state_topic: "tele/light1/STATE"
+    effect_state_topic: "stat/light1/RESULT"
     effect_value_template: "{{value_json.Scheme}}"
     effect_list:
       - 0
