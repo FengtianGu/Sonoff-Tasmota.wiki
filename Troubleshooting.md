@@ -56,6 +56,8 @@ If your device does not connect to your Wifi, its mostly causing by special char
 
 With some wifi routers (i.e. Linksys with DD-WRT), you may have conflicts with the 5GHz radio. Don't choose _"Mixed"_ option. Select _"AC/N-Mixed"_ instead. Moreover, you probably should disconnect 5GHz radio during the configuration process.
 
+DD-WRT also has WMM enabled by default.  Disabling WMM can resolve connectivity issues.
+
 
 
 
