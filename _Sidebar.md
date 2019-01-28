@@ -140,6 +140,7 @@
 - [**Modified Kaku**](Modify-KaKu-to-WKaKu-Power-Socket)
 - [**PZEM004T Energy Monitor**](PZEM004T-Energy-Monitor)
 - [**PZEM004T Energy Monitor - US 240V**](US-240V-Clothes-Dryer-PZEM004T-Energy-Monitor)
+- [**PZEM004T, Wemos D1 Mini and a 1602 I2C display**](PZEM-004T,-Wemos-D1-Mini-and-a-1602-I2C-display)
 - [**IR Extension**](https://github.com/altelch/SonoffIR "IR extension")
 - [**S20 sensor**](https://github.com/arendst/Sonoff-Tasmota/issues/670)
 - [**Wiring additional things to a module**](Expanding-Sonoffs)
