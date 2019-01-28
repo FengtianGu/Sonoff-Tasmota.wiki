@@ -1,3 +1,6 @@
+# Digoo DG-SP202 / OxaOxe NX-SP202
+<img alt="Digoo DG-SP202 / Oxaoxe NX-SP202 Pinout" src="https://abload.de/img/nx-sp202-pinoutubkyw.jpg"/><br />
+
 # Sonoff TH
 <img alt="TH GPIOs" src="http://tinkerman.cat/wp-content/uploads/2016/10/20161004_220416_LABELSs.jpg"/><br/>
 
