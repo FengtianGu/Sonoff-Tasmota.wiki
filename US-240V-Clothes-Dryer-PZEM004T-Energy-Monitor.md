@@ -34,4 +34,5 @@ Configure the GPIO's for hardware serial connection as shown below.
 
 <img src="https://user-images.githubusercontent.com/34340210/51444596-6af4ab80-1cc7-11e9-82ca-8c34791e5f03.PNG" height="400" />
 
-
+## Calibration
+[Per Theo](https://github.com/arendst/Sonoff-Tasmota/issues/3208#issuecomment-405048466) - As the PZEM is a dedicated energy monitor, device calibration in TASMOTA is currently not supported.
