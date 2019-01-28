@@ -1,4 +1,4 @@
-# Connected Power Meter using PZEM-004T, Wemos D1 Mini and a 1602 I2C display
+# Connected Power Meter using PZEM004T, Wemos D1 Mini and a 1602 I2C display
 
 ## Parts needed
 - Wemos D1 Mini
