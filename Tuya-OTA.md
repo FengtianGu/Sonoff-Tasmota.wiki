@@ -5,6 +5,7 @@ Tuya devices are sold under several brands - recognizable by that they are out o
 [Tuya devices flashed successfully using OTA procedure](https://github.com/SynAckFin/TuyOTA/wiki)
 
 Some brands using Tuya hardware are:
+
 | Brand      | Devices                      |
 |------------|------------------------------|
 |Gosund      | plug: SP111, SP1-4, WP3      |
