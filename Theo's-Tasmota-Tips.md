@@ -15,7 +15,7 @@ Software Serial  |   x   |   -   |   -   |   -   | Due to lack of iRAM serial in
 Wifi performance |   -   |   X   |   -   |   -   | Due to moving wifi code from SDK to core (v1.4 Prebuilt) the wifi signal strength seems to have dropped resulting in bad connections [#2605](https://github.com/arendst/Sonoff-Tasmota/issues/2605).
 Hue bridge       |   -   |   x   |   x   |   x   | Workaround Patch in precompiled firmware to fix
 Wifi Memory leak |   -   |   -   |   x   |   -   | Due to a change in core wifi reconnection memory leaks are possible. Tasmota uses workarounds as adviced by core [#4497](https://github.com/esp8266/Arduino/issues/4497)
-Sleep            |   -   |   -   |   x   |   x   | Device will freeze when sleep is enabled. Tasmota uses a workaround by disabling sleep when core 2.4.1 or 2.4.2 is being used [#2559](https://github.com/arendst/Sonoff-Tasmota/issues/2559)
+Sleep            |   -   |   -   |   x   |   x   | Device would freeze when core sleep is enabled. Since 6.4.x Tasmota uses his own Sleep function
 
 Depending on your needs I recommend core version 2.4.2 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly [#2745](https://github.com/arendst/Sonoff-Tasmota/issues/2745).
 
