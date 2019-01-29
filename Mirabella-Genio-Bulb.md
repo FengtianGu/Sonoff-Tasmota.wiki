@@ -97,4 +97,21 @@ Or set manually from the web interface:
 
 ![Config](https://i.ibb.co/RD4xfMr/Bulb-Config.png)
 
+
+***
+
+Settings for Mirabella RGBW version:
+
+![Mirabella RGBW Bulb Tasmota Settings](https://i.ibb.co/BBM0Xyw/mirabella-genio-rgbw-tasmota-settings.png)
+
+* Module type = Generic
+* D2 GPIO4 = PWM1 37 = Red
+* D6 GPIO12 = PWM2 38 = Green
+* D5 GPIO14 = PWM3 39 = Blue
+* D1 GPIO5 = PWM4 = White
+
+
+***
+
+
 (reassemble procedure is the reverse of the disassemble procedure!)
