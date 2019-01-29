@@ -17,7 +17,7 @@ Hue bridge       |   -   |   x   |   x   |   x   | Workaround Patch in precompil
 Wifi Memory leak |   -   |   -   |   x   |   -   | Due to a change in core wifi reconnection memory leaks are possible. Tasmota uses workarounds as adviced by core [#4497](https://github.com/esp8266/Arduino/issues/4497)
 Sleep            |   -   |   -   |   x   |   x   | Device would freeze when core sleep is enabled. Since 6.4.x Tasmota uses his own Sleep function
 
-Depending on your needs I recommend core version 2.4.2 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly [#2745](https://github.com/arendst/Sonoff-Tasmota/issues/2745).
+Depending on your needs I recommend core version 2.4.2 over 2.3.0 as it is more stable and provides more RAM to Tasmota running more smoothly [#2745](https://github.com/arendst/Sonoff-Tasmota/issues/2745). Core 2.4.0 and core 2.4.1 isnt supported from Tasmota.
 
 ### 20180110 - My preferred Tasmota development environment
 After years of using the Arduino IDE I started using Visual Studio Code with integrated PlatformIO some months ago and I wonder what took me so long. It's great in editing as you may have noticed as changing global variables is a breeze. Using my latest [OtaMagic](https://github.com/arendst/Sonoff-Tasmota/wiki/What's-New#20180110---5111a---otamagic)  integration makes it even more friendly.
