@@ -42,3 +42,4 @@
 - [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) Tuya based Compact US Socket. Flashed using [TuyOTA](https://github.com/SynAckFin/TuyOTA). ([Configuration](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455781870))
 - [4CH-Wifi-Socket-with-USB-Charger-(TYWE2S)](https://github.com/arendst/Sonoff-Tasmota/wiki/4CH-Wifi-Socket-with-USB-Charger-(TYWE2S))
 - [WL-SW01_10 WiFi Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
+[Anoopsyche JH-G01B1](https://github.com/arendst/Sonoff-Tasmota/issues/5066#issuecomment-458741056)
