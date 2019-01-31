@@ -9,7 +9,7 @@ Flashing over the air requires running a linux shell script called [tuya-convert
 
 Follow this [procedure](https://github.com/ct-Open-Source/tuya-convert#procedure). 
 
-I used [tasmota-basic](https://github.com/arendst/Sonoff-Tasmota/releases/download/v6.4.1/sonoff-basic.bin) firmware instead of the custom tasmota-classic firmware included.  The benefit of tasmota-basic is the lightbulb will create an access point that you can connect to after it has been flashed for configuration.
+The lightbulb will create an access point that you can connect to after it has been flashed.
 
 ```
 pi@raspberrypi:~/src/tuya-convert/ $ cd files
