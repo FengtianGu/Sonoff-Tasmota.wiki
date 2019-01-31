@@ -764,3 +764,73 @@ Sonoff S31_02:
   - sensor.s31_02_energy_yesterday
   - sensor.s31_02_energy_total
 ```
+
+
+### Counter/Pulse sensor 
+
+The tasmota counter is volatile (not saved in case or reset/ reboot) due to flash wear. 
+Common use cases are a water meter that works with a pulse
+ne way solving this is to use this custom component [counter](https://github.com/hhaim/hass/blob/master/custom_components/sensor/tasmota_counter.py)
+
+
+```yaml
+- platform: tasmota_counter
+    name: HASS_NAME
+    s topic: TOPIC
+    counter_id: 1
+    max_valid_diff: 2000
+    unit_of_measurement: 'l'
+    icon: mdi:water-pump
+    expire_after: 300
+    value_template: "{{ (4885 + (value))|int }}"
+``` 
+
+
+### MCP230xx binary sensor 
+
+It has a few async mqtt indications (interrupt and status) and it is tedious to define many of them 
+this custom component can solve this (use case alarm with 16 inputs)
+
+[MCP23017 binary sensor](https://github.com/hhaim/hass/blob/master/custom_components/binary_sensor/mqtt_alarm.py)
+
+```yaml
+
+tasmota_alarm:
+  devices:
+    - name: HASS_NAME
+      stopic: TOPIC
+      binary_sensors:
+         - name: door
+           polar: true
+         - name: vol
+           polar: true
+         - name: kitchen
+           polar: true
+         - name: backdoor
+           polar: true
+..
+```
+see [full example](https://github.com/hhaim/hass/blob/master/configuration.yaml)
+
+
+### A simpler way to define a Switch 
+
+[tasmota switch](https://github.com/hhaim/hass/blob/master/custom_components/switch/mqtt_tasmota.py)
+
+* No need Option59,
+* No need startup script command 
+* No need to define LWT/Qos
+
+it just works and sync with HASS
+ 
+```yaml
+switch:
+  - platform: mqtt_tasmota
+    name: HASS_DEVICE
+    index: '1' #POWER ID
+    stopic: TOPIC
+..
+```
+
+
+
