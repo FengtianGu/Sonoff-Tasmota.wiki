@@ -18,6 +18,7 @@ Enter the (correct) reading with the following commands should increase the prec
  
 * VoltageSet [Volt]
 * PowerSet [Watt]
+* CurrentSet [Current]
 
 You can use any consumer eg. a lamp or a pressing iron.
 
