@@ -766,12 +766,12 @@ Sonoff S31_02:
 ```
 
 
-### Counter/Pulse sensor 
+### Counter/Pulse/Water Meter sensor 
 
 The tasmota counter is volatile (not saved in case or reset/ reboot) due to flash wear. 
-Common use cases are a water meter that works with a pulse
-ne way solving this is to use this custom component [counter](https://github.com/hhaim/hass/blob/master/custom_components/sensor/tasmota_counter.py)
-
+Common use cases are a water meter that works with a pulse.
+this custom component [counter](https://github.com/hhaim/hass/blob/master/custom_components/sensor/tasmota_counter.py)
+ can handle it.
 
 ```yaml
 - platform: tasmota_counter
@@ -789,7 +789,7 @@ ne way solving this is to use this custom component [counter](https://github.com
 ### MCP230xx binary sensor 
 
 It has a few async mqtt indications (interrupt and status) and it is tedious to define many of them 
-this custom component can solve this (use case alarm with 16 inputs)
+this custom component can solve this (use case, alarm with 16 inputs)
 
 [MCP23017 binary sensor](https://github.com/hhaim/hass/blob/master/custom_components/binary_sensor/mqtt_alarm.py)
 
