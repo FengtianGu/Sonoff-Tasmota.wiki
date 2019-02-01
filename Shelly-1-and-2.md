@@ -36,8 +36,7 @@ Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user gu
 # Shelly 2
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
 
-## [Note](https://www.facebook.com/groups/1686781668087857/permalink/1833508573415165/?comment_id=1835925196506836&reply_comment_id=1836026566496699&comment_tracking=%7B%22tn%22%3A%22R1%22%7D)
-  per Dimitar Dimitrov (Shelly's Facebook board moderator) - "You can order Shelly2 without glued shells. You can glue later."
+[**New** Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/?fbclid=IwAR2jFzv2Cf_qmdgHmdnYtA-_s57gaT_kLRUVmmETW2VJtq4OqbcNr5LvVCo) model with externally exposed GPIO pin header
 
 ## Serial Connection
 
