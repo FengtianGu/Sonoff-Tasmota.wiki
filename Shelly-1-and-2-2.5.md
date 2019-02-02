@@ -4,8 +4,8 @@ The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 
 * [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
 * [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
-* [Allterco Shelly 2 Product Page](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
-* [Allterco Shelly 2 Shop](https://shelly.cloud/product/wifi-smart-home-automation-shelly-25-switch-relay-roller-shutter/)
+* [Allterco Shelly 2.5 Product Page](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
+* [Allterco Shelly 2.5 Shop](https://shelly.cloud/product/wifi-smart-home-automation-shelly-25-switch-relay-roller-shutter/)
 * [Initial issue](https://github.com/arendst/Sonoff-Tasmota/issues/2789)
 
 ## ⚠️️Special Shelly Attention⚠️️
