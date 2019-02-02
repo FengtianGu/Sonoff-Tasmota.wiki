@@ -49,7 +49,7 @@ An ESP82xx with ?MB flash dual relay device with Energy Monitoring. Slightly sma
 
 
 Shelly 2 - _Allterco sales discontinued_
-An ESP8266 with 2MB flash dual relay device with Energy Monitoring 45mm "round" in size.
+<br>An ESP8266 with 2MB flash dual relay device with Energy Monitoring 45mm "round" in size.
 <br><img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
 ## Flash mode
