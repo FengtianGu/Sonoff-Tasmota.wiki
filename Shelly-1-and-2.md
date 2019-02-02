@@ -2,11 +2,11 @@
 
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 
-* Allterco Shelly 1 Product Page: https://shelly.cloud/shelly1-open-source/
-* Allterco Shelly 1 Shop: https://shelly.cloud/product/shelly-1-open-source/
-* Allterco Shelly 2 Product Page: https://shelly.cloud/shelly2/
-* Allterco Shelly 2 Shop: https://shelly.cloud/product/shelly-2/
-* Initial issue: https://github.com/arendst/Sonoff-Tasmota/issues/2789
+* [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
+* [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
+* [Allterco Shelly 2 Product Page](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
+* [Allterco Shelly 2 Shop](https://shelly.cloud/product/wifi-smart-home-automation-shelly-25-switch-relay-roller-shutter/)
+* [Initial issue](https://github.com/arendst/Sonoff-Tasmota/issues/2789)
 
 ## ⚠️️Special Shelly Attention⚠️️
 
@@ -33,7 +33,7 @@ To be able to flash the Tasmota firmware you need to get into flash mode. Theref
 ## **⚠️️WARNING⚠️️**
 Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user guide is [incorrect](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f). The mains connections are as shown in the image above for all versions of the switch. The labels on the V2 switches are [wrong](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f)!
 
-# [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/?fbclid=IwAR2jFzv2Cf_qmdgHmdnYtA-_s57gaT_kLRUVmmETW2VJtq4OqbcNr5LvVCo)
+# [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the Shelly 1.
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size.jpg" height="250" />
 
