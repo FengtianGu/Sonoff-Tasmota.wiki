@@ -19,7 +19,7 @@ It can at least destroy your Shelly!
 **Check the correct jumper position before connecting AC power to Shelly 1.**
 If the jumper is set to 12V you will destroy your Shelly!
 
-# Shelly 1
+# [Shelly 1](https://shelly.cloud/shelly1-open-source/)
 An ESP8266 with 2MB flash single relay device the size of round 42mm.
 
 ## Serial Connection
@@ -35,6 +35,8 @@ Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user gu
 
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the Shelly 1.
+
+<img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size2.jpg" height="250" />
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size.jpg" height="250" />
 
 [Internals](https://scontent-atl3-1.xx.fbcdn.net/v/t1.0-9/51092632_10217564446085547_6543895133773889536_o.jpg?_nc_cat=102&_nc_oc=AQnK1H8PXH4F33xiICspBkHRoBBJIxoj_YJHxin3yHWFQTS6LB_PwD4AejRY_FYj4NA&_nc_ht=scontent-atl3-1.xx&oh=5cb978d3ded4e93b0a549723153c2b3f&oe=5CF298EF)
