@@ -20,7 +20,7 @@ It can at least destroy your Shelly!
 If the jumper is set to 12V you will destroy your Shelly!
 
 # [Shelly 1](https://shelly.cloud/shelly1-open-source/)
-An ESP8266 with 2MB flash single relay device the size of round 42mm.
+An ESP8266 with 2MB flash single relay device 42mm "round" in size.
 
 ## Serial Connection
 Shelly1 comes with a partially exposed programming/debug header which can be used to flash Tasmota on the device. A USB-to-UART adapter is needed as well as a reliable 3.3V with at least 350 mA drive capability. The following diagram shows the device pinout and power source voltage selection jumper.
@@ -34,7 +34,7 @@ To be able to flash the Tasmota firmware you need to get into flash mode. Theref
 Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user guide is [incorrect](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f). The mains connections are as shown in the image above for all versions of the switch. The labels on the V2 switches are [wrong](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f)!
 
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
-An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the Shelly 1.
+An ESP82xx with ?MB flash dual relay device with Energy Monitoring. Slightly smaller than the Shelly 1.
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size2.jpg" height="250" />
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size.jpg" height="250" />
@@ -48,7 +48,9 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png" height="250" />
 
 
-Shelly 2<br><img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
+Shelly 2 - _Allterco sales discontinued_
+An ESP8266 with 2MB flash dual relay device with Energy Monitoring 45mm "round" in size.
+<br><img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
 ## Flash mode
 To be able to flash the Tasmota firmware you need to get into flash mode. Therefore connect a wire from GPIO0 to ground. For further information have a look at [bringing-the-module-in-flash-mode](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation#bringing-the-module-in-flash-mode).
