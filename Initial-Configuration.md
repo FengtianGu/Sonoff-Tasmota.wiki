@@ -7,3 +7,4 @@ You've successfully uploaded the Sonoff-Tasmota firmware to your module.
 5. Configure the MQTT broker connection, choose a unique topic, e.g. "sonoff-kitchenlight"
 6. Test communication with the MQTT client of your choice
 7. Integrate with the Control interface or home automation solution of your choice
+8. Test your device for some time at the intended maximum intensity, check for [overheating](https://github.com/arendst/Sonoff-Tasmota/wiki/Thermal-considerations) and if necessary, apply some limits in your home automation solution.
