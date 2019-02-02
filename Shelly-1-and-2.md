@@ -33,17 +33,20 @@ To be able to flash the Tasmota firmware you need to get into flash mode. Theref
 ## **⚠️️WARNING⚠️️**
 Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user guide is [incorrect](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f). The mains connections are as shown in the image above for all versions of the switch. The labels on the V2 switches are [wrong](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f)!
 
-# Shelly 2
-An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
+# [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/?fbclid=IwAR2jFzv2Cf_qmdgHmdnYtA-_s57gaT_kLRUVmmETW2VJtq4OqbcNr5LvVCo)
+An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the Shelly 1.
+<img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size.jpg" height="250" />
 
-[**New** Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/?fbclid=IwAR2jFzv2Cf_qmdgHmdnYtA-_s57gaT_kLRUVmmETW2VJtq4OqbcNr5LvVCo) model with externally exposed GPIO pin header
+[Internals](https://scontent-atl3-1.xx.fbcdn.net/v/t1.0-9/51092632_10217564446085547_6543895133773889536_o.jpg?_nc_cat=102&_nc_oc=AQnK1H8PXH4F33xiICspBkHRoBBJIxoj_YJHxin3yHWFQTS6LB_PwD4AejRY_FYj4NA&_nc_ht=scontent-atl3-1.xx&oh=5cb978d3ded4e93b0a549723153c2b3f&oe=5CF298EF)
 
 ## Serial Connection
 
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection.jpg" height="250" />
+**New** Shelly 2.5 model comes with a partially exposed programming/debug header which can be used to flash Tasmota on the device. A USB-to-UART adapter is needed as well as a reliable 3.3V with at least 350 mA drive capability. The following diagram shows the device pinout and power source voltage selection jumper.
+
+<img src="https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png" height="250" />
 
 
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
+Shelly 2 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
 ## Calibration
 
