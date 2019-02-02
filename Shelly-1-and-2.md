@@ -1,4 +1,4 @@
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_small_250a.png" width="250" align="right" />
+<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
 
