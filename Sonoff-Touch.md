@@ -45,4 +45,13 @@ Soldering the switch LED where the Wifi LED is and than you can control the LED.
 When you use the command Ledpower ON.
 The Switch LED ist on all the time, even when the switch is off
 So you can easy see and find the switch in the dark
+
 ![](https://user-images.githubusercontent.com/47263019/52157768-158aa800-2692-11e9-8266-6775fec80c11.jpg)
+
+Or you can soldering the switch LED on 3.3v and ground
+but then you cant control the LED, it is always on and very bright
+
+![](https://user-images.githubusercontent.com/47263019/52159715-7d4bed80-26a8-11e9-8ed5-8a21dda1e349.jpeg)
+![](https://user-images.githubusercontent.com/47263019/52159716-8046de00-26a8-11e9-83fc-7334679b620a.jpeg)
+
+hope that helps
