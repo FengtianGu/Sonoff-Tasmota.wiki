@@ -519,9 +519,9 @@ Syntax: `ADDx value`
 Usage: `ADD1 15`
 Result: `VAR1 = VAR1 + 15`
 
-* SUBSTRACT
+* SUBTRACT
 
-`SUB1 `to `SUB5`: Substract a value from `VARx`
+`SUB1 `to `SUB5`: Subtract a value from `VARx`
 Syntax: `SUBx value`
 Usage: `SUB1 15`
 Result: `VAR1 = VAR1 - 15`
