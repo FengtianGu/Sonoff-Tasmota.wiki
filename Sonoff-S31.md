@@ -3,7 +3,7 @@
 ## ⚠️️Special Attention   ⚠️️
 
 **Do not connect AC power and the serial connection at the same time** 
-The Gnd connection of the Pow is connected to the live AC wire. Connecting serial with your PC will fry your PC and will electrocute you. 
+The Gnd connection of the S31 is connected to the live AC wire. Connecting serial with your PC will fry your PC and will electrocute you. 
 
 **DO NOT CONNECT ANY SENSOR TO THESE DEVICES.** Only use them as designed. 
 
