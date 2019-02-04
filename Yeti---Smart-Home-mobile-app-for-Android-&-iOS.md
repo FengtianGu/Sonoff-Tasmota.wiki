@@ -1,4 +1,4 @@
-[Yeti](https://getyeti.co) is a smart home mobile app (available for [Android](http://m.onelink.me/29c3f112) & [iOS](http://m.onelink.me/bd5b86b5)) that allows you to control your different brands from a single interface. 
+[Yeti](https://getyeti.co) is a smart home mobile app (available for [Android](https://play.google.com/store/apps/details?id=com.netbeast.yeti) & [iOS](https://itunes.apple.com/us/app/yeti-smart-home-automation/id1190638808)) that allows you to control your different brands from a single interface. 
 
 It supports a wide range of devices and brands. From Smart Plugs and Lights to Thermostats and Speakers. Currently, it supports the following brands: 
 
@@ -23,8 +23,8 @@ There is a guide where you can see step by step how to control your Tasmota devi
 
 ## Requirements
 
-- [Yeti for Android](http://m.onelink.me/29c3f112)
-- [Yeti for iOS](http://m.onelink.me/bd5b86b5)
+- [Yeti for Android](https://play.google.com/store/apps/details?id=com.netbeast.yeti)
+- [Yeti for iOS](https://itunes.apple.com/us/app/yeti-smart-home-automation/id1190638808)
 - Tasmota version >= 5.12.0
 - Having your Tasmota devices connected to the same Wifi network as your phone
 
