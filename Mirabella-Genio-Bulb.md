@@ -8,27 +8,11 @@ There are two ways: Over the Air (OTA) or via Serial.
 Flashing over the air requires running a linux shell script called [tuya-convert](https://github.com/ct-Open-Source/tuya-convert) and hence requires a computer (I used a Raspberry PI 3) with a wifi adaptor that supports AP mode.  There are options if you run Windows to use either a virtual machine (it is reported that KALI Linux running on VMWare has worked) or potentially a live usb (I haven't tested it). 
 
 Follow this [procedure](https://github.com/ct-Open-Source/tuya-convert#procedure). 
+
 To get the bulb into config mode, have the bulb on for at least 10 seconds, then cycle it off and on 3 times via a physical light switch. The bulb should flash rapidly when its in config mode.
 
-The lightbulb will create an access point that you can connect to after it has been flashed.
+Sonoff-Tasmota v6.4.1 basic build is included as part of the tuya-convert script. It will open an WiFi access point named sonoff-XXX on the bulb once flashed correctly.
 
-```
-pi@raspberrypi:~/src/tuya-convert/ $ cd files
-pi@raspberrypi:~/src/tuya-convert/files $ wget http://sonoff.maddox.co.uk/tasmota/sonoff-basic.bin
---2019-01-25 07:54:52--  http://sonoff.maddox.co.uk/tasmota/sonoff-basic.bin
-Resolving sonoff.maddox.co.uk (sonoff.maddox.co.uk)... 139.59.203.138
-Connecting to sonoff.maddox.co.uk (sonoff.maddox.co.uk)|139.59.203.138|:80... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 456240 (446K) [application/octet-stream]
-Saving to: ‘sonoff-basic.bin’
-
-sonoff-basic.bin          100%[===================================>] 445.55K   312KB/s    in 1.4s
-
-2019-01-25 07:54:54 (312 KB/s) - ‘sonoff-basic.bin’ saved [456240/456240]
-
-pi@raspberrypi:~/src/tuya-convert/files $ rm thirdparty.bin
-pi@raspberrypi:~/src/tuya-convert/files $ ln -s sonoff-basic.bin thirdparty.bin
-```
  
 ## Flashing via Serial
 Flashing via Serial requires disassembling the bulb and soldiering wires to the board.
