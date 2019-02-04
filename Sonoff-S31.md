@@ -1,5 +1,14 @@
 ## See Sonoff Pow/Pow2 page
 
+## ⚠️️Special Attention   ⚠️️
+
+**Do not connect AC power and the serial connection at the same time** 
+The Gnd connection of the Pow is connected to the live AC wire. Connecting serial with your PC will fry your PC and will electrocute you. 
+
+**DO NOT CONNECT ANY SENSOR TO THESE DEVICES.** Only use them as designed. 
+
+**The GPIOs on this device are connected to AC power**, therefore it is not possible to safely add sensors or displays to it. 
+
 ## Connection
 ### The S31 is pretty easy to take apart.
 1. Pry off the gray cover on the end.
@@ -28,8 +37,6 @@
 1. Now that it is in boot loader mode, you can flash the firmware.
 1. Follow the instructions in the rest of the Wiki for the method you are using.
 
-##  Display and S31 Are Not Compatible
-The S31 is supported by Tasmota, but not when Displays have been enabled, i.e. do NOT #define #USE_DISPLAYS as it will disable energy monitoring.
 ## External Info on S31
 A link to someone's page about the internals of the S31 and how to flash another firmware. I have not yet tried this with Tasmota but will report back when I do.
 
