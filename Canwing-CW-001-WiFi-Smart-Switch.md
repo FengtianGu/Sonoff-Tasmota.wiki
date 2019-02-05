@@ -1,39 +1,59 @@
-**THIS PAGE IS UNDER CONSTRUCTION !**
+## General:
+* There seems to be no unique name for the device in the market. The one I ordered for testing Tasmota was packaged by brand / model **Canwing CW-001**. Let's use this naming for all similar devices.
+* Operating the device under the original firmware by use of eWeLink-App shows "Coolkit 0185" as brand / model supported by **ESP8285**.
+* Source of supply was "ebay.de", seller "globewin", ordered 2019-01-12 for a price of **6,89 Euro**, received in 14 calendar days. Additionally by name „ASHATA Intelligente WLAN Schalter“ this device is proposed by "amazon.de", seller "Richer-R123" for a price of 9,39 Euro.
 
-Laut Verpackung: Canwing CW-001 (Brand / Model)
-Laut eWeLink-App: Coolkit 0185  (Brand / Model) mit ESP8285, 10A Relais, RX und TX auf der Platine
-Bezugsquellen: ebay, Verkäufer = globewin, gekauft 2019-01-12 für 6,89 €, 14 Kalendertage Lieferzeit
-		Amazon „ASHATA Intelligente WLAN Schalter“, Didikit
-## Features:
-•	Remote Control Domestic Appliances - A phone with 2.4G WiFi can remote control all domestic appliances through phone app.
-•	1000W Large Power - Adopting a 1000W large power to make operation very powerful.
-•	Suitable for higher than Android 4.0.
-•	Flame retardant ABS shell ensures the safety.
+## Features of original device / firmware:
+* Remote control domestic appliances - a phone with 2.4G WiFi can remote control all domestic appliances through phone app.
+* 1000W large power - adopting a 1000 W power to make operation powerful.
+* Suitable for higher than Android 4.0.
+* Flame retardant ABS shell ensures the safety.
+* 10A Relais
+* PCB equipped with serial standard interface (4 pins RX, TX, GND, Vcc / 3.3 V) and button / momentary switch dedicated to GPIO0.
+
 ## Specification:
-•	Product type: WiFi Switch Module
-•	Wireless standard: WIFI 2.4GHZ B/G/N
-•	Remote control mode: Phone app for Android/iOS
-•	Suitable: For higher than Android 4.0
-•	Chip ESP 8266 / 8285
-•	Maximum power: 1000W/5A
-•	Package size: approx. 6 * 4 * 2.7 cm/ 2.4 * 1.6 * 1.1 in
-•	Package weight: 35g/ 1.2oz
+* Product type: WiFi Switch Module
+* Wireless standard: WIFI 2.4 GHz B/G/N
+* Remote control mode: eWeLink phone app for Android/iOS or Tasmota 
+* Chip ESP 8266 / 8285
+* Maximum power: 1000 W / 5 A
+* Package size: approx. 6 * 4 * 2.7 cm / 2.4 * 1.6 * 1.1 in
+* Package weight: 35 g / 1.2 oz
 
 ## Package List:
-•	1 * WiFi Switch Controller
-•	1 * User Manual 
+* 1 x WiFi Switch Controller
+* 1 x User Manual (see end of this page)
  
-## Pictures of the case:
+## Photos of the case:
+![cw001_case_1](https://user-images.githubusercontent.com/42893315/52245571-75778d80-28e2-11e9-8b0f-d1fd4d579690.jpg)
+![cw001_case_2](https://user-images.githubusercontent.com/42893315/52245691-ffbff180-28e2-11e9-808c-dab92c1a8aff.jpg)
+![cw001_case_3](https://user-images.githubusercontent.com/42893315/52245692-ffbff180-28e2-11e9-88f4-80f33d002ded.jpg)
+![cw001_case_4](https://user-images.githubusercontent.com/42893315/52245693-ffbff180-28e2-11e9-9b20-73e1414104a1.jpg)
+![cw001_pcb_4](https://user-images.githubusercontent.com/42893315/52246161-0ea7a380-28e5-11e9-82ca-2b79073705b5.png)
+***
 
-         
-## Pictures of the PCB:
-             
+
+## Photos of the PCB:
+![cw001_pcb_1](https://user-images.githubusercontent.com/42893315/52245686-ff275b00-28e2-11e9-8930-ee83091aaab7.png)
+![cw001_pcb_2](https://user-images.githubusercontent.com/42893315/52245687-ff275b00-28e2-11e9-960b-5428605bea0a.png)
+![cw001_pcb_3](https://user-images.githubusercontent.com/42893315/52245688-ff275b00-28e2-11e9-853f-d6c978c65b09.png)       
+***
      
+
 ## Magic moment – eWeLink slips away – Tasmota appears:
+![cw001_flash_1](https://user-images.githubusercontent.com/42893315/52245698-00588800-28e3-11e9-84d3-bde97e2384ea.png)
+![cw001_flash_2](https://user-images.githubusercontent.com/42893315/52245683-fe8ec480-28e2-11e9-9f62-43887bfd85f1.png)
+***
 
 
 ## Result:
-
+![cw001_flash_3](https://user-images.githubusercontent.com/42893315/52245685-fe8ec480-28e2-11e9-821e-9b3698f11a8b.png)
+![cw001_flash_4](https://user-images.githubusercontent.com/42893315/52245690-ffbff180-28e2-11e9-8e8a-be23a5ac5a75.png)
+***
  
-## Original users manual for eWeLink:
 
+## Original users manual for eWeLink:
+![cw001_ewelink_1](https://user-images.githubusercontent.com/42893315/52245694-ffbff180-28e2-11e9-96a9-e161ccf0670b.png)
+![cw001_ewelink_2](https://user-images.githubusercontent.com/42893315/52245695-00588800-28e3-11e9-8a9b-cf5dd3a308e9.png)
+![cw001_ewelink_3](https://user-images.githubusercontent.com/42893315/52245696-00588800-28e3-11e9-9d0d-418e3fc1e41f.png)
+***
