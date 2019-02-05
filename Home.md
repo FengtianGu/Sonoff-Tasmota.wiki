@@ -2,6 +2,9 @@
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffbasic.jpg" width="250" align="right" />
 
 Alternative firmware for _ESP8266 based devices_ like [iTead](https://www.itead.cc/) _**Sonoff**_ with **web**, **timers**, 'Over The Air' (**OTA**) firmware updates and **sensors support**, allowing control under **Serial**, **HTTP**, **MQTT** and **KNX**, so as to be used on **Smart Home Systems**. Written for Arduino IDE and PlatformIO.
+## New Devices for Tasmota
+The following device list sorted by date of appearance should inform about new Tasmota compatible devices in the market. After some time of recognition (i.e. 3 month) lines can be deleted during next edit.
+- 2019-02-05 [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 ## Supported Devices
 The following devices are supported with Serial, Web and MQTT control:
 - [iTead Sonoff Basic (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-basic)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" width="250" align="right" /> 
@@ -39,6 +42,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [BlitzWolf BW-SHP2 Smart Socket with Energy Monitoring](https://www.banggood.com/BlitzWolf-BW-SHP2-Smart-WIFI-Socket-EU-Plug-220V-16A-Work-with-Amazon-Alexa-Google-Assistant-p-1292899.html) - [Wiki](BlitzWolf-SHP2)
 - [BlitzWolf BW-SHP4 Smart Socket with Energy Monitoring (UK version)](https://www.amazon.co.uk/gp/product/B07GJ26TCQ) - Instructions and Pics [Here](https://github.com/arendst/Sonoff-Tasmota/wiki/BlitzWolf-BW-SHP4-(UK-Version))
 - [BlitzWolf BW-SHP6 Smart Socket with Energy Monitoring](https://www.banggood.com/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon-Alexa-p-1356981.html) - [Wiki](BlitzWolf-SHP6)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly2_small_250a.png" width="250" align="right" />
+- [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 - [Luani HVIO board](https://luani.de/projekte/esp8266-hvio/)
 - [Wemos D1 mini](https://wiki.wemos.cc/products:d1:d1_mini)
 - [HuaFan Smart Socket](HuaFan-Smart-Socket)
