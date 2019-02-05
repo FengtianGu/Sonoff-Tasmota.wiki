@@ -1,4 +1,6 @@
 ## General:
+![cw001_case_0](https://user-images.githubusercontent.com/42893315/52249118-b88d2d00-28f1-11e9-800e-a969541bcea3.jpg)
+* Nice size and form factor - can be used as Sonoff Basic R2
 * There seems to be no unique name for the device in the market. The one I ordered for testing Tasmota was packaged by brand / model **Canwing CW-001**. Let's use this naming for all similar devices.
 * Operating the device under the original firmware by use of eWeLink-App shows "Coolkit 0185" as brand / model supported by **ESP8285**.
 * Source of supply was "ebay.de", seller "globewin", ordered 2019-01-12 for a price of **6,89 Euro**, received in 14 calendar days. Additionally by name „ASHATA Intelligente WLAN Schalter“ this device is proposed by "amazon.de", seller "Richer-R123" for a price of 9,39 Euro.
@@ -8,16 +10,15 @@
 * 1000W large power - adopting a 1000 W power to make operation powerful.
 * Suitable for higher than Android 4.0.
 * Flame retardant ABS shell ensures the safety.
-* 10A Relais
 * PCB equipped with serial standard interface (4 pins RX, TX, GND, Vcc / 3.3 V) and button / momentary switch dedicated to GPIO0.
 
 ## Specification:
 * Product type: WiFi Switch Module
-* Wireless standard: WIFI 2.4 GHz B/G/N
+* Wireless standard: WIFI 2.4 GHz IEEE 802.11 b/g/n
 * Remote control mode: eWeLink phone app for Android/iOS or Tasmota 
 * Chip ESP 8266 / 8285
 * Maximum power: 1000 W / 5 A
-* Package size: approx. 6 * 4 * 2.7 cm / 2.4 * 1.6 * 1.1 in
+* Package size: approx. 57 * 41 * 21 mm / 2.4 * 1.6 * 1.1 in
 * Package weight: 35 g / 1.2 oz
 
 ## Package List:
