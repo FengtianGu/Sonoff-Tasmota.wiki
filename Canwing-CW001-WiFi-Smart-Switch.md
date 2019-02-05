@@ -1,5 +1,6 @@
 ## General:
-![cw001_case_0](https://user-images.githubusercontent.com/42893315/52249118-b88d2d00-28f1-11e9-800e-a969541bcea3.jpg)
+<img src="https://user-images.githubusercontent.com/42893315/52249118-b88d2d00-28f1-11e9-800e-a969541bcea3.jpg" width="250" align="right" />
+
 * Nice size and form factor - can be used as Sonoff Basic R2
 * There seems to be no unique name for the device in the market. The one I ordered for testing Tasmota was packaged by brand / model **Canwing CW-001**. Let's use this naming for all similar devices.
 * Operating the device under the original firmware by use of eWeLink-App shows "Coolkit 0185" as brand / model supported by **ESP8285**.
@@ -31,30 +32,25 @@
 ![cw001_case_3](https://user-images.githubusercontent.com/42893315/52245692-ffbff180-28e2-11e9-88f4-80f33d002ded.jpg)
 ![cw001_case_4](https://user-images.githubusercontent.com/42893315/52245693-ffbff180-28e2-11e9-9b20-73e1414104a1.jpg)
 ![cw001_pcb_4](https://user-images.githubusercontent.com/42893315/52246161-0ea7a380-28e5-11e9-82ca-2b79073705b5.png)
-***
 
 
 ## Photos of the PCB:
 ![cw001_pcb_1](https://user-images.githubusercontent.com/42893315/52245686-ff275b00-28e2-11e9-8930-ee83091aaab7.png)
 ![cw001_pcb_2](https://user-images.githubusercontent.com/42893315/52245687-ff275b00-28e2-11e9-960b-5428605bea0a.png)
 ![cw001_pcb_3](https://user-images.githubusercontent.com/42893315/52245688-ff275b00-28e2-11e9-853f-d6c978c65b09.png)       
-***
      
 
 ## Magic moment – eWeLink slips away – Tasmota appears:
 ![cw001_flash_1](https://user-images.githubusercontent.com/42893315/52245698-00588800-28e3-11e9-84d3-bde97e2384ea.png)
 ![cw001_flash_2](https://user-images.githubusercontent.com/42893315/52245683-fe8ec480-28e2-11e9-9f62-43887bfd85f1.png)
-***
 
 
 ## Result:
 ![cw001_flash_3](https://user-images.githubusercontent.com/42893315/52245685-fe8ec480-28e2-11e9-821e-9b3698f11a8b.png)
 ![cw001_flash_4](https://user-images.githubusercontent.com/42893315/52245690-ffbff180-28e2-11e9-8e8a-be23a5ac5a75.png)
-***
  
 
 ## Original users manual for eWeLink:
 ![cw001_ewelink_1](https://user-images.githubusercontent.com/42893315/52245694-ffbff180-28e2-11e9-96a9-e161ccf0670b.png)
 ![cw001_ewelink_2](https://user-images.githubusercontent.com/42893315/52245695-00588800-28e3-11e9-8a9b-cf5dd3a308e9.png)
 ![cw001_ewelink_3](https://user-images.githubusercontent.com/42893315/52245696-00588800-28e3-11e9-9d0d-418e3fc1e41f.png)
-***
