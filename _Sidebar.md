@@ -65,6 +65,7 @@
 - [**Blitzwolf SHP2**](BlitzWolf-SHP2)
 - [**Blitzwolf SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
 - [**Blitzwolf SHP6**](BlitzWolf-SHP6)
+- [**Canwing CW-001**](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 - [**H801**](H801)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Hyleton-313 Smart Plug**](Hyleton-313-Smart-Plug)
