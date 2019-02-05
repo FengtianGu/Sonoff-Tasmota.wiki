@@ -10,6 +10,7 @@
 
 ### Video Tutorials for Tasmota and Home Automation
 
+* [SuperHouseTV - Sonoff Tasmota installation and configuration tutorila](https://www.youtube.com/watch?v=IcOFeIcLFFo)
 * [DrZzs - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
 * [Super House - Home Automation Tutorials](https://www.youtube.com/user/SuperHouseTV/videos)
 * [The Hook Up - Home Automation Tutorials](https://www.youtube.com/channel/UC2gyzKcHbYfqoXA5xbyGXtQ/videos)
