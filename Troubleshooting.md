@@ -118,6 +118,7 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
 
 * 2.4.2: (By releasing the firmware 6.4.0, the Arduino Core used is v2.4.2 by default)
   - All Tasmota features works except Alexa that needs a [patch](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) in the core (in the precompiled bins this patch is included)
+Since dev v.6.4.1.11 the core patch isnt needed anymore
   - Modem Sleep don't works but Tasmota has a CPU dynamic sleep to save energy, so it is not a big issue for this core
   - WEB UI is faster
   - Serial Software exceptions of 2.3.0 are solved
