@@ -46,6 +46,8 @@ The Sonoff Basic switch doesn't have memory to support all of the default servic
 
 ![gpios](https://cdn.instructables.com/F8Q/0U89/J1WEQK7J/F8Q0U89J1WEQK7J.MEDIUM.jpg)
 
+_(Image taken from https://www.instructables.com/id/Use-Homie-Firmware-to-Drive-Sonoff-Switch-Module-E/ Thanks @amayii0)_
+
 * GPIO 03 - RX PIN
 * GPIO 01 - TX PIN
 * GPIO 04 - Second image (must solder wire to pin on ESP chip)
