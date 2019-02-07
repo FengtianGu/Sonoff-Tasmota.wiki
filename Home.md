@@ -4,6 +4,7 @@
 Alternative firmware for _ESP8266 based devices_ like [iTead](https://www.itead.cc/) _**Sonoff**_ with **web**, **timers**, 'Over The Air' (**OTA**) firmware updates and **sensors support**, allowing control under **Serial**, **HTTP**, **MQTT** and **KNX**, so as to be used on **Smart Home Systems**. Written for Arduino IDE and PlatformIO.
 ## New Devices for Tasmota
 The following device list sorted by date of appearance should inform about new Tasmota compatible devices in the market. After some time of recognition (i.e. 3 month) lines can be deleted during next edit.
+- 2019-02-08 [Shelly 2.5 - a reengineered Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 - 2019-02-05 [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 ## Supported Devices
 The following devices are supported with Serial, Web and MQTT control:
@@ -48,7 +49,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [HuaFan Smart Socket](HuaFan-Smart-Socket)
 - [Hyleton-313 Smart Plug](Hyleton-313-Smart-Plug)
 - [Allterco Shelly 1](https://shelly.cloud/shelly1-open-source/)
-- [Allterco Shelly 2 with Energy Monitoring](https://shelly.cloud/shelly2/)
+- [Allterco Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 - NodeMcu and Ledunia
 - [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
 - [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706)
