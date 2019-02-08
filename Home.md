@@ -50,7 +50,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [Hyleton-313 Smart Plug](Hyleton-313-Smart-Plug)
 - [Allterco Shelly 1](https://shelly.cloud/shelly1-open-source/)
 - [Allterco Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
-- NodeMcu and Ledunia
+- [Ledunia] (http://ledunia.de/) and [NodeMcu] (https://de.wikipedia.org/wiki/NodeMCU)
 - [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
 - [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706)
 - [OBI Wifi Stecker Schuko weiß (Rev.2)](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-weiss/p/4077806)
