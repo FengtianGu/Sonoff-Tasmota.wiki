@@ -35,7 +35,7 @@ The following devices are supported with Serial, Web and MQTT control:
 - [iTead 1 Channel Switch 5V / 12V](https://www.itead.cc/smart-home/inching-self-locking-wifi-wireless-switch.html)
 - [iTead Motor Clockwise/Anticlockwise](https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html)
 - [Electrodragon IoT Relay Board](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
-- [AiLight](http://tinkerman.cat/ailight-hackable-rgbw-light-bulb/) or any my9291 compatible RGBW LED bulb
+- [AiLight](http://tinkerman.cat/ailight-hackable-rgbw-light-bulb/) or any [my9291 compatible RGBW LED bulb](http://www.my-semi.com.tw/content/products/product_mean.aspx?id=6)
 - [H801 PWM LED controller](H801) 
 - [MagicHome PWM LED controller (aka Flux-Light LED module)](MagicHome-LED-strip-controller)
 - [AriLux AL-LC01, AL-LC06 and AL-LC11 PWM LED controller](https://www.banggood.com/ARILUX-AL-LC01-Super-Mini-LED-WIFI-Smart-RGB-Controller-For-RGB-LED-Strip-Light-DC-9-12V-p-1058603.html)
