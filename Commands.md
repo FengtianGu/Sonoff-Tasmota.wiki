@@ -575,7 +575,8 @@ Baudrate        | 1              | Set to default baudrate of 115200 bps
 Baudrate        | \<baudrate\>   | Set to baudrate
 SerialDelimiter |                | Show current serial delimiter
 SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
-SerialDelimiter | 128..255       | Disable serial delimiter
+SerialDelimiter | 128            | Only allow ASCII characters 32 to 127 in response text
+SerialDelimiter | 129..255       | Disable serial delimiter
 SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
 SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
 SerialLog       | 0 / off        | Disable Hardware Serial Bridge and disable serial logging
@@ -599,14 +600,17 @@ SBaudrate       | 1              | Set to default baudrate of 9600 bps
 SBaudrate       | \<baudrate\>   | Set to baudrate
 SerialDelimiter |                | Show current serial delimiter
 SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
-SerialDelimiter | 128..255       | Disable serial delimiter
+SerialDelimiter | 128            | Only allow ASCII characters 32 to 127 in response text
+SerialDelimiter | 129..255       | Disable serial delimiter
 SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
 SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
+SSerialSend     |                | Disable hex string response
+SSerialSend4    |                | Enable hex string response
 SSerialSend     | \<text\>       | Send text to Software Serial port ending with "\n"
 SSerialSend2    | \<text\>       | Send text to Software Serial port
 SSerialSend3    | \<text\>       | Replace escape characters and send text to Software Serial port
-SSerialSend4    | \<binary\>     | Send binary data to Software serial port
-SSerialSend5    | \<hextext\>    | Send hex text to Software serial port
+SSerialSend4    | \<binary\>     | Send binary data to Software serial port. Data in serial response messages is encoded as hex strings.
+SSerialSend5    | \<hextext\>    | Send hex text to Software serial port. Data in serial response messages is encoded as hex strings.
 
 
 ### SetOption Overview
