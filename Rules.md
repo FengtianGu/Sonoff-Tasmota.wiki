@@ -172,7 +172,7 @@ Time#Minute=241   | every day once at 04:01 (= 241 minutes after midnight)      
 Time#Minute\|5    | every five minutes                                                        | 6.1.1.6
 Clock#Timer=3     | when global Timer3 is activated
 Rules#Timer=1     | when countdown RuleTimer1 expires
-Event#Anyname     | when command ``Event Anyname | is executed
+Event#Anyname     | when command Event ``Anyname`` is executed
 Power1#State      | when a power output is changed
 Power1#Boot       | occurs after Tasmota starts.
 Button2#State     | when a button input is changed
