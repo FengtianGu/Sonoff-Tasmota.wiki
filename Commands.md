@@ -683,6 +683,7 @@ SetOption57 |                | Enable wifi network scan every 44 minutes to swit
 SetOption58 |                | Enable IR Raw data received in JSON message [Description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483) | 6.3.0.11
 SetOption59 |                | Send tele/STATE in addition to stat/RESULT for commands: `State`, `Power` and any command causing a light to be turned on. | 6.3.0.14
 SetOption60 | 0 / 1          | Configure Dynamic or Normal sleep [Click here to see the Wiki for Dynamic Sleep](https://github.com/arendst/Sonoff-Tasmota/wiki/Dynamic%20Sleep) | 6.3.0.15
+SetOption62 | 0 / 1          | Force no Button/Switch pullup on dedicated modules.<br>**Currently only supported on Shelly2** | 6.4.1.8
 
 ### Logging
 
