@@ -170,8 +170,8 @@ Time#Set          | every hour when NTP makes time in sync
 Time#Minute       | every minute
 Time#Minute=241   | every day once at 04:01 (= 241 minutes after midnight)                    | 6.1.0
 Time#Minute\|5    | every five minutes                                                        | 6.1.1.6
-Clock#Timer=3     | when global Timer3 is activated
-Rules#Timer=1     | when countdown RuleTimer1 expires
+Clock#Timer=3     | when global ``Timer3`` is activated
+Rules#Timer=1     | when countdown ``RuleTimer1`` expires
 Event#Anyname     | when command Event ``Anyname`` is executed
 Power1#State      | when a power output is changed
 Power1#Boot       | occurs after Tasmota starts.
@@ -180,7 +180,7 @@ Switch1#State     | when a switch input is changed (note SwitchTopic=0 must be s
 Switch1#Boot      | occurs after Tasmota starts.
 Dimmer#State      | when a the value for Dimmer is changed.
 Dimmer#Boot       | occurs after Tasmota starts.
-Analog#A0div10    | when the A0 input changes by more than 1% it provides a value between 0 and 100
+Analog#A0div10    | when the ``A0`` input changes by more than 1% it provides a value between 0 and 100
 VARx#State        | when a the value for a Variable is changed                                | 6.4.1.14
 MEMx#State        | when a the value for a Persistent Variable is changed                     | 6.4.1.14
 
