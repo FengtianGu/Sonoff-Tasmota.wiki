@@ -274,7 +274,7 @@ then
             case "queryFW" :
                 actionsBroker.publishMQTT( "cmnd/" + device_id + "/status", "2")
             case "upgrade" : {
-                actionsBroker.publishMQTT( "cmnd/" + device_id + "/otaurl", "http://sonoff.maddox.co.uk/tasmota/sonoff-DE.bin")
+                actionsBroker.publishMQTT( "cmnd/" + device_id + "/otaurl", "http://sonoff.maddox.co.uk/tasmota/sonoff-DE.bin")  // Replace DE with your country code or use sonoff.bin or other tasmota specialized firmware
                 actionsBroker.publishMQTT( "cmnd/" + device_id + "/upgrade", "1")
             }
         }
