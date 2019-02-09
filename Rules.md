@@ -144,7 +144,7 @@ Which will result in the following output:
 
 #### Trigger
 
-    Comparison options:
+Comparison options:
     "=", ">", "<"
     6.4.1.14 added support for "==", "!=" ">=" and "<=".
 
