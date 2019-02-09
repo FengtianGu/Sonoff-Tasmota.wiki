@@ -157,30 +157,32 @@ Tele-[SensorName]#[ValueName]
 
 Available triggers are:
 
-- ``System#Boot`` occurs once after mqtt is initialized. Due to command execution it cannot be made available earlier
-- ``Mqtt#Connected`` when MQTT is connected
-- ``Mqtt#Disconnected`` when MQTT is disconnected
-- ``Wifi#Connected`` when Wifi is connected (6.1.1c)
-- ``Wifi#Disconnected`` when Wifi is disconnected (6.1.1c)
-- ``Time#Initialized`` once when NTP is initialized and time is in sync
-- ``Time#Initialized>120`` once when NTP is initialized and time is in sync after 02:00 (6.1.0)
-- ``Time#Set`` every hour when NTP makes time in sync
-- ``Time#Minute`` every minute
-- ``Time#Minute=241`` every day once at 04:01 (= 241 minutes after midnight) (6.1.0)
-- ``Time#Minute|5`` every five minutes (6.1.1.6)
-- ``Clock#Timer=3`` when global Timer3 is activated
-- ``Rules#Timer=1`` when countdown RuleTimer1 expires
-- ``Event#Anyname`` when command ``Event Anyname`` is executed
-- ``Power1#State`` when a power output is changed
-- ``Power1#Boot`` occurs after Tasmota starts.
-- ``Button2#State`` when a button input is changed
-- ``Switch1#State`` when a switch input is changed (note SwitchTopic=0 must be set for this to trigger)
-- ``Switch1#Boot`` occurs after Tasmota starts.
-- ``Dimmer#State`` when a the value for Dimmer is changed.
-- ``Dimmer#Boot`` occurs after Tasmota starts.
-- ``Analog#A0div10`` when the A0 input changes by more than 1% it provides a value between 0 and 100
-- ``VARx#State`` when a the value for a Variable is changed.
-- ``MEMx#State`` when a the value for a Persistent Variable is changed.
+Trigger           | Description                                                               | Min. Version
+------------------|---------------------------------------------------------------------------|-------------
+System#Boot       | occurs once after mqtt is initialized. Due to command execution it cannot be made available earlier
+Mqtt#Connected    | when MQTT is connected
+Mqtt#Disconnected | when MQTT is disconnected
+Wifi#Connected    | when Wifi is connected                                                    | 6.1.1c
+Wifi#Disconnected | when Wifi is disconnected                                                 | 6.1.1c
+Time#Initialized  | once when NTP is initialized and time is in sync
+Time#Initialized>120 | once when NTP is initialized and time is in sync after 02:00           | 6.1.0
+Time#Set          | every hour when NTP makes time in sync
+Time#Minute       | every minute
+Time#Minute=241   | every day once at 04:01 (= 241 minutes after midnight)                    | 6.1.0
+Time#Minute|5     | every five minutes                                                        | 6.1.1.6
+Clock#Timer=3     | when global Timer3 is activated
+Rules#Timer=1     | when countdown RuleTimer1 expires
+Event#Anyname     | when command ``Event Anyname | is executed
+Power1#State      | when a power output is changed
+Power1#Boot       | occurs after Tasmota starts.
+Button2#State     | when a button input is changed
+Switch1#State     | when a switch input is changed (note SwitchTopic=0 must be set for this to trigger)
+Switch1#Boot      | occurs after Tasmota starts.
+Dimmer#State      | when a the value for Dimmer is changed.
+Dimmer#Boot       | occurs after Tasmota starts.
+Analog#A0div10    | when the A0 input changes by more than 1% it provides a value between 0 and 100
+VARx#State        | when a the value for a Variable is changed                                | 6.4.1.14
+MEMx#State        | when a the value for a Persistent Variable is changed                     | 6.4.1.14
 
 #### Sensors
 All connected sensors can be a trigger in the form as they are represented in the teleperiod or Status 8 JSON message. The format is:
