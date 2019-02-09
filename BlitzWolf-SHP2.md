@@ -47,7 +47,7 @@ Text item=Current label="Current: [%.3f A]" icon="energy"
 Text item=Factor label="Factor: [%.2f]" icon="energy"
 Text item=Power_Total label="Power Total: [%.3f kWh]" icon="energy"
 Text item=Power_Today label="Power Today: [%.3f kWh]" icon="energy"
-Text item=iPower_Yesterday label="Power Yesterday: [%.3f kWh]" icon="energy"
+Text item=Power_Yesterday label="Power Yesterday: [%.3f kWh]" icon="energy"
 ```
 ### Home Assistant configuration 
 
