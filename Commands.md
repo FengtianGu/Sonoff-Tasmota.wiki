@@ -105,7 +105,7 @@ FanSpeed         | -            | (iFan02 only) Decrement fan speed             
 Interlock        |              | Show current relay interlock mode and group selection(s)                  | 6.4.1.11
 Interlock        | 0 / off      | (default) Set self-locking mode for all relays                            | 6.4.1.11
 Interlock        | 1 / on       | Set interlock mode for selected relays                                    | 6.4.1.11
-Interlock        | g1r1,g1r2 g2r1,g2r2,g2r3 | Create interlock relay groups. Up to four groups can be created. A group can contain up to eight relays. | 6.4.1.11
+Interlock        | g1r1,g1r2 g2r1,g2r2,g2r3 | Create interlock relay groups. Up to four groups, each separated by a space, can be created. A group can contain up to eight relays. | 6.4.1.11
 Interlock        | 1,2 3,4      | e.g., Select relays 1 and 2 and 3 and 4 in two separate interlock groups (_note the space between the two group declarations_)  | 6.4.1.11
 Interlock        | 1,2,3        | e.g., Select relays 1, 2 and 3 in one interlock group                           | 6.4.1.11
 LedPower         |              | Show current led power state as On or Off
