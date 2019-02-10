@@ -79,8 +79,8 @@ Build and OTA flash it to the device using Tasmota. After it reboots configure a
 
 RGB and dimming should work now.
 
-### Disassembling the device
-**This is not recommended. Do it only if you have to or just buy a new one. Device is hard to open and may be damaged. Components inside may have mains charge and electrocute you even if powered off. Do it at your own risk.**
+## Disassembling the device
+**This is not recommended. Do it only if you have to or just buy a new one. The device is hard to open and may be damaged. Components inside may have mains charge and electrocute you even if powered off. Do it at your own risk.**
 
 _One of my devices had a hardware issue - constantly losing WiFi, rebooted when wiggled in power socket, rebooted every few seconds on 1250W load, sometimes just hanged and not responded even to the button. Since it wasn't usable at all I tried to fix it. The reason was broken steel input pole inside(what?? how?? WTF??) that was making weak contact, couldn't fix it reliably._
 
