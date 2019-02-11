@@ -302,6 +302,8 @@ The following examples will explain some use cases.
 
 [19. Rule to change distance to percentage](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#19-rule-to-change-distance-to-percentage)
 
+[20. Rules to distinguish Switch1 and Switch2 without the use of Relay1 and Relay2](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules/_edit#20-rules-to-distinguish-switch1-and-switch2-without-the-use-of-relay1-and-relay2)
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
@@ -1092,6 +1094,51 @@ on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
 
 ------------------------------------------------------------------------------
 
+#### 20. Rules to distinguish Switch1 and Switch2 (without the use of Relay1 and Relay2)
+
+When two (or more) switches are defined as input and you want to distinguish these in the RESULT topic without the use of Relais, then consider the following rules. 
+
+
+```
+- SwitchMode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
+SwitchMode1 1
+
+- SwitchMode2 1 will make Switch2#state to be 1 when ON and 0 when OFF
+SwitchMode2 1
+
+- Publish json with key POWER1 and value %value%
+Rule1 on switch1#state do publish stat/wemos-4/RESULT {"POWER1":"%value%"} endon
+
+- Publish json with key POWER2 and value %value%
+Rule2 on switch2#state do publish stat/wemos-4/RESULT {"POWER2":"%value%"} endon
+
+- Enable Rule1
+Rule1 1
+
+- Enable Rule2
+Rule2 1
+```
+
+Output:
+
+```
+00:05:03 RUL: SWITCH1#STATE performs "publish stat/wemos-4/RESULT {"POWER1":"1"}"
+00:05:03 MQT: stat/wemos-4/RESULT = {"POWER1":"1"}
+00:05:08 RUL: SWITCH2#STATE performs "publish stat/wemos-4/RESULT {"POWER2":"1"}"
+00:05:08 MQT: stat/wemos-4/RESULT = {"POWER2":"1"}
+00:05:08 RUL: SWITCH1#STATE performs "publish stat/wemos-4/RESULT {"POWER1":"0"}"
+00:05:08 MQT: stat/wemos-4/RESULT = {"POWER1":"0"}
+00:05:11 RUL: SWITCH2#STATE performs "publish stat/wemos-4/RESULT {"POWER2":"0"}"
+00:05:11 MQT: stat/wemos-4/RESULT = {"POWER2":"0"}
+00:05:12 RUL: SWITCH1#STATE performs "publish stat/wemos-4/RESULT {"POWER1":"1"}"
+00:05:12 MQT: stat/wemos-4/RESULT = {"POWER1":"1"}
+00:05:16 RUL: SWITCH1#STATE performs "publish stat/wemos-4/RESULT {"POWER1":"0"}"
+00:05:16 MQT: stat/wemos-4/RESULT = {"POWER1":"0"}
+```
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
+------------------------------------------------------------------------------
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
