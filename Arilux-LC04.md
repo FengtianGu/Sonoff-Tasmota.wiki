@@ -48,9 +48,8 @@ on IrReceived#Data=FFA857 do color2 #FFFFFF endon
 
 the activate the rules
 
-`
 
-rule1 1
+`rule1 1
 
 rule2 1
 
