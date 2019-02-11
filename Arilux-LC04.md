@@ -46,7 +46,7 @@ on IrReceived#Data=FFF00F do color2 #280033 endon
 on IrReceived#Data=FFA857 do color2 #FFFFFF endon
 `
 
-the activate the rules
+and then activate the rules
 
 `rule1 1`
 `rule2 1`
