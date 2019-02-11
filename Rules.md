@@ -146,7 +146,7 @@ Which will result in the following output:
 
 Comparison options:
 ```
-"=", ">", "<"
+"=", ">", "<", "|"
 ```
 
 A trigger consists of one of either:
