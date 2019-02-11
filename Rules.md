@@ -147,7 +147,6 @@ Which will result in the following output:
 Comparison options:
 ```
 "=", ">", "<"
-6.4.1.14 added support for "==", "!=" ">=" and "<=".
 ```
 
 A trigger consists of one of either:
