@@ -48,6 +48,7 @@ Some GPIO are preconfigured with the board:
 - GPIO14 - (PWM1) Red color on the LED strip, second pin from the GND
 - GPIO12 - (PWM3) Blue color on the LED strip, third pin from the GND
 
+For instructions to setup the 24 Button Remote visit this Page (https://github.com/arendst/Sonoff-Tasmota/wiki/Arilux-LC04)
 Check this for Board Version 2.3 : [#1867](https://github.com/arendst/Sonoff-Tasmota/issues/1867#issuecomment-364811579)
 
 Due to variants, you can configure:
