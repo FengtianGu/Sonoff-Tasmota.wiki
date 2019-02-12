@@ -13,14 +13,18 @@ Once you have selected the module type as Generic and saved the configuration, r
 
    _a._ Save the configuration. Once the device reboots, use the web GUI Console to run the<br>`Status 8` (sensors) command. This will display the current state of each GPIO.
 
-   _b._ Then, while pressing each button, display Status 8 again. Whichever GPIO changes state from what was shown in step _1a_ is the GPIO tied to the button.
+   _b._ Then, while pressing each button, display `Status 8` again. Whichever GPIO changes state from what was shown in step _1a_ is the GPIO tied to the button.
 
       - If none of the GPIO change state, then configure the "dedicated" GPIO and retry.
 
    _c._ Once you have found which GPIO are connected to each button, change the GPIO setting in the configuration to a `ButtonX`. You may need to determine whether the internal pull-up is used or not. If so, select `ButtonX`_**n**_. _**n**_ indicates no pull-up or normally-closed.
 
-      - If you want to use short-press/long-press ( Control multiple devices from one TASMOTA smart switch), configure the button as a Switch instead.
+      - See [Using a physical pushbutton with single press, double press, and hold](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#16-using-an-external-button-with-single-press---double-press-and-hold) to control multiple devices with one button.
 
-3. Set remaining GPIO to None
+3. Once you have determined which GPIO your device uses, set any remaining GPIO to `None`.
+
+   - Save the configuration.
+
+4. Once the device reboots, your device hardware is configured for use.
 
 
