@@ -44,4 +44,4 @@
 - [WL-SW01_10 WiFi Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
 - [Anoopsyche JH-G01B1](https://github.com/arendst/Sonoff-Tasmota/issues/5066#issuecomment-458741056)
 - [Lonsonho 16A EU Smart Socket with Power Monitor](https://github.com/arendst/Sonoff-Tasmota/wiki/Lonsonho-16A-Smart-Socket)
-- [Supernight dual wifi plug](Supernight dual wifi plug)
+- [Supernight Dual Wifi Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Supernight-dual-wifi-plug)
