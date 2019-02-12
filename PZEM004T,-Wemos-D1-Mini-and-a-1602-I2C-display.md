@@ -27,20 +27,20 @@ To compile (I used Core 2.3.0), edit these files:
 #define USE_CONFIG_OVERRIDE
 ```
 
-## Tasmota config parameter
+## Tasmota Parameter Configuration
 
-Set module as GENERIC (18), then GPIOs as in the image below:
-
+- set module as GENERIC (18), then GPIOs as in the image below:
 <img src="https://user-images.githubusercontent.com/21192010/51801083-671dd780-2239-11e9-885d-ac338d739441.png" height="400" />
 
-- use the "**I2CScan**" command to detect your device address, then set it with: "**DeviceAddress XXX**" (where XXX is the decimal converted address found)
-- set "**TelePeriod 10**" to have the display refresh every 10 seconds (you can't go under this value...)
-- set "**DisplayModel 1**", and "**DisplayMode 0**"
-- finally, add a Rule to display values (I choose these ones):
+- use **`I2CScan`** to detect your device address
+- use **`DeviceAddress XXX`** (where XXX is the decimal converted address found) to set the I2C address
+- set **`TelePeriod 10`** to have the display refresh every 10 seconds (you can't go under this value)
+- set **`DisplayModel 1`**, and **`DisplayMode 0`**
+- finally, add a Rule to display values (I choose these):
 ```
 Rule1 ON Tele-ENERGY#Power DO DisplayText [z] [x1y0]%value%W ENDON ON Tele-ENERGY#Today DO DisplayText [x8y0]%value%Wh ENDON ON Tele-ENERGY#Voltage DO DisplayText [x1y1]%value%V ENDON ON Tele-ENERGY#Current DO DisplayText [x8y1]%value%A ENDON
 ```
-- remember to enable the rule, with "**Rule1 1**"
+- remember to enable the rule, with **`Rule1 1`**
 
 ## Images and Wiring diagram
 
