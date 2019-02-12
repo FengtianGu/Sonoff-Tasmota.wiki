@@ -1,0 +1,52 @@
+**Geekcreit "Sonoff" 2 Channel Relay**
+
+* Bare PCB version: https://www.aliexpress.com/item/Sonoff-2CH-AC85-250V-Wireless-Switch-Timer-Smart-Wifi-Switch-Universal-Automation-Module-Remote-Control-for/32948157608.html
+* Version with enclosure: https://www.banggood.com/Geekcreit-2-Channel-AC-85V-250V-APP-Remote-Control-WIFI-Wireless-Switch-Socket-For-Smart-Home-p-1114958.htm
+
+The Geekcreit/"Sonoff" 2CH is based on the ESP8285 via the Itead PSF-B04.
+
+More info here:
+https://github.com/arendst/Sonoff-Tasmota/issues/1970
+
+<img alt="Geekcreit/"Sonoff" 2CH" src="https://user-images.githubusercontent.com/5823294/52639743-dc8dd700-2ecc-11e9-974c-a5b3e64ef543.png" width="50%"/>
+
+## Serial Connection
+
+### Geekcreit/"Sonoff" 2CH
+
+Please see the [Hardware Preparation](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation) page for general instructions.
+
+As always, you need to access the serial interface. The **four serial pins** (3V3, Rx, Tx, GND) can be seen in the picture.
+Unless you have a very steady hand soldering will be required for the TX and RX on the ESP chip.
+
+Programming the Geekcreit/"Sonoff" 2CH is easy.
+The bottom left on-board-button is connected to GPIO0 and as with all ESP8266/ESP8285 modules pulling GPIO0 to GND is needed to put the chip in programming mode. You need to hold this button when booting the device for flashing.
+
+## Module parameters
+
+### Type
+
+<img alt="Geekcreit/"Sonoff" 2CH parameters" src="https://user-images.githubusercontent.com/5823294/52594844-6a71af80-2e44-11e9-86fc-3d5fe045b6c9.png" width="30%" align="right" />
+
+Module Type => Generic (18)
+
+Restart the module.
+
+### GPIO9 & GPIO10
+
+<img alt="Geekcreit/"Sonoff" 2CH SetOption51" src="https://github.com/Gtis69/arendst.github.io/blob/master/media/Sonoff_DIY_4CH_Option51.jpg" width="50%" />
+
+To use GPIO9 and GPIO10 of the ESP8285, open the console and enter => "SetOption51 on".
+
+Restart the module.
+
+### Assign inputs and outputs
+
+* GPIO 1 => Button 1 (17)
+* GPIO 9 => Button 2 (18)
+* GPIO 10 => Button 3 (19)
+* GPIO 14 => Button 4 (20)
+* GPIO 12 => relay 1 (21)
+* GPIO 5 => relay 2 (22)
+* GPIO 13 => LED 1 (52)
+
