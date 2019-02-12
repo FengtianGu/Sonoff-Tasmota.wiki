@@ -6,7 +6,7 @@
 - Resistor 1kOhm (optional - see alternate wiring)
 - [Enclosure](https://www.itead.cc/smart-home/sonoff-ip66.html)
 - Power cable
-- 5V Buck converter power supply (search for "700ma 3.5w 5v" on usual stores...)
+- 5V buck converter power supply (search for "700ma 3.5w 5v" on usual stores...)
 - I2C 1602 LCD Display (I had issues with green one, i2c address 0x3F, while no problems with blue ones, address 0x27)
 - Mammuth Clamps
 
