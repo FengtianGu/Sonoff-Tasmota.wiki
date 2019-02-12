@@ -30,6 +30,7 @@ To compile (I used Core 2.3.0), edit these files:
 ## Tasmota Parameter Configuration
 
 - set module as GENERIC (18), then GPIOs as in the image below:
+<img src="https://user-images.githubusercontent.com/34340210/52659176-bcf5af00-2eca-11e9-9575-99e2c95fef74.png" height="400" />
 <img src="https://user-images.githubusercontent.com/21192010/51801083-671dd780-2239-11e9-885d-ac338d739441.png" height="400" />
 
 - use **`I2CScan`** to detect your device address
