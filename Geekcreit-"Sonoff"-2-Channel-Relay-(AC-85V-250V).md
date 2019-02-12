@@ -9,7 +9,7 @@ It is very similar to 4CH DIY, so this wiki page is based on [the page](https://
 More info here:
 https://github.com/arendst/Sonoff-Tasmota/issues/1970
 
-![Geekcreit/"Sonoff" 2CH](https://user-images.githubusercontent.com/5823294/52639743-dc8dd700-2ecc-11e9-974c-a5b3e64ef543.png)
+![Geekcreit/"Sonoff" 2CH](https://user-images.githubusercontent.com/5823294/52651590-5b423e80-2ee4-11e9-91d2-9cc4e8535c7d.png)
 
 ## Serial Connection
 
