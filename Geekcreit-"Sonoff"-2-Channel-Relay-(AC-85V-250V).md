@@ -25,15 +25,7 @@ The bottom left on-board-button is connected to GPIO0 and as with all ESP8266/ES
 
 ## Module parameters
 
-### Type
-
-![Geekcreit/"Sonoff" 2CH parameters](https://user-images.githubusercontent.com/5823294/52594844-6a71af80-2e44-11e9-86fc-3d5fe045b6c9.png)
-
-Module Type => Generic (18)
-
-Restart the module.
-
-### GPIO9 & GPIO10
+### Enable GPIO9 & GPIO10
 
 ![Geekcreit/"Sonoff" 2CH SetOption51](https://github.com/Gtis69/arendst.github.io/blob/master/media/Sonoff_DIY_4CH_Option51.jpg)
 
@@ -43,6 +35,10 @@ Restart the module.
 
 ### Assign inputs and outputs
 
+![Geekcreit/"Sonoff" 2CH parameters](https://user-images.githubusercontent.com/5823294/52594844-6a71af80-2e44-11e9-86fc-3d5fe045b6c9.png)
+
+Module Type => Generic (18)
+
 * GPIO 1 => Button 1 (17)
 * GPIO 9 => Button 2 (18)
 * GPIO 10 => Button 3 (19)
@@ -51,3 +47,4 @@ Restart the module.
 * GPIO 5 => relay 2 (22)
 * GPIO 13 => LED 1 (52)
 
+Restart the module.
