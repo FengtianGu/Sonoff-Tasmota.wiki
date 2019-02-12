@@ -26,7 +26,7 @@ The bottom left on-board-button is connected to GPIO0 and as with all ESP8266/ES
 
 ### Type
 
-<img alt="Geekcreit/"Sonoff" 2CH parameters" src="https://user-images.githubusercontent.com/5823294/52594844-6a71af80-2e44-11e9-86fc-3d5fe045b6c9.png" width="30%" align="right" />
+![Geekcreit/"Sonoff" 2CH parameters](https://user-images.githubusercontent.com/5823294/52594844-6a71af80-2e44-11e9-86fc-3d5fe045b6c9.png)
 
 Module Type => Generic (18)
 
@@ -34,7 +34,7 @@ Restart the module.
 
 ### GPIO9 & GPIO10
 
-<img alt="Geekcreit/"Sonoff" 2CH SetOption51" src="https://github.com/Gtis69/arendst.github.io/blob/master/media/Sonoff_DIY_4CH_Option51.jpg" width="50%" />
+![Geekcreit/"Sonoff" 2CH SetOption51](https://github.com/Gtis69/arendst.github.io/blob/master/media/Sonoff_DIY_4CH_Option51.jpg)
 
 To use GPIO9 and GPIO10 of the ESP8285, open the console and enter => "SetOption51 on".
 
