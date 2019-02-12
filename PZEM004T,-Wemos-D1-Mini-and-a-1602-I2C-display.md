@@ -50,7 +50,7 @@ Rule1 ON Tele-ENERGY#Power DO DisplayText [z] [x1y0]%value%W ENDON ON Tele-ENERG
 
 How it looks, from web GUI:
 
-<img src="https://user-images.githubusercontent.com/21192010/51801658-2924b180-2241-11e9-8bc0-b456ac3c234f.png" height="400" /><br><br>
+<img src="https://user-images.githubusercontent.com/34340210/52659455-4c9b5d80-2ecb-11e9-9897-b0bb6353cee4.png" height="400" /><br><br>
 
 How it looks, from enclosure:
 
