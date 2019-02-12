@@ -17,7 +17,7 @@ Once you have selected the module type as Generic and saved the configuration, r
 
       - If none of the GPIO change state, then configure the "dedicated" GPIO and retry.
 
-   _c._ Once you have found which GPIO are connected to each button, change the GPIO setting in the configuration to a `ButtonX`. You may need to determine whether the internal pull-up is used or not - `ButtonX_n_` for _**n**_o pull-up or _**n**_ormally-closed).
+   _c._ Once you have found which GPIO are connected to each button, change the GPIO setting in the configuration to a `ButtonX`. You may need to determine whether the internal pull-up is used or not - `ButtonX`_**n**_ for _**n**_o pull-up or _**n**_ormally-closed).
 
       - If you want to use short-press/long-press ( Control multiple devices from one TASMOTA smart switch), configure the button as a Switch instead.
 
