@@ -11,7 +11,7 @@ Once you have selected the module type as Generic and saved the configuration, r
 
 2. Now, set every remaining GPIO (excluding, once again, remaining "dedicated" like Tx/Rx & GPIO0/GPIO2, etc.) to `Switch`es.
 
-   _a._ Save the configuration. Once the device reboots, use the web GUI Console to run the `Status 8` (sensors) command. This will display the current state of each GPIO.
+   _a._ Save the configuration. Once the device reboots, use the web GUI Console to run the<br>`Status 8` (sensors) command. This will display the current state of each GPIO.
 
    _b._ Then, while pressing each button, display Status 8 again. Whichever GPIO changes state from what was shown in step _1a_ is the GPIO tied to the button.
 
