@@ -43,6 +43,7 @@
 **Devices - Additional Info**
 - [**Sonoff 4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
 - [**Sonoff 4CH DIY**](Sonoff-4CH-DIY)
+- [**Geekcreit / Sonoff 2CH**](Geekcreit-"Sonoff"-2-Channel-Relay-(AC-85V-250V))
 - [**Sonoff B1 / B1 R2**](Sonoff-B1-and-B1-R2)
 - [**Sonoff Basic**](Sonoff-Basic)
     - [**BME280**](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
