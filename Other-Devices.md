@@ -45,3 +45,4 @@
 - [Anoopsyche JH-G01B1](https://github.com/arendst/Sonoff-Tasmota/issues/5066#issuecomment-458741056)
 - [Lonsonho 16A EU Smart Socket with Power Monitor](https://github.com/arendst/Sonoff-Tasmota/wiki/Lonsonho-16A-Smart-Socket)
 - [Supernight Dual Wifi Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Supernight-dual-wifi-plug)
+- [TMRLife Plug or Home Awesome Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Awesome-Breathing-Light-Smart-Plug-Mini-TMRLIFE-%5B2-PACK%5D-WiFi-Smart-Plug)
