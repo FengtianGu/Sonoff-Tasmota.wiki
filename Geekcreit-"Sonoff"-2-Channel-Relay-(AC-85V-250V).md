@@ -8,7 +8,7 @@ The Geekcreit/"Sonoff" 2CH is based on the ESP8285 via the Itead PSF-B04.
 More info here:
 https://github.com/arendst/Sonoff-Tasmota/issues/1970
 
-<img alt="Geekcreit/"Sonoff" 2CH" src="https://user-images.githubusercontent.com/5823294/52639743-dc8dd700-2ecc-11e9-974c-a5b3e64ef543.png" width="50%"/>
+![Geekcreit/"Sonoff" 2CH](https://user-images.githubusercontent.com/5823294/52639743-dc8dd700-2ecc-11e9-974c-a5b3e64ef543.png)
 
 ## Serial Connection
 
