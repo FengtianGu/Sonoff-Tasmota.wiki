@@ -43,6 +43,6 @@
 - [4CH-Wifi-Socket-with-USB-Charger-(TYWE2S)](https://github.com/arendst/Sonoff-Tasmota/wiki/4CH-Wifi-Socket-with-USB-Charger-(TYWE2S))
 - [WL-SW01_10 WiFi Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
 - [Anoopsyche JH-G01B1](https://github.com/arendst/Sonoff-Tasmota/issues/5066#issuecomment-458741056)
-- [Lonsonho 16A EU Smart Socket with Power Monitor](https://github.com/arendst/Sonoff-Tasmota/wiki/Lonsonho-16A-Smart-Socket)
+- [Lonsonho 16A EU Smart Socket with Power Monitor](https://github.com/arendst/Sonoff-Tasmota/wiki/RGB-Smart-Plug-16A)
 - [Supernight Dual Wifi Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Supernight-dual-wifi-plug)
 - [TMRLife Plug or Home Awesome Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Awesome-Breathing-Light-Smart-Plug-Mini-TMRLIFE-%5B2-PACK%5D-WiFi-Smart-Plug)
