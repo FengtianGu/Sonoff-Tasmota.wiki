@@ -5,7 +5,7 @@ Once you have selected the module type as Generic and saved the configuration, r
 
    _a._ Save the configuration. Once the device reboots, use web GUI toggle buttons to find which of the virtual GUI buttons assigned to GPIO actually control relays and LEDs on the device.
 
-      If you are unable to control some of the relays or LEDs on the device, they may be attached to the "dedicated" GPIO. Set those GPIO to an unused RelayX and repeat step 1a.
+      - If you are unable to control some of the relays or LEDs on the device, they may be attached to the "dedicated" GPIO. Set those GPIO to an unused RelayX and repeat step 1a.
 
    _b._ Once you have found which GPIO control which relays and LEDs, set these "active" GPIO to associate them with the corresponding RelayX or LEDX. Proper operation may dictate the use regular or inverted (RelayXi/LEDXi) settings.
 
