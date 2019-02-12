@@ -58,8 +58,8 @@ How it looks, from closed box (set contrast using the little trimmer/pot on back
 
 Mains IN, mains OUT, all sealed:
 
-<img src="https://user-images.githubusercontent.com/21192010/51847837-c99bd400-231c-11e9-9b7b-2d68bd177b21.png" height="400" />
-<br><br>
+<img src="https://user-images.githubusercontent.com/21192010/51847837-c99bd400-231c-11e9-9b7b-2d68bd177b21.png" height="400" /><br><br>
+
 **Wiring Diagram:**
 * Check images below for more information about the 1Kohm resistor needed to reduce voltage from 5V to 3V3 for the PZEM-04T serial connection.
 * **ALTERNATIVE**: No modification required on the PZEM-04T. Rather than using the 3.3V output from the Wemos D1 Mini to power the PZEM-04T, use the same 5V buck converter output (also used to supply power to the display and the Wemos D1 Mini) to power the PZEM-04T. This eliminates the need for the resistor and the need to modify the PZEM-04T at all.
