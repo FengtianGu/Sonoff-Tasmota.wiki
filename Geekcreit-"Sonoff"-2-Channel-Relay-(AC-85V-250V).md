@@ -35,6 +35,8 @@ Restart the module.
 
 ### Assign inputs and outputs
 
+**Note: ** The third button on this device is not connected to a GPIO. Instead it is used to cycle through some relay modes that are supported by the two external ICs. Only one of these modes works with Tasmota, so it is necessary to continue to press this button 3 until the relays can be controlled from the toggle buttons in the Tasmota web UI.
+
 ![Geekcreit/"Sonoff" 2CH parameters](https://user-images.githubusercontent.com/5823294/52594844-6a71af80-2e44-11e9-86fc-3d5fe045b6c9.png)
 
 Module Type => Generic (18)
