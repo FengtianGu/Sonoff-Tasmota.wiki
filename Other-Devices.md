@@ -46,3 +46,4 @@
 - [Lonsonho 16A EU Smart Socket with Power Monitor](https://github.com/arendst/Sonoff-Tasmota/wiki/RGB-Smart-Plug-16A)
 - [Supernight Dual Wifi Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Supernight-dual-wifi-plug)
 - [TMRLife Plug or Home Awesome Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Awesome-Breathing-Light-Smart-Plug-Mini-TMRLIFE-%5B2-PACK%5D-WiFi-Smart-Plug)
+- [Kohree VHP560 Smart Light Compatible, RGBCW Wi-Fi LED Bulb A19](https://github.com/arendst/Sonoff-Tasmota/wiki/Kohree-VHP560-Smart-Light-Compatible,-RGBCW-Wi-Fi-LED-Bulb-A19)
