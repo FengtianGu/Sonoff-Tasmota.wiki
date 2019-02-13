@@ -62,15 +62,15 @@ BASE          | Module number of a hard-coded device to be used when device spec
 The GPIO functionality numbers are the same is shown by command ``GPIOs``. In addition code 255 is added to select a GPIO as user configurable via the GUI Configure Module menu.
 ### GPIO order
 
-|GPIO#|00|01|02|03|04|05|09|10|12|13|14|15|16|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|"GPIO":[|17,|243,|29,|244,|7,|201,|255,|255,|138,|255,|139,|255,|255]|
+|00|01|02|03|04|05|09|10|12|13|14|15|16|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|[17,|243,|29,|244,|7,|201,|255,|255,|138,|255,|139,|255,|255]|
 
 ### GPIO assignments
 
 
-|#|Function|#|Function|#|Function|#|Function|#|Function|
-|:---:|:---|:---:|:---|:---:|:---|:---:|:---|:---:|:---|
+|#|Function|#|Function|#|Function|#|Function|
+|:---:|:---|:---:|:---|:---:|:---|:---:|:---|
 |0|None|
 |17|Button1|18|Button2|19|Button3|20|Button4|
 |90|Button1n|91|Button2n|92|Button3n|93|Button4n|
@@ -84,21 +84,27 @@ The GPIO functionality numbers are the same is shown by command ``GPIOs``. In ad
 |33|Relay5i|34|Relay6i|35|Relay7i|36|Relay8i|
 |52|Led1|53|Led2|54|Led3|55|Led4|
 |56|Led1i|57|Led2i|58|Led3i|59|Led4i|
-|37|PWM1|38|PWM2|39|PWM3|40|PWM4|41|PWM5|
-|46|PWM1i|47|PWM2i|48|PWM3i|49|PWM4i|50|PWM5i|
+|37|PWM1|38|PWM2|39|PWM3|40|PWM4|
+|41|PWM5|46|PWM1i|47|PWM2i|48|PWM3i|
+|49|PWM4i|50|PWM5i|
 |42|Counter1|43|Counter2|44|Counter3|45|Counter4|
 |94|Counter1n|95|Counter2n|96|Counter3n|97|Counter4n|
+
+|#|Function|#|Function|
+|:---:|:---|:---:|:---|
+|7|WS2812|
 |5|I2C SCL|6|I2C SDA|
 |1|DHT11|2|AM2301|3|SI7021|4|DS18x20|
-|7|WS2812|
-|8|IRsend|51|IRrecv||105|RFSend|106|RFrecv|
+|8|IRsend|51|IRrecv|
+|105|RFSend|106|RFrecv|
 |73|SR04 Tri|74|SR04 Ech|
 |102|HX711 SCK|103|HX711 DAT|
 |71|SerBr Tx|72|SerBr Rx|
 |60|MHZ Tx|61|MHZ Rx|
 |64|SAir Tx|65|SAir Rx|
 |101|SDS0X1 Tx|70|SDS0X1 Rx|
-|62|PZEM0XX Tx|63|PZEM004 Rx|98|PZEM016 Rx|99|PZEM017 Rx|
+|62|PZEM0XX Tx|63|PZEM004 Rx|
+|98|PZEM016 Rx|99|PZEM017 Rx|
 |69|PMS5003|
 |104|TX20|
 |107|Tuya Tx|108|Tuya Rx|
