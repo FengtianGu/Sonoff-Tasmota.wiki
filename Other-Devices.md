@@ -18,6 +18,7 @@
 - [SM-PW701E Socket Board: TYWE3S](TYWE3S)
 - [WK30 (Tuya TYWE3S)](wk30)
 - [Hompie-SWS1-(Tuya-TYWE3S)](Hompie-SWS1-(Tuya-TYWE3S))
+- [https://github.com/arendst/Sonoff-Tasmota/wiki/Hyleton-313-Smart-Plug](Hyleton 313 Smart Plug)
 - [LA-WF3 Wifi Plug (TYWE2S) - Costco ](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
 - [Tuya (No-Name) Smart Plug with ESP8266MOD and ESP-12F chips](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-Models-ESP8266MOD-by-AI-THINKER-and-ESP-12F-by-TUYA-LN-0026)
 - [WiOn 50055 Indoor Wi-Fi Switch With USB](https://wionproducts.com/product/wion-indoor-wi-fi-switch-usb/) (support for relay and switch only - no power monitoring yet. See status [here](https://github.com/arendst/Sonoff-Tasmota/issues/82).)
