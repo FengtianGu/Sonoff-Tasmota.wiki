@@ -110,7 +110,6 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |102|HX711 SCK|103|HX711 DAT|
 |104|TX20|
 |107|Tuya Tx|108|Tuya Rx|
-|102|HX711 SCK|103|HX711 DAT|
 |130|HLWBL SEL|131|HLWBL SELi|132|HLWBL CF1|
 |133|HLW8012 CF|134|BL0937 CF|
 |135|MCP39F5 Tx|136|MCP39F5 Rx|137|MCP39F5 Rst|
@@ -119,7 +118,7 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |145|CSE7766 Tx|146|CSE7766 Rx|
 |147|ALux IrRcv|
 
-## FLAG functionality
+## FLAG
 The FLAG value is an 8-bit mask where each bit controls a features. Add FLAG values to set multiple bits.
 
 FLAG | Mask     | Feature description
@@ -133,7 +132,7 @@ FLAG | Mask     | Feature description
   64 | x1xxxxxx | Not used
  128 | 1xxxxxxx | Not used
 
-## BASE functionality
+## BASE
 The following table lists hard-coded device specific functionality. Notice that not all device modules need special handling.
 
 BASE | Module         | Description
