@@ -144,9 +144,14 @@ Which will result in the following output:
 
 #### Trigger
 
-Comparison options:
+Comparison operators:
 ```
 "=", ">", "<", "|"
+"==", ">=", "<=", "!=" (6.4.1.14)
+
+"=" operator is used for string comparison
+"==" operator is used for numerical comparison
+"|" operator is used for modulo remainder = 0 (i.e., exact division)
 ```
 
 A trigger consists of one of either:
