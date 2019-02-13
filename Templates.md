@@ -13,7 +13,7 @@ Go to **Configuration - Configure Other**
 ![How to get to template config](https://i.postimg.cc/TP4XKFZ0/templat-step1.png)
 
 When there:
-1. Paste your template into the Template box
+1. Paste your template into the Template field
 2. Make sure you **check Activate**
 3. Click on **Save**. 
 
