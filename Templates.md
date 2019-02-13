@@ -89,9 +89,10 @@ The GPIO functionality numbers are the same is shown by command ``GPIOs``. In ad
 |49|PWM4i|50|PWM5i|
 |42|Counter1|43|Counter2|44|Counter3|45|Counter4|
 |94|Counter1n|95|Counter2n|96|Counter3n|97|Counter4n|
+|150|Rotary1a|151|Rotary1b|152|Rotary2a|153|Rotary2b|
 
-|#|Function|#|Function|
-|:---:|:---|:---:|:---|
+|#|Function|#|Function|#|Function|
+|:---:|:---|:---:|:---|:---:|:---|
 |7|WS2812|
 |5|I2C SCL|6|I2C SDA|
 |1|DHT11|2|AM2301|3|SI7021|4|DS18x20|
@@ -106,8 +107,17 @@ The GPIO functionality numbers are the same is shown by command ``GPIOs``. In ad
 |62|PZEM0XX Tx|63|PZEM004 Rx|
 |98|PZEM016 Rx|99|PZEM017 Rx|
 |69|PMS5003|
+|102|HX711 SCK|103|HX711 DAT|
 |104|TX20|
 |107|Tuya Tx|108|Tuya Rx|
+|102|HX711 SCK|103|HX711 DAT|
+|130|HLWBL SEL|131|HLWBL SELi|132|HLWBL CF1|
+|133|HLW8012 CF|134|BL0937 CF|
+|135|MCP39F5 Tx|136|MCP39F5 Rx|137|MCP39F5 Rst|
+|140|SM16716 CLK|141|SM16716 DAT|142|SM16716 PWR|
+|143|MY92x1 DI|144|MY92x1 DCKI|
+|145|CSE7766 Tx|146|CSE7766 Rx|
+|147|ALux IrRcv|
 
 ## FLAG functionality
 The FLAG value is an 8-bit mask where each bit controls a features. Add FLAG values to set multiple bits.
