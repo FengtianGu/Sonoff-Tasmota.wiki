@@ -48,6 +48,7 @@
 - [KingArt N1](https://github.com/arendst/Sonoff-Tasmota/wiki/KingArt)
 
 ### Lights/LED Controllers
+- [SP108E LED strip controller](https://github.com/arendst/Sonoff-Tasmota/wiki/SP108E-LED-strip-controller)
 - [WS03 LED Controller](https://github.com/arendst/Sonoff-Tasmota/wiki/WS03-(WS01-WS05)-LED-Controller)
 - [Luminea-ZX-2844-675](https://github.com/arendst/Sonoff-Tasmota/wiki/Luminea-ZX-2844-675-(RGBW-LED-Controller))
 - [Mirabella Genio Smart Bulb](Mirabella-Genio-Bulb)
