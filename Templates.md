@@ -58,20 +58,20 @@ GPIO          | Up to 13 decimal numbers from 0 to 255 representing GPIO0 to GPI
 FLAG          | 8 bit mask flag register
 BASE          | Module number of a hard-coded device to be used when device specific functionality is needed
 
-## GPIO functionality
-The GPIO functionality numbers are the same is shown by command ``GPIOs``. In addition code 255 is added to select a GPIO as user configurable via the GUI Configure Module menu.
+## GPIO
+
 ### GPIO order
 
 |00|01|02|03|04|05|09|10|12|13|14|15|16|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |[17,|243,|29,|244,|7,|201,|255,|255,|138,|255,|139,|255,|255]|
 
-### GPIO assignments
-
+### GPIO functionality
+The GPIO functionality numbers are the same as shown by command ``GPIOs``. In addition code 255 is added to select a GPIO as user configurable via the GUI Configure Module menu.
 
 |#|Function|#|Function|#|Function|#|Function|
 |:---:|:---|:---:|:---|:---:|:---|:---:|:---|
-|0|None|
+|0|None|255|User define|
 |17|Button1|18|Button2|19|Button3|20|Button4|
 |90|Button1n|91|Button2n|92|Button3n|93|Button4n|
 |9|Switch1|10|Switch2|11|Switch3|12|Switch4|
