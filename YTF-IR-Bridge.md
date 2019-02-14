@@ -1,7 +1,7 @@
 * YTF: https://www.amazon.com/gp/product/B07H46LJZK
 * Tuya: https://www.aliexpress.com/item/a/32951202513.html
 
-Since release [6.4.1.8](https://github.com/arendst/Sonoff-Tasmota/commit/c5f68235700b4447198a9508b709c3e254676114#diff-ddfd77b547e11c4b59fa0d20fddd7f94R1679) this device has been added as `Module 62`.
+***Supported since version [6.4.1.8](https://github.com/arendst/Sonoff-Tasmota/commit/c5f68235700b4447198a9508b709c3e254676114#diff-ddfd77b547e11c4b59fa0d20fddd7f94R1679) as YTF IR Bridge (62)***
 
 ## Flashing
 This device is flashable with [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) OTA flasher.
