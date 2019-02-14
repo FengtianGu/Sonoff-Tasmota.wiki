@@ -3,9 +3,9 @@ https://www.amazon.de/gp/product/B0777BWS1P
 There are three clones -- use the device type Teckin:
 
 *    Gosund SP1 (Version 2.3)
-     * To configure use module Gosund SP1 v23 (55) or `Module 55`
+     * To configure select Gosund SP1 v23 (55) or console command `Module 55`
 *    Gosund SP1 (Version 2.4)
-     * To configure use module Gosund SP1 v23 (55) or `Module 55`
+     * To configure select Gosund SP1 v23 (55) or console command `Module 55`
 *    BlitzWolf SHP2 (Version 2.3)
 
 For more pictures see: https://www.bastelbunker.de/gosund-sp1-mit-tasmota/
