@@ -56,3 +56,5 @@
 - [Mirabella Genio Smart Bulb](Mirabella-Genio-Bulb)
 - [Kohree VHP560 Smart Light Compatible, RGBCW Wi-Fi LED Bulb A19](https://github.com/arendst/Sonoff-Tasmota/wiki/Kohree-VHP560-Smart-Light-Compatible,-RGBCW-Wi-Fi-LED-Bulb-A19)
 
+### Out of production devices
+- [ITead Motor Clockwise/ Anticlockwise Running WiFi Wireless Switch](others)
