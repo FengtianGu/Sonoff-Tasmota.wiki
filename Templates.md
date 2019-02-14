@@ -119,10 +119,11 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |147|ALux IrRcv|
 
 ## FLAG
-The FLAG value is an 8-bit mask where each bit controls a features. Add FLAG values to set multiple bits.
+The FLAG value is an 8-bit mask where each bit controls a feature. Add FLAG values to set multiple bits.
 
 FLAG | Mask     | Feature description
 -----|----------|------------------------------
+   0 | xxxxxxxx | No features
    1 | xxxxxxx1 | Allowing to use Analog0 (ADC0) as input if define USE_ADC_VCC in ``my_user_config.h`` is disabled
    2 | xxxxxx1x | Enable GUI pull-up control message
    4 | xxxxx1xx | Not used
@@ -133,7 +134,7 @@ FLAG | Mask     | Feature description
  128 | 1xxxxxxx | Not used
 
 ## BASE
-BASE is the starting module for the custom template. If your device is similar to the existing module it is best to use that as a starting point. When you're not sure which BASE template is the best for your device your best option is Generic module (18).
+BASE is the starting module for the custom template. If your device is similar to the existing module it is best to use that as a starting point. When you're not sure which BASE template is suitable for your device use Generic module (18).
 
 ***example***
 
