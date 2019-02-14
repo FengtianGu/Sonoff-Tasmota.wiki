@@ -1,6 +1,8 @@
 # OBI Socket 2
 
-Another cheap socket from the German Hardware Store, based on ESP-WROOM-02 with 2MB Flash. Smaller form factor as the first OBI Socket. You can use it with the "Generic Module" module mode of Tasmota (see the pictures below).
+***Supported since version [6.4.1.8](https://github.com/arendst/Sonoff-Tasmota/issues/4829) as OBI Socket 2 (61)***
+
+Another cheap socket from the German Hardware Store, based on ESP-WROOM-02 with 2MB Flash. Smaller form factor as the first OBI Socket. 
 
 ![OBI Socket 2](https://user-images.githubusercontent.com/43306023/49151752-207f3000-f311-11e8-9ad9-d21021e385e3.jpg)
 
@@ -13,9 +15,7 @@ Another way to flash is soldering 4 wires to the bottom side of the PCB as descr
 
 ***
 
-Note: Sonoff-Tasmota v6.4.1 doesn't fully support this socket yet. See https://github.com/arendst/Sonoff-Tasmota/issues/4829 for details. 
-
-If you want the green wifi led to work, please use latest development version. You can either use "Obi Socket 2 Type (61)" (with default behaviour "wifi led = off" when connected) or use "Generic (18)" for manually override. See https://github.com/arendst/Sonoff-Tasmota/issues/4567 for details.
+If you want the green wifi led to work, please use version 6.4.1.8+. You can either use "Obi Socket 2 Type (61)" (with default behaviour "wifi led = off" when connected) or use "Generic (18)" for manually override. See https://github.com/arendst/Sonoff-Tasmota/issues/4567 for details.
 
 ## PCB serial pinouts
 ![PCB](https://user-images.githubusercontent.com/43306023/49151886-7e137c80-f311-11e8-99d6-c51c55699d9d.JPG)
