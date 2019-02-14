@@ -4,7 +4,7 @@ These are intended to be an easy way for users to create and share configuration
 
 To provide easy processing by Sonoff-Tasmota, a user template is written as a JSON text and could look like this:
 
-`{"NAME":"UserModule1","GPIO":[17,243,29,244,7,201,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
+`{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
 
 ## Template configuration with WebUI
 
@@ -34,7 +34,7 @@ Template |          | Show current user template
 Template | 0        | Copy active module template to user template
 Template | 1..69    | Copy hard-coded module template to user template
 
-``Template {"NAME":"UserModule1","GPIO":[17,243,29,244,7,201,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}``  store a complete template based on the Generic module
+``Template {"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}``  store a complete template based on the Generic module
 
 ``Template {"NAME":"AnotherModuleName"}``  update the name of a stored template
 
@@ -47,7 +47,7 @@ After setting a template in command line it is necessary to issue `Module 0` com
 ## Explanation of template properties
 Let's look again at our example template 
 
-`{"NAME":"UserModule1","GPIO":[17,243,29,244,7,201,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
+`{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
 
 The four properties with UPPERCASE property names have the following functionality:
 
@@ -64,10 +64,13 @@ BASE          | Module number of a hard-coded device to be used when device spec
 
 |00|01|02|03|04|05|09|10|12|13|14|15|16|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|[17,|243,|29,|244,|7,|201,|255,|255,|138,|255,|139,|255,|255]|
+|[17,|148,|29,|149,|7,|255,|255,|255,|138,|255,|139,|255,|255]|
 
 ### GPIO functionality
 The GPIO functionality numbers are the same as shown by command ``GPIOs``. In addition code 255 is added to select a GPIO as user configurable via the GUI Configure Module menu.
+
+***example***
+In our example GPIO00 has the number `17` which corresponds to Button1 according to the following table. If you change that to `9` in your template it would then become a Switch1.
 
 |#|Function|#|Function|#|Function|#|Function|
 |:---:|:---|:---:|:---|:---:|:---|:---:|:---|
@@ -80,7 +83,7 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |86|Switch5n|87|Switch6n|88|Switch7n|89|Switch8n|
 |21|Relay1|22|Relay2|23|Relay3|24|Relay4|
 |25|Relay5|26|Relay6|27|Relay7|28|Relay8|
-|82|Relay1i|30|Relay2i|31|Relay3i|32|Relay4i|
+|29|Relay1i|30|Relay2i|31|Relay3i|32|Relay4i|
 |33|Relay5i|34|Relay6i|35|Relay7i|36|Relay8i|
 |52|Led1|53|Led2|54|Led3|55|Led4|
 |56|Led1i|57|Led2i|58|Led3i|59|Led4i|
@@ -93,13 +96,12 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 
 |#|Function|#|Function|#|Function|
 |:---:|:---|:---:|:---|:---:|:---|
-|7|WS2812|
-|5|I2C SCL|6|I2C SDA|
+|138|Serial Tx|139|Serial Rx|
 |1|DHT11|2|AM2301|3|SI7021|4|DS18x20|
+|5|I2C SCL|6|I2C SDA|
+|7|WS2812|
 |8|IRsend|51|IRrecv|
-|105|RFSend|106|RFrecv|
 |73|SR04 Tri|74|SR04 Ech|
-|102|HX711 SCK|103|HX711 DAT|
 |71|SerBr Tx|72|SerBr Rx|
 |60|MHZ Tx|61|MHZ Rx|
 |64|SAir Tx|65|SAir Rx|
@@ -109,10 +111,17 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |69|PMS5003|
 |102|HX711 SCK|103|HX711 DAT|
 |104|TX20|
+|105|RFSend|106|RFrecv|
 |107|Tuya Tx|108|Tuya Rx|
+|109|MGC3130 Xfr|110|MGC3130 Rst|
+|111|SSPI MISO|112|SSPI MOSI|113|SSPI SCLK|
+|114|SSPI CS|115|SSPI DC|116|RF Sensor|
+|117|AZ Rx|118|AZ Tx|
+|119|MX31855 CS|120|MX31855 CLK|121|MX31855 DO|
 |130|HLWBL SEL|131|HLWBL SELi|132|HLWBL CF1|
 |133|HLW8012 CF|134|BL0937 CF|
 |135|MCP39F5 Tx|136|MCP39F5 Rx|137|MCP39F5 Rst|
+|138|PN532 Tx|139|PN532 Rx|
 |140|SM16716 CLK|141|SM16716 DAT|142|SM16716 PWR|
 |143|MY92x1 DI|144|MY92x1 DCKI|
 |145|CSE7766 Tx|146|CSE7766 Rx|
