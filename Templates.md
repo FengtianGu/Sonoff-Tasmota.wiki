@@ -129,6 +129,8 @@ In our example GPIO00 has the number `17` which corresponds to Button1 according
 |147|ALux IrRcv|
 |148|Serial Tx|149|Serial Rx|
 
+[Google Sheet](https://docs.google.com/spreadsheets/d/10aYCaR3P09omn_vryFGyyq7dS-XK54K2fGAcb4gruik/edit?usp=sharing) with the GPIOS sorted by number or alphabetically.
+
 ## FLAG
 The FLAG value is an 8-bit mask where each bit controls a feature. Add FLAG values to set multiple bits.
 
