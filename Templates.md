@@ -98,7 +98,6 @@ In our example GPIO00 has the number `17` which corresponds to Button1 according
 
 |#|Function|#|Function|#|Function|
 |:---:|:---|:---:|:---|:---:|:---|
-|148|Serial Tx|149|Serial Rx|
 |1|DHT11|2|AM2301|3|SI7021|4|DS18x20|
 |5|I2C SCL|6|I2C SDA|
 |7|WS2812|
@@ -128,6 +127,7 @@ In our example GPIO00 has the number `17` which corresponds to Button1 according
 |143|MY92x1 DI|144|MY92x1 DCKI|
 |145|CSE7766 Tx|146|CSE7766 Rx|
 |147|ALux IrRcv|
+|148|Serial Tx|149|Serial Rx|
 
 ## FLAG
 The FLAG value is an 8-bit mask where each bit controls a feature. Add FLAG values to set multiple bits.
@@ -175,7 +175,7 @@ BASE | Module         | Description
   29 | Sonoff T1 3CH  | See 9
   38 | Sonoff Dual R2 | Process buttons as single press only
   43 | Sonoff iFan02  | Enable command ``Fanspeed``. Disable Interlock and PulseTime. Tune status information, MQTT data and GUI. Sync with microcontroller. Process Domoticz Fan state
-  45 | BlitzWolf SHP  | Power monitoring calibrated
+  45 | BlitzWolf SHP  | Module specific power monitoring calibration
   47 | Xiaomi Philips | Process Color Temperature using PWM2 and Intensity using PWM1
   53 | Tuya Dimmer    | Enable and Process data via software or hardware serial interface using GPIO 148 and 149 or forced GPIO01 and GPIO03. Change baudrate to 9600 bps. Process all Buttons
   55 | ARMTR Dimmer   | Enable and Process data via software or hardware serial interface using GPIO 148 and 149. Change baudrate to 115200 bps.
