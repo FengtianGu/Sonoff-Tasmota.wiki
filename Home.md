@@ -8,7 +8,7 @@ The following device list sorted by date of appearance should inform about new T
 - 2019-02-08 [Shelly 2.5 - a reengineered Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 - 2019-02-05 [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 ## Supported Devices
-The following devices are supported with Serial, Web and MQTT control:
+The following devices are officially supported as a Module with Serial, Web and MQTT control:
 - [iTead Sonoff Basic (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-basic)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" width="250" align="right" /> 
 - [iTead Sonoff RF](http://sonoff.itead.cc/en/products/sonoff/sonoff-rf)
 - [iTead Sonoff SV](https://www.itead.cc/sonoff-sv.html)
@@ -42,21 +42,22 @@ The following devices are supported with Serial, Web and MQTT control:
 - [AriLux AL-LC01, AL-LC06 and AL-LC11 PWM LED controller](https://www.banggood.com/ARILUX-AL-LC01-Super-Mini-LED-WIFI-Smart-RGB-Controller-For-RGB-LED-Strip-Light-DC-9-12V-p-1058603.html)
 - [Supla device - Espablo-inCan mod. for electrical Installation box](https://forum.supla.org/viewtopic.php?f=33&t=2188)
 - [BlitzWolf BW-SHP2 Smart Socket with Energy Monitoring](https://www.banggood.com/BlitzWolf-BW-SHP2-Smart-WIFI-Socket-EU-Plug-220V-16A-Work-with-Amazon-Alexa-Google-Assistant-p-1292899.html) - [Wiki](BlitzWolf-SHP2)
-- [BlitzWolf BW-SHP4 Smart Socket with Energy Monitoring (UK version)](https://www.amazon.co.uk/gp/product/B07GJ26TCQ) - Instructions and Pics [Here](https://github.com/arendst/Sonoff-Tasmota/wiki/BlitzWolf-BW-SHP4-(UK-Version))
+- [BlitzWolf BW-SHP4 Smart Socket with Energy Monitoring (UK version)](https://www.amazon.co.uk/gp/product/B07GJ26TCQ) - [Wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/BlitzWolf-BW-SHP4-(UK-Version))
 - [BlitzWolf BW-SHP6 Smart Socket with Energy Monitoring](https://www.banggood.com/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon-Alexa-p-1356981.html) - [Wiki](BlitzWolf-SHP6)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
-- [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 - [Luani HVIO board](https://luani.de/projekte/esp8266-hvio/)
 - [Wemos D1 mini](https://wiki.wemos.cc/products:d1:d1_mini)
 - [HuaFan Smart Socket](HuaFan-Smart-Socket)
-- [Hyleton-313 Smart Plug](Hyleton-313-Smart-Plug)
 - [Allterco Shelly 1](https://shelly.cloud/shelly1-open-source/)
 - [Allterco Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
-- [Ledunia](http://ledunia.de/) and [NodeMcu](https://de.wikipedia.org/wiki/NodeMCU)
-- [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
-- [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706)
-- [OBI Wifi Stecker Schuko weiß (Rev.2)](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-weiss/p/4077806)
-- [SmartPlug AISIRER, AVATAR with POW](https://github.com/arendst/Sonoff-Tasmota/wiki/SmartPlug-with-POW-(AISIRER,-AVATAR))
-- [SmartPlug NEO COOLCAM NAS WR01W](https://github.com/arendst/Sonoff-Tasmota/wiki/NEO-COOLCAM-NAS-WR01W)
+- [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706) -[Wiki](OBI-Wifi-Socket)
+- [OBI Wifi Stecker Schuko weiß (Rev.2)](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-weiss/p/4077806) - [Wiki](OBI-Socket-2)
+- [MI LED Desk Lamp](https://www.mi.com/global/smartlamp/)
+- [SK03 Outdoor Smart Plug](https://oittm.en.alibaba.com/product/60754111905-806706938/Amazon_Alexa_and_Google_Home_Voice_Control_Smart_Electrical_Outlet_Wifi_Outdoor_Waterproof_Socket.html?spm=a2700.icbuShop.84.6.3b9429afYNJbj1) - [Wiki](SK03-Outdoor-Smart-Plug)
+- [Gosund SP1](https://www.amazon.de/gp/product/B0777BWS1P) - [Wiki](Gosund-SP1)
+- [Digoo DG-SP202](https://www.mydigoo.com/DIGOO-DG-SP202-3720W-Dual-Outlet-Smart-Socket-p-148.html)
+- [YTF IR Bridge](https://www.amazon.com/gp/product/B07H46LJZK)
+
+for more devices check [Other devices](Other-Devices) and [Templates](Templates)
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
