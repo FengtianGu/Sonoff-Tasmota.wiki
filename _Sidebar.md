@@ -38,6 +38,7 @@
 - [**Sensor Configuration**](Sensor-Configuration)
 - [**Using Rules**](Rules)
    - [**Example Rules**](Rules#examples)
+- [**Using Templates**](Templates)
 - [**Misc. Tips**](Tips)
 
 **Devices - Additional Info**
