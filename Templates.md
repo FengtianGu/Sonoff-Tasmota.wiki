@@ -139,9 +139,9 @@ BASE is the starting module for the custom template. If your device is similar t
 ***example***
 
 In the [RGB Smart Light](https://github.com/arendst/Sonoff-Tasmota/wiki/User-created-templates)
-template we used the BlitzWolf SHP (45) module as BASE since the power monitoring peripherals are identical but GPIO00, GPIO02 were changed and an unused GPIO04 was added to enable the RGB LED function. Using that specific module we took advantage of special handling for that module that has power monitoring calibrated better than Generic module (18)
+template we used the BlitzWolf SHP (45) module as BASE since the power monitoring peripherals are identical but GPIO00, GPIO02 were changed and an unused GPIO04 was added to enable the RGB LED function. Using that specific module we took advantage of special programming for that module that has power monitoring calibrated better than Generic module (18)
 
-The following table lists hard-coded device specific functionality. Notice that not all device modules need special handling.
+The following table lists hard-coded device specific functionality. Notice that not all device modules need special programming.
 
 BASE | Module         | Description
 -----|----------------|----------------------------------------------
@@ -164,6 +164,7 @@ BASE | Module         | Description
   29 | Sonoff T1 3CH  | See 9
   38 | Sonoff Dual R2 | Process buttons as single press only
   43 | Sonoff iFan02  | Enable command ``Fanspeed``. Disable Interlock and PulseTime. Tune status information, MQTT data and GUI. Sync with microcontroller. Process Domoticz Fan state
+  45 | BlitzWolf SHP  | Power monitoring calibrated
   47 | Xiaomi Philips | Process Color Temperature using PWM2 and Intensity using PWM1
   53 | Tuya Dimmer    | Enable and Process data via software or hardware serial interface using GPIO 148 and 149 or forced GPIO01 and GPIO03. Change baudrate to 9600 bps. Process all Buttons
   55 | ARMTR Dimmer   | Enable and Process data via software or hardware serial interface using GPIO 148 and 149. Change baudrate to 115200 bps.
