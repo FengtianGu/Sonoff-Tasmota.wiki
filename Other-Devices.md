@@ -47,7 +47,7 @@
 - [Xenon SM-SW102-2 two-relay light switch](https://github.com/arendst/Sonoff-Tasmota/wiki/Xenon-SM-SW102-2-two-relay-light-switch)
 - [Martin Jerry MJ-SD01 Smart Dimmer](https://github.com/arendst/Sonoff-Tasmota/wiki/Martin-Jerry-MJ-SD01)
 - [CNSKOU / CNSANKOU wall switches](https://github.com/arendst/Sonoff-Tasmota/wiki/CNSKOU---CNSANKOU-wall-switches) - Chinese Sonoff T1 clones
-- [KingArt N1](https://github.com/arendst/Sonoff-Tasmota/wiki/KingArt)
+- [KingArt N1](https://github.com/arendst/Sonoff-Tasmota/wiki/KingArt) - Other Sonoff T1 clone, flash works also on KingArt N2 (2 gangs)
 
 ### Lights/LED Controllers
 - [SP108E LED strip controller](https://github.com/arendst/Sonoff-Tasmota/wiki/SP108E-LED-strip-controller)
