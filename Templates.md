@@ -78,7 +78,7 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |13|Switch5|14|Switch6|15|Switch7|16|Switch8|
 |82|Switch1n|83|Switch2n|84|Switch3n|85|Switch4n|
 |86|Switch5n|87|Switch6n|88|Switch7n|89|Switch8n|
-|09|Relay1|22|Relay2|23|Relay3|24|Relay4|
+|21|Relay1|22|Relay2|23|Relay3|24|Relay4|
 |25|Relay5|26|Relay6|27|Relay7|28|Relay8|
 |82|Relay1i|30|Relay2i|31|Relay3i|32|Relay4i|
 |33|Relay5i|34|Relay6i|35|Relay7i|36|Relay8i|
