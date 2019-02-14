@@ -1,4 +1,33 @@
-### 20181105 - 6.3.0.3
+See [development build changelog](https://github.com/arendst/Sonoff-Tasmota/blob/development/sonoff/_changelog.ino) for planned features.
+
+## Version 6.4.1 20181225
+* Add Slovak language.
+* Add support for AZ-Instrument 7798 CO2 meter/datalogger
+
+## Version 6.4.0 20181217
+### Devices
+* Add support for Gosund SP1 v2.3 Power Socket with Energy Monitoring
+* Add support for Armtronix dimmers.
+* Add support for SM Smart Wifi Dimmer PS-16-DZ 
+* Add support for Teckin US Power Socket with Energy Monitoring 
+* Add support for GPIO02 for newer Sonoff Basic
+* Add support for Manzoku Power Strip 
+### Peripherals
+* Add support for I2C MGC3130 Electric Field Effect sensor 
+* Add support for SDM220
+### Commands
+* Add command SetOption24 0/1 to select pressure unit as hPa or mmHg
+* Add command SetOption59 0/1 to change state topic from tele/STATE to stat/RESULT
+* Add command SetOption58 0/1 to enable IR raw data info in JSON message 
+* Add command IRSend \<frequency\>|0,\<rawdata1\>,\<rawdata2\>,.. to allow raw data transmission 
+* Add command SetOption56 0/1 to enable wifi network scan and select highest RSSI 
+* Add command SetOption57 0/1 to enable wifi network re-scan every 44 minutes with a rssi threshold of 10 to select highest RSSI
+* Add command SetOption60 0/1 to select dynamic sleep (0) or sleep (1)
+### Features
+* Add Announce Switches to MQTT Discovery 
+
+ 
+## Version 6.3.0.3 20181105
 TasmotaSerial hardware serial detection is swapped started with TasmotaSerial v2.2.0. While keeping the hardware connection unchanged the Rx and Tx configuration parameters need to be reconfigured swapped to align TasmotaSerial single wire to two wire use. 
 
 The following configuration will select Hardware Serial and will disable **user serial input**, SerialLog and force a sensor specific baudrate.
@@ -17,13 +46,13 @@ PZEM003/017  | 62 PZEM0XX Tx  | 99 PZEM017 Rx  | 9600
 MP3 Player   | 100 MP3 Player | 00 None        | 9600
 Tuya Dimmer  | 107 Tuya Tx    | 108 Tuya Rx    | 9600
 
-### 20181030 - 6.3.0 - Release
+## Version 6.3.0 20181030
 See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.3.0)
 
-### 20180905 - 6.2.1 - Release
+## Version 6.2.1 20180905 
 See [Release Information](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.2.1)
 
-### 20180706 - 6.1.0 - Release
+## Version 6.1.0 20180706
 This release expands the rule functionality with:
 - commands like ``Add``, ``Sub``, ``Mult`` and ``Scale`` allowing floating point arithmetic on sensor data.
 - variables like %time%, %uptime%, %sunrise% and %sunset%
@@ -44,7 +73,7 @@ Libraries added
 Updated library
 - esp-knx-ip-0.5.1
 
-### 20180515 - 5.14.0 - Release
+## Version 5.14.0 20180515 
 #### Hardware Serial fallback
 Starting with TasmotaSerial version 2.0.0 it is possible for serial connected sensors to use the Hardware Serial interface. This solves possible software interrupts failures resulting in lost sensor readings or watchdog/exception reboots. This is especially true for ESP8266/Arduino core version 2.3.0 which, by lack of iRam, does only allow interrupt routines from flash which might lead to before mentioned failures. 
 
