@@ -67,6 +67,7 @@
 - [**Blitzwolf SHP2**](BlitzWolf-SHP2)
 - [**Blitzwolf SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
 - [**Blitzwolf SHP6**](BlitzWolf-SHP6)
+- [**Gosund SP1**](Gosund-SP1)
 - [**H801**](H801)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**MagicHome LED controllers**](MagicHome-LED-strip-controller)
