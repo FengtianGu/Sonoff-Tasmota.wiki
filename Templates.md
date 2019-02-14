@@ -98,7 +98,7 @@ In our example GPIO00 has the number `17` which corresponds to Button1 according
 
 |#|Function|#|Function|#|Function|
 |:---:|:---|:---:|:---|:---:|:---|
-|138|Serial Tx|139|Serial Rx|
+|148|Serial Tx|149|Serial Rx|
 |1|DHT11|2|AM2301|3|SI7021|4|DS18x20|
 |5|I2C SCL|6|I2C SDA|
 |7|WS2812|
