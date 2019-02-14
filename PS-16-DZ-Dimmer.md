@@ -1,5 +1,5 @@
 # PS-16-DZ Dimmer
-The [PS-16-DZ](http://www.ihome-s.com/productinfo/448320.html) dimmer uses eWeLink app same as Sonoff devices. It's available from [Amazon](https://www.amazon.com/Wsiiroon-Adjustable-Brightness-Wireless-Compatible/dp/B07D9GBJMS) and [Aliexpress](https://www.aliexpress.com/item/SM-Smart-WIFI-Wall-Dimmer-Light-Switch-US-Ewelink-APP-Remote-Control-Wi-Fi-Wirele-Work/32871151902.html). It may under different name, but the model number is PS-16-DZ.
+The [PS-16-DZ](http://www.ihome-s.com/productinfo/448320.html) dimmer uses eWeLink app same as Sonoff devices. It's available from [Amazon](https://www.amazon.com/Switch-Dimmer-Electrical-Control-Twharf/dp/B07DZX5685) and [Aliexpress](https://www.aliexpress.com/item/SM-Smart-WIFI-Wall-Dimmer-Light-Switch-US-Ewelink-APP-Remote-Control-Wi-Fi-Wirele-Work/32871151902.html). It may under different name, but the model number is PS-16-DZ.
 
 ## Pics
 Opened it up, found a ESP8285 and a Nuvoton N76E003.
