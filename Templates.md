@@ -133,6 +133,13 @@ FLAG | Mask     | Feature description
  128 | 1xxxxxxx | Not used
 
 ## BASE
+BASE is the starting module for the custom template. If your device is similar to the existing module it is best to use that as a starting point. When you're not sure which BASE template is the best for your device your best option is Generic module (18).
+
+***example***
+
+In the [RGB Smart Light](https://github.com/arendst/Sonoff-Tasmota/wiki/User-created-templates)
+template we used the BlitzWolf SHP (45) module as BASE since the power monitoring peripherals are identical but GPIO00, GPIO02 were changed and an unused GPIO04 was added to enable the RGB LED function. Using that specific module we took advantage of special handling for that module that has power monitoring calibrated better than Generic module (18)
+
 The following table lists hard-coded device specific functionality. Notice that not all device modules need special handling.
 
 BASE | Module         | Description
