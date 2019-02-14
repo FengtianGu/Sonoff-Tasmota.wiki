@@ -103,14 +103,14 @@ In our example GPIO00 has the number `17` which corresponds to Button1 according
 |5|I2C SCL|6|I2C SDA|
 |7|WS2812|
 |8|IRsend|51|IRrecv|
-|73|SR04 Tri|74|SR04 Ech|
-|71|SerBr Tx|72|SerBr Rx|
 |60|MHZ Tx|61|MHZ Rx|
 |64|SAir Tx|65|SAir Rx|
-|101|SDS0X1 Tx|70|SDS0X1 Rx|
 |62|PZEM0XX Tx|63|PZEM004 Rx|
 |98|PZEM016 Rx|99|PZEM017 Rx|
 |69|PMS5003|
+|71|SerBr Tx|72|SerBr Rx|
+|73|SR04 Tri|74|SR04 Ech|
+|101|SDS0X1 Tx|70|SDS0X1 Rx|
 |102|HX711 SCK|103|HX711 DAT|
 |104|TX20|
 |105|RFSend|106|RFrecv|
