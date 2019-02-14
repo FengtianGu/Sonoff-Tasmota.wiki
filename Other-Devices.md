@@ -1,9 +1,9 @@
 ***
 
-### Other devices with ESP Chip and flashed with Tasmota
+### Other devices with ESP/Tuya Chip that work with Sonoff-Tasmota
 
 *** 
-### Relays/Sonoff Basic clones
+### Relays/Sonoff Basic Clones
 - [PowStro](PowStro) - Sonoff Basic clone
 - [SmartHome](SmartHome) - Sonoff Basic clone
 - [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
@@ -11,6 +11,7 @@
 - [Canwing CW001 5A](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
+- [Ledunia](http://ledunia.de/) and [NodeMcu](https://de.wikipedia.org/wiki/NodeMCU)
 
 ### Plugs/Sockets
 - [CSL (aplic WDP 303075)](CSL-(aplic-WDP-303075))
@@ -41,7 +42,8 @@
 - [SmartPlug AISIRER, AVATAR with POW](https://github.com/arendst/Sonoff-Tasmota/wiki/SmartPlug-with-POW-(AISIRER,-AVATAR))
 - [SmartPlug NEO COOLCAM NAS WR01W](https://github.com/arendst/Sonoff-Tasmota/wiki/NEO-COOLCAM-NAS-WR01W)
 
-### Wall switches/dimmers
+### Wall Switches/Dimmers
+- [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
 - [Smart Light Switch - SS118-01K1 Tuya-TYWE3S](https://github.com/arendst/Sonoff-Tasmota/wiki/Smart-Light-Switch----SS118-01K1----TYWE3S)
 - [KMC 70008 Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KMC-70008-light-switch)
 - [KS-602S Smart Wifi Light Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/KS-602S-Switch)
