@@ -32,7 +32,7 @@ Command  | Payload  | Description
 ---------|----------|---------------------------------------
 Template |          | Show current user template
 Template | 0        | Copy active module template to user template
-Template | 1 .. 69  | Copy hard-coded module template to user template
+Template | 1..69    | Copy hard-coded module template to user template
 
 ``Template {"NAME":"UserModule1","GPIO":[17,243,29,244,7,201,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}``  store a complete template based on the Generic module
 
