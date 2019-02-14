@@ -70,7 +70,9 @@ BASE          | Module number of a hard-coded device to be used when device spec
 The GPIO functionality numbers are the same as shown by command ``GPIOs``. In addition code 255 is added to select a GPIO as user configurable via the GUI Configure Module menu.
 
 ***example***
+
 In our example GPIO00 has the number `17` which corresponds to Button1 according to the following table. If you change that to `9` in your template it would then become a Switch1.
+
 
 |#|Function|#|Function|#|Function|#|Function|
 |:---:|:---|:---:|:---|:---:|:---|:---:|:---|
