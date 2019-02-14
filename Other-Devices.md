@@ -28,7 +28,6 @@
 - [meross MSS425 Smart Power Strip](https://github.com/arendst/Sonoff-Tasmota/wiki/meross-MSS425)
 - [Gosund SP1](https://github.com/arendst/Sonoff-Tasmota/wiki/Gosund-SP1)
 - [SWB1 Wi-Fi Smart Power Strip](SWB1-Smart-Power-Strip)
-- [SK03 Outdoor Plug with Power Monitoring](https://github.com/arendst/Sonoff-Tasmota/wiki/SK03-Outdoor-Smart-Plug-w--Power-Monitoring-(HLW8012-&-Tuya-Module))
 - [Kesen KS-604S Dual Outlet - FAIL](https://github.com/arendst/Sonoff-Tasmota/wiki/Kesen-KS-604S)
 - [Oittm Smart Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Oittm-Smart-Plug)
 - [Mirabella Genio Smart Plug](Mirabella-Genio-Smart-Plug)
@@ -39,6 +38,8 @@
 - [RGB Smart Socket with Power Monitor 16A EU](https://github.com/arendst/Sonoff-Tasmota/wiki/RGB-Smart-Plug-16A)
 - [Supernight Dual Wifi Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Supernight-dual-wifi-plug)
 - [TMRLife Plug or Home Awesome Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Awesome-Breathing-Light-Smart-Plug-Mini-TMRLIFE-%5B2-PACK%5D-WiFi-Smart-Plug)
+- [SmartPlug AISIRER, AVATAR with POW](https://github.com/arendst/Sonoff-Tasmota/wiki/SmartPlug-with-POW-(AISIRER,-AVATAR))
+- [SmartPlug NEO COOLCAM NAS WR01W](https://github.com/arendst/Sonoff-Tasmota/wiki/NEO-COOLCAM-NAS-WR01W)
 
 ### Wall switches/dimmers
 - [Smart Light Switch - SS118-01K1 Tuya-TYWE3S](https://github.com/arendst/Sonoff-Tasmota/wiki/Smart-Light-Switch----SS118-01K1----TYWE3S)
