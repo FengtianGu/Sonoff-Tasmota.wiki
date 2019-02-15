@@ -22,7 +22,7 @@
 - [**Node Red OTA server and firmware manager**](https://flows.nodered.org/flow/888b4cd95250197eb429b2f40d188185)
 - [**OTA over SCP**](OTA-over-SCP)
 - [**Python HTTP OTA server**](Python-HTTP-OTA-Server)
-- [**TuyOTA and Tuya-Convert**](TuyOTA-and-Tuya-Convert)
+- [**Tuya OTA**](Tuya-OTA)
 - [**SonOTA (outdated)**](SonOTA---Espressif2Arduino---Tasmota-without-compiling)
 
 **Usage**
