@@ -3,7 +3,7 @@ ____________
 
 ***Supported since version 6.5 (change version number only for supported modules)***
 
-This is where you enter a short desription of the device: features, which electrical standard it is compatible with, your impressions, etc. *Keep it short and informative, no need for a wall of text*.
+This is where you enter a short desription of the device: features, which electrical standard it is compatible with, etc. *Keep it short and informative, no need for a wall of text*.
 
 [Manufacturer Link](New-device-page) - this is where you enter a link to the manufacturer page (or seller page)
 
