@@ -1,8 +1,7 @@
-***
-
-### Other devices with ESP/Tuya Chip that work with Sonoff-Tasmota
+When adding a device please use [New device page](New-device-page) as a template.
 
 *** 
+## Other devices with ESP/Tuya Chip that work with Sonoff-Tasmota
 ### Relays/Sonoff Basic Clones
 - [PowStro](PowStro) - Sonoff Basic clone
 - [SmartHome](SmartHome) - Sonoff Basic clone
