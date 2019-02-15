@@ -12,7 +12,7 @@ This is where you enter a short desription of the device: features, which electr
 ![Device image here](https://img.staticbg.com/thumb/view/oaupload/banggood/images/A3/AF/e28ff591-91cf-4565-b627-8de98f654158.jpg)
 
 ## Configuration
-Important configuration parameters. Which `Module ##` to use or enter your user created [Template](Templates). Anything necessary to configure in Tasmota.
+Important configuration parameters. Which `Module ##` to use or paste your user created [Template](Templates). Anything necessary to configure in Tasmota.
 
 # Flashing
 ## Disassembly
