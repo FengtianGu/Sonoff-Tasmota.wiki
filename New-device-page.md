@@ -1,4 +1,4 @@
-This is the required structure for adding a new device to the wiki. Use the _edit_ button, copy the code below this paragraph then paste it after clicking _New page_. For the page title use only the device name and manufacturers code if available. There are too many mushroom brands that simply rebrand a single product. If you want to add a similar one simply expand the existing device page.
+This is the required structure for adding a new device to the wiki. Use the _Edit_ button, copy the code below this paragraph then paste it after clicking _New page_. For the page title use only the device name and manufacturers code if available. There are too many mushroom brands that simply rebrand a single product. If you want to add a similar one expand the existing device page.
 ____________
 
 ***Supported since version 6.5 (change version number only for supported modules)***
