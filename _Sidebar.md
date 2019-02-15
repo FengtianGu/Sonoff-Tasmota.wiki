@@ -1,6 +1,7 @@
 [**Home**](https://github.com/arendst/Sonoff-Tasmota/wiki)  
 [**Theo's Tasmota Tips**](Theo's-Tasmota-Tips)  
-[**What's New**](What's-New) 
+[**What's New**](What's-New)
+[**Contributing**](Contributing)
 
 **Getting Started**
 - [**Prerequisite**](Prerequisite)
