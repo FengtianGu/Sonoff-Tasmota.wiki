@@ -2,6 +2,8 @@ Landing pages providing [Tuya](http://tuya.com/) equipped devices ([data sheets]
 
 Tuya devices are sold under several brands - recognizable by that they are out of the box connected by the Tuya Smartphone Apps "[Smart Life](https://play.google.com/store/apps/details?id=com.tuya.smartlife)" or "[Tuya Smart](https://play.google.com/store/apps/details?id=com.tuya.smart)". These devices incorporate different types of [Tuya Wi-Fi modules](http://en.hysiry.com/products.aspx?TypeId=10) internally. 
 
+At this time, [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) is the preferred method of flashing Tuya modules via OTA. It is considered the more robust and foolproof process that handles more scenarios and has a higher degree of successful completion.
+
 ## Compatible devices lists:
 * [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert/wiki/Compatible-devices)
 * [TuyOTA](https://github.com/SynAckFin/TuyOTA/wiki)
