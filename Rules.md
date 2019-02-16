@@ -1145,6 +1145,46 @@ Output:
 
 ------------------------------------------------------------------------------
 
+#### 21. Rule for receiving state of intercom doorbell (or anything that triggers your SWITCHX more than one times).
+
+With analog intercoms you can take out info about ringing from speaker voltage. You can connect GPIO to it via optoisolator and resistor to take out state. 
+But even with those speaker voltage is dropping so it switches Sonoff multiple times.
+```
+14:03:00 MQT: cmnd/doorbell/POWER2 = OFF (retained)
+14:03:01 MQT: cmnd/doorbell/POWER2 = ON (retained)
+14:03:02 MQT: cmnd/doorbell/POWER2 = OFF (retained)
+14:03:03 MQT: cmnd/doorbell/POWER2 = ON (retained)
+14:03:04 MQT: cmnd/doorbell/POWER2 = OFF (retained)
+```
+
+To solve it we can use rules.
+```
+SwitchTopic 0
+Rule1 1
+on System#Boot var1 0 endon
+on Switch2#State do backlog add1 1; event START endon
+on event#START do event BELL=%var1% endon
+on event#BELL=1.000 do backlog publish cmnd/bell/power on; RuleTimer1 60 endon
+on event#BELL=0 do publish cmnd/bell/power off endon
+on Rules#Timer=1 do backlog var1 0; event BELL=%var1% endon
+```
+
+description:
+- turn off switchtopic as it is necessary to trigget Switch2#state
+- enable rule 1
+- on system boot set var1 to 0
+- on switch2 click (person pushing doorbell) - var1 += 1; trigger event START
+- on START - set event BELL equal to var1
+- if event#BELL=1 (triggered first time) publish mqtt message ON and trigger RulesTimer1 for 60 seconds
+- if event#BELL=0 publish mqtt message OFF 
+- on RulesTimer1 - reset var1 to 0, and call event#BELL.
+
+In this case we have lock for 60 seconds for multiple people calls or to be resistant for speaker voltage drops.
+
+[BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
+
+------------------------------------------------------------------------------
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ##### Changelog of Rules
