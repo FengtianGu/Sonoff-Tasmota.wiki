@@ -309,6 +309,8 @@ The following examples will explain some use cases.
 
 [20. Rules to distinguish Switch1 and Switch2 without the use of Relay1 and Relay2](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules/#20-rules-to-distinguish-switch1-and-switch2-without-the-use-of-relay1-and-relay2)
 
+[21. Rule for receiving state of intercom doorbell (or anything that triggers your SWITCHX more than one times).](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules/_edit#21-rule-for-receiving-state-of-intercom-doorbell-or-anything-that-triggers-your-switchx-more-than-one-times)
+
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
