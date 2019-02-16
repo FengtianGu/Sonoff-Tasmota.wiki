@@ -40,6 +40,7 @@
 - [**Using Rules**](Rules)
    - [**Example Rules**](Rules#examples)
 - [**Using Templates**](Templates)
+   - [Device templates](User-created-templates)        
 - [**Misc. Tips**](Tips)
 
 **Devices - Additional Info**
