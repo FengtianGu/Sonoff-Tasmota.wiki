@@ -644,7 +644,7 @@ SetOption26 | Use indexes even when only one relay is present<br> `0` = messages
 SetOption28 | RF received data format<br> `0` = hex *(default)*<br> `1` = decimal  | 6.1.0
 SetOption29 | IR received data format<br> `0` = hex *(default)*<br> `1` = decimal  | 6.1.0
 SetOption30 | Enforce Home Assistant autodiscovery as light<br> `0` = relays are announced as 'switch' and PWM as 'light' *(default)*<br> `1` = relays and PWM are announced as "light" | 6.1.0
-SetOption31 | Disable Wifi LED status information blinking (once every second for Wifi once every 2 seconds for MQTT) in case of connection problems. <br>`0` = LED blinking enabled *(default)<br> `1` = LED blinking disabled. `LedPower` must be set to `0` for this feature to work. | 6.2.0
+SetOption31 | Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)<br> `1` = LED blinking disabled  | 6.2.0
 SetOption32 | Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds<br> `40` = default = 4 seconds | 6.4.1.14
 SetOption33 | Configure power monitoring Max_Power_Retry count number<br> `1..250` = set number of retries<br> `5` = default number of retries | 5.2.0
 SetOption34 | Set Tuya dimmer device id from 0 to 255 | 
