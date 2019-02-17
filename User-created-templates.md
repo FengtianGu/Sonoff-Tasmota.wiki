@@ -1,6 +1,6 @@
 WORK IN PROGRESS
 
-Add your user templates in the appropriate section, please [resize images](https://img-resize.com/) to 150px maximum width and 100px maximum width. 
+Add your user templates in the appropriate section, please [resize images](https://img-resize.com/) to 150px maximum width and 100px maximum height. 
 
 **No referral links allowed!!!**
 
@@ -23,4 +23,4 @@ Add your user templates in the appropriate section, please [resize images](https
 ### Miscellaneous
 |Device name|Device image|Template|
 |:---|:---:|:----------------------------------------------------------------------|
-|    |     |      |
+|[WL-SW01_10](WL-SW01_10-WiFi-Smart-Switch)|![](https://img-resize.com/view/b6e47a4fae603541a1fa4d6b63675c2a.jpg)|`{"NAME":"WL-SW01_10","GPIO":[17,149,0,148,0,0,0,0,21,56,0,0,0],"FLAG":0,"BASE":1}`|
