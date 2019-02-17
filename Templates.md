@@ -1,12 +1,59 @@
-Starting with version **[6.4.1.16](https://github.com/arendst/Sonoff-Tasmota/commit/98ae3eaf547d69f3042cbf6ad6850de3965b7c6e)** Sonoff-Tasmota Modules can be extended by users using a **Template**. 
+Starting with version **[6.4.1.16](https://github.com/arendst/Sonoff-Tasmota/commit/98ae3eaf547d69f3042cbf6ad6850de3965b7c6e)** Sonoff-Tasmota Modules can be extended by users using a **Template**. Version **[6.4.1.17](https://github.com/arendst/Sonoff-Tasmota/commit/577791440e2018308f27e4a01d698bab4661b44b)** introduced a menu to configure templates.
 
-These are intended to be an easy way for users to create and share configurations for devices that are unsupported in Sonoff-Tasmota but have common characteristics with existing modules. We encourage everyone who creates a template for a new unknown device to [add it to the wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/User-created-templates) with an image of the device, links to where it can be bought and, of course, the Template for it
+These are intended to be an easy way for users to create and share configurations for devices that are unsupported in Sonoff-Tasmota but have common characteristics with existing modules. We encourage everyone who creates a template for a new unknown device to [add it to the wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/User-created-templates) with an image of the device, links to the manufaturer or where it can be found and, of course, the template for it.
 
 To provide easy processing by Sonoff-Tasmota, a user template is written as a JSON text and could look like this:
 
 `{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
 
+More about [template properties](Templates#explanation-of-template-properties) at the bottom of the article.
+
 ## Template configuration with WebUI
+
+Go to **Configuration - Configure Template** ...
+
+![How to get to template config](https://i.postimg.cc/8ctGc97L/templat-step0.png)
+
+... and you'll end up looking at this screen.
+
+![Configure Template](https://i.postimg.cc/PrTnZXhh/templat-step1.png)
+
+Time to create your template.
+
+### Creating your template <img src="https://i.postimg.cc/3xwMStdc/templat-step2.png" align="right">
+1. Change the template name (also defines the name for `Module 0`).
+2. Select a module to [**BASE** your template on](Templates#base). If you're not sure, `Module 18` is the best choice. In this example the device is based on Blitzwolf SHP (45) module.
+3. Configure the [**GPIOs**](Templates#gpio) and [**FLAGs**](Templates#flag) to match your device.
+
+
+![GPIO configuration](https://i.postimg.cc/8CSrhfyw/templat-step3.png)
+
+4. Click on **Save**.
+
+![](https://i.postimg.cc/nVvtCsy0/templat-step4.png)
+
+5. Select `Module 0` in **Configuration - Configure Module**. 
+
+In the example dropdown menu you see the template name that is defined in step 1 (in this case `RGB Smart Plug`) always followed by `(0)`.
+
+![](https://i.postimg.cc/gksFHCkh/templat-step5.png)
+
+After clicking **Save**, your device will reboot with the new settings.
+
+![](https://i.postimg.cc/mgnndBxP/templat-step6.png)
+
+## Exporting your Template
+
+Now that you've set up your previously unsupported device in Tasmota it is time to share the knowledge:
+
+1. Check that `Module 0` is selected in the **Configuration - Configure Module** menu. 
+2. Open up **Console** and issue command `Template` which will output a string with the configuration of your currently active template. Our example gives the following:
+
+`MQT: stat/sonoff/RESULT = {"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}`
+
+Copy the `{"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}` and share it on our [User created templates](User-created-templates) page.
+
+## Importing Templates
 
 Go to **Configuration - Configure Other**
 
@@ -23,7 +70,6 @@ When there:
 The device will reboot with a name reflecting your template name and `Module 0` selected which has your new template stored.
 
 ![It is finished](https://i.postimg.cc/8kqMRCRQ/templat-step4.png)
-
 
 ## Template configuration with commands
 A user provided template can be stored in Sonoff-Tasmota using the ``Template`` command. It has the following options.
@@ -44,7 +90,7 @@ Template | 1..69    | Copy hard-coded module template to user template
 
 After setting a template in command line it is necessary to issue `Module 0` command if the device doesn't reboot on its own.
 
-## Explanation of template properties
+# Explanation of template properties
 Let's look again at our example template 
 
 `{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
