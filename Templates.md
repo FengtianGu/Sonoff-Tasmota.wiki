@@ -8,7 +8,7 @@ To provide easy processing by Sonoff-Tasmota, a user template is written as a JS
 
 More about [template properties](Templates#explanation-of-template-properties) at the bottom of the article.
 
-## Template configuration with WebUI
+## Template configuration
 
 Go to **Configuration - Configure Template** ...
 
