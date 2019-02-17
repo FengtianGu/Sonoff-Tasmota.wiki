@@ -328,9 +328,9 @@ Rule1..3          | +\<rule\>  | Append a rule as [documented](https://github.co
 Rule1..3          | \"         | Clear rule
 RuleTimer1..8     |            | Show current RuleTimer in seconds
 RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds (max. 32766 seconds)
-Template          |            | Show current user template                                                    |6.4.1.16
-Template          | 0          | Copy active module template to user template                                  |6.4.1.16
-Template          | 1 .. 69    | Copy hard-coded module template to user template                              |6.4.1.16
+[Template](Templates) |            | Show current user template                                                    |6.4.1.16
+[Template](Templates) | 0          | Copy active module template to user template                                  |6.4.1.16
+[Template](Templates) | 1 .. 69    | Copy hard-coded module template to user template                              |6.4.1.16
 SaveData          |            | Save parameter changes and show current state as Manual, On or every x seconds
 SaveData          | 0 / off    | Save parameter changes only manually
 SaveData          | 1 / on     | (default) Save parameter changes every second
