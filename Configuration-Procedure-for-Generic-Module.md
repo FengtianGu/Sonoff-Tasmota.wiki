@@ -1,6 +1,7 @@
 [**Digiblur DIY Tutorial**](https://youtu.be/5Oa27pCHtYo)
 
-Once you have selected the module type as Generic and saved the configuration, return the the module type configuration dialog.
+If your device is similar to the existing module it is best to use that as a starting point. When you're not sure which module is suitable for your device use Generic module (18). Once you have selected the module type and saved the configuration, return the the module type configuration dialog.
+
 1. Set every GPIO (excluding, at first,  "dedicated" GPIO such as Tx/Rx & GPIO0/GPIO2, etc.) each assigned to one of the available `RelayX` relays.
 
    _a._ Save the configuration. Once the device reboots, use the web GUI virtual buttons to find which of the buttons assigned to GPIO actually control relays and LEDs on the device.
