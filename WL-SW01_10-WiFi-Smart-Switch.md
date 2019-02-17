@@ -8,4 +8,6 @@ It contains an ESP8285 chip on a vertical breakout board with all the needed GPI
 
 ![](https://i.postimg.cc/HLDGtX7J/SW01-pinout.jpg) ![](https://i.postimg.cc/3wH6GhPm/IMG-20190123-191645.jpg)
 
-Select module `Sonoff Basic (1)` in Tasmota
+Use template `{"NAME":"WL-SW01_10","GPIO":[17,149,0,148,0,0,0,0,21,56,0,0,0],"FLAG":0,"BASE":1}`
+
+If your Tasmota version doesn't support templates select module `Sonoff Basic (1)`.
