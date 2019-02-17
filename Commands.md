@@ -618,50 +618,50 @@ SSerialSend5    | \<hextext\>    | Send hex text to Software serial port. Data i
 
 
 ### SetOption Overview
-Command | Description with options | Available from ver.
------------: | ---------------------------------------------------------------------------- | :---:
-SetOption0 | Save power state and use after restart<br> `0` = disable<br> `1` = enable *(default)* | 5.0.7
-SetOption1 | Set button multipress mode to<br> `0` = allow all button actions *(default)*<br> `1` = restrict to single, double and hold actions | 5.0.7
-SetOption2 | Add units to status messages<br>`0` = disabled *(default)*<br> `1` = enabled | 5.0.7
-SetOption3 | MQTT <br>`0` = Disable MQTT<BR> `1` = Enable MQTT *(default)*  | 5.5.0
-SetOption4 | Return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic | 5.0.7
-SetOption8 | Show temperature in<BR> `0`= Celsius *(default)*<BR> `1` = Fahrenheit | 5.0.7
-SetOption10 | On topic change send<BR> `0` = empty message and delete old topic LWT *(default)*<BR> `1` = Offline to old topic LWT | 5.0.7
-SetOption11 | Swap pushbutton single and double press functionality<BR> `0` = disabled *(default)*<BR> `1` = enabled | 5.1.6
-SetOption12 | Configuration saving to flash option<BR>`0` = Allow dynamic flash save slot rotation *(default)*<BR>`1` = Use fixed eeprom flash slot  | 5.2.0
-SetOption13 | Allow immediate action on single button press<BR>`0` = Single, multi-press and hold button actions *(default)*<BR> `1` = Only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32). | 5.4.0
-SetOption15 | Set PWM control for RGB(CT) LEDs<BR>`0` = Basic PWM control<br>`1` = Control with Color or Dimmer commands | 5.13.0
-SetOption16 | Set ws2812b LED clock scheme parameter<br> `0` = clock-wise mode *(default)*<br> `1` = counter-clock-wise mode | 5.9.0
-SetOption17 | Show Color string as<br> `0` = hex string *(default)*<br> `1` = comma-separated decimal string | 
-SetOption18 | Set status of signal light paired with CO2 sensor<br> `0` = disable light *(default)*<br>`1` = enable light | 
-SetOption19 | Home Assistant automatic discovery<br> `0` = disabled *(default)*<br> `1` = enabled | 5.12.0
-SetOption20 | Update of Dimmer/Color/CT without turning power on<br>`0` = disabled *(default)*<br>`1` = enabled | 5.12.0
-SetOption21 | Energy Monitoring when power is off<br>`0` = disabled *(default)*<br>`1` = enabled | 5.12.0
-SetOption22 | **Reserved** ("MQTT Serial") | 
-SetOption23 | **Reserved** ("Rules Enabled") | 
-SetOption24 | Show pressure unit in<br> `0` = hPa *(default)*<br> `1` = mmHg | 6.4.0
-SetOption26 | Use indexes even when only one relay is present<br> `0` = messages use POWER *(default)*<br> `1` = messages use POWER1 | 5.14.0
-SetOption28 | RF received data format<br> `0` = hex *(default)*<br> `1` = decimal  | 6.1.0
-SetOption29 | IR received data format<br> `0` = hex *(default)*<br> `1` = decimal  | 6.1.0
-SetOption30 | Enforce Home Assistant autodiscovery as light<br> `0` = relays are announced as 'switch' and PWM as 'light' *(default)*<br> `1` = relays and PWM are announced as "light" | 6.1.0
-SetOption31 | Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)<br> `1` = LED blinking disabled  | 6.2.0
-SetOption32 | Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds<br> `40` = default = 4 seconds | 6.4.1.14
-SetOption33 | Configure power monitoring Max_Power_Retry count number<br> `1..250` = set number of retries<br> `5` = default number of retries | 5.2.0
-SetOption34 | Set Tuya dimmer device id from 0 to 255 | 
-SetOption36 | Boot loop control<br>`0` = Disable boot loop control *(default)*<br> `1..200` = Set number of boot loops before restoring default settings | 6.4.1.13
-SetOption50 | Same as Timers | 
-SetOption51 | View extra pins for ESP8285 in Module Config ***!!! Do not use on ESP8266 devices !!!***<br>`0` = disable *(default)*<br> `1` = enable | 
-SetOption52 | Control display of optional time offset from UTC in JSON messages<br>`0` = disable *(default)*<br> `1` = enable | 6.3.0
-SetOption53 | Display hostname and IP address in GUI<br>`0` = disable *(default)*<br> `1` = enable | 6.3.0
-SetOption54 | Apply SetOption20 setting to commands from Tuya device<br>`0` = disable *(default)*<br> `1` = enable | 6.3.0.4
-SetOption55 | mDNS service<br>`0` = disable *(default)*<br> `1` = enable | 6.4.1.5
-SetOption56 | Wifi network scan to select strongest signal on restart<br>`0` = disable *(default)*<br> `1` = enable | 6.4.0
-SetOption57 | Wifi network re-scan every 44 minutes with switch to +10dB stronger signal if detected<br>`0` = disable *(default)*<br> `1` = enable | 6.4.0
-SetOption58 | IR Raw data in JSON message [Description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)<br>`0` = disable *(default)*<br> `1` = enable | 6.3.0.11
-SetOption59 | Send tele/%topic%/STATE in addition to stat/%topci%/RESULT for commands: `State`, `Power` and any command causing a light to be turned on.<br>`0` = disable *(default)*<br> `1` = enable | 6.4.0
-SetOption60 | Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<br> `0` = dynamic sleep *(default)*<br> `1` = sleep | 6.4.0
-SetOption61 | Force local operation when button/switch topic is set<br>`0` = disable *(default)*<br> `1` = enable | 6.4.1.17
- |  | 
+Command	|	Description with options	|	From version
+-----------:	|	----------------------------------------------------------------------------	|	:---:
+SetOption0	|	Save power state and use after restart<br> `0` = disable<br> `1` = enable *(default)*	|	5.0.7
+SetOption1	|	Set button multipress mode to<br> `0` = allow all button actions *(default)*<br> `1` = restrict to single, double and hold actions	|	5.0.7
+SetOption2	|	Add units to status messages<br>`0` = disabled *(default)*<br> `1` = enabled	|	5.0.7
+SetOption3	|	MQTT <br>`0` = Disable MQTT<BR> `1` = Enable MQTT *(default)* 	|	5.5.0
+SetOption4	|	Return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic	|	5.0.7
+SetOption8	|	Show temperature in<BR> `0`= Celsius *(default)*<BR> `1` = Fahrenheit	|	5.0.7
+SetOption10	|	On topic change send<BR> `0` = empty message and delete old topic LWT *(default)*<BR> `1` = Offline to old topic LWT	|	5.0.7
+SetOption11	|	Swap pushbutton single and double press functionality<BR> `0` = disabled *(default)*<BR> `1` = enabled	|	5.1.6
+SetOption12	|	Configuration saving to flash option<BR>`0` = Allow dynamic flash save slot rotation *(default)*<BR>`1` = Use fixed eeprom flash slot 	|	5.2.0
+SetOption13	|	Allow immediate action on single button press<BR>`0` = Single, multi-press and hold button actions *(default)*<BR> `1` = Only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).	|	5.4.0
+SetOption15	|	Set PWM control for RGB(CT) LEDs<BR>`0` = Basic PWM control<br>`1` = Control with Color or Dimmer commands	|	5.13.0
+SetOption16	|	Set ws2812b LED clock scheme parameter<br> `0` = clock-wise mode *(default)*<br> `1` = counter-clock-wise mode	|	5.9.0
+SetOption17	|	Show Color string as<br> `0` = hex string *(default)*<br> `1` = comma-separated decimal string	|	
+SetOption18	|	Set status of signal light paired with CO2 sensor<br> `0` = disable light *(default)*<br>`1` = enable light	|	
+SetOption19	|	Home Assistant automatic discovery<br> `0` = disabled *(default)*<br> `1` = enabled	|	5.12.0
+SetOption20	|	Update of Dimmer/Color/CT without turning power on<br>`0` = disabled *(default)*<br>`1` = enabled	|	5.12.0
+SetOption21	|	Energy Monitoring when power is off<br>`0` = disabled *(default)*<br>`1` = enabled	|	5.12.0
+SetOption22	|	**Reserved** ("MQTT Serial")	|	
+SetOption23	|	**Reserved** ("Rules Enabled")	|	
+SetOption24	|	Show pressure unit in<br> `0` = hPa *(default)*<br> `1` = mmHg	|	6.4.0
+SetOption26	|	Use indexes even when only one relay is present<br> `0` = messages use POWER *(default)*<br> `1` = messages use POWER1	|	5.14.0
+SetOption28	|	RF received data format<br> `0` = hex *(default)*<br> `1` = decimal 	|	6.1.0
+SetOption29	|	IR received data format<br> `0` = hex *(default)*<br> `1` = decimal 	|	6.1.0
+SetOption30	|	Enforce Home Assistant autodiscovery as light<br> `0` = relays are announced as 'switch' and PWM as 'light' *(default)*<br> `1` = relays and PWM are announced as "light"	|	6.1.0
+SetOption31	|	Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)*<br> `1` = LED blinking disabled 	|	6.2.0
+SetOption32	|	Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds<br>default is 4 seconds =`40` 	|	6.4.1.14
+SetOption33	|	Configure power monitoring Max_Power_Retry count number<br> `1..250` = set number of retries<br> default number of retries = `5`	|	5.2.0
+SetOption34	|	Set Tuya dimmer device id from 0 to 255	|	
+SetOption36	|	Boot loop control<br>`0` = Disable boot loop control *(default)*<br> `1..200` = Set number of boot loops before restoring default settings	|	6.4.1.13
+SetOption50	|	Same as Timers	|	
+SetOption51	|	View extra pins for ESP8285 in Module Config *** !!! Do not use on ESP8266 devices !!! ***<br>`0` = disable *(default)*<br> `1` = enable	|	
+SetOption52	|	Control display of optional time offset from UTC in JSON messages<br>`0` = disable *(default)*<br> `1` = enable	|	6.3.0
+SetOption53	|	Display hostname and IP address in GUI<br>`0` = disable *(default)*<br> `1` = enable	|	6.3.0
+SetOption54	|	Apply `SetOption20` setting to commands from Tuya device<br>`0` = disable *(default)*<br> `1` = enable	|	6.3.0.4
+SetOption55	|	mDNS service<br>`0` = disable *(default)*<br> `1` = enable	|	6.4.1.5
+SetOption56	|	Wifi network scan to select strongest signal on restart<br>`0` = disable *(default)*<br> `1` = enable	|	6.4.0
+SetOption57	|	Wifi network re-scan every 44 minutes with switch to +10dB stronger signal if detected<br>`0` = disable *(default)*<br> `1` = enable	|	6.4.0
+SetOption58	|	IR Raw data in JSON message. [See description](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)<br>`0` = disable *(default)*<br> `1` = enable	|	6.3.0.11
+SetOption59	|	Send `tele/%topic%/STATE` in addition to `stat/%topic%/RESULT` for commands: `State`, `Power` and any command causing a light to be turned on.<br>`0` = disable *(default)*<br> `1` = enable	|	6.4.0
+SetOption60	|	Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<br> `0` = dynamic sleep *(default)*<br> `1` = sleep	|	6.4.0
+SetOption61	|	Force local operation when button/switch topic is set<br>`0` = disable *(default)*<br> `1` = enable	|	6.4.1.17
+	|		|	
 
 ### Logging
 
