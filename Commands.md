@@ -313,19 +313,19 @@ Reset             | 4          | Reset sonoff parameters to user_config(_overrid
 Reset             | 5          | Erase all flash from program end to end of physical flash and reset the parameters to what is configured in user_config(_override).h but retain wifi ssid's and passwords and then restart - Please note erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console.
 Restart           | 1          | Restart sonoff
 Restart           | 99         | Force restart sonoff without config save
-Rule1..3          |            | Show current rule and settings
-Rule1..3          | 0          | Disable rules
-Rule1..3          | 1          | Enable rules
-Rule1..3          | 2          | Toggle rules
-Rule1..3          | 4          | Disable one-shot detection (Perform commands as long as trigger is met)
-Rule1..3          | 5          | Enable one-shot detection (Perform commands once until trigger is not met)
-Rule1..3          | 6          | Toggle one-shot detection
-Rule1..3          | 8          | Disable stop-on-error after exception restart                                 | 6.1.1.12
-Rule1..3          | 9          | Enable stop-on-error after exception restart                                  | 6.1.1.12
-Rule1..3          | 10         | Toggle stop-on-error after exception restart                                  | 6.1.1.12
-Rule1..3          | \<rule\>   | Define a rule as [documented](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules)
-Rule1..3          | +\<rule\>  | Append a rule as [documented](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules)
-Rule1..3          | \"         | Clear rule
+[Rule1..3](Rules) |            | Show current rule and settings
+[Rule1..3](Rules) | 0          | Disable rules
+[Rule1..3](Rules) | 1          | Enable rules
+[Rule1..3](Rules) | 2          | Toggle rules
+[Rule1..3](Rules) | 4          | Disable one-shot detection (Perform commands as long as trigger is met)
+[Rule1..3](Rules) | 5          | Enable one-shot detection (Perform commands once until trigger is not met)
+[Rule1..3](Rules) | 6          | Toggle one-shot detection
+[Rule1..3](Rules) | 8          | Disable stop-on-error after exception restart                                 | 6.1.1.12
+[Rule1..3](Rules) | 9          | Enable stop-on-error after exception restart                                  | 6.1.1.12
+[Rule1..3](Rules) | 10         | Toggle stop-on-error after exception restart                                  | 6.1.1.12
+[Rule1..3](Rules) | \<rule\>   | Define a rule as [documented](Rules)
+[Rule1..3](Rules) | +\<rule\>  | Append a rule as [documented](Rules)
+[Rule1..3](Rules) | \"         | Clear rule
 RuleTimer1..8     |            | Show current RuleTimer in seconds
 RuleTimer1..8     | \<value\>  | Set countdown RuleTimer in seconds (max. 32766 seconds)
 [Template](Templates) |            | Show current user template                                                    |6.4.1.16
