@@ -114,8 +114,8 @@ SetOption26	|	Use indexes even when only one relay is present<br> `0` = messages
 SetOption31	|	Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)*<br> `1` = LED blinking disabled
 SetOption32	|	Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` = set Key Hold Time from 0.1 seconds to 10 seconds. Default is 4 seconds =`40`
 SwitchDebounce	|	User control over switch debounce timing <BR> `40..1000` = set switch debounce time in ms. Default is `40`
-SwitchMode\<x\>	|	Switch mode. [More information](Buttons-and-Switches#switchmode) <BR> `0` = toggle *(default)* <BR> `1` = follow (0 = off, 1 = on) <BR> `2` = inverted follow (0 = on, 1 = off) <BR> `3` = pushbutton (default 1, 0 = toggle) <BR> `4` = inverted pushbutton (default 0, 1 = toggle) <BR> `5` = pushbutton with hold (default 1, 0 = toggle, Hold = hold) <BR> `6` = inverted pushbutton with hold (default 0, 1 = toggle, hold = hold) <BR> `7` = pushbutton toggle (0 = toggle, 1 = toggle) <BR>
-	|	
+SwitchMode\<x\>	|	Switch mode. [More information](Buttons-and-Switches#switchmode) <BR> `0` = toggle *(default)* <BR> `1` = follow (0 = off, 1 = on) <BR> `2` = inverted follow (0 = on, 1 = off) <BR> `3` = pushbutton (default 1, 0 = toggle) <BR> `4` = inverted pushbutton (default 0, 1 = toggle) <BR> `5` = pushbutton with hold (default 1, 0 = toggle, Hold = hold) <BR> `6` = inverted pushbutton with hold (default 0, 1 = toggle, hold = hold) <BR> `7` = pushbutton toggle (0 = toggle, 1 = toggle)
+	
 ### Sensor
 
 Command           | Payload        | Description
