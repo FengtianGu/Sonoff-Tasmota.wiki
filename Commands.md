@@ -92,30 +92,30 @@ The following command tables are available:
 
 ### Main
 
-Command       | Description with parameters                                               
--------------:|---------------------------------------------------------------------------
-BlinkCount    	|Number of blinks<BR> `0` = blink many times before restoring power state <BR> `1..32000` = set how many blinks before restoring power state 
-BlinkTime     	|Time in 0.1 Sec to blink/toggle power for relay <BR> `2..3600` =  set BlinkTime with 0.1 seconds increment
-ButtonDebounce	|User control over button debounce timing <BR>`40..1000` = set button debounce time in ms. Default is `40`
-FanSpeed		|Fan speed control *(iFan02 only)* <BR>`0` = turn fan OFF <BR> `1..3` = set fan speed <BR> `+` = increase fan speed <BR>`-` = decrease fan speed <BR> 
-Interlock		|Relay interlock mode and group selection(s) <BR>`0` =  set self-locking mode for all relays *(default)* <BR> `1` =  set interlock mode for selected relays                              
-Interlock		|Add up to 8 relays in 1 to 4 interlock groups, each separated by a space. The following are examples of this combination <BR> `1,2 3,4` = group relays 1 and 2 and 3 and 4 in two separate interlock groups (_note the space between the two group declarations_) <BR> `1,2,3` = group relays 1, 2 and 3 in one interlock group <BR>`1 2 3,4` = relay 1 is in group 1, relay 2 in group 2, relays 3 and 4 in group 3 | [6.4.1.11](https://github.com/arendst/Sonoff-Tasmota/pull/5014)
-LedPower		|LED power state as on or off <BR> `0` = turn LED OFF and LedState OFF <BR> `1` = turn LED ON and LedState OFF 
-LedState		| Manage LED state<BR> `0` = disable use of LED as much as possible (Use `Backlog LEDPower 0; SetOption31 1` to disable blinking LED when Wi-Fi/MQTT is not connected)<BR> `1` = show power state on LED (LED on when power on) *(inverted for Sonoff Touch/T1)*<BR> `2` = show MQTT subscriptions as a LED blink<BR> `3` = show power state and MQTT subscriptions as a LED blink<BR> `4` = show MQTT publications as a LED blink<BR> `5` = show power state and MQTT publications as a LED blink<BR> `6` = show all MQTT messages as a LED blink<BR> `7` = show power state and MQTT messages as a LED blink<BR> 
-Power\<x\>		| Control relay\<x\> power state, also resetting its PulseTime\<x\> <BR> `0` / `off` = turn relay\<x\>'s power OFF <BR> `1` / `on` = turn relay\<x\>'s power ON <BR> `2` / `toggle` = toggle power of relay\<x\> <BR> `3` / `blink` = blink power of relay\<x\> <BR> `4` / `blinkoff` = stop blinking power of relay\<x\> 
-PowerOnState	|Control relay state after powering on or reboot. [More information](PowerOnState-Configuration) <BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted PulseTime mode)
-PowerRetain		| MQTT power retain state <BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update 
-PulseTime\<x\>	|Set PulseTime of relay\<x\> in 0.1 seconds <BR> `0` / `off` = disable use of PulseTime for relay\<x\> *(default)* <BR> `1..111` =  set PulseTime for relay\<x\> in 0.1 seconds increments <BR> `112..64900` = set PulseTime for relay\<x\> with 1 seconds increment starting with 12 seconds (add 100 to desired interval in seconds, e.g. 113 = 13 seconds and 220 = 120 seconds)
-SetOption11		|	Swap pushbutton single and double press functionality<BR> `0` = disabled *(default)*<BR> `1` = enabled
-SetOption13		|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).
-SetOption14		| Set self/inter-locking mode for all relays (**deprecated** since 6.4.1.11 - see `Interlock` above) |
-SetOption15		|	Set PWM control for RGB(CT) LEDs<BR>`0` = basic PWM control<br>`1` = control with Color or Dimmer commands
-SetOption26		|	Use indexes even when only one relay is present<br> `0` = messages use POWER *(default)*<br> `1` = messages use POWER1
-SetOption31		|	Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)*<br> `1` = LED blinking disabled 
-SetOption32		|	Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` = set Key Hold Time from 0.1 seconds to 10 seconds. Default is 4 seconds =`40` 
-SwitchDebounce	|User control over switch debounce timing <BR> `40..1000` = set switch debounce time in ms. Default is `40`
-SwitchMode\<x\>	| Switch mode. [More information](Buttons-and-Switches#switchmode) <BR> `0` = toggle *(default)* <BR> `1` = follow (0 = off, 1 = on) <BR> `2` = inverted follow (0 = on, 1 = off) <BR> `3` = pushbutton (default 1, 0 = toggle) <BR> `4` = inverted pushbutton (default 0, 1 = toggle) <BR> `5` = pushbutton with hold (default 1, 0 = toggle, Hold = hold) <BR> `6` = inverted pushbutton with hold (default 0, 1 = toggle, hold = hold) <BR> `7` = pushbutton toggle (0 = toggle, 1 = toggle) <BR> |
-
+Command	|	Description with options
+-------------:	|	---------------------------------------------------------------------------
+BlinkCount	|	Number of blinks<BR> `0` = blink many times before restoring power state <BR> `1..32000` = set how many blinks before restoring power state
+BlinkTime	|	Time in 0.1 Sec to blink/toggle power for relay <BR> `2..3600` = set BlinkTime with 0.1 seconds increment
+ButtonDebounce	|	User control over button debounce timing <BR>`40..1000` = set button debounce time in ms. Default is `40`
+FanSpeed	|	Fan speed control *(iFan02 only)* <BR>`0` = turn fan OFF <BR> `1..3` = set fan speed <BR> `+` = increase fan speed <BR>`-` = decrease fan speed <BR>
+Interlock	|	Relay interlock mode and group selection. Introduced in [v6.4.1.11](https://github.com/arendst/Sonoff-Tasmota/pull/5014)<BR>`0` = set self-locking mode for all relays *(default)* <BR> `1` = set interlock mode for selected relays
+Interlock	|	Add up to 8 relays in 1 to 4 interlock groups, each separated by a space. The following are examples of this combination <BR> `1,2 3,4` = group relays 1 and 2 and 3 and 4 in two separate interlock groups (_note the space between the two group declarations_) <BR> `1,2,3` = group relays 1, 2 and 3 in one interlock group <BR>`1 2 3,4` = relay 1 is in group 1, relay 2 in group 2, relays 3 and 4 in group 3
+LedPower	|	LED power state as on or off <BR> `0` = turn LED OFF and LedState OFF <BR> `1` = turn LED ON and LedState OFF
+LedState	|	Manage LED state<BR> `0` = disable use of LED as much as possible (Use `Backlog LEDPower 0; SetOption31 1` to disable blinking LED when Wi-Fi/MQTT is not connected)<BR> `1` = show power state on LED (LED on when power on) *(inverted for Sonoff Touch/T1)*<BR> `2` = show MQTT subscriptions as a LED blink<BR> `3` = show power state and MQTT subscriptions as a LED blink<BR> `4` = show MQTT publications as a LED blink<BR> `5` = show power state and MQTT publications as a LED blink<BR> `6` = show all MQTT messages as a LED blink<BR> `7` = show power state and MQTT messages as a LED blink<BR>
+Power\<x\>	|	Control relay\<x\> power state, also resetting its PulseTime\<x\> <BR> `0` / `off` = turn relay\<x\>'s power OFF <BR> `1` / `on` = turn relay\<x\>'s power ON <BR> `2` / `toggle` = toggle power of relay\<x\> <BR> `3` / `blink` = blink power of relay\<x\> <BR> `4` / `blinkoff` = stop blinking power of relay\<x\> <BR>
+PowerOnState	|	Control relay state after powering on or reboot. [More information](PowerOnState-Configuration) <BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted PulseTime mode) <BR>
+PowerRetain	|	MQTT power retain state <BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update <BR>
+PulseTime\<x\>	|	Set PulseTime of relay\<x\> in 0.1 seconds <BR> `0` / `off` = disable use of PulseTime for relay\<x\> *(default)* <BR> `1..111` = set PulseTime for relay\<x\> in 0.1 seconds increments <BR> `112..64900` = set PulseTime for relay\<x\> with 1 seconds increment starting with 12 seconds (add 100 to desired interval in seconds, e.g. 113 = 13 seconds and 220 = 120 seconds) <BR>
+SetOption11	|	Swap pushbutton single and double press functionality<BR> `0` = disabled *(default)*<BR> `1` = enabled
+SetOption13	|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).
+SetOption14	|	Set self/inter-locking mode for all relays (**deprecated** since 6.4.1.11 - see `Interlock` above)
+SetOption15	|	Set PWM control for RGB(CT) LEDs<BR>`0` = basic PWM control<br>`1` = control with Color or Dimmer commands
+SetOption26	|	Use indexes even when only one relay is present<br> `0` = messages use POWER *(default)*<br> `1` = messages use POWER1
+SetOption31	|	Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)*<br> `1` = LED blinking disabled
+SetOption32	|	Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` = set Key Hold Time from 0.1 seconds to 10 seconds. Default is 4 seconds =`40`
+SwitchDebounce	|	User control over switch debounce timing <BR> `40..1000` = set switch debounce time in ms. Default is `40`
+SwitchMode\<x\>	|	Switch mode. [More information](Buttons-and-Switches#switchmode) <BR> `0` = toggle *(default)* <BR> `1` = follow (0 = off, 1 = on) <BR> `2` = inverted follow (0 = on, 1 = off) <BR> `3` = pushbutton (default 1, 0 = toggle) <BR> `4` = inverted pushbutton (default 0, 1 = toggle) <BR> `5` = pushbutton with hold (default 1, 0 = toggle, Hold = hold) <BR> `6` = inverted pushbutton with hold (default 0, 1 = toggle, hold = hold) <BR> `7` = pushbutton toggle (0 = toggle, 1 = toggle) <BR>
+	|	
 ### Sensor
 
 Command           | Payload        | Description
