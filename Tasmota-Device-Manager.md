@@ -4,6 +4,7 @@
 
 # Features
 
+ - clean, readable interface
  - autodetection of devices following the default topic template for Tasmota (%prefix%/%topic%/) and for HomeAssistant Auto Discovery protocol (%topic%/%prefix%/)
  - module and GPIO configuration
  - rules editor
@@ -11,7 +12,6 @@
  - clean retained MQTT topic messages
  - toggleable active querying of telemetry
  - passive monitoring of state and telemetry (currently supported sensors are listed in "status8.json")
- - clean, readable interface
  - relay control via context menu on device list (all ON/OFF, or individual)
  - MQTT console with payload preview (dbl-click an entry to display), sorting and filtering
  - selectable detail columns in device list
@@ -22,5 +22,6 @@
 Python 3.6+ is required. Clone the [repo](https://github.com/jziolkowski/tdm) or download zip and extract, install prerequisites and run tdm.py using Python binary.
 
 ### Prerequisites
-PyQt5: <pre>pip install PyQt5</pre>
-paho-mqtt: <pre>pip install paho-mqtt</pre>
+>PyQt5: <pre>pip install PyQt5</pre>
+>
+>paho-mqtt: <pre>pip install paho-mqtt</pre>
