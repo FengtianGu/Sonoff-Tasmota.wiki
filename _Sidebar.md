@@ -133,12 +133,13 @@
 - [**nymea**](https://github.com/arendst/Sonoff-Tasmota/wiki/nymea)
 - [**OpenHAB**](openHAB)
 - [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
-- [**TasmoAdmin**](https://github.com/arendst/Sonoff-Tasmota/wiki/TasmoAdmin)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti---Smart-Home-mobile-app-for-Android-&-iOS)
 - [**Securing your Setup**](Securing-your-IoT-from-hacking)
 
 **Other Integrations**
-- [**OctoPrint**](https://github.com/arendst/Sonoff-Tasmota/wiki/Octoprint)
+- [**OctoPrint**](Octoprint)
+- [**TasmoAdmin**](TasmoAdmin)
+- [**Tasmota Device Manager**](Tasmota-Device-Manager)
 
 **Further Topics**
 - [**MQTT Overview**](MQTT-Overview)
