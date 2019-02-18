@@ -68,6 +68,9 @@ You have to encode space(%20) and ;(%3B)
 
 ## Command Overview
 
+- Every command used without a parameter (payload) returns current setting.
+- Instead of `0` you can use `off` and instead of `1` you can use `on`
+
 The following command tables are available:
 
 - [Main](#main)
@@ -79,96 +82,39 @@ The following command tables are available:
 - [Serial Bridge](#serial-bridge)
 - [SetOption Overview](#setoption-overview)
 - [Logging](#logging)
-- [Sonoff Pow, Sonoff S31, Shelly2 and Pzem004T specific](#sonoff-pow-sonoff-s31-shelly2-and-pzem004t)
-- [WS2812, AiLight, Sonoff Led, B1, BN-SZ01, H801 and MagicHome](#ws2812-ailight-sonoff-led-b1-bn-sz01-h801-and-magichome)
-- [WS2812 led string specific](#ws2812-led-string-specific)
-- [Sonoff RF Bridge 433](#sonoff-rf-bridge-433)
+- [Power monitoring specific](#sonoff-pow-sonoff-s31-shelly2-and-pzem004t)
+- [RGB(WW/CW) LED light (PWM controlled)](#ws2812-ailight-sonoff-led-b1-bn-sz01-h801-and-magichome)
+- [Addressable LED (WS28XX, Neopixel and similar)](#ws2812-led-string-specific)
+- [RF 433Mhz bridge](#sonoff-rf-bridge-433)
 - [Domoticz](#domoticz)
 - [IR remote control](#irremote)
 - [MP3 Player](#mp3-player)
 
 ### Main
 
-Command          | Payload      | Description                                                               | Min. Version
------------------|--------------|---------------------------------------------------------------------------|-------------
-BlinkCount       |              | Show current BlinkCount
-BlinkCount       | 0            | Blink many times before restoring power state
-BlinkCount       | 1..32000     | Set how many blinks before restoring power state
-BlinkTime        |              | Show current BlinkTime in 0.1 seconds
-BlinkTime        | 2..3600      | Set BlinkTime with 0.1 seconds increment
-ButtonDebounce   |              | Show current button debounce time in ms                                   | 6.1.1.12
-ButtonDebounce   | 40..1000     | Set button debounce time in ms                                            | 6.1.1.12
-FanSpeed         |              | (iFan02 only) Show current fan speed
-FanSpeed         | 0 / off      | (iFan02 only) Turn fan Off
-FanSpeed         | 1..3         | (iFan02 only) Set fan speed
-FanSpeed         | +            | (iFan02 only) Increment fan speed                                         | 6.1.1.4
-FanSpeed         | -            | (iFan02 only) Decrement fan speed                                         | 6.1.1.4
-Interlock        |              | Show current relay interlock mode and group selection(s)                  | 6.4.1.11
-Interlock        | 0 / off      | (default) Set self-locking mode for all relays                            | 6.4.1.11
-Interlock        | 1 / on       | Set interlock mode for selected relays                                    | 6.4.1.11
-Interlock        | g1r1,g1r2 g2r1,g2r2,g2r3 | Create interlock relay groups. Up to four groups, each separated by a space, can be created. A group can contain up to eight relays. | 6.4.1.11
-Interlock        | 1,2 3,4      | e.g., Select relays 1 and 2 and 3 and 4 in two separate interlock groups (_note the space between the two group declarations_)  | 6.4.1.11
-Interlock        | 1,2,3        | e.g., Select relays 1, 2 and 3 in one interlock group                           | 6.4.1.11
-LedPower         |              | Show current led power state as On or Off
-LedPower         | 0 / off      | Turn led AND LedState Off
-LedPower         | 1 / on       | Turn led On AND LedState Off
-LedState         |              | Show current led state as 0 to 7
-LedState         | 0 / off      | Disable use of LED as much as possible (Use `Backlog LEDPower 0; SetOption31 1` to disable blinking LED when Wi-Fi/MQTT is not connected)
-LedState         | 1 / on       | Show power state on led (inverted for Sonoff Touch)
-LedState         | 2            | Show MQTT subscriptions as a led blink
-LedState         | 3            | Show power state and MQTT subscriptions as a led blink
-LedState         | 4            | Show MQTT publications as a led blink
-LedState         | 5            | Show power state and MQTT publications as a led blink
-LedState         | 6            | Show all MQTT messages as a led blink
-LedState         | 7            | Show power state and MQTT messages as a led blink
-Power\<x\>       |              | Show current power state of relay\<x\> as On or Off, also resetting its PulseTime\<x\> (see below)
-Power\<x\>       | 0 / off      | Turn relay\<x\> power Off
-Power\<x\>       | 1 / on       | Turn relay\<x\> power On
-Power\<x\>       | 2 / toggle   | Toggle power of relay\<x\>
-Power\<x\>       | 3 / blink    | Blink power of relay\<x\>
-Power\<x\>       | 4 / blinkoff | Stop blinking power of relay\<x\>
-PowerOnState     |              | Show current relay power on state
-PowerOnState     | 0 / off      | Keep relay(s) off after power on
-PowerOnState     | 1 / on       | Turn relay(s) on after power on
-PowerOnState     | 2 / toggle   | Toggle relay(s) on from last saved
-PowerOnState     | 3            | (default) Turn relay(s) on as last saved
-PowerOnState     | 4            | Turn relay(s) on and disable further relay control
-PowerOnState     | 5            | After a pulsetime period turn relay(s) on; acts as inverted PulseTime mode
-PowerRetain      |              | Show current MQTT power retain state
-PowerRetain      | 0 / off      | (default) Disable MQTT power retain on status update
-PowerRetain      | 1 / on       | Enable MQTT power retain on status update
-PulseTime\<x\>   |              | Show current PulseTime of relay\<x\> in 0.1 seconds
-PulseTime\<x\>   | 0 / off      | (Default) Disable use of PulseTime for relay\<x\>
-PulseTime\<x\>   | 1..111       | Set PulseTime for relay\<x\> with 0.1 seconds increment
-PulseTime\<x\>   | 112..64900   | Set PulseTime for relay\<x\> with 1 seconds increment starting with 12 seconds (add 100 to desired interval in seconds, e.g. 113 = 13 seconds and 220 = 120 seconds)
-SetOption11      |              | Show current button single and double press swap state
-SetOption11      | 0 / off      | (default) Legacy button single and double press
-SetOption11      | 1 / on       | Button single and double press functionality swapped
-SetOption13      |              | Show current button single press only state
-SetOption13      | 0 / off      | (default) Enable button single, multi-press and hold
-SetOption13      | 1 / on       | Enable button single press only for immediate response. Disable by holding 4 x SetOption32
-SetOption14      |              | Show current relay switch mode (**deprecated** since 6.4.1.11 - _See Interlock_)
-SetOption14      | 0 / off      | (default) Set self-locking mode for all relays (**deprecated** since 6.4.1.11 - _See Interlock_ - equivalent command is now `Interlock 0`)
-SetOption14      | 1 / on       | Set interlock mode for all relays (**deprecated** since 6.4.1.11 - _See Interlock_. E.g., for a Sonoff Dual, use the command `Backlog Interlock 1,2; Interlock 1`)
-SetOption15      |              | Show current LED control
-SetOption15      | 0 / off      | Command PWM control
-SetOption15      | 1 / on       | (default) command Color/Dimmer control to PWM RGB(CW) leds
-SetOption26      | 0 / off      | (default) Keep using POWER without postfix for single power devices
-SetOption26      | 1 / on       | Add postfix to all POWER messages
-SetOption31      | 1 / on       | Disable Wi-Fi LED status information blinking (blinkyblinky) for Wi-Fi (once every second) and MQTT (once every 2 seconds) connection problems. LEDPower must be set to 0 | 6.2.0
-SetOption32      |              | Show current key hold time in 0.1 seconds
-SetOption32      | 1..100       | Set key hold time from 0.1 to 10 seconds
-SwitchDebounce   |              | Show current switch debounce time in ms                                   | 6.1.1.12
-SwitchDebounce   | 40..1000     | Set button switch time in ms                                              | 6.1.1.12
-SwitchMode\<x\>  |              | Show current external switch mode
-SwitchMode\<x\>  | 0            | (default) Set switch mode to TOGGLE
-SwitchMode\<x\>  | 1            | Set switch mode to FOLLOW (0 = Off, 1 = On)
-SwitchMode\<x\>  | 2            | Set switch mode to inverted FOLLOW (0 = On, 1 = Off)
-SwitchMode\<x\>  | 3            | Set switch mode to PUSHBUTTON (Normally 1, 0 = toggle)
-SwitchMode\<x\>  | 4            | Set switch mode to inverted PUSHBUTTON (Normally 0, 1 = toggle)
-SwitchMode\<x\>  | 5            | Set switch mode to PUSHBUTTON (Normally 1, 0 = toggle, Hold = hold)
-SwitchMode\<x\>  | 6            | Set switch mode to inverted PUSHBUTTON (Normally 0, 1 = toggle, Hold = hold)
-SwitchMode\<x\>  | 7            | Set switch mode to PUSHBUTTON (0 = toggle, 1 = toggle)
+Command       | Description with parameters                                               | From version
+-------------:|---------------------------------------------------------------------------|:---:
+BlinkCount    	|Number of blinks<BR> `0` = blink many times before restoring power state <BR> `1..32000` = set how many blinks before restoring power state |
+BlinkTime     	|Time in 0.1 Sec to blink/toggle power for relay <BR> `2..3600` =  set BlinkTime with 0.1 seconds increment|
+ButtonDebounce	|User control over button debounce timing <BR>`40..1000` = set button debounce time in ms. Default is `40`| 6.1.1.12
+FanSpeed		|Fan speed control *(iFan02 only)* <BR>`0` = turn fan OFF <BR> `1..3` = set fan speed <BR> `+` = increase fan speed <BR>`-` = decrease fan speed <BR> | 6.1.1.4
+Interlock		|Relay interlock mode and group selection(s) <BR>`0` =  set self-locking mode for all relays *(default)* <BR> `1` =  set interlock mode for selected relays                              
+Interlock		|Add up to 8 relays in 1 to 4 interlock groups, each separated by a space. The following are examples of this combination <BR> `1,2 3,4` = group relays 1 and 2 and 3 and 4 in two separate interlock groups (_note the space between the two group declarations_) <BR> `1,2,3` = group relays 1, 2 and 3 in one interlock group <BR>`1 2 3,4` = relay 1 is in group 1, relay 2 in group 2, relays 3 and 4 in group 3 | [6.4.1.11](https://github.com/arendst/Sonoff-Tasmota/pull/5014)
+LedPower		|LED power state as on or off <BR> `0` = turn LED OFF and LedState OFF <BR> `1` = turn LED ON and LedState OFF |
+LedState		| Manage LED state<BR> `0` = disable use of LED as much as possible (Use `Backlog LEDPower 0; SetOption31 1` to disable blinking LED when Wi-Fi/MQTT is not connected)<BR> `1` = show power state on LED (LED on when power on) *(inverted for Sonoff Touch/T1)*<BR> `2` = show MQTT subscriptions as a LED blink<BR> `3` = show power state and MQTT subscriptions as a LED blink<BR> `4` = show MQTT publications as a LED blink<BR> `5` = show power state and MQTT publications as a LED blink<BR> `6` = show all MQTT messages as a LED blink<BR> `7` = show power state and MQTT messages as a LED blink<BR> |
+Power\<x\>		| Control relay\<x\> power state, also resetting its PulseTime\<x\> <BR> `0` / `off` = turn relay\<x\>'s power OFF <BR> `1` / `on` = turn relay\<x\>'s power ON <BR> `2` / `toggle` = toggle power of relay\<x\> <BR> `3` / `blink` = blink power of relay\<x\> <BR> `4` / `blinkoff` = stop blinking power of relay\<x\> <BR> |
+PowerOnState	|Control relay state after powering on or reboot. [More information](PowerOnState-Configuration) <BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted PulseTime mode) <BR> |
+PowerRetain		| MQTT power retain state <BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update <BR> |
+PulseTime\<x\>	|Set PulseTime of relay\<x\> in 0.1 seconds <BR> `0` / `off` = disable use of PulseTime for relay\<x\> *(default)* <BR> `1..111` =  set PulseTime for relay\<x\> in 0.1 seconds increments <BR> `112..64900` = set PulseTime for relay\<x\> with 1 seconds increment starting with 12 seconds (add 100 to desired interval in seconds, e.g. 113 = 13 seconds and 220 = 120 seconds) <BR> |
+SetOption11		|	Swap pushbutton single and double press functionality<BR> `0` = disabled *(default)*<BR> `1` = enabled	|	5.1.6
+SetOption13		|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).	|	5.4.0
+SetOption14		| Set self/inter-locking mode for all relays (**deprecated** since 6.4.1.11 - see `Interlock` above) |
+SetOption15		|	Set PWM control for RGB(CT) LEDs<BR>`0` = basic PWM control<br>`1` = control with Color or Dimmer commands	|	5.13.0
+SetOption26		|	Use indexes even when only one relay is present<br> `0` = messages use POWER *(default)*<br> `1` = messages use POWER1	|	5.14.0
+SetOption31		|	Disable Wifi LED status information blinking during connection problems.`LedPower` must be set to `0` for this feature to work.<br>`0` = LED blinking enabled *(default)*<br> `1` = LED blinking disabled |6.2.0
+SetOption32		|	Number of 0.1 seconds to hold Button or external Pushbutton before sending HOLD message<br> `1..100` = set Key Hold Time from 0.1 seconds to 10 seconds. Default is 4 seconds =`40` |6.4.1.14
+SwitchDebounce	|User control over switch debounce timing <BR> `40..1000` = set switch debounce time in ms. Default is `40`| 6.1.1.12
+SwitchMode\<x\>	| Switch mode. [More information](Buttons-and-Switches#switchmode) <BR> `0` = toggle *(default)* <BR> `1` = follow (0 = off, 1 = on) <BR> `2` = inverted follow (0 = on, 1 = off) <BR> `3` = pushbutton (Normally 1, 0 = toggle) <BR> `4` = inverted pushbutton (Normally 0, 1 = toggle) <BR> `5` = pushbutton with hold (Normally 1, 0 = toggle, Hold = hold) <BR> `6` = inverted pushbutton with hold (Normally 0, 1 = toggle, hold = hold) <BR> `7` = pushbutton toggle (0 = toggle, 1 = toggle) <BR> |
 
 ### Sensor
 
