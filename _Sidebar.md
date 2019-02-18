@@ -104,7 +104,7 @@
     - [**BME680**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor)
    - [**HC-SR04**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
    - [**SDS011**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor)
-   - [**MH-Z19B**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
+   - [**MH-Z19B**](MH-Z19B)
    - [**MPR121**](https://github.com/arendst/Sonoff-Tasmota/wiki/MPR121)
    - [**LM75AD**](https://github.com/arendst/Sonoff-Tasmota/wiki/LM75AD)
    - [**APDS-9960**](https://github.com/arendst/Sonoff-Tasmota/wiki/APDS-9960)
