@@ -116,6 +116,7 @@
    - [**AZ7798**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
    - [**PN532**](https://github.com/arendst/Sonoff-Tasmota/wiki/PN532)
 - [**Other Devices**](Other-Devices)
+- [**User templates**](User-created-templates)
 
 **Home Automation Integration**
 - [**Alexa**](https://github.com/arendst/Sonoff-Tasmota/wiki/Alexa)
