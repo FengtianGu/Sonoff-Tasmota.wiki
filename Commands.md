@@ -81,7 +81,7 @@ Example: `Power1 1` also turns Relay1 on<BR>
 - In commands with parameters `x..y` you can use any number from and including `x` to `y`
 
 
-Command tables  |	         |	 	  |		
+Command tables  |	.        |	.	  |	.	
 :--------------:|:--------------:|:--------------:|:--------------:|	
 [Main](#main)	|[MQTT](#mqtt-commands)|[Power monitoring](#power-monitoring-specific)|[RF 433Mhz bridge](#sonoff-rf-bridge-433)	
 [Management](#management)|[Timers](#timers)|[RGB(WW/CW) LED light](#pwm-led-light-specific)|[IR remote control](#irremote)	
