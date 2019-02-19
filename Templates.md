@@ -3,8 +3,9 @@ Starting with version **[6.4.1.16](https://github.com/arendst/Sonoff-Tasmota/com
 These are intended to be an easy way for users to create and share configurations for devices that are unsupported in Sonoff-Tasmota but have common characteristics with existing modules. We encourage everyone who creates a template for a new unknown device to [add it to the wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/User-created-templates) with an image of the device, links to the manufaturer or where it can be found and, of course, the template for it.
 
 To provide easy processing by Sonoff-Tasmota, a user template is written as a JSON text and could look like this:
-
-```{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}```
+```
+{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}
+```
 
 More about [template properties](Templates#explanation-of-template-properties) at the bottom of the article.
 
@@ -49,7 +50,9 @@ Now that you've set up your previously unsupported device in Tasmota it is time 
 1. Check that `Module 0` is selected in the **Configuration - Configure Module** menu. 
 2. Open up **Console** and issue command `Template` which will output a string with the configuration of your currently active template. Our example gives the following:
 
-```MQT: stat/sonoff/RESULT = {"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}```
+```
+MQT: stat/sonoff/RESULT = {"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}
+```
 
 Copy the string `{"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}` and share it on our [User created templates](User-created-templates) page.
 
@@ -93,12 +96,14 @@ After setting a template in command line it is necessary to issue `Module 0` com
 # Explanation of template properties
 Let's look again at our example template 
 
-```{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}```
+```
+{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}
+```
 
 The four properties with UPPERCASE property names have the following functionality:
 
 Property name | Property value description
---------------|-------------------------------------------------------------------------------------------------------------------
+--------------|-----------------------------------------------------------------------------------------------------------
 NAME          | Up to 14 characters for the Module name
 GPIO          | Up to 13 decimal numbers from 0 to 255 representing GPIO0 to GPIO5, GPIO09, GPIO10 and GPIO12 to GPIO16
 FLAG          | 8 bit mask flag register
