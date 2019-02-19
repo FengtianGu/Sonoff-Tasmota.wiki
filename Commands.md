@@ -78,8 +78,8 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 - In commands with parameters `x..y` you can use any number from and including `x` to `y`
 
 ```
-Power  - Return the status of Relay1
-Power ON  or  Power1 1  - Turn Relay1 on
+Power  - *Return the status of Relay1
+Power ON  or  Power1 1  - *Turn Relay1 on
 ```
 
 
