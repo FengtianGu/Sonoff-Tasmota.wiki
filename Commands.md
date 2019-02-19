@@ -64,7 +64,7 @@ Examples of this command are:
 
 `Backlog ssid1 myssid; password1 mypassword`
 
-`http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff`
+`http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff`<br>
     You have to encode space(%20) and ;(%3B)
 
 ## Command Overview
