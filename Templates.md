@@ -4,7 +4,7 @@ These are intended to be an easy way for users to create and share configuration
 
 To provide easy processing by Sonoff-Tasmota, a user template is written as a JSON text and could look like this:
 
-`{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
+```{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}```
 
 More about [template properties](Templates#explanation-of-template-properties) at the bottom of the article.
 
@@ -49,7 +49,7 @@ Now that you've set up your previously unsupported device in Tasmota it is time 
 1. Check that `Module 0` is selected in the **Configuration - Configure Module** menu. 
 2. Open up **Console** and issue command `Template` which will output a string with the configuration of your currently active template. Our example gives the following:
 
-`MQT: stat/sonoff/RESULT = {"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}`
+```MQT: stat/sonoff/RESULT = {"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}```
 
 Copy the string `{"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}` and share it on our [User created templates](User-created-templates) page.
 
@@ -80,20 +80,20 @@ Template |          | Show current user template
 Template | 0        | Copy active module template to user template
 Template | 1..69    | Copy hard-coded module template to user template
 
-``Template {"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}``  store a complete template based on the Generic module
+``Template {"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`` stores a complete template based on the Generic module
 
-``Template {"NAME":"AnotherModuleName"}``  update the name of a stored template
+``Template {"NAME":"AnotherModuleName"}`` updates the name of a stored template
 
-``Template {"FLAG":1}``  update the flag of a stored template
+``Template {"FLAG":1}`` updates the flag of a stored template
 
-``Template {"BASE":0}`` update the base of a stored template to Generic
+``Template {"BASE":0}`` updates the base of a stored template to Generic
 
 After setting a template in command line it is necessary to issue `Module 0` command if the device doesn't reboot on its own.
 
 # Explanation of template properties
 Let's look again at our example template 
 
-`{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`
+```{"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}```
 
 The four properties with UPPERCASE property names have the following functionality:
 
@@ -108,7 +108,7 @@ BASE          | Module number of a hard-coded device to be used when device spec
 
 ### GPIO order
 
-|00|01|02|03|04|05|09|10|12|13|14|15|16|
+|00 |01 |02 |03 |04 |05 |09 |10 |12 |13 |14 |15 |16 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |[17,|148,|29,|149,|7,|255,|255,|255,|138,|255,|139,|255,|255]|
 
