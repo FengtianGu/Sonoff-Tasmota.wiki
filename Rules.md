@@ -1185,7 +1185,7 @@ In this case we have lock for 60 seconds for multiple people calls or to be resi
 
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
-#### 22. Invoking Rules using Clock Timer to control a Luminance Sensor
+#### 22. Invoking Rules using Clock Timer to control a Luminance triggered switch (only in mornings)
 
 ##### Background: 
 Tasmota powers a sonoff basic attached to a TS-2561 Luminance Sensor. This switch toggles a lamp ON or OFF. The switch should work as below: 
