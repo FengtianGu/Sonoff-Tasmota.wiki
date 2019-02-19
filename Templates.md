@@ -113,9 +113,10 @@ BASE          | Module number of a hard-coded device to be used when device spec
 
 ### GPIO order
 
-|00 |01 |02 |03 |04 |05 |09 |10 |12 |13 |14 |15 |16 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|[17,|148,|29,|149,|7,|255,|255,|255,|138,|255,|139,|255,|255]|
+```  
+GPIO# |00| 01|02| 03|04| 05| 09| 10| 12| 13| 14| 15| 16|  
+CODE  [17,148,29,149,52,255,255,255,138,255,139,255,255] 
+```
 
 ### GPIO functionality
 The GPIO functionality numbers are the same as shown by command ``GPIOs``. In addition code 255 is added to select a GPIO as user configurable via the GUI Configure Module menu.
