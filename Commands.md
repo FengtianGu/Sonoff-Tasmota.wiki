@@ -66,7 +66,7 @@ Backlog mqtthost <yourhost>; mqttuser <user>; mqttpassword <password>; topic <cu
 ```
 * specific relay control, using backlog like a script
 ```
-Backlog status 1; power 2; delay 20; power 2; status 4
+Backlog status 1; power 2 on; delay 20; power 2 off; status 4
 ```
 * using [web](#web) requests *(*You have to encode "space" as '%20' and ";" as '%3B')*
 ```
