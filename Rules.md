@@ -1216,7 +1216,7 @@ Start watching the Lux sensor 15 minutes after sunrise.
 Timer3 {"Arm":1,"Mode":1,"Time":"00:15","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":3}
 ```
 
-#####Rule 1: Main Rule to check Luminance
+##### Rule 1: Main Rule to check Luminance
 If Luminance is less than 150lx, power ON. If it goes beyond 175lx, power OFF. 
 
 ```
