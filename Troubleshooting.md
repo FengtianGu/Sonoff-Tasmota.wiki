@@ -1,45 +1,27 @@
-
-
-
 # Common issues (in no particular order):
 
-
-- [Wifi Stops Working](#wifi-stops-working)
-- [Wifi Does Not Connect](#wifi-does-not-connect)
-	- mainly on a freshly flashed device 
-- [WIFI Issues, Arduino Core and SDK](#wifi-issues-arduino-core-versions-and-expressif-sdk)
-	- WebUI unresponsive
-	- Energy saving
-	- Alexa "Device does not respond"
-	- Wifi unstable
-	- RSSI low after update
+- [Wi-Fi Stops Working](#Wi-Fi-stops-working)
+- [Wi-Fi Does Not Connect](#Wi-Fi-does-not-connect) - mainly on a freshly flashed device 
+- [Wi-Fi Issues, Arduino Core and SDK](#Wi-Fi-issues-arduino-core-versions-and-expressif-sdk)
+- [Random (ghost)] switching(https://www.youtube.com/watch?v=31IyfM1gygo&t=15s)
 - [Relay clicks/LED flashes at 1 sec interval](#relay-clicksled-flashes-at-1-sec-interval)
 - [Running out of memory](#running-out-of-memory)
 - [Config problems (can cause boot loops, items set in my_user_config to not appear, etc)](#config-problems-can-cause-boot-loops-items-set-in-user_config-to-not-appear-etc)
-	- [CFG_HOLDER explained](#cfg_holder-explained)
+- [CFG_HOLDER explained](#cfg_holder-explained)
 - [Flashing Issues](#flashing-issues)
-	- [Flashing is failing under MacOS High Sierra](#flashing-is-failing-under-macos-high-sierra)
-	- [Update over WebUI not working](#update-over-webui-not-working)
-		- Upload buffer miscompare
-	- [Esptool/Flashing 'Timed out waiting for packet header'](#esptoolflashing-timed-out-waiting-for-packet-header)
+- [Flashing is failing under MacOS High Sierra](#flashing-is-failing-under-macos-high-sierra)
+- [Update over WebUI not working](#update-over-webui-not-working) - "Upload buffer miscompare" error
+- [Esptool/Flashing 'Timed out waiting for packet header'](#esptoolflashing-timed-out-waiting-for-packet-header)
 - [esptool usage](#esptool-usage)
-  - Clear flash completly
-  - [PlatformIO + esptool](#platformio--esptool)
-- [Device keeps restarting ( after changing Config over MQTT )](#device-keeps-restarting--after-changing-config-over-mqtt-)
-- [Disconnects and Reconnects](#disconnects-and-reconnects) 
-	- MQTT Log, already connected, no service found
+- [PlatformIO + esptool](#platformio--esptool)
+- [Device keeps restarting](#device-keeps-restarting--after-changing-config-over-mqtt-)  after changing Config over MQTT
+- [Disconnects and Reconnects](#disconnects-and-reconnects) - MQTT Log, already connected, no service found
 - [Troubleshooting Tools](#troubleshooting-tools)
-	- [Logs](#logs)
-	- [Crashdumps](#crashdumps)
+   - [Logs](#logs)
+   - [Crashdumps](#crashdumps)
 
-
-
-
-
-
-
-## Wifi Stops Working
-There have been many reports of wifi no longer working when it was working for a while.
+## Wi-Fi Stops Working
+There have been many reports of Wi-Fi no longer working when it was working for a while.
 
 Every time this has been reported, it's ended up being a hardware or interference problem.
 
@@ -49,12 +31,12 @@ We've also seen reports then when a specific LED light bulb was hooked up near o
 
 All you can really do is check the solder joints, move them around (try hooking up different loads), and if all else fails, replace the units.
 
-## Wifi Does Not Connect
-If your device does not connect to your Wifi, its mostly causing by special chars or white spaces in your SSID or Password of your wifi. Remove them and try again.
+## Wi-Fi Does Not Connect
+If your device does not connect to your Wi-Fi, its mostly causing by special chars or white spaces in your SSID or Password of your Wi-Fi. Remove them and try again.
 
 (Dont forget to change the CFG_HOLDER => [CFG_HOLDER explained](#cfg_holder-explained) ) 
 
-With some wifi routers (i.e. Linksys with DD-WRT), you may have conflicts with the 5GHz radio. Don't choose _"Mixed"_ option. Select _"AC/N-Mixed"_ instead. Moreover, you probably should disconnect 5GHz radio during the configuration process.
+With some Wi-Fi routers (i.e. Linksys with DD-WRT), you may have conflicts with the 5GHz radio. Don't choose _"Mixed"_ option. Select _"AC/N-Mixed"_ instead. Moreover, you probably should disconnect 5GHz radio during the configuration process.
 
 DD-WRT also has WMM enabled by default.  Disabling WMM can resolve connectivity issues.
 
@@ -63,9 +45,9 @@ DD-WRT also has WMM enabled by default.  Disabling WMM can resolve connectivity 
 
 
 
-## WIFI Issues, Arduino Core Versions and Expressif SDK
+## Wi-Fi Issues, Arduino Core Versions and Expressif SDK
 
-* For anyone having wifi problems, please try:
+* For anyone having Wi-Fi problems, please try:
 
 Erase all flash using esptool.py or esptool.exe and flash again by wire (as explained [here](#esptool-usage)) using the latest precompiled bins from http://thehackbox.org/tasmota/.
 
@@ -83,11 +65,11 @@ Erase all flash using esptool.py or esptool.exe and flash again by wire (as expl
 
 http://thehackbox.org/tasmota/release/020300/
 
-* If stills have issues, you should look into your wifi network:
+* If stills have issues, you should look into your Wi-Fi network:
 
-Check the wifi channels availability and noise with an android app like WIFI ANALYZER, and disable Auto Channel in your wifi router and select any wifi channel that is not very congested in your area.
-Disable Wifi Repeaters and Mesh Networks.
-Check wifi signal in your device.
+Check the Wi-Fi channels availability and noise with an android app like Wi-Fi ANALYZER, and disable Auto Channel in your Wi-Fi router and select any Wi-Fi channel that is not very congested in your area.
+Disable Wi-Fi Repeaters and Mesh Networks.
+Check Wi-Fi signal in your device.
 
 The same Mesh may be stable in one area and lead to unwanted Tasmota reconnects in other areas, presumably when the signals of access points overlap with similar strength. If disabling Mesh Networks is not an option, then keeping the network busy, e.g. by issuing a Ping from another host every 20 seconds has helped to avoid the reconnects.
 
@@ -105,16 +87,16 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
   - Low Ram Available - Not much features can be enabled at once (sensors, etc)
   - It has the Krack Vulnerability
   - Software Serial can produce a restart exception (not enough RAM) if several features are enabled. (So, in this case only hardware serial will work - TX and RX pins)
-  - Most Wifi Repeaters produces conflicts and disconnections
+  - Most Wi-Fi Repeaters produces conflicts and disconnections
   - Mesh Networks are not supported
   - Some Routers of brands Ubiquity and Fritzbox produces conflicts and disconnections
-  - If the wifi router has auto channel it is reliably managed the channel's jump by this core
+  - If the Wi-Fi router has auto channel it is reliably managed the channel's jump by this core
 
 * 2.4.0:
-  - This core has several bugs and produces wifi disconnections. Do not use.
+  - This core has several bugs and produces Wi-Fi disconnections. Do not use.
 
 * 2.4.1:
-  - This core has several bugs and produces wifi disconnections. Do not use.
+  - This core has several bugs and produces Wi-Fi disconnections. Do not use.
 
 * 2.4.2: (By releasing the firmware 6.4.0, the Arduino Core used is v2.4.2 by default)
   - All Tasmota features works except Alexa that needs a [patch](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) in the core (in the precompiled bins this patch is included)
@@ -125,10 +107,10 @@ Since dev v.6.4.1.11 the core patch isnt needed anymore
   - Krack Vulnerability is solved.
   - More RAM is available
   - Firmware is a little bigger in size
-  - Most Wifi Repeaters produces conflicts and disconnections
+  - Most Wi-Fi Repeaters produces conflicts and disconnections
   - Mesh Networks are not supported
   - Some Routers of brands Ubiquity and Fritzbox produces conflicts and disconnections
-  - If the wifi router has auto channel, it is not very reliable how it is managed the channel's jump by this core. Use Fixed Channels in the router instead.
+  - If the Wi-Fi router has auto channel, it is not very reliable how it is managed the channel's jump by this core. Use Fixed Channels in the router instead.
 
 * 2.5.0:
   - All Tasmota features
@@ -139,10 +121,10 @@ Since dev v.6.4.1.11 the core patch isnt needed anymore
   - Krack Vulnerability is solved.
   - Much More RAM is available compared to 2.4.2
   - Firmware is a little bigger in size compared to 2.4.2
-  - Most Wifi Repeaters don't produces conflicts or disconnections
+  - Most Wi-Fi Repeaters don't produces conflicts or disconnections
   - Mesh Networks are supported
   - Most Routers of brands Ubiquity and Fritzbox don't produces conflicts or disconnections
-  - If the wifi router has auto channel, it is not very reliable how it is managed the channel change by this core. Use Fixed Channels in the router instead.
+  - If the Wi-Fi router has auto channel, it is not very reliable how it is managed the channel change by this core. Use Fixed Channels in the router instead.
 
 
 
