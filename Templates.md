@@ -189,7 +189,7 @@ FLAG | Mask     | Feature description
 -----|----------|------------------------------
    0 | xxxxxxxx | No features
    1 | xxxxxxx1 | Allowing to use Analog0 (ADC0) as input if define USE_ADC_VCC in ``my_user_config.h`` is disabled
-   2 | xxxxxx1x | Enable GUI pull-up control message
+   2 | xxxxxx1x | Not used
    4 | xxxxx1xx | Not used
    8 | xxxx1xxx | Not used
   16 | xxx1xxxx | Not used
