@@ -77,11 +77,10 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 - Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
 - In commands with parameters `x..y` you can use any number from and including `x` to `y`
 
-`Power` will return the status of Relay1
-
-`Power ON` turns Relay1 on
-
-`Power1 1` also turns Relay1 on
+```
+Power  - *Return the status of Relay1
+Power ON  or  Power1 1  - *Turn Relay1 on
+```
 
 
 Command tables  |	.        |	.	  |	.	
