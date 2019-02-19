@@ -1185,6 +1185,53 @@ In this case we have lock for 60 seconds for multiple people calls or to be resi
 
 [BackToExamples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 
+#### 22. Invoking Rules using Clock Timer to control a Luminance Sensor
+
+##### Background: 
+Tasmota powers a sonoff basic attached to a TS-2561 Luminance Sensor. This switch toggles a lamp ON or OFF. The switch should work as below: 
+i) during daytime (sunrise-sunset): ON when it is too dark (<150 lx)  and OFF when it gets brighter (>175 lx). 
+ii) during evenings it ignores the sensor and turns on at sunset and turns off after about 5 hours 
+
+##### Approach:
+Used a combination of Clock Timers and Rule to do this. 
+
+##### Timer 1 : Power ON switch at Sunset
+Powers on the switch at sunset with an offset of 20 minutes. Repeats every day. 
+
+```
+Timer1 {"Arm":1,"Mode":2,"Time":"-00:20","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":1}
+```
+
+##### Timer 2: Power OFF switch at Night.
+Turns power OFF at 23.00hrs. Repeats every day.
+
+```
+Timer2 {"Arm":1,"Mode":0,"Time":"23:00","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":0}
+```
+
+##### Timer 3: Trigger Luminance Rule at Sunrise
+Start watching the Lux sensor 15 minutes after sunrise. 
+
+```
+Timer3 {"Arm":1,"Mode":1,"Time":"00:15","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":3}
+```
+
+#####Rule 1: Main Rule to check Luminance
+If Luminance is less than 150lx, power ON. If it goes beyond 175lx, power OFF. 
+
+```
+Rule1 on tele-TSL2561#Illuminance<150 do power1 1 endon on tele-TSL2561#Illuminance>175 do power1 0 endon 
+Rule1 1
+```
+
+##### Rule 2: Trigger Rule1 only in the Mornings 
+This ensures that Rule1 is triggered when Timer3 starts (in the morning) and stops when Timer1 starts (in the evenings). 
+
+```
+Rule2 on Clock#Timer=3 do Rule1 1 endon on Clock#Timer=4 do  Rule1 0  endon
+Rule2 1
+```
+
 ------------------------------------------------------------------------------
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
