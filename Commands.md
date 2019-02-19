@@ -323,7 +323,7 @@ Command			|	Description with options
 <a id="SetOption61">	SetOption61	</a>	|	Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set. Introduced in 6.4.1.17<BR>`0` = disable *(default)*<BR> `1` = enable
 
 ### Power monitoring specific
-Command         | Payload       | Description                                              | Min. Version
+Command         | Payload       | Description                                              | Version Introduced
 ----------------|---------------|----------------------------------------------------------|-------------
 AmpRes          |               | Show current Current Resolution
 AmpRes          | 0..3          | Set Current Resolution
@@ -609,7 +609,7 @@ IRsend 0,926,844,958,832,1798,868,902,848,900,870,900,852,908,918,958,794,934,87
 ```
 See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information.
 
-| Command | Payload                   | Description                                          | Min. Version
+| Command | Payload                   | Description                                          | Version Introduced
 | --------|---------------------------|------------------------------------------------------|-------------
 | IRsend  |                           | Send IR remote control as JSON encapsulated command.
 |         | `{"Protocol": "<proto>",` | \<proto\> is NEC, SONY, RC5, RC6, DISH, JVC, PANASONIC or SAMSUNG
