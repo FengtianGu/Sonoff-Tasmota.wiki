@@ -60,4 +60,6 @@ if you care led 2 is blue and led 1 is red
 I flashed the standard sonoff.bin  file to it with out any problems with both the esptools and with arduino 
 the one benefit to using arduino is that I was able to configure my wifi in advance
 
-I hope to update this and clean it up but I thought I should get it up here as I found nothing about this plug before I forget to post and I can't remember any details
+I hope to update this and clean it up but I thought I should get it up here as I found nothing about this plug before I forget to post and I can't remember any details.
+
+Note: I have a newer version of this, labelled C7 HYS-X5-SOCKET_V1.2. The connectors for the ESP-01 board are different. Still mapping them, but beware of following these instructions unless you know you have the same version. For one, ground on mine is where VDD is found here!
