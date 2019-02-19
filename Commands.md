@@ -53,90 +53,106 @@ http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%2
 The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.
 
 ## Using Backlog
-Starting with version 5.3.0 a `Backlog` feature is available allowing to execute several commands in sequence (chaining).
-Maximum commands per request:
-* Versions < 5.12.0i = 16/request
-* Versions >= 5.12.0i = 30/request 
+`Backlog` command allows executing up to 30 consecutive commands with a single command line. It is a useful feature to avoid numerous device resets when setting up a new device. 
 
-Examples of this command are:
 
+* setting up both Wi-Fi AP's
+```
+Backlog ssid1 myssid; password1 mypassword; ssid2 myssid2; password2 mypassword2
+```
+* configuring your MQTT broker, topic and activating a few options
+```
+Backlog mqtthost <yourhost>; mqttuser <user>; mqttpassword <password>; topic <customtopic>; setoption53 1; powerretain on
+```
+* specific relay control, using backlog like a script
 ```
 Backlog status 1; power 2; delay 20; power 2; status 4
-Backlog ssid1 myssid; password1 mypassword
-
-Using HTTP requests (You have to encode "space" as '%20' and ";" as '%3B'): 
+```
+* using [web](#web) requests *(*You have to encode "space" as '%20' and ";" as '%3B')*
+```
 http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
 
 ## Command Overview
 
-- Every command used without a parameter (payload) returns current setting.<BR>
-Example: `Power` will return the status of Relay1<BR>
-- Instead of `0` you can use `off` and instead of `1` you can use `on`<BR>
-Example: `Power ON` turns Relay1 on<BR>
-Example: `Power1 1` also turns Relay1 on<BR>
+**Commands listed are available from version 6.3.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands listed might not work for you.
+
+- Every command used without a parameter (payload) returns current setting.
+   * `Power` will return the status of Relay1
+- Instead of `0` you can use `off` and instead of `1` you can use `on`.
+   * `Power ON` turns Relay1 on
+   * `Power1 1` also turns Relay1 on<BR>
 - Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
-- In commands with parameters `x..y` you can use any number from and including `x` to `y`
+   * `Power1` and `Power` both control Relay1<BR>
 
+- In commands with `x..y` value parameters use a number from `x` to `y` range.
+- When a command mentions resetting to *"firmware default"* it means the setting will revert to the one in the flashed binary file. If you used `user_config_override.h` at compile time it will revert to that one.
 
-Command tables  |	.        |	.	  |	.	
-:--------------:|:--------------:|:--------------:|:--------------:|	
-[Main](#main)	|[MQTT](#mqtt-commands)|[Power monitoring](#power-monitoring-specific)|[RF 433Mhz bridge](#sonoff-rf-bridge-433)	
-[Management](#management)|[Timers](#timers)|[RGB(WW/CW) LED light](#pwm-led-light-specific)|[IR remote control](#irremote)	
-[Sensor](#sensor)|[Logging](#logging)|[Addressable LED light<BR>(WS28XX, Neopixel and similar)](#addressable-led-specific)|[MP3 Player](#mp3-player)	
-[Wi-Fi](#wi-fi)|[SetOption Overview](#setoption-overview)|[Serial Bridge](#serial-bridge)|[Domoticz](#domoticz)<BR>[KNX](#knx)
-### Main
+Command tables	|	.	|	.	|	.
+:---:	|	:---:	|	:---:	|	:---:
+[Main](#main)	|	[MQTT](#mqtt)	|	[RGB(WW/CW/CT) LED lights](#pwm-led-light-specific)	|	[RF 433Mhz bridge](#sonoff-rf-bridge-433)
+[Management](#management)	|	[Timers](#timers)	|	[Addressable LED lights<BR>(e.g. WS281X, Neopixel)](#addressable-led-specific)	|	[IR remote control](#irremote)
+[Sensor](#sensor)	|	[SetOption Overview](#setoption-overview)	|	[Serial Bridge](#serial-bridge)	|	[MP3 Player](#mp3-player)
+[Wi-Fi](#Wi-Fi)	|	[Power monitoring](#power-monitoring-specific)	|	[Domoticz](#domoticz)	|	[KNX](#knx)
 
+### Main				
+				
 Command			|	Description with options
----:			|	---------------------------------------------------------------------------
+---:			|	:---
 <a id="BlinkCount">	BlinkCount	</a>	|	Number of blinks<BR> `0` = blink many times before restoring power state <BR> `1..32000` = set how many blinks before restoring power state
 <a id="BlinkTime">	BlinkTime	</a>	|	Time in 0.1 Sec to blink/toggle power for relay <BR> `2..3600` = set BlinkTime with 0.1 seconds increment
 <a id="ButtonDebounce">	ButtonDebounce	</a>	|	User control over button debounce timing <BR>`40..1000` = set button debounce time in ms. Default is `40`
 <a id="FanSpeed">	FanSpeed	</a>	|	Fan speed control *([iFan02](Sonoff-iFan02) module only)* <BR>`0` = turn fan OFF <BR> `1..3` = set fan speed <BR> `+` = increase fan speed <BR>`-` = decrease fan speed <BR>
-<a id="Interlock">	Interlock	</a>	|	Relay interlock mode and group selection. Introduced in [v6.4.1.11](https://github.com/arendst/Sonoff-Tasmota/pull/5014)<BR>`0` = set self-locking mode for all relays *(default)* <BR> `1` = set interlock mode for selected relays<BR><BR>Add up to 8 relays in 1 to 4 interlock groups, each separated by a space. For example<BR> `1,2 3,4` = Group Relay1 and Relay2 in group 1 and Relay3 and Relay4 in group 2 (_note the space between the two group declarations_) <BR> `1,2,3` = group Relay1, Relay2 and Relay3 in a single interlock group <BR>`1 3 2,4` = Relay1 is in group 1, Relay3 in group 2, Relay2 and Relay4 in group 3
+<a id="Interlock">	Interlock	</a>	|	Relay interlock mode and group selection. Introduced in [v6.4.1.11](https://github.com/arendst/Sonoff-Tasmota/pull/5014)<BR>`0` = set self-locking mode for all relays *(default)* <BR> `1` = set interlock mode for selected relays
+<a id="Interlock">	Interlock	</a>	|	Add up to 8 relays in 1 to 4 interlock groups, each separated by a space. For example<BR> `1,2 3,4` = Group Relay1 and Relay2 in group 1 and Relay3 and Relay4 in group 2 (_note the space between the two group declarations_) <BR> `1,2,3` = group Relay1, Relay2 and Relay3 in a single interlock group <BR>`1 3 2,4` = Relay1 is in group 1, Relay3 in group 2, Relay2 and Relay4 in group 3
 <a id="LedPower">	LedPower	</a>	|	LED power state as on or off <BR> `0` = turn LED OFF and LedState OFF <BR> `1` = turn LED ON and LedState OFF<BR>(Use `Backlog LEDPower 0; SetOption31 1` to disable LED even when Wi-Fi or MQTT is not connected)
 <a id="LedState">	LedState	</a>	|	Manage LED state<BR> `0` = disable use of LED as much as possible <BR> `1` = show power state on LED (LED on when power on) *(inverted for Sonoff Touch/T1)*<BR> `2` = show MQTT subscriptions as a LED blink<BR> `3` = show power state and MQTT subscriptions as a LED blink<BR> `4` = show MQTT publications as a LED blink<BR> `5` = show power state and MQTT publications as a LED blink<BR> `6` = show all MQTT messages as a LED blink<BR> `7` = show power state and MQTT messages as a LED blink<BR>
 <a id="Power">	Power\<x\>	</a>	|	Control Relay\<x\> power state, also resetting its PulseTime\<x\> <BR> `0` / `off` = turn Relay\<x\>'s power OFF <BR> `1` / `on` = turn Relay\<x\>'s power ON <BR> `2` / `toggle` = toggle power of Relay\<x\> <BR> `3` / `blink` = blink power of Relay\<x\> <BR> `4` / `blinkoff` = stop blinking power of Relay\<x\> <BR>
 <a id="PowerOnState">	PowerOnState	</a>	|	Control relay state after powering on or reboot. [More information](PowerOnState-Configuration) <BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted PulseTime mode) <BR>
-<a id="PowerRetain">	PowerRetain	</a>	|	MQTT [power retain state](PowerOnState-Configuration#side-effects-with-using-mqtt-messages)<BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update <BR>
 <a id="PulseTime">	PulseTime\<x\>	</a>	|	Set PulseTime of relay\<x\> in 0.1 seconds <BR> `0` / `off` = disable use of PulseTime for Relay\<x\> *(default)* <BR> `1..111` = set PulseTime for Relay\<x\> in 0.1 seconds increments <BR> `112..64900` = set PulseTime for Relay\<x\> with 1 seconds increment starting with 12 seconds (add 100 to desired interval in seconds, e.g. 113 = 13 seconds and 220 = 120 seconds) <BR>
 <a id="SwitchDebounce">	SwitchDebounce	</a>	|	User control over switch debounce timing <BR> `40..1000` = set switch debounce time in ms. Default is `40`
 <a id="SwitchMode">	SwitchMode\<x\>	</a>	|	[Switch mode](Buttons-and-Switches#switchmode) <BR> `0` = toggle *(default)* <BR> `1` = follow (0 = off, 1 = on) <BR> `2` = inverted follow (0 = on, 1 = off) <BR> `3` = pushbutton (default 1, 0 = toggle) <BR> `4` = inverted pushbutton (default 0, 1 = toggle) <BR> `5` = pushbutton with hold (default 1, 0 = toggle, Hold = hold) <BR> `6` = inverted pushbutton with hold (default 0, 1 = toggle, hold = hold) <BR> `7` = pushbutton toggle (0 = toggle, 1 = toggle)
 See also			|	[`SetOption11`](#SetOption11) - Swap pushbutton single and double press functionality<BR>[`SetOption13`](#SetOption13) - Allow immediate action on single button press<BR>[`SetOption26`](#SetOption26) - Use indexes even when only one relay is present<BR>[`SetOption31`](#SetOption31) - Disable Wi-Fi LED status blinking<BR>[`SetOption32`](#SetOption32) - Set hold interval before sending hold action
 
 ### Management				
+				
 Command			|	Description with options
----:			|	-------------------------------------------------------------------------------------------------------------------------
+---:			|	:---
 <a id="Backlog">	Backlog	</a>	|	List of commands to be executed in sequence separated by  `;`<BR> See [Using Backlog](#using-backlog) for examples.
 <a id="Delay">	Delay	</a>	|	`2..3600` = set delay between two backlog commands with 0.1 second increment
 <a id="Emulation">	Emulation	</a>	|	`0` = disable emulation<BR>`1` = enable Belkin WeMo emulation for Alexa<BR>`2` = enable Hue Bridge emulation for Alexa
 <a id="Event">	Event	</a>	|	Execute an event to trigger a rule as [documented](Rules)
-<a id="FriendlyName">	FriendlyName\<x\>	</a>	|	`1` = Reset friendly name to user_config(_override).h value<BR>`<value>` = set friendly name (32 char limit)
+<a id="FriendlyName">	FriendlyName\<x\>	</a>	|	`1` = Reset friendly name to firmware default<BR>`<value>` = set friendly name (32 char limit)
 <a id="Gpios">	Gpios	</a>	|	Show list of available sensors and devices by name and index 
 <a id="Gpio">	Gpio	</a>	|	Show current GPIO usage for current module
 <a id="Gpio">	Gpio\<x\>	</a>	|	`<sensor>` = configure [sensor](https://github.com/arendst/Sonoff-Tasmota/blob/0658ae19599e88432bbb20348f1d49279276acd7/sonoff/sonoff_template.h#L192) to Gpio\<x\>
 <a id="I2Cscan">	I2Cscan	</a>	|	Scan I2C bus and show addresses for found devices
+<a id="LogHost">	LogHost	</a>	|	`1`= reset [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) host to firmware default (`SYS_LOG_HOST`)<BR>`<value>` = set syslog host (32 chars max)
+<a id="Mem">	LogPort	</a>	|	`1`= reset [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) port to firmware default (`SYS_LOG_PORT`)<BR>`2..32766` = set syslog port
 <a id="Mem">	Mem\<x\>	</a>	|	Manage up to 5 variables stored on flash (x = `1..5`)<BR>`<value>` = store a string value in a variable<BR>`"` = clear stored value in Mem\<x\>
 <a id="Modules">	Modules	</a>	|	Show available modules by name and index
 <a id="Module">	Module	</a>	|	Displays active module by name and index<BR>`<x>` = switch to Module\<x\> and restart
-<a id="OtaUrl">	OtaUrl	</a>	|	Display current OTA URL<BR> `1` = Reset OtaUrl to user_config(_override).h value<BR> `url` = set address for OTA (100 char limit)
+<a id="OtaUrl">	OtaUrl	</a>	|	Display current OTA URL<BR> `1` = Reset OtaUrl to firmware default<BR> `url` = set address for OTA (100 char limit)
 <a id="Pwm">	Pwm	</a>	|	Display current PWM setting for enabled channels<BR>
 <a id="Pwm">	Pwm\<x\>	</a>	|	`0..1023` = set PWM\<x\> channel to value
 <a id="PwmFrequency">	PwmFrequency	</a>	|	`1` = reset PWM frequency to 880Hz<BR>`100..4000` = set PWM frequency (100Hz to 4kHz)
 <a id="PwmRange">	PwmRange	</a>	|	`1` = reset maximum PWM range to 1023<BR>`255..1023` = set maximum PWM range
-<a id="Reset">	Reset	</a>	|	`1` = reset sonoff parameters to user_config(_override).h values and restart<BR>`2` = erase flash, reset sonoff parameters to user_config(_override).h values and restart<BR> `3` = erase flash SDK parameters and restart<BR> `4` = reset sonoff parameters to user_config(_override).h values but retain Wi-Fi credentials and restart<BR> `5` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi settings and restart<BR>`6` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi and MQTT settings and restart *(from 6.4.1.18)*<BR>*(Erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console)*
+<a id="Reset">	Reset	</a>	|	`1` = reset sonoff parameters to firmware defaults and restart<BR>`2` = erase flash, reset sonoff parameters to firmware defaults and restart<BR> `3` = erase flash SDK parameters and restart<BR> `4` = reset sonoff parameters to firmware defaults but retain Wi-Fi credentials and restart<BR> `5` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi settings and restart<BR>`6` = erase all flash and reset parameters to firmware defaults but keep Wi-Fi and MQTT settings and restart *(from 6.4.1.18)*<BR>*(Erase of flash can take a few seconds to complete and there is no output during the erase process on the serial or web console)*
 <a id="Restart">	Restart	</a>	|	`1` = restart device<BR>`99` = force restart device without configuration save
-<a id="Rule">	Rule\<x\>	</a>	|	Create up to 3 [rules](Rules) with a 511 character limit (x = `1..3`) <BR>`0` = disable Rule\<x\><BR>`1` = enable Rule\<x\><BR>`2` = toggle Rule\<x\><BR>`4` = disable one-shot detection<BR>`5` = enable one-shot detection<BR>`6` = toggle one-shot detection<BR>`8` = disable stop-on-error after exception restart<BR>`9` = enable stop-on-error after exception restart<BR>`10` = toggle stop-on-error after exception restart<BR>`<value>` = define [Rule\<x\>](Rules)<BR>`+<value>` = append to [Rule\<x\>](Rules)<BR>`"` = clear Rule\<x\>
+<a id="Rule">	Rule\<x\>	</a>	|	Create up to 3 [rules](Rules) with a 511 character limit (x = `1..3`) <BR>`0` = disable Rule\<x\><BR>`1` = enable Rule\<x\><BR>`2` = toggle Rule\<x\><BR>`3` = disable one-shot detection<BR>`5` = enable one-shot detection<BR>`6` = toggle one-shot detection<BR>`8` = disable stop-on-error after exception restart<BR>`9` = enable stop-on-error after exception restart<BR>`10` = toggle stop-on-error after exception restart<BR>`<value>` = define [Rule\<x\>](Rules)<BR>`+<value>` = append to [Rule\<x\>](Rules)<BR>`"` = clear Rule\<x\>
 <a id="RuleTimer">	RuleTimer\<x\>	</a>	|	Up to eight timers to be used as countdown event (x = `1..8`)<BR>`0..32766` = set countdown rule timer in seconds
-<a id="Template">	Template	</a>	|	Show current [Template](Templates)<BR>`0` = create template from active module<BR>`1..69` = create template from a supported module<BR>`{..}` = create a template with a [JSON string](Templates#explanation-of-template-properties)
+<a id="Template">	Template	</a>	|	Show current [Template](Templates)<BR>`0` = create template from active module<BR>`1..69` = create template from a supported module<BR>`{ ... }` = create a template with a [JSON string](Templates#explanation-of-template-properties)
 <a id="SaveData">	SaveData	</a>	|	`0` = save parameter changes only manually<BR>`1` = save parameter changes every second *(default)*<BR>`2..3600`= save parameter changes every x second 
-<a id="Sleep">	Sleep	</a>	|	`0` = turn sleep off<BR>`1..250` = set sleep duration in mSec to enable energy saving *(default = `50`)*
+<a id="SerialLog">	SerialLog	</a>	|	Disable hardware serial bridge and<BR>`0` =  disable serial logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages
+<a id="Sleep">	Sleep	</a>	|	`0` = turn sleep off<BR>`1..250` = set sleep duration in mSec to enable [energy saving](energy-saving) *(default = `50`)*
 <a id="State">	State	</a>	|	Show current device state in `%prefix%/%topic%/RESULT` topic
 <a id="Status">	Status	</a>	|	Show abbreviated [status information](JSON-Status-Responses#basic-response)<BR>`0` = show basic status information<BR>`1` = show more status information<BR>`2` = show firmware information<BR>`4` = show memory information<BR>`5` = show network information<BR>`6` = show MQTT information<BR>`7` = show time information<BR>`8` = show connected sensor information<BR>`9` = show power thresholds *(only on modules with power monitoring)*<BR>`10` = same as `Status 8` *(kept for backwards compatibility)*<BR>`11` = show information equal to `TelePeriod` state message
+<a id="SysLog">	SysLog	</a>	|	`0` = disable syslog logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages<BR>`4` = show all messages
 <a id="Timezone">	Timezone	</a>	|	`-13..13` = set timezone<BR>`99` = use timezone configured with `TimeDST` and `TimeSTD`
-<a id="TimeDST">	TimeSTD<BR>TimeDST	</a>	|	Set standard (STD) and daylight saving (DST) timezones<BR>`0` = reset timezone parameters to user_config(_override).h values<BR> `H` = hemisphere (`0` = northern hemisphere / `1` = southern hemisphere)<BR>`W` = week (`0` = last week of month, `1..4` = first .. fourth)<BR>`M` = month (`1..12`)<BR>`D` = day of week (`1..7` = sunday saturday saturday<BR>`h` = hour (`0..23`)<BR>`T` = timezone (`-780..780`)(offset from UTC in **MINUTES** - 780min/60min=13hrs)
+<a id="TimeDST">	TimeSTD<BR>TimeDST	</a>	|	Set standard (STD) and daylight saving (DST) timezones<BR>`0` = reset timezone parameters to firmware defaults<BR> `H` = hemisphere (`0` = northern hemisphere / `1` = southern hemisphere)<BR>`W` = week (`0` = last week of month, `1..4` = first .. fourth)<BR>`M` = month (`1..12`)<BR>`D` = day of week (`1..7` = sunday saturday saturday<BR>`h` = hour (`0..23`)<BR>`T` = timezone (`-780..780`)(offset from UTC in **MINUTES** - 780min/60min=13hrs)
 <a id="Upgrade">	Upgrade	</a>	|	`1` = download firmware from `OtaUrl` and restart<BR>`<value>` = download firmware from `OtaUrl` if \<value\> is higher than device version
 <a id="Upload">	Upload	</a>	|	`1` = download firmware from `OtaUrl` and restart<BR>`<value>` = download firmware from `OtaUrl` if \<value\> is higher than device version
+<a id="WebLog">	WebLog	</a>	|	`0` = disable web logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages<BR>`4` = show all messages
 <a id="Var">	Var\<x\>	</a>	|	Manage up to 5 variables stored in memory (x = `1..5`)<BR>`<string>` = store a string value in a variable<BR>`"` = clear stored value in Var\<x\>
 <a id="Add">	Add\<x\>	</a>	|	`<value>` = add value to Var\<x\>
 <a id="Sub">	Sub\<x\>	</a>	|	`<value>` = subtract value to Var\<x\>
@@ -147,7 +163,7 @@ Command			|	Description with options
 ### Sensor				
 				
 Command			|	Description with options
----:			|	-------------------------------------------------------------------------------------------------------------------------
+---:			|	:---
 <a id="Altitude">	Altitude	</a>	|	`-30000..30000` - altitude in meters
 <a id="AmpRes">	AmpRes	</a>	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="Counter">	Counter\<x\>	</a>	|	`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..64900` = decrease Counter\<x\><BR>`+1..64900` = increase Counter\<x\>
@@ -158,16 +174,16 @@ Command			|	Description with options
 <a id="PressRes">	PressRes	</a>	|	Pressure sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="Sensor13">	Sensor13	</a>	|	[INA219](https://github.com/arendst/Sonoff-Tasmota/blob/304ac6fe44c9ba9aca4478036555e9eaa442dc9b/sonoff/xsns_13_INA219.ino) calibration mode<BR>`0` = set INA219 calibration to max 32V and 2A<BR>`1` = set INA219 calibration to max 32V and 1A<BR>`2` = set INA219 calibration to max 16V and 0.4A
 <a id="Sensor15">	Sensor15	</a>	|	Automatic Baseline Correction for [MH-Z19B](MH-Z19B)<BR>`0` = enabled *(default)*<BR>`1` = disabled<BR>`2` = start Zero Point Calibration
-<a id="Sensor27">	Sensor27	</a>	|	[APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity / disable gesture mode *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity<BR> `2` = enable gesture mode with half gain / disable light and proximity<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times
+<a id="Sensor27">	Sensor27	</a>	|	[APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity sensor / disable gesture mode *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity sensor<BR> `2` = enable gesture mode with half gain / disable light and proximity sensor<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times
 <a id="TempRes">	TempRes	</a>	|	Temperature sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="VoltRes">	VoltRes	</a>	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
-See also			|	[`SetOption8`](#SetOption8)<BR>[`SetOption18`](#SetOption18)
+See also			|	[`SetOption8`](#SetOption8) - Show temperature in Celsius *(default) or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO2 sensor
 
-## Wi-Fi
-
+### Wi-Fi				
+				
 Command			|	Description with options
----:			|	---------------------------------------------------------------------------
+---:			|	:---
 <a id="AP">	AP	</a>	|	`0` = switch to other Wi-Fi Access Point<BR>`1`= select Wi-Fi Access Point 1<BR>`2`= select Wi-Fi Access Point 2
 <a id="Hostname">	Hostname	</a>	|	`1` = reset hostname to `MQTT_TOPIC-<4digits>` and restart<BR>`<value>` = set hostname (32 char limit) and restart. If hostname contains `%` it will be reset to the default instead.
 <a id="IPAddress1">	IPAddress1	</a>	|	`0.0.0.0.` = use dynamic IP address (DHCP)<BR>`XXX.XXX.XXX.XXX` = set static IP address
@@ -183,12 +199,12 @@ Command			|	Description with options
 <a id="WebSend">	WebSend	</a>	|	Send a command to Tasmota host. If a command starts with a `\` it will be used as a link.<BR>`[<host>:<port>,<user>:<password>] <command>`<BR>`<host>` = hostname or IP address.<BR>`<port>` = port for the device if not the default `80`<BR>`<user>` = enter username of the device you're sending the command to<BR>`<password>` = enter password of the device you're sending the command to<BR>`<command>` = command and payload<BR>*example: `[sonoff] POWER1 ON` sends `http://sonoff/cm?cmnd=POWER1 ON`*
 <a id="WebServer">	WebServer	</a>	|	`0` = stop web server<BR>`1` = start web server in user mode<BR>`2` = start web server in admin mode
 <a id="WifiConfig">	WifiConfig	</a>	|	`0` - disable Wi-Fi config but restart (used with alternate AP)<BR>`1` = start smart config for 1 minute and set as current config tool<BR>`2` = start Wi-Fi manager (web server at 192.168.4.1) and set as current config tool<BR>`3` = start WPS config for 1 minute and set as current config tool<BR>`4` = disable Wi-Fi config but retry other AP without restart<BR>`5` = disable Wi-Fi config but retry same AP without restart and flash writes
-See also			|	[`SetOption55`](#Setoption55)<BR>[`SetOption56`](#Setoption56)<BR>[`SetOption57`](#Setoption57)
+See also			|	[`SetOption55`](#Setoption55) - mDNS service control<BR>[`SetOption56`](#Setoption56) - Wi-Fi network scan to select strongest signal on restart<BR>[`SetOption57`](#Setoption57) - Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected
 
 ### MQTT commands				
 				
 Command			|	Description with options
----:			|	---------------------------------------------------------------------------
+---:			|	:---
 <a id="ButtonRetain">	ButtonRetain	</a>	|	`0` = disable use of MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on button press
 <a id="ButtonTopic">	ButtonTopic	</a>	|	`0` = disable use of MQTT button topic<BR>`1` = set MQTT button topic to `<topic>`<BR>`2` = set MQTT button topic to firmware default (`MQTT_BUTTON_TOPIC`)<BR>`<value>` = set MQTT button topic (32 chars max)
 <a id="FullTopic">	FullTopic	</a>	|	`1` = reset MQTT fulltopic to firmware default (`MQTT_FULLTOPIC`) and restart<BR>`<value>` = set MQTT fulltopic (100 chars max) using optional %topic% and %prefix% and restart
@@ -201,7 +217,7 @@ Command			|	Description with options
 <a id="MqttPort">	MqttPort	</a>	|	`1` = reset MQTT port to firmware default (`MQTT_PORT`) and restart<BR>`<value>` = set MQTT port between 2 and 32766 and restart
 <a id="MqttRetry">	MqttRetry	</a>	|	`10..32000` = set MQTT connection retry timer in seconds *(default = `10`)*
 <a id="MqttUser">	MqttUser	</a>	|	`0` = clear MQTT user name<BR>`1` = reset MQTT user name to firmware default (`MQTT_USER`) and restart<BR>`<value>` = set MQTT user name (32 chars max) and restart
-<a id="PowerRetain">	PowerRetain	</a>	|	`0` = disable MQTT power retain on status update *(default)*<BR>`1` = enable MQTT power retain on status update
+<a id="PowerRetain">	PowerRetain	</a>	|	MQTT [power retain state](PowerOnState-Configuration#side-effects-with-using-mqtt-messages)<BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update <BR>
 <a id="Prefix1">	Prefix1	</a>	|	`1` = reset MQTT command subscription prefix to firmware default (`SUB_PREFIX`) and restart<BR>`<value>` = set MQTT command subscription prefix (10 chars max) and restart
 <a id="Prefix2">	Prefix2	</a>	|	`1` = reset MQTT status prefix to firmware default (`PUB_PREFIX`) and restart<BR>`<value>` = set MQTT status prefix (10 chars max) and restart
 <a id="Prefix3">	Prefix3	</a>	|	`1` = Reset MQTT telemetry prefix to firmware default (`PUB_PREFIX2`) and restart<BR>`<value>` = set MQTT telemetry prefix (10 chars max) and restart
@@ -216,7 +232,7 @@ Command			|	Description with options
 <a id="SwitchTopic">	SwitchTopic	</a>	|	`0` = disable use of MQTT switch topic<BR>`1` = set MQTT switch topic to `<topic>`<BR>`2` = set MQTT switch topic to firmware default `MQTT_SWITCH_TOPIC`<BR>`<value>` = set MQTT switch topic (32 chars max)
 <a id="TelePeriod">	TelePeriod	</a>	|	`0` = disable telemetry messages<BR>`1` = reset telemetry period to firmware default (`TELE_PERIOD`)<BR>`10..3600` = set telemetry period in seconds *(default = `300`)*
 <a id="Topic">	Topic	</a>	|	`1` = reset MQTT topic to firmware default (`MQTT_TOPIC`) and restart<BR>`<value>` = set MQTT topic (32 chars max) **and** `ButtonTopic` and restart
-See also			|	[`SetOption2`](#setoption2)<BR>[`SetOption4`](#setoption4)<BR>[`SetOption10`](#setoption10)
+See also			|	[`SetOption2`](#setoption2) . Add units to status messages<BR>[`SetOption4`](#setoption4) - Return MQTT response as RESULT or %COMMAND% topic<BR>[`SetOption10`](#setoption10) - Main topic change behaviour
 
 ### Timers
 To control a device locally 16 Timers are available. They can be configured with the Timer\<x\> command following by a JSON string with optional parameters. Full command examples are:
@@ -247,50 +263,21 @@ Repeat			|	`0` = allow timer only once<BR>`1` = repear timer execution
 Output			|	`1..16` = select an output to be used if no rule is enabled
 Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output<BR>`3` = BLINK output using [BlinkCount](#BlinkCount) parameters or execute a rule when enabled 
 
-### Logging
-
-Command         | Payload   | Description
-----------------|-----------|--------------------------------------------------------
-LogHost         |           | Show current syslog host
-LogHost         | 1         | Reset syslog host to `user_config.h` (`SYS_LOG_HOST`)
-LogHost         | \<host\>  | Set syslog host (32 chars max)
-LogPort         |           | Show current syslog port
-LogPort         | 1         | Reset syslog port to `user_config.h` (`SYS_LOG_PORT`)
-LogPort         | \<port\>  | Set syslog port between 2 and 32766
-SerialLog       |           | Show current serial log level
-SerialLog       | 0 / off   | Disable Hardware Serial Bridge and disable serial logging
-SerialLog       | 1         | Disable Hardware Serial Bridge and Show only error messages
-SerialLog       | 2         | Disable Hardware Serial Bridge and Show error and info messages
-SerialLog       | 3         | Disable Hardware Serial Bridge and Show error, info and debug messages
-SerialLog       | 4         | Disable Hardware Serial Bridge and Show all messages
-SysLog          |           | Show current syslog level
-SysLog          | 0 / off   | Disable syslog logging
-SysLog          | 1         | Show only error messages
-SysLog          | 2         | Show error and info messages
-SysLog          | 3         | Show error, info and debug messages
-SysLog          | 4         | Show all messages
-WebLog          |           | Show current Web log level
-WebLog          | 0 / off   | Disable Web logging
-WebLog          | 1         | Show only error messages
-WebLog          | 2         | Show error and info messages
-WebLog          | 3         | Show error, info and debug messages
-WebLog          | 4         | Show all messages
-
-### SetOption Overview
-
+## SetOption overview				
+				
 Command			|	Description with options
-:---:			|	----------------------------------------------------------------------------
+:---:			|	:---
 <a id="SetOption0">	SetOption0	</a>	|	Save power state and use after restart<BR> `0` = disable<BR> `1` = enable *(default)*
 <a id="SetOption1">	SetOption1	</a>	|	Set [button multipress](Control-other-devices) mode to<BR> `0` = allow all button actions *(default)*<BR> `1` = restrict to single, double and hold actions
 <a id="SetOption2">	SetOption2	</a>	|	Add units to status messages<BR>`0` = disabled *(default)*<BR> `1` = enabled
 <a id="SetOption3">	SetOption3	</a>	|	[MQTT](#mqtt) <BR>`0` = disable MQTT<BR> `1` = enable MQTT *(default)* 
-<a id="SetOption4">	SetOption4	</a>	|	return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic
+<a id="SetOption4">	SetOption4	</a>	|	Return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic
 <a id="SetOption8">	SetOption8	</a>	|	Show temperature in<BR> `0`= Celsius *(default)*<BR> `1` = Fahrenheit
-<a id="SetOption10">	SetOption10	</a>	|	On topic change send<BR> `0` = empty message and delete old topic LWT *(default)*<BR> `1` = Offline to old topic LWT
-<a id="SetOption11">	SetOption11	</a>	|	Swap pushbutton single and double press functionality<BR> `0` = disabled *(default)*<BR> `1` = enabled
+<a id="SetOption10">	SetOption10	</a>	|	When the device MQTT topic changes <BR> `0` = remove retained message on old topic LWT*(default)*<BR> `1` = send "Offline" to old topic LWT
+<a id="SetOption11">	SetOption11	</a>	|	Swap button single and double press [functionality](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold)<BR> `0` = disabled *(default)*<BR> `1` = enabled
 <a id="SetOption12">	SetOption12	</a>	|	Configuration saving to flash option<BR>`0` = allow dynamic flash save slot rotation *(default)*<BR>`1` = use fixed eeprom flash slot 
 <a id="SetOption13">	SetOption13	</a>	|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).
-<a id="SetOption15">	SetOption15	</a>	|	Set PWM control for RGB(CT) LEDs<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
+<a id="SetOption15">	SetOption15	</a>	|	Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
 <a id="SetOption16">	SetOption16	</a>	|	Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
 <a id="SetOption17">	SetOption17	</a>	|	Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
 <a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with CO2 sensor<BR> `0` = disable light *(default)*<BR>`1` = enable light
@@ -326,100 +313,53 @@ Command			|	Description with options
 <a id="AmpRes">	AmpRes	</a>	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="CurrentHigh">	CurrentHigh	</a>	|	`0` = disable current high threshold *(default)*<BR>`<value>` = set current high threshold value in miliamps
 <a id="CurrentLow">	CurrentLow		|	`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in miliamps
-<a id="CurrentSet">	CurrentSet		|	`<value>` = auto-calibrate current to target value in mA
+<a id="CurrentSet">	CurrentSet	</a>	|	`<value>` = auto-calibrate current to target value in mA
 <a id="EnergyRes">	EnergyRes	</a>	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
-<a id="EnergyReset">	EnergyReset		|	Show Energy Total, Yesterday and Today
-<a id="EnergyReset1">	EnergyReset1		|	`0..42500` = ((p)re)set Energy Today in Wh
-<a id="EnergyReset2">	EnergyReset2		|	`0..42500` = ((p)re)set Energy Yesterday in Wh
-<a id="EnergyReset3">	EnergyReset3		|	`0..42500000` = ((p)re)set Energy Total in Wh
-<a id="FreqRes">	FreqRes		|	Frequency sensor resolution<BR>`0..3` = maximum number of decimal points
-<a id="FrequencySet">	FrequencySet		|	`<value>` = auto-calibrate frequency to a target value in Hz
-<a id="MaxPower">	MaxPower		|	`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
-<a id="MaxPowerHold">	MaxPowerHold		|	`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
-<a id="MaxPowerWindow">	MaxPowerWindow		|	`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
-<a id="PowerDelta">	PowerDelta		|	`0` = disable reporting on power change<BR>`1` = enable reporting on 80% power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message
-<a id="PowerHigh">	PowerHigh		|	`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message
-<a id="PowerLow">	PowerLow		|	`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
-<a id="PowerSet">	PowerSet		|	`<value>` = auto-calibrate power to a target value in W
-<a id="Status">	Status		|	`8` = show power usage<BR>`9` = show power thresholds
-<a id="VoltageHigh">	VoltageHigh		|	`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V 
-<a id="VoltageLow">	VoltageLow		|	`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V 
-<a id="VoltageSet">	VoltageSet		|	`<value>` = auto-calibrate voltage to a target value in V
+<a id="EnergyReset">	EnergyReset	</a>	|	Show Energy Total, Yesterday and Today
+<a id="EnergyReset1">	EnergyReset1	</a>	|	`0..42500` = ((p)re)set Energy Today in Wh
+<a id="EnergyReset2">	EnergyReset2	</a>	|	`0..42500` = ((p)re)set Energy Yesterday in Wh
+<a id="EnergyReset3">	EnergyReset3	</a>	|	`0..42500000` = ((p)re)set Energy Total in Wh
+<a id="FreqRes">	FreqRes	</a>	|	Frequency sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="FrequencySet">	FrequencySet	</a>	|	`<value>` = auto-calibrate frequency to a target value in Hz
+<a id="MaxPower">	MaxPower	</a>	|	`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
+<a id="MaxPowerHold">	MaxPowerHold	</a>	|	`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
+<a id="MaxPowerWindow">	MaxPowerWindow	</a>	|	`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
+<a id="PowerDelta">	PowerDelta	</a>	|	`0` = disable reporting on power change<BR>`1` = enable reporting on 80% power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message
+<a id="PowerHigh">	PowerHigh	</a>	|	`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message
+<a id="PowerLow">	PowerLow	</a>	|	`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
+<a id="PowerSet">	PowerSet	</a>	|	`<value>` = auto-calibrate power to a target value in W
+<a id="Status">	Status	</a>	|	`8` = show power usage<BR>`9` = show power thresholds
+<a id="VoltageHigh">	VoltageHigh	</a>	|	`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V 
+<a id="VoltageLow">	VoltageLow	</a>	|	`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V 
+<a id="VoltageSet">	VoltageSet	</a>	|	`<value>` = auto-calibrate voltage to a target value in V
 <a id="VoltRes">	VoltRes	</a>	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
 Note: Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event, and other changed device related values. See ["Pushing result using Telemetry"](https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#push-result-using-telemetry) for further descriptions.
 
-### PWM LED light specific
-Command         | Payload   | Description
-----------------|-----------|--------------------------------------------------------
-Channel\<x\>    |           | Show current channel color where x is 1(red), 2(green), 3(blue), 4(cold), 5(warm)
-Channel\<x\>    | 0..100    | Set channel dimmer value from 0 to 100%
-Color           |           | Show current color setting as CCWW, RRGGBB, RRGGBBWW or RRGGBBCCWW
-Color           | \<red\>,\<green\>,\<blue\> | Set color to decimal values
-Color           | #\<value\>   | Set color to hexadecimal value
-Color           | \<CCWW\>  | (Sonoff Led) Set color to CCWW hexadecimal value
-Color           | \<RRGGBB\>   | (WS2812, H801, MagicHome) Set color to RRGGBB hexadecimal value
-Color           | \<RRGGBBWW\> | (AiLight, H801, MagicHome) Set color to RRGGBBWW hexadecimal value
-Color           | \<RRGGBBCCWW\> | (Sonoff B1) Set color to RRGGBBCCWW hexadecimal value
-Color           | 1         | Set color to Red
-Color           | 2         | Set color to Green
-Color           | 3         | Set color to Blue
-Color           | 4         | Set color to Orange
-Color           | 5         | Set color to Light Green
-Color           | 6         | Set color to Light Blue
-Color           | 7         | Set color to Amber
-Color           | 8         | Set color to Cyan
-Color           | 9         | Set color to Purple
-Color           | 10        | Set color to Yellow
-Color           | 11        | Set color to Pink
-Color           | 12        | Set color to White
-Color           | +         | Set next color out of 12
-Color           | -         | Set previous color out of 12
-Color2          | #\<value\>   | Set color to hexadecimal value but adjust to current Dimmer value
-CT              |           | (Sonoff B1 and Led) Show current Color Temperature (153 = Cold, 500 = Warm)
-CT              | 153..500  | (Sonoff B1 and Led) Set color temperature from cold to warm
-CT              | +         | Increment CT in 10 steps
-CT              | -         | Decrement CT in 10 steps
-Dimmer          |           | Show current dimmer setting from 0 to 100%
-Dimmer          | 0..100    | Set dimmer value from 0 to 100%
-Dimmer          | +         | Increment brightness in 10 steps
-Dimmer          | -         | Decrement brightness in 10 steps
-Fade            |           | Show current fade state
-Fade            | 0 / off   | (default) Do not use fade
-Fade            | 1 / on    | Use fade
-HsbColor        |           | Show current Hue, Saturation and Brightness
-HsbColor        | \<hue\>,\<sat\>,\<bri\> | Set Hue, Saturation and Brightness
-HsbColor1       | \<hue\>   | Set Hue
-HsbColor2       | \<sat\>   | Set Saturation
-HsbColor3       | \<bri\>   | Set Brightness
-LedTable        |           | Show current Led table intensity correction state
-LedTable        | 0 / off   | (default) Do not use Led table for intensity correction
-LedTable        | 1 / on    | Use Led table for intensity correction
-Scheme          |           | Show current selected scheme
-Scheme          | 0         | (default) Use a single color for all pixels in light/strip/ring
-Scheme          | 1         | (= Wakeup) Start wake up sequence
-Scheme          | 2         | Cycle through RGB colors using speed option
-Scheme          | 3         | Cycle through RBG colors using speed option
-Scheme          | 4         | Random cycle through colors using speed and fade options
-Scheme          | +         | Set next Scheme
-Scheme          | -         | Set previous Scheme
-SetOption15     |           | Show current PWM control mode
-SetOption15     | 0 / off   | Allow Pwm command control
-SetOption15     | 1 / on    | (default) Disable Pwm command and allow control by Dimmer or Color commands
-SetOption17     | 0 / off   | Respond with hex color string
-SetOption17     | 1 / on    | Respond with comma-separated decimal string
-SetOption20     | 1 / on    | Enable changing Dimmer value without turning power on
-Speed           |           | Show current fade speed selection
-Speed           | 1..20     | Select desired fade speed from 1 = fast to 20 = very slow
-Speed           | +         | Increase Speed
-Speed           | -         | Decrease Speed
-Wakeup          |           | Start wake up sequence from Off to Dimmer value
-Wakeup          | 0..100    | Start wake up sequence from Off to provided Dimmer value
-WakeupDuration  |           | Show current wake up light duration in seconds
-WakeupDuration  | 1..3600   | Set wake up light duration in seconds
-
+### PWM LED light specific				
+				
+Command			|	Description with options
+---:			|	:---
+<a id="Channel>">	Channel\<x\>	</a>	|	`0..100` = set channel dimmer value from 0 to 100%
+<a id="Color">	Color	</a>	|	Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CW/WW lights (2 PWM channels)<BR>`#RRGGBB` = set hex color value for RGB lights (3 PWM channels)<BR>`#RRGGBBWW` = set hex color value for RGBW lights (4 PWM channels)<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)
+<a id="Color">	Color	</a>	|	Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white<BR>`+` = next color<BR>`-` = previous color
+<a id="Color2">	Color2	</a>	|	Same as `Color` but adjust to current `Dimmer` value
+<a id="CT">	CT	</a>	|	`153..500` = set color temperature from warm to cold for CT lights<BR>`+` = increase CT value by 10<BR>`-` = decrease CT value by 10
+<a id="Dimmer">	Dimmer	</a>	|	`0..100` = set dimmer value from 0 to 100%<BR>`+` = increase by 10<BR>`-` = decrease by 10
+<a id="Fade">	Fade	</a>	|	`0` = do not use fade *(default)* <BR>`1` = use fade
+<a id="HsbColor">	HsbColor	</a>	|	`<hue>,<sat>,<bri>` = set color by hue, saturation and brightness
+<a id="HsbColor1">	HsbColor1	</a>	|	`0..360` = set hue
+<a id="HsbColor2">	HsbColor2	</a>	|	`0..100` = set saturation 
+<a id="HsbColor3">	HsbColor3	</a>	|	`0..100` = set brightness
+<a id="LedTable">	LedTable	</a>	|	`0` = do not use [LED gamma correction](https://learn.adafruit.com/led-tricks-gamma-correction?view=all) *(default)*<BR>`1` = use gamma correction
+<a id="Scheme">	Scheme	</a>	|	LED light effects<BR>`0` = single color for LED light *(default)*<BR>`1` = start wake up sequence (same as [`Wakeup`](#wakeup))<BR>`2` = cycle up through colors using Speed option<BR>`3` = cycle down through colors using Speed option<BR>`4` = random cycle through colors using Speed and Fade<BR>`+` = next scheme<BR>`-` = previous scheme 
+<a id="Speed">	Speed	</a>	|	Show current fade speed selection
+<a id="Speed">	Speed	</a>	|	`1..20` = set fade speed from fast (`1`) to very slow (`20`)<BR>`+` = increase speed<BR>`+` = decrease speed
+<a id="Wakeup">	Wakeup	</a>	|	Start wake up sequence from OFF to stored `Dimmer` value<BR>`0..100` = Start wake up sequence from OFF to provided `Dimmer` value
+<a id="WakeupDuration">	WakeupDuration	</a>	|	`1..3600` = set wake up duration in seconds
+See also			|	[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on<BR>
 
 ### Addressable LED specific
 
