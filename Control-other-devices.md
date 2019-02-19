@@ -10,7 +10,7 @@ Command [`SetOption11`](commands#setoption11) `ON / OFF` allows for swapping the
 
 These changes result in the following:
 
-![Action matrix](https://user-images.githubusercontent.com/5904370/53020505-5129be00-3457-11e9-8bc0-17c1db303648.png)
+![Action matrix](https://user-images.githubusercontent.com/5904370/53023433-89cc9600-345d-11e9-8de3-9c89fb7af2f1.png)
 
 ### Example
 
