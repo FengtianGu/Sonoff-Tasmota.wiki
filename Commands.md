@@ -146,177 +146,79 @@ Command			|	Description with options
 <a id="Scale">	Scale\<x\>	</a>	|	Scale value from a low and high limit to another low and high limits and save in Var\<x\><BR>`v` = value: the number to scale<BR>`fl` = fromLow: the lower bound of the value’s current range<BR>`fh` = fromHigh: the upper bound of the value’s current range<BR>`tl` = toLow: the lower bound of the value’s target range<BR>`th` = toHigh: the upper bound of the value’s target range
 <a id="CalcRes">	CalcRes	</a>	|	`0..7` = set number of decimals to be used in `Add`, `Sub`, `Mult` and `Scale`
 	
-### Sensor
+### Sensor				
+				
 Command			|	Description with options
 ---:			|	-------------------------------------------------------------------------------------------------------------------------
-<a id="Altitude">	Altitude	</a>	|	Set altitude<BR>`-30000..30000` - altitude in meters
-<a id="AmpRes">	AmpRes	</a>	|	Current sensor resolution<BR>`0..3` - maximum number of decimal points
-<a id="Counter">	Counter\<x\>	</a>	|	Counter sensors<BR> `0` - reset Counter\<x\><BR> `1..64900` - preset Counter\<x\><BR>`-1..64900` - decrease Counter\<x\><BR>`+1..64900` - increase Counter\<x\>
-<a id="CounterDebounce">	CounterDebounce	</a>	|	Counter debounce time<BR> `0` - turn off counter debounce<BR> `1..3200` - set counter debounce in msec
-<a id="CounterType">	CounterType\<x\>	</a>	|	Counter type configuration<BR>`0` - set Counter\<x\> as pulse Counter<BR>`1` - set Counter\<x\> as pulse Timer
-<a id="EnergyRes">	EnergyRes	</a>	|	Energy sensor resolution<BR>`0..5` - maximum number of decimal points
-<a id="HumRes">	HumRes	</a>	|	Humidity sensor resolution<BR>`0..3` - maximum number of decimal points
-<a id="PressRes">	PressRes	</a>	|	Pressure sensor resolution<BR>`0..3` - maximum number of decimal points
-<a id="Sensor13">	Sensor13	</a>	|	[INA219](https://github.com/arendst/Sonoff-Tasmota/blob/304ac6fe44c9ba9aca4478036555e9eaa442dc9b/sonoff/xsns_13_INA219.ino) calibration Mode<BR>`0` - set INA219 calibration to max 32V and 2A<BR>`1` - set INA219 calibration to max 32V and 1A<BR>`2` - set INA219 calibration to max 16V and 0.4A
-<a id="Sensor15">	Sensor15	</a>	|	Automatic Baseline Correction for [MH-Z19B](MH-Z19B)<BR>`0` - enabled *(default)*<BR>`1` - disabled<BR>`2` - start Zero Point Calibration
-<a id="Sensor27">	Sensor27	</a>	|	[APDS-9960](APDS-9960) sensor mode<BR>`0` - enable light level and proximity / disable gesture mode *(default)* <BR> `1` - enable gesture mode/ disable light level and proximity<BR> `2` - enable gesture mode with half gain / disable light and proximity<BR>`3..255` - Set [ATIME register](APDS-9960#known-issues) for different integration times
-<a id="TempRes">	TempRes	</a>	|	Temperature sensor resolution<BR>`0..3` - maximum number of decimal points
-<a id="VoltRes">	VoltRes	</a>	|	Voltage sensor resolution<BR>`0..3` - maximum number of decimal points
-<a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` - maximum number of decimal points
-SetOption			|	[`SetOption8`](#SetOption8) - set temperature unit standard (Celsius/Fahrenheit)<BR>[`SetOption18`](#SetOption18) - set status of signal light paired with CO2 sensor
+<a id="Altitude">	Altitude	</a>	|	`-30000..30000` - altitude in meters
+<a id="AmpRes">	AmpRes	</a>	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="Counter">	Counter\<x\>	</a>	|	`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..64900` = decrease Counter\<x\><BR>`+1..64900` = increase Counter\<x\>
+<a id="CounterDebounce">	CounterDebounce	</a>	|	`0` = turn off counter debounce<BR> `1..3200` = set counter debounce time in msec
+<a id="CounterType">	CounterType\<x\>	</a>	|	<BR>`0` = set Counter\<x\> as pulse Counter<BR>`1` = set Counter\<x\> as pulse Timer
+<a id="EnergyRes">	EnergyRes	</a>	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
+<a id="HumRes">	HumRes	</a>	|	Humidity sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="PressRes">	PressRes	</a>	|	Pressure sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="Sensor13">	Sensor13	</a>	|	[INA219](https://github.com/arendst/Sonoff-Tasmota/blob/304ac6fe44c9ba9aca4478036555e9eaa442dc9b/sonoff/xsns_13_INA219.ino) calibration mode<BR>`0` = set INA219 calibration to max 32V and 2A<BR>`1` = set INA219 calibration to max 32V and 1A<BR>`2` = set INA219 calibration to max 16V and 0.4A
+<a id="Sensor15">	Sensor15	</a>	|	Automatic Baseline Correction for [MH-Z19B](MH-Z19B)<BR>`0` = enabled *(default)*<BR>`1` = disabled<BR>`2` = start Zero Point Calibration
+<a id="Sensor27">	Sensor27	</a>	|	[APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity / disable gesture mode *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity<BR> `2` = enable gesture mode with half gain / disable light and proximity<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times
+<a id="TempRes">	TempRes	</a>	|	Temperature sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="VoltRes">	VoltRes	</a>	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
+See also			|	[`SetOption8`](#SetOption8)<BR>[`SetOption18`](#SetOption18)
 
-### Wi-Fi
+## Wi-Fi
 
-Command          | Payload     | Description                                                                   | Min. Version
------------------|-------------|-------------------------------------------------------------------------------|-------------
-AP               |             | Show current selected Wifi Access Point (AP)
-AP               | 0           | Switch to other Wifi Access Point (AP)
-AP               | 1           | Select Wifi Access Point 1 (AP)
-AP               | 2           | Select Wifi Access Point 2 (AP)
-Hostname         |             | Show current hostname
-Hostname         | 1           | Reset hostname to `MQTT_TOPIC-<4digits>` and restart
-Hostname         | \<host\>    | Set hostname (32 chars max) and restart. If \<host\> contains % the hostname will be reset to the default.
-IPAddress1       |             | Show current IP address
-IPAddress1       | 0.0.0.0     | Use dynamic IP addresses (DHCP) [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet mask & gateway]
-IPAddress1       | x.x.x.x     | Set (decimal) static IP address  [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet mask & gateway]
-IPAddress2       |             | Show current IP address of Gateway
-IPAddress2       | x.x.x.x     | Set (decimal) IP address of Gateway [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet mask & gateway]
-IPAddress3       |             | Show current subnet mask
-IPAddress3       | x.x.x.x     | Set (decimal) subnet mask  [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet mask & gateway]
-IPAddress4       |             | Show current IP address of DNS server
-IPAddress4       | x.x.x.x     | Set (decimal) IP address of DNS server  [follow this with a "restart 1" command once you complete your IP config of IP Address, subnet mask & gateway]
-NtpServer\<x\>   |             | Show NTP server 1 to 3 name or ip address
-NtpServer\<x\>   | 0           | Set NTP server 1 to 3 name to none and restart
-NtpServer\<x\>   | 1           | Reset NTP server 1 to 3 name to `user_config.h` (`NTP_SERVERx`) and restart
-NtpServer\<x\>   | \<ntphost\> | Set NTP server 1 to 3 name or ip address (32 chars max)
-Password         |             | Show AP1 current Wifi password
-Password         | 1           | Reset AP1 Wifi password to `user_config.h` (`STA_PASS1`) and restart
-Password         | \<pwd\>     | Set AP1 Wifi password (64 chars max) and restart
-Password\<x\>    |             | Show APx current Wifi password
-Password\<x\>    | 1           | Reset APx Wifi password to `user_config.h` (`STA_PASS1` or `STA_PASS2`) and restart
-Password\<x\>    | \<pwd\>     | Set APx Wifi password (64 chars max) and restart
-SSId / SSId\<x\> |             | Show APx current Wifi SSId
-SSId / SSId\<x\> | 1           | Reset APx Wifi SSId to `user_config.h` (`STA_SSID1` or `STA_SSID2`) and restart
-SSId / SSId\<x\> | \<ssid\>    | Set APx Wifi SSId (32 chars max) and restart
-SetOption55      | 0 / off     | 0/1 to disable/enable mDNS (off = default)                                    | 6.4.1.5
-SetOption56      |             | Enable wifi network scan to select strongest signal on restart                | 6.3.0.10
-SetOption57      |             | Enable wifi network scan every 44 minutes to switch to +10dB stronger signal if detected | 6.3.0.10
-WebPassword      |             | Show current web server Admin password for user `WEB_USERNAME`
-WebPassword      | 0           | Disable use of password
-WebPassword      | 1           | Reset password to value in `user_config.h` (`WEB_PASSWORD`)
-WebPassword      | \<pwd\>     | Set web server Admin password for user `WEB_USERNAME` (32 chars max)
-WebSend          | [\<host\>] \<command\> | Send command to host where host is hostname or IP address. If command start with a \\ it will be used as a link
-WebSend          | [\<host\>:\<port\>] \<command\> | Send command to host where host is hostname or IP address
-WebSend          | [\<host\>,\<user\>:\<password\>] \<command\> | Send command to host where host is hostname or IP address
-WebSend          | [\<host\>:\<port\>,\<user\>:\<password\>] \<command\> | Send command to host where host is hostname or IP address
-WebServer        |             | Show current web server state
-WebServer        | 0 / off     | Stop web server
-WebServer        | 1 / user    | Start web server in user mode
-WebServer        | 2 / admin   | Start web server in admin mode
-WifiConfig       |             | Show current config tool
-WifiConfig       | 0           | Disable wifi config but restart (used with alternate AP)
-WifiConfig       | 1           | Start smart config for 1 minute and set as current config tool
-WifiConfig       | 2           | Start wifi manager (web server at 192.168.4.1) and set as current config tool
-WifiConfig       | 3           | Start WPS config for 1 minute and set as current config tool
-WifiConfig       | 4           | Disable wifi config but retry other AP without restart
-WifiConfig       | 5           | Disable wifi config but retry same AP without restart and flash writes
+Command			|	Description with options
+---:			|	---------------------------------------------------------------------------
+<a id="AP">	AP	</a>	|	`0` = switch to other Wi-Fi Access Point<BR>`1`= select Wi-Fi Access Point 1<BR>`2`= select Wi-Fi Access Point 2
+<a id="Hostname">	Hostname	</a>	|	`1` = reset hostname to `MQTT_TOPIC-<4digits>` and restart<BR>`<value>` = set hostname (32 char limit) and restart. If hostname contains `%` it will be reset to the default instead.
+<a id="IPAddress1">	IPAddress1	</a>	|	`0.0.0.0.` = use dynamic IP address (DHCP)<BR>`XXX.XXX.XXX.XXX` = set static IP address
+<a id="IPAddress2">	IPAddress2	</a>	|	`XXX.XXX.XXX.XXX` = set gateway IP address
+<a id="IPAddress3">	IPAddress3	</a>	|	`XXX.XXX.XXX.XXX` = set subnet mask
+<a id="IPAddress4">	IPAddress4	</a>	|	`XXX.XXX.XXX.XXX` = set DNS server IP address<BR>*follow IPAddress commands with `restart 1` to apply changes*
+<a id="NtpServer">	NtpServer\<x\>	</a>	|	NTP server setup (x= `1..3`)<BR>`0` = clear NtpServer\<x\> settings<BR>`1` = reset NtpServer\<x\> settings to firmware defaults<BR>`<value>` = set NtpServer\<x\> host or IP address (32 char limit)
+<a id="Password">	Password	</a>	|	`1` = reset AP1 Wi-Fi password to firmware default (`STA_PASS1`) and restart<BR>`<value>`= set AP1 Wi-Fi password (64 char limit) and restart
+<a id="Password">	Password\<x\>	</a>	|	`1` = reset AP\<x\> Wi-Fi password to firmware default (`STA_PASS1`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi password (64 char limit) and restart
+<a id="Ssid">	Ssid\<x\>	</a>	|	`1` = reset AP\<x\> Wi-Fi SSID to firmware default (`STA_SSID1` or `STA_SSID2`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi SSID (32 char limit) and restart
+<a id="WebPassword">	WebPassword	</a>	|	Show current web server Admin password for user `WEB_USERNAME`
+<a id="WebPassword">	WebPassword	</a>	|	`0` = disable use of password for WebUI<BR>`1` = reset password to value in firmware default (`WEB_PASSWORD`)<BR>`<value>` = set WebUI password for user `WEB_USERNAME` (32 char limit)
+<a id="WebSend">	WebSend	</a>	|	Send a command to Tasmota host. If a command starts with a `\` it will be used as a link.<BR>`[<host>:<port>,<user>:<password>] <command>`<BR>`<host>` = hostname or IP address.<BR>`<port>` = port for the device if not the default `80`<BR>`<user>` = enter username of the device you're sending the command to<BR>`<password>` = enter password of the device you're sending the command to<BR>`<command>` = command and payload<BR>*example: `[sonoff] POWER1 ON` sends `http://sonoff/cm?cmnd=POWER1 ON`*
+<a id="WebServer">	WebServer	</a>	|	`0` = stop web server<BR>`1` = start web server in user mode<BR>`2` = start web server in admin mode
+<a id="WifiConfig">	WifiConfig	</a>	|	`0` - disable Wi-Fi config but restart (used with alternate AP)<BR>`1` = start smart config for 1 minute and set as current config tool<BR>`2` = start Wi-Fi manager (web server at 192.168.4.1) and set as current config tool<BR>`3` = start WPS config for 1 minute and set as current config tool<BR>`4` = disable Wi-Fi config but retry other AP without restart<BR>`5` = disable Wi-Fi config but retry same AP without restart and flash writes
+See also			|	[`SetOption55`](#Setoption55)<BR>[`SetOption56`](#Setoption56)<BR>[`SetOption57`](#Setoption57)
 
-### MQTT commands
-
-Command         | Payload        | Description
-----------------|----------------|-----------------------------------------------------------------------------
-ButtonRetain    |                | Show current button MQTT retain flag state
-ButtonRetain    | 0 / off        | (default) Disable use of MQTT retain flag
-ButtonRetain    | 1 / on         | Set ButtonTopic to Topic and enable MQTT retain flag on button press
-ButtonTopic     |                | Show current MQTT button topic
-ButtonTopic     | 0 / off        | Disable use of MQTT button topic
-ButtonTopic     | 1              | Set MQTT button topic to Topic
-ButtonTopic     | 2              | Set MQTT button topic to compile time define `MQTT_BUTTON_TOPIC`
-ButtonTopic     | \<topic\>      | Set MQTT button topic (32 chars max)
-FullTopic       |                | Show current MQTT fulltopic string
-FullTopic       | 1              | Reset MQTT fulltopic to `user_config.h` (`MQTT_FULLTOPIC`) and restart
-FullTopic       | \<fulltopic\>  | Set MQTT fulltopic (100 chars max) using optional %topic% and %prefix% and restart
-GroupTopic      |                | Show current MQTT group topic
-GroupTopic      | 1              | Reset MQTT group topic to `user_config.h` (`MQTT_GRPTOPIC`) and restart
-GroupTopic      | \<grouptopic\> | Set MQTT group topic (32 chars max) and restart
-MqttClient      |                | Show current MQTT client
-MqttClient      | 1              | Reset MQTT client to `user_config.h` (`MQTT_CLIENT_ID`) and restart
-MqttClient      | \<client\>     | Set MQTT client (32 chars max) and restart. May use wildcard %06X to be replaced by last six characters of MAC address
-MqttFingerprint |                | (TLS only) Show current fingerprint
-MqttFingerprint | \<print\>      | (TLS only) Set current fingerprint as 20 space separated bytes (59 chars max)
-MqttHost        |                | Show current MQTT host
-MqttHost        | 0              | Clear MQTT host field and allow mDNS to find MQTT host
-MqttHost        | 1              | Reset MQTT host to `user_config.h` (`MQTT_HOST`) and restart
-MqttHost        | \<host\>       | Set MQTT host (32 chars max) and restart
-MqttPassword    |                | Show current MQTT password
-MqttPassword    | 0              | Set MQTT password to none
-MqttPassword    | 1              | Reset MQTT password to `user_config.h` (`MQTT_PASS`) and restart
-MqttPassword    | \<pswrd\>      | Set MQTT password (32 chars max) and restart
-MqttPort        |                | Show current MQTT port
-MqttPort        | 1              | Reset MQTT port to `user_config.h` (`MQTT_PORT`) and restart
-MqttPort        | \<port\>       | Set MQTT port between 2 and 32766 and restart
-SetOption4      |                | Replaces MqttResponse command
-MqttRetry       |                | Show current MQTT connection retry timer in seconds
-MqttRetry       | 10             | (default) Set MQTT connection retry timer in seconds
-MqttRetry       | 10..32000      | Set MQTT connection retry timer in seconds
-MqttUser        |                | Show current MQTT user name
-MqttUser        | 0              | Set MQTT user name to none
-MqttUser        | 1              | Reset MQTT user name to `user_config.h` (`MQTT_USER`) and restart
-MqttUser        | \<user\>       | Set MQTT user name (32 chars max) and restart
-PowerRetain     |                | Show current MQTT power retain state
-PowerRetain     | 0 / off        | (default) Disable MQTT power retain on status update
-PowerRetain     | 1 / on         | Enable MQTT power retain on status update
-Prefix1         |                | Show current MQTT command subscription prefix
-Prefix1         | 1              | Reset MQTT command subscription prefix to `user_config.h` (`SUB_PREFIX`) and restart
-Prefix1         | \<prefix\>     | Set MQTT command subscription prefix (10 chars max) and restart
-Prefix2         |                | Show current MQTT status prefix
-Prefix2         | 1              | Reset MQTT status prefix to `user_config.h` (`PUB_PREFIX`) and restart
-Prefix2         | \<prefix\>     | Set MQTT status prefix (10 chars max) and restart
-Prefix3         |                | Show current MQTT telemetry prefix
-Prefix3         | 1              | Reset MQTT telemetry prefix to `user_config.h` (`PUB_PREFIX2`) and restart
-Prefix3         | \<prefix\>     | Set MQTT telemetry prefix (10 chars max) and restart
-Publish         | \<topic\> \<payload\> | Publish any topic and optional payload
-Publish2        | \<topic\> \<payload\> | Publish any topic and optional payload with retain
-SensorRetain    |                | Show current sensor MQTT retain flag state
-SensorRetain    | 0 / off        | (default) Disable use of sensor MQTT retain flag
-SensorRetain    | 1 / on         | Enable MQTT retain flag on message tele/sonoff/SENSOR
-SetOption2      |                | Show current Units state
-SetOption2      | 0 / off        | (default) Do not show units to messages
-SetOption2      | 1 / on         | Add units to messages
-SetOption3      |                | Show current MQTT state
-SetOption3      | 0 / off        | Disable MQTT
-SetOption3      | 1 / on         | Enable MQTT
-SetOption4      |                | Show current MQTT response state
-SetOption4      | 0 / off        | Return response as RESULT topic
-SetOption4      | 1 / on         | Return response as Command topic
-SetOption10     |                | Show current LWT action when changing topic
-SetOption10     | 0 / off        | (default) When topic changes drop retained old topic LWT
-SetOption10     | 1 / on         | When topic changes send old topic retained LWT offline
-StateText1      |                | Show current Off state text
-StateText1      | \<text\>       | Set Off state text (10 chars max)
-StateText2      |                | Show current On state text
-StateText2      | \<text\>       | Set On state text (10 chars max)
-StateText3      |                | Show current Toggle state text
-StateText3      | \<text\>       | Set Toggle state text (10 chars max)
-StateText4      |                | Show current button Hold state text
-StateText4      | \<text\>       | Set button Hold state text (10 chars max)
-SwitchRetain    |                | Show current button MQTT retain flag state
-SwitchRetain    | 0 / off        | (default) Disable use of MQTT retain flag
-SwitchRetain    | 1 / on         | Set ButtonTopic to Topic and enable MQTT retain flag on button press
-SwitchTopic     |                | Show current MQTT switch topic
-SwitchTopic     | 0              | Disable use of MQTT switch topic
-SwitchTopic     | 1              | Set MQTT switch topic to Topic
-SwitchTopic     | 2              | Set MQTT switch topic to compile time define `MQTT_SWITCH_TOPIC`
-SwitchTopic     | \<topic\>      | Set MQTT switch topic (32 chars max)
-TelePeriod      |                | Show current telemetry period in seconds
-TelePeriod      | 0 / off        | Disable telemetry messages
-TelePeriod      | 1              | Reset telemetry period to `user_config.h` (`TELE_PERIOD`)
-TelePeriod      | \<secs\>       | Set telemetry period between 10 and 3600 seconds
-Topic           |                | Show current MQTT topic
-Topic           | 1              | Reset MQTT topic to `user_config.h` (`MQTT_TOPIC`) and restart
-Topic           | \<topic\>      | Set MQTT topic (32 chars max) AND button topic and restart
-SetOption2      |                | Replaces Units command
-
+### MQTT commands				
+				
+Command			|	Description with options
+---:			|	---------------------------------------------------------------------------
+<a id="ButtonRetain">	ButtonRetain	</a>	|	`0` = disable use of MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on button press
+<a id="ButtonTopic">	ButtonTopic	</a>	|	`0` = disable use of MQTT button topic<BR>`1` = set MQTT button topic to `<topic>`<BR>`2` = set MQTT button topic to firmware default (`MQTT_BUTTON_TOPIC`)<BR>`<value>` = set MQTT button topic (32 chars max)
+<a id="FullTopic">	FullTopic	</a>	|	`1` = reset MQTT fulltopic to firmware default (`MQTT_FULLTOPIC`) and restart<BR>`<value>` = set MQTT fulltopic (100 chars max) using optional %topic% and %prefix% and restart
+<a id="GroupTopic">	GroupTopic	</a>	|	`1` = reset MQTT group topic to firmware default (`MQTT_GRPTOPIC`) and restart<BR>`<value>` = set MQTT group topic (32 chars max) and restart
+<a id="MqttClient">	MqttClient	</a>	|	`1` = reset MQTT client to firmware config (`MQTT_CLIENT_ID`) and restart<BR>`<value>` = set MQTT client (32 chars max) and restart.<BR>You can use wildcard `%06X` to replace with last six characters of MAC address.
+<a id="MqttFingerprint">	MqttFingerprint	</a>	|	*TLS needs to be enabled in firmware for this command*<BR>`<value>` =  set current fingerprint as 20 space separated bytes (59 chars max)
+<a id="MqttHost">	MqttHost	</a>	|	`0` = clear MQTT host field and allow mDNS to find MQTT host<BR>`1` = reset MQTT host to firmware default (`MQTT_HOST`) and restart<BR>`<value>` = set MQTT host (32 chars max) and restart
+<a id="MqttPassword">	MqttPassword	</a>	|	`0` = clear MQTT password<BR>`1` = reset MQTT password to firmware default (`MQTT_PASS`) and restart<BR>`<value>` = set MQTT password (32 chars max) and restart
+<a id="MqttPort">	MqttPort	</a>	|	Show current MQTT port
+<a id="MqttPort">	MqttPort	</a>	|	`1` = reset MQTT port to firmware default (`MQTT_PORT`) and restart<BR>`<value>` = set MQTT port between 2 and 32766 and restart
+<a id="MqttRetry">	MqttRetry	</a>	|	`10..32000` = set MQTT connection retry timer in seconds *(default = `10`)*
+<a id="MqttUser">	MqttUser	</a>	|	`0` = clear MQTT user name<BR>`1` = reset MQTT user name to firmware default (`MQTT_USER`) and restart<BR>`<value>` = set MQTT user name (32 chars max) and restart
+<a id="PowerRetain">	PowerRetain	</a>	|	`0` = disable MQTT power retain on status update *(default)*<BR>`1` = enable MQTT power retain on status update
+<a id="Prefix1">	Prefix1	</a>	|	`1` = reset MQTT command subscription prefix to firmware default (`SUB_PREFIX`) and restart<BR>`<value>` = set MQTT command subscription prefix (10 chars max) and restart
+<a id="Prefix2">	Prefix2	</a>	|	`1` = reset MQTT status prefix to firmware default (`PUB_PREFIX`) and restart<BR>`<value>` = set MQTT status prefix (10 chars max) and restart
+<a id="Prefix3">	Prefix3	</a>	|	`1` = Reset MQTT telemetry prefix to firmware default (`PUB_PREFIX2`) and restart<BR>`<value>` = set MQTT telemetry prefix (10 chars max) and restart
+<a id="Publish">	Publish	</a>	|	`<topic> <payload>` = MQTT publish any topic and optional payload
+<a id="Publish2">	Publish2	</a>	|	`<topic> <payload>` = MQTT publish any topic and optional payload with retain flag
+<a id="SensorRetain">	SensorRetain	</a>	|	`0` = disable use of sensor MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on message `tele/%topic%/SENSOR`
+<a id="StateText1">	StateText1	</a>	|	`<value>` = set `OFF` state text (10 chars max)
+<a id="StateText2">	StateText2	</a>	|	`<value>` = set `ON` state text (10 chars max)
+<a id="StateText3">	StateText3	</a>	|	`<value>` = set `TOGGLE` state text (10 chars max)
+<a id="StateText4">	StateText4	</a>	|	`<value>` = set `HOLD` state text (10 chars max)
+<a id="SwitchRetain">	SwitchRetain	</a>	|	`0` = disable use of MQTT retain flag *(default)*<BR>`1` = enable MQTT retain flag on switch press
+<a id="SwitchTopic">	SwitchTopic	</a>	|	`0` = disable use of MQTT switch topic<BR>`1` = set MQTT switch topic to `<topic>`<BR>`2` = set MQTT switch topic to firmware default `MQTT_SWITCH_TOPIC`<BR>`<value>` = set MQTT switch topic (32 chars max)
+<a id="TelePeriod">	TelePeriod	</a>	|	`0` = disable telemetry messages<BR>`1` = reset telemetry period to firmware default (`TELE_PERIOD`)<BR>`10..3600` = set telemetry period in seconds *(default = `300`)*
+<a id="Topic">	Topic	</a>	|	`1` = reset MQTT topic to firmware default (`MQTT_TOPIC`) and restart<BR>`<value>` = set MQTT topic (32 chars max) **and** `ButtonTopic` and restart
+See also			|	[`SetOption2`](#setoption2)<BR>[`SetOption4`](#setoption4)<BR>[`SetOption10`](#setoption10)
 
 ### Timers
 To control a device locally 16 Timers are available. They can be configured with the Timer\<x\> command following by a JSON string with optional parameters. Full command examples are:
@@ -334,7 +236,7 @@ Command			|	Description with options
 <a id="Latitude">	Latitude	</a>	|	`<value>` = set latitude
 <a id="Longitude">	Longitude	</a>	|	`<value>` = set longitude
 <a id="Timers">	Timers	</a>	|	Timers control<BR> `0` = disable all timers<BR>`1` = enable all timers<BR>`2` = toggle all timers<BR>
-<a id="Timer">	Timer\<x\>	</a>	|	Parameters for Timer\<x\> where x = `1..16`<BR>`0` - clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ ... }` = set all or individual parameters using JSON string with values from the following table
+<a id="Timer">	Timer\<x\>	</a>	|	Parameters for Timer\<x\> where x = `1..16`<BR>`0` = clear parameters for Timer\<x\><BR>`1..16` = copy Timer\<y\> parameters to Timer\<x\><BR>`{ ... }` = set all or individual parameters using JSON string with values from the following table
 				
 JSON 			|	Timer\<x\> JSON values
 ---:			|	---------------------------------------------------------------------------
