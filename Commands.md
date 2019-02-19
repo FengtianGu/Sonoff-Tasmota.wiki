@@ -321,62 +321,35 @@ Command			|	Description with options
 <a id="SetOption60">	SetOption60	</a>	|	Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> `0` = dynamic sleep *(default)*<BR> `1` = sleep
 <a id="SetOption61">	SetOption61	</a>	|	Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set. Introduced in 6.4.1.17<BR>`0` = disable *(default)*<BR> `1` = enable
 
-### Power monitoring specific
-Command         | Payload       | Description                                              | Version Introduced
-----------------|---------------|----------------------------------------------------------|-------------
-AmpRes          |               | Show current Current Resolution
-AmpRes          | 0..3          | Set Current Resolution
-CurrentHigh     |               | Show current current high threshold value
-CurrentHigh     | 0 / off       | (default) Disable current high threshold
-CurrentHigh     | \<milliamps\> | Set current high threshold value
-CurrentLow      |               | Show current current low threshold value
-CurrentLow      | 0 / off       | (default) Disable current low threshold
-CurrentLow      | \<milliamps\> | Set current low threshold value
-CurrentSet      | \<milliamps\> | Auto-calibrate current to a target value
-EnergyRes       |               | Show current Energy Resolution
-EnergyRes       | 0..5          | Set Energy Resolution
-EnergyReset     |               | Show Energy Total, Yesterday and Today
-EnergyReset1    | 0..42500      | ((P)Re)Set Energy Today in Wh
-EnergyReset2    | 0..42500      | ((P)Re)Set Energy Yesterday in Wh
-EnergyReset3    | 0..42500000   | ((P)Re)Set Energy Total in Wh
-FreqRes         |               | Show current Frequency Resolution                        | 6.2.1.5
-FreqRes         | 0..3          | Set Frequency Resolution                                 | 6.2.1.5
-FrequencySet    | \<hertz\>     | Auto-calibrate frequency to a target value               | 6.2.1.5
-MaxPower        |               | Show current maximum power allowed setting
-MaxPower        | 0 / off       | Disable use maximum power monitoring
-MaxPower        | \<watt\>      | Set maximum allowed power
-MaxPowerHold    |               | Show current time in seconds to stay over MaxPower before power off
-MaxPowerHold    | 1             | Set default time to 10 seconds to stay over MaxPower before power off
-MaxPowerHold    | \<seconds\>   | Set time in seconds to stay over MaxPower before power off
-MaxPowerWindow  |               | Show current time in seconds to stay power off before re-applying power up to 5 times
-MaxPowerWindow  | 1             | Set default time to 30 seconds to stay power off before re-applying power up to 5 times
-MaxPowerWindow  | \<seconds\>   | Set time in seconds to stay power off before re-applying power up to 5 times
-PowerDelta      | 0             | Disable reporting on power change
-PowerDelta      | 1             | Enable reporting on 80% power change
-PowerDelta      | \<percentage\> | Enable reporting on percentage power change to send an MQTT telemetry message
-PowerHigh       |               | Show current power high threshold value
-PowerHigh       | 0 / off       | (default) Disable power high threshold
-PowerHigh       | \<watt\>      | Set power high threshold value to send an MQTT telemetry message
-PowerLow        |               | Show current power low threshold value
-PowerLow        | 0 / off       | (default) Disable power low threshold
-PowerLow        | \<watt\>      | Set power low threshold value to send an MQTT telemetry message
-PowerSet        | \<watt\>      | Auto-calibrate power to a target value
-SetOption21     | 1 / on        | Enable reporting Energy usage while power off
-SetOption33     |               | Show Sonoff Pow Max_Power_Retry value
-SetOption33     | 1..250        | Set Sonoff Pow Max_Power_Retry from 1 to 250 
-Status          | 8             | Show Power usage
-Status          | 9             | Show Power thresholds
-VoltageHigh     |               | Show current voltage high threshold value
-VoltageHigh     | 0 / off       | (default) Disable voltage high threshold
-VoltageHigh     | \<voltage\>   | Set voltage high threshold value
-VoltageLow      |               | Show current voltage low threshold value
-VoltageLow      | 0 / off       | (default) Disable voltage low threshold
-VoltageLow      | \<voltage\>   | Set voltage low threshold value
-VoltageSet      | \<volt\>      | Auto-calibrate voltage to a target value
-VoltRes         |               | Show current Voltage Resolution
-VoltRes         | 0..3          | Set Voltage Resolution
-WattRes         |               | Show current Power Resolution
-WattRes         | 0..3          | Set Power Resolution
+### Power monitoring specific				
+				
+Command			|	Description with options
+---:			|	:---
+<a id="AmpRes">	AmpRes	</a>	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="CurrentHigh">	CurrentHigh	</a>	|	`0` = disable current high threshold *(default)*<BR>`<value>` = set current high threshold value in miliamps
+<a id="CurrentLow">	CurrentLow		|	`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in miliamps
+<a id="CurrentSet">	CurrentSet		|	`<value>` = auto-calibrate current to target value in mA
+<a id="EnergyRes">	EnergyRes	</a>	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
+<a id="EnergyReset">	EnergyReset		|	Show Energy Total, Yesterday and Today
+<a id="EnergyReset1">	EnergyReset1		|	`0..42500` = ((p)re)set Energy Today in Wh
+<a id="EnergyReset2">	EnergyReset2		|	`0..42500` = ((p)re)set Energy Yesterday in Wh
+<a id="EnergyReset3">	EnergyReset3		|	`0..42500000` = ((p)re)set Energy Total in Wh
+<a id="FreqRes">	FreqRes		|	Frequency sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="FrequencySet">	FrequencySet		|	`<value>` = auto-calibrate frequency to a target value in Hz
+<a id="MaxPower">	MaxPower		|	`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
+<a id="MaxPowerHold">	MaxPowerHold		|	`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
+<a id="MaxPowerWindow">	MaxPowerWindow		|	`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
+<a id="PowerDelta">	PowerDelta		|	`0` = disable reporting on power change<BR>`1` = enable reporting on 80% power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message
+<a id="PowerHigh">	PowerHigh		|	`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message
+<a id="PowerLow">	PowerLow		|	`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
+<a id="PowerSet">	PowerSet		|	`<value>` = auto-calibrate power to a target value in W
+<a id="Status">	Status		|	`8` = show power usage<BR>`9` = show power thresholds
+<a id="VoltageHigh">	VoltageHigh		|	`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V 
+<a id="VoltageLow">	VoltageLow		|	`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V 
+<a id="VoltageSet">	VoltageSet		|	`<value>` = auto-calibrate voltage to a target value in V
+<a id="VoltRes">	VoltRes	</a>	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
+See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
 Note: Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event, and other changed device related values. See ["Pushing result using Telemetry"](https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#push-result-using-telemetry) for further descriptions.
 
