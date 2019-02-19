@@ -21,7 +21,6 @@
   - [**Button Functionality**](Button-usage)
   - [**Button Multipress**](Control-other-devices)
   - [**Remote Button**](Control-a-Sonoff-using-a-remote-button)
-- [**Energy Saving**](Energy-Saving)
 - [**KNX Features**](KNX-Features)
 - [**MQTT Features**](MQTT-Features)
 - [**PowerOnState Configuration**](PowerOnState-Configuration)
@@ -108,7 +107,7 @@
 - [**Other Devices**](Other-Devices)
 - [**User templates**](User-created-templates)
 
-**Home Automation Integration**
+**Integrations**
 - [**Alexa**](https://github.com/arendst/Sonoff-Tasmota/wiki/Alexa)
 - [**Domoticz**](Domoticz)
   - [**Automatic discovery**](Domoticz---Automatic-discovery)
@@ -122,18 +121,17 @@
 - [**IP-Symcon**](IP-Symcon)
 - [**NodeRed Examples**](https://github.com/arendst/Sonoff-Tasmota/wiki/NodeRed)
 - [**nymea**](https://github.com/arendst/Sonoff-Tasmota/wiki/nymea)
+- [**OctoPrint**](Octoprint)
 - [**OpenHAB**](openHAB)
 - [**SmartThings**](https://github.com/BrettSheleski/SmartThingsPublic/blob/master/devicetypes/brettsheleski/sonoff-tasmota.src/readme.md)
+- [**TasmoAdmin**](TasmoAdmin)
+- [**Tasmota Device Manager**](Tasmota-Device-Manager)
 - [**Yeti**](https://github.com/arendst/Sonoff-Tasmota/wiki/Yeti---Smart-Home-mobile-app-for-Android-&-iOS)
 - [**Securing your Setup**](Securing-your-IoT-from-hacking)
 
-**Other Integrations**
-- [**OctoPrint**](Octoprint)
-- [**TasmoAdmin**](TasmoAdmin)
-- [**Tasmota Device Manager**](Tasmota-Device-Manager)
-
-**Further Topics**
+**Topics of Interest**
 - [**MQTT Overview**](MQTT-Overview)
+- [**Energy Saving**](Energy-Saving)
 - [**Modified Kaku**](Modify-KaKu-to-WKaKu-Power-Socket)
 - [**PZEM004T Energy Monitors**](PZEM004T-Energy-Monitoring-Custom-Devices)
 - [**IR Extension**](https://github.com/altelch/SonoffIR "IR extension")
@@ -150,11 +148,7 @@
 - [**Sensor-API**](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-API)
 - [**Sensors Supported by Tasmota**](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensors-Supported-by-Tasmota)
 - [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)
-
-**ESP32**
-- [**ESP32 port**](ESP32-port)
-
-**Misc**
 - **3D Printed Cases**
     - [**Thingiverse**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)
     - [**Yeggi**](https://www.yeggi.com/q/sonoff/)
+- [**ESP32 port**](ESP32-port)
