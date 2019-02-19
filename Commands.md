@@ -74,7 +74,7 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 
 - Every command used without a parameter (payload) returns current setting.<BR>
 `Power` will return the status of Relay1<BR>
-- Instead of `0` you can use `off` and instead of `1` you can use `on`
+- Instead of `0` you can use `off` and instead of `1` you can use `on`<BR>
 `Power ON` turns Relay1 on<BR>
 `Power1 1` also turns Relay1 on<BR>
 - Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
