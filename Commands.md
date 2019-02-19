@@ -68,7 +68,7 @@ Backlog mqtthost <yourhost>; mqttuser <user>; mqttpassword <password>; topic <cu
 ```
 Backlog status 1; power 2 on; delay 20; power 2 off; status 4
 ```
-* using [web](#web) requests *(*You have to encode "space" as '%20' and ";" as '%3B')*
+* using [web](#web) requests *(You have to encode "space" as '%20' and ";" as '%3B')*
 ```
 http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
