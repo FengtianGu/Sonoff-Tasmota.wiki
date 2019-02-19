@@ -11,7 +11,7 @@
 - [**Upgrade**](Upgrade)
 - [**First Steps**](Initial-Configuration)
 - [**Tutorials**](Tutorials)
-- [**FAQs**](FAQs)
+- [**FAQ**](FAQ)
 - [**Troubleshooting**](Troubleshooting)
 
 **Usage**
