@@ -59,12 +59,10 @@ Maximum commands per request:
 * Versions >= 5.12.0i = 30/request 
 
 Examples of this command are:
-```
 `Backlog status 1; power 2; delay 20; power 2; status 4`
 `Backlog ssid1 myssid; password1 mypassword`
-http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20off
-  You have to encode space(%20) and ;(%3B)
-```
+`http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20off`
+> You have to encode space(%20) and ;(%3B)
 
 ## Command Overview
 
