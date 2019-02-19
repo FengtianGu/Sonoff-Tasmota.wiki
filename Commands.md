@@ -60,12 +60,12 @@ Maximum commands per request:
 
 Examples of this command are:
 
->`Backlog status 1; power 2; delay 20; power 2; status 4`
+`Backlog status 1; power 2; delay 20; power 2; status 4`
 
->`Backlog ssid1 myssid; password1 mypassword`
+`Backlog ssid1 myssid; password1 mypassword`
 
->`http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff`
-  You have to encode space(%20) and ;(%3B)
+`http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff`
+    You have to encode space(%20) and ;(%3B)
 
 ## Command Overview
 
@@ -74,11 +74,11 @@ Examples of this command are:
 - Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
 - In commands with parameters `x..y` you can use any number from and including `x` to `y`
 
->`Power` will return the status of Relay1
+`Power` will return the status of Relay1
 
->`Power ON` turns Relay1 on
+`Power ON` turns Relay1 on
 
->`Power1 1` also turns Relay1 on
+`Power1 1` also turns Relay1 on
 
 
 Command tables  |	.        |	.	  |	.	
