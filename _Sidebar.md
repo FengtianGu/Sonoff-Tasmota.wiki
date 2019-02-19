@@ -83,6 +83,7 @@
 - [**OBI Socket 2**](OBI-Socket-2)
     - [**OBI Socket IP44 (Black)**](OBI-Wifi-Socket-IP44)
 - [**SK03 Outdoor Smart Plug**](SK03-Outdoor-Smart-Plug)
+- [** Teckin SP10 Smart Socket**](Teckin-sp10)
 - [**YTF IR Bridge**](https://github.com/arendst/Sonoff-Tasmota/wiki/YTF-IR-Bridge)
 - [**Wemos D1 R1 & R2**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos-D1-R1-&-R2)
 - [**Wemos D1 Mini**](https://github.com/arendst/Sonoff-Tasmota/wiki/Wemos%20D1%20Mini)
