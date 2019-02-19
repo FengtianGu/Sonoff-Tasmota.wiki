@@ -84,7 +84,7 @@ Command tables  |	.        |	.	  |	.
 :--------------:|:--------------:|:--------------:|:--------------:|	
 [Main](#main)	|[MQTT](#mqtt-commands)|[Power monitoring](#power-monitoring-specific)|[RF 433Mhz bridge](#sonoff-rf-bridge-433)	
 [Management](#management)|[Timers](#timers)|[RGB(WW/CW) LED light](#pwm-led-light-specific)|[IR remote control](#irremote)	
-[Sensor](#sensor)|[Logging](#logging)|[Addressable LED (WS28XX, Neopixel and similar)](#addressable-led-specific)|[MP3 Player](#mp3-player)	
+[Sensor](#sensor)|[Logging](#logging)|[Addressable LED light<BR>(WS28XX, Neopixel and similar)](#addressable-led-specific)|[MP3 Player](#mp3-player)	
 [Wi-Fi](#wi-fi)|[SetOption Overview](#setoption-overview)|[Serial Bridge](#serial-bridge)|[Domoticz](#domoticz)<BR>[KNX](#knx)
 ### Main
 
