@@ -22,7 +22,7 @@
   - [**Button Multipress**](Control-other-devices)
   - [**Remote Button**](Control-a-Sonoff-using-a-remote-button)
 - [**KNX Features**](KNX-Features)
-- [**MQTT Features**](MQTT-Features)
+- [**MQTT Features**](MQTT)
 - [**PowerOnState Configuration**](PowerOnState-Configuration)
 - [**Sensor Configuration**](Sensor-Configuration)
 - [**Using Rules**](Rules)
