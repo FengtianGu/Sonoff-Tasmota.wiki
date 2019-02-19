@@ -96,7 +96,7 @@ This automation posts to the default "sonoffs" group topic.  Each device will se
 
 ### Tip: View the firmware version number of a Tasmota device
 
-Add a sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the state_topic and availability_topic to the unique topic of each device.
+Add a sensor like below in your sensor section for each Tasmota device in one card in an order that makes sense for you. Change the `state_topic` and `availability_topic` to the unique topic of each device.
 
 ```yaml
 # Example configuration.yaml entry
@@ -111,7 +111,7 @@ sensor:
     payload_not_available: "Offline"
 ```
 
-Automation to have each device to push out the firmware version on Home Assistant reboot.  Tip: The user can manually trigger this automation without a reboot during upgrades of devices.
+Automation to have each device to push out the firmware version on Home Assistant reboot. *Tip: The user can manually trigger this automation without a reboot during upgrades of devices.*
 
 ```yaml
 # Example automations.yaml entry
@@ -162,12 +162,11 @@ Put it into a group
       - script.get_sonoff_ip
       - sensor.sonoff_ip
 ```
-restart HA 
-plug in your newly flashed ESP8266 Click EXECUTE (in the new group) and It will display the IP address in the "Sonoff IP" sensor, don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
+Restart HA and plug in your newly flashed ESP8266 device. Click `EXECUTE` (in the new group) and the "Sonoff IP" sensor will display the IP address. After finding out the new IP don't forget to change the topic name in "Configure MQTT" in the Configuration Menu.
 
-### Tip: WiFI RSSI Signal Strength
+### Tip: Wi-Fi RSSI Signal Strength
 
-Display the WiFi signal strength published from each telemetry message (default time is every 300 seconds).  Change the two topics below to your Tasmota device name.  It may not immediately show on your Home Assistant panel until the next telemetry message is published.
+Display the Wi-Fi signal strength published from each telemetry message (default time is every 300 seconds).  Change the two topics below to your Tasmota device name.  It may not immediately show on your Home Assistant panel until the next telemetry message is published.
 
 ```yaml
 # Example configuration.yaml entry
@@ -185,7 +184,7 @@ sensor:
 ## Configure Switches
 Use the [`switch.mqtt`](https://www.home-assistant.io/components/switch.mqtt/) component.
 
-Use POWER1, POWER2, etc when you are using a device with more than one relay (if SetOption26 is on you must also use POWER1 even if only one relay exists)
+Use POWER1, POWER2, etc when you are using a device with more than one relay or if [SetOption26](commands#setoption26) is enabled)
 
 Configure the module, and on the Console run:\
 `SetOption59 1` - This enables sending of tele/<topic>/STATE on POWER and light related commands
@@ -207,7 +206,7 @@ switch:
     retain: false
 ```
 
-If you are using your Sonoff to control a light, you may want to use the Use the [`light.mqtt`](https://www.home-assistant.io/components/light.mqtt/) component. component. Simply replace `switch` with `light` in the above configuration. All other settings remain the same.
+If you are using your Sonoff to control a light, you may want to use the [`light.mqtt`](https://www.home-assistant.io/components/light.mqtt/) component. Replace `switch:` with `light:` in the above configuration. All other settings remain the same.
 
 ## Configure Sensors
 Use the [`sensor.mqtt`](https://www.home-assistant.io/components/sensor.mqtt/) component.
@@ -215,7 +214,7 @@ Use the [`sensor.mqtt`](https://www.home-assistant.io/components/sensor.mqtt/) c
 
 #### Periodical updates
 
-A DHT22 Temperature and Humidity sensor connected to a Sonoff TH10 will send at ``TelePeriod`` intervals the following information to the MQTT broker:
+A DHT22 Temperature and Humidity sensor connected to a Sonoff TH10 will send in [`TelePeriod`](commands#teleperiod) set intervals the following information to the MQTT broker:
 ```
 tele/sonoff/SENSOR = {"Time":"2017-02-12T16:11:12", "DHT22":{"Temperature":23.9, "Humidity":34.1}}
 ```
@@ -240,7 +239,6 @@ sensor:
     payload_available: "Online"
     payload_not_available: "Offline"
 ```
-This periodic interval can be changed using the ``TelePeriod`` command (see the wiki for the MQTT commands).
 
 #### Manual updates
 
@@ -400,7 +398,7 @@ light:
     retain: false
 ```
 
-#### Led WS2812B
+#### LED WS281X
 
 Configure any of the pins of the module as "WS2812B", and on the Console run:\
 `SetOption17 1` - This enables decimal colors\
@@ -449,7 +447,7 @@ light:
 
 ### RGBW Lights
 
-#### MagicHome Led Controller 
+#### MagicHome LED Controller 
 
 Configure the module as "34 MagicHome", and on the Console run:\
 `SetOption17 1` - This enables decimal colors\
@@ -550,7 +548,6 @@ light:
     qos: 1
     retain: false
 ```
-
 
 ## Configure RF Codes from Sonoff-Bridge
 Use the [`binary_sensor.mqtt`](https://www.home-assistant.io/components/binary_sensor.mqtt/) component.
