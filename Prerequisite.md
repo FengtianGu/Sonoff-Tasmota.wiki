@@ -25,6 +25,8 @@ See the [PlatformIO](https://github.com/arendst/Sonoff-Tasmota/wiki/PlatformIO) 
 
 See the [Arduino IDE](https://github.com/arendst/Sonoff-Tasmota/wiki/Arduino-IDE) link in the right hand menu.
 
+For more visit our [upload tools](Upload-tools)
+
 ## Other Requirements
 
 * The willingness to solder and tinker
