@@ -224,7 +224,7 @@ Timer 1 will turn ON POWER1 at exactly 02:23 every Tuesday, Wednesday and Saturd
 ```
 Timer4 {""Arm"":1,""Time"":""16:23"",""Window"":15,""Days"":""SM00TF0"",""Repeat"":0,""Output"":2,""Action"":2}
 ```
-Timer 4 will TOGGLE POWER2 at a random time within a 30 minute window centered around 16:23 on Sunday, Monday, Thursday and Friday and will disable (disarm) after executing.
+Timer 4 will TOGGLE POWER2 at a random time within a 30 minute window (value of `15` means a window of +15 and -15 minutes around `Time`) centered around 16:23 on Sunday, Monday, Thursday and Friday and will disable (disarm) after executing.
 
 When `Mode 1` or `Mode 2` is used, `Latitude` and `Longitude` become available. In that case the `Time` value is **always** used as an offset so make sure to set it to `00:00` if no offset is wanted.
 ```
