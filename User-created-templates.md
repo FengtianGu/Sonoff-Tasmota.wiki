@@ -23,7 +23,8 @@ Add your user templates in the appropriate section, please [resize images](https
 ### Lights/LED controllers
 |Device name|Device image|Template
 |:---|:---:|:----------------------------------------------------------------------
-|[Merkury A21 RGBW Bulb](https://www.walmart.com/ip/Merkury-Innovations-A21-Smart-Light-Bulb-75W-Color-LED-1-Pack/254063201)|![MI-BW904-999W](https://i.postimg.cc/hjh3QNMz/MI-BW904-999-W.jpg)|`{"NAME":"MI-BW904-999W","GPIO":[0,0,0,0,140,37,0,0,0,142,141,0,0],"FLAG":0,"BASE":18}`
+|[Merkury A19 60W Dimmable White Bulb](https://www.walmart.com/ip/Merkury-Innovations-A19-Smart-Light-Bulb-60W-Dimmable-White-LED-1-Pack/512088827)|![MI-BW902-999W](https://i.postimg.cc/gkJfzyqw/MI-BW922-999-W.jpg)|`{"NAME":"MI-BW902-999W","GPIO":[0,0,0,0,0,37,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
+|[Merkury A21 75W RGBW Bulb](https://www.walmart.com/ip/Merkury-Innovations-A21-Smart-Light-Bulb-75W-Color-LED-1-Pack/254063201)|![MI-BW904-999W](https://i.postimg.cc/hjh3QNMz/MI-BW904-999-W.jpg)|`{"NAME":"MI-BW904-999W","GPIO":[0,0,0,0,140,37,0,0,0,142,141,0,0],"FLAG":0,"BASE":18}`
 
 ### Miscellaneous
 |Device name|Device image|Template
