@@ -3,7 +3,7 @@
 
 Alternative firmware for **ESP8266** based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/) or [Allterco Shelly](https://shelly.cloud).
 
-Includes **web UI**, **timers**, **rules**, Over The Air firmware updates and **sensors support**. Allows control over **MQTT**, **HTTP**, **Serial**, **KNX** to be used with Smart Home systems. Written for Arduino IDE and PlatformIO.
+Features **web UI, rules and timers, OTA updates and sensors support**. Allows control over **MQTT**, **HTTP**, **Serial**, **KNX** to be used with Smart Home systems. Written for Arduino IDE and PlatformIO.
 
 ## New Devices and Features
 *After some time of recognition (i.e. 3 month) lines can be deleted.*
