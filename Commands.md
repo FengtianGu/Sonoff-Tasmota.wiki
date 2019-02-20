@@ -470,7 +470,7 @@ KNX_CB\<x\>            | \<y\>,\<z\>,\<z\>,\<z\> | Set the Group Address number 
 |                      |       | \<y\> is the parameter OPTION to Receive its status from the Group Address
 |                      |       | \<z\>,\<z\>,\<z\> is the Group Address number to Receive Data/Commands
 
-Posible values for the parameter OPTION:
+Possible values for the parameter OPTION (_\<y\>_):
 
 OPTION Value | Device Parameter
 -----------------------|---------
