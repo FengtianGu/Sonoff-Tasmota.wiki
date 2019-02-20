@@ -8,7 +8,7 @@ If a ButtonTopic (and if [SetOption1](commands#SetOption1) (=ButtonRestrict) is 
 
 Command [`SetOption11`](commands#setoption11) `ON / OFF` allows for swapping the functionality of the push button.
 
-These changes result in the following:
+These changes result in the following table [(larger image)](https://user-images.githubusercontent.com/5904370/53023433-89cc9600-345d-11e9-8de3-9c89fb7af2f1.png):
 
 ![Action matrix](https://user-images.githubusercontent.com/5904370/53023433-89cc9600-345d-11e9-8de3-9c89fb7af2f1.png)
 
