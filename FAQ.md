@@ -1,7 +1,6 @@
 ## Device not in the Module Type list on the Device Configuration page of Tasmota WebUI
 
-If you got a device which is not listed in the module type list, use the Generic Module Type and set up your GPIOs.
-Note: Device will restart after setting a device type. Refresh the Page after restart to see the new editabe GPIOs
+If you flashed a device which is not listed in the module type list, use [Templates](Templates) to configure GPIOs.
    
 
 ## What is the CFG_HOLDER or Why is my changed config not loaded?
