@@ -24,7 +24,7 @@ If you have set a password for web user interface access, this must be included 
 http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
 ```
 ### Console in Web UI
-**Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial port. There you can also follow responses to your commands.
+**Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial port. 
 
 ## Serial
 If you flashed the device via serial method you can connect to it with a terminal application (e.g. [Termite](https://www.compuphase.com/software_termite.htm), Arduino IDE Serial Monitor) to issue commands and follow responses. This is a practical way to do a `Backlog` setup of your new device.
