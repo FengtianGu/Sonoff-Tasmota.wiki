@@ -351,54 +351,27 @@ See also			|	[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](
 
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
+ 
 Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
-Software Serial Bridge can use any other GPIO to be selected with command ``GPIOxx 67``, ``GPIOxx 68`` or Web Module Configuration options ``SerBr Tx`` and ``SerBr Rx``.
+Software Serial Bridge can use any other GPIO to be selected with command ``GPIO<x> 67``, ``GPIO<x> 68`` or in Module options by setting GPIOs to ``SerBr Tx`` and ``SerBr Rx``. Expect possible communication errors when additional sensors are configured.
 
-#### Hardware Serial Bridge commands
-
-Command         | Payload        | Description
-----------------|----------------|----------------------------------------------------------------
-Baudrate        |                | Show current serial baudrate
-Baudrate        | 1              | Set to default baudrate of 115200 bps
-Baudrate        | \<baudrate\>   | Set to baudrate
-SerialDelimiter |                | Show current serial delimiter
-SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
-SerialDelimiter | 128            | Only allow ASCII characters 32 to 127 in response text
-SerialDelimiter | 129..255       | Disable serial delimiter
-SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
-SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
-SerialLog       | 0 / off        | Disable Hardware Serial Bridge and disable serial logging
-SerialLog       | 1              | Disable Hardware Serial Bridge and Show only error messages
-SerialLog       | 2              | Disable Hardware Serial Bridge and Show error and info messages
-SerialLog       | 3              | Disable Hardware Serial Bridge and Show error, info and debug messages
-SerialLog       | 4              | Disable Hardware Serial Bridge and Show all messages
-SerialSend      | \<text\>       | Disable Serial logging and send text to serial port ending with "\n"
-SerialSend2     | \<text\>       | Disable Serial logging and send text to serial port
-SerialSend3     | \<text\>       | Disable Serial logging, replace escape characters and send text to serial port
-SerialSend4     | \<binary\>     | Disable Serial logging and send binary data to serial port. Data in serial response messages is encoded as hex strings.
-SerialSend5     | \<hextext\>    | Disable Serial logging and send hex text to serial port. Data in serial response messages is encoded as hex strings.
-
-#### Software Serial Bridge commands
-Expect possible communication errors when additional sensors are configured.
-
-Command         | Payload        | Description
-----------------|----------------|----------------------------------------------------------------
-SBaudrate       |                | Show current Software Serial baudrate
-SBaudrate       | 1              | Set to default baudrate of 9600 bps
-SBaudrate       | \<baudrate\>   | Set to baudrate
-SerialDelimiter |                | Show current serial delimiter
-SerialDelimiter | 1..127         | Set serial delimiter to decimal ASCII code
-SerialDelimiter | 128            | Only allow ASCII characters 32 to 127 in response text
-SerialDelimiter | 129..255       | Disable serial delimiter
-SerialDelimiter | \<\\escapechar\> | Set serial delimiter to escape character code
-SerialDelimiter | \<non-number\> | Set serial delimiter to ASCII character
-SSerialSend     |                | Disable hex string response
-SSerialSend4    |                | Enable hex string response
-SSerialSend     | \<text\>       | Send text to Software Serial port ending with "\n"
-SSerialSend2    | \<text\>       | Send text to Software Serial port
-SSerialSend3    | \<text\>       | Replace escape characters and send text to Software Serial port
-SSerialSend4    | \<binary\>     | Send binary data to Software serial port. Data in serial response messages is encoded as hex strings.
-SSerialSend5    | \<hextext\>    | Send hex text to Software serial port. Data in serial response messages is encoded as hex strings.
+Command			|	Parameters
+---:			|	:---
+<a id="Baudrate">	Baudrate	</a>	|	`1` = set to default baudrate of 115200 bps<BR>`<value>` = set baudrate
+<a id="SBaudrate">	SBaudrate	</a>	|	`1` = set to default baudrate of 9600 bps<BR>`<value>` = set baudrate
+<a id="SerialDelimiter">	SerialDelimiter	</a>	|	Show current serial delimiter
+<a id="SerialDelimiter">	SerialDelimiter	</a>	|	`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter<BR>`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character
+<a id="SerialDelimiter">	SerialDelimiter	</a>	|	Set serial delimiter to escape character code
+<a id="SerialSend">	SerialSend	</a>	|	`<value>` = disable Serial logging and send text to serial port ending with `\n`
+<a id="SerialSend2">	SerialSend2	</a>	|	`<value>` = disable Serial logging and send text to serial port
+<a id="SerialSend3">	SerialSend3	</a>	|	`<value>` = disable Serial logging, replace escape characters and send text to serial port
+<a id="SerialSend4">	SerialSend4	</a>	|	`<value>` = disable Serial logging and send binary data to serial port. Data in serial response messages is encoded as hex strings.
+<a id="SerialSend5">	SerialSend5	</a>	|	`<value>` = disable Serial logging and send hex text to serial port. Data in serial response messages is encoded as hex strings.
+<a id="SSerialSend">	SSerialSend	</a>	|	`<value>` = send text to software serial port ending with `\n`
+<a id="SSerialSend2">	SSerialSend2	</a>	|	`<value>` = send text to software serial port
+<a id="SSerialSend3">	SSerialSend3	</a>	|	`<value>` = replace escape characters and send text to software serial port
+<a id="SSerialSend4">	SSerialSend4	</a>	|	`<value>` = send binary data to software serial port. Data in serial response messages is encoded as hex strings.
+<a id="SSerialSend5">	SSerialSend5	</a>	|	`<value>` = send hex text to software serial port. Data in serial response messages is encoded as hex strings.
 
 ### Sonoff RF Bridge 433
 
