@@ -1,7 +1,7 @@
 
-The Sonoff-Tasmota firmware provides three powerful man machine interfaces: **MQTT**, **web** and **serial**.
+The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
-### MQTT
+## MQTT
 
 To send commands and view responses you'll need an [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools).
 
@@ -9,7 +9,7 @@ Commands over MQTT are issued by using `cmnd/%topic%/<command> <parameter>`. If 
 
 See [MQTT](MQTT) wiki to find out more.
 
-### Web 
+## Web 
 
 Commands can be executed via HTTP requests, for example:
 
@@ -26,7 +26,7 @@ http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%2
 ### Console in Web UI
 **Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial port. There you can also follow responses to your commands.
 
-### Serial
+## Serial
 If you flashed the device via serial method you can connect to it with a terminal application (e.g. [Termite](https://www.compuphase.com/software_termite.htm), Arduino IDE Serial Monitor) to issue commands and follow responses. This is a practical way to do a `Backlog` setup of your new device.
 
 *The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.*
@@ -52,7 +52,7 @@ Backlog status 1; power 2 on; delay 20; power 2 off; status 4
 http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
 
-## Command Overview
+# Command Overview
 
 **Commands listed are available from version 6.3.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands might not work.
 
