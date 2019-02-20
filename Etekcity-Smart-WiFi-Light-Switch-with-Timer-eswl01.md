@@ -1,4 +1,4 @@
-https://image.etekcity.com/thumb/201812/03/0a4d255b08c621db6e3c52d139d6e484.jpg-2000-2000.jpg
+![](https://image.etekcity.com/thumb/201812/03/0a4d255b08c621db6e3c52d139d6e484.jpg-2000-2000.jpg)
 
 successfully flashed Tasmota the 3rd party Firmware on those.
 
