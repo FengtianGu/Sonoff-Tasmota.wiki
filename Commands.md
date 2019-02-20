@@ -320,14 +320,14 @@ See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<B
 				
 Command			|	Parameters
 ---:			|	:---
-<a id="Channel>">	Channel\<x\>	</a>	|	`0..100` = set channel dimmer value from 0 to 100%
+<a id="Channel>">	Channel\<x\>	</a>	|	`0..100` = set PWM channel dimmer value from 0 to 100%
 <a id="Color">	Color	</a>	|	Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CT lights <BR>`#RRGGBB` = set hex color value for RGB lights<BR>`#RRGGBBWW` = set hex color value for RGBW lights<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)
 <a id="Color">	Color	</a>	|	Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white<BR>`+` = next color<BR>`-` = previous color
 <a id="Color2">	Color2	</a>	|	Same as `Color` but adjust to current `Dimmer` value
-<a id="Color3">	Color3	</a>	|	`#RRGGBB` = set seconds clock hand hex color value *(applies only in `Scheme 5`)*
-<a id="Color4">	Color4	</a>	|	`#RRGGBB` = set minutes clock hand hex color value *(applies only in `Scheme 5`)*
-<a id="Color5">	Color5	</a>	|	`#RRGGBB` = set hour clock hand hex color value *(applies only in `Scheme 5`)*
-<a id="Color6">	Color6	</a>	|	`#RRGGBB` = set clock hour marker hex color value *(applies only in `Scheme 5`)*
+<a id="Color3">	Color3	</a>	|	`#RRGGBB` = set seconds clock hand hex color value *(only in `Scheme 5`)*
+<a id="Color4">	Color4	</a>	|	`#RRGGBB` = set minutes clock hand hex color value *(only in `Scheme 5`)*
+<a id="Color5">	Color5	</a>	|	`#RRGGBB` = set hour clock hand hex color value *(only in `Scheme 5`)*
+<a id="Color6">	Color6	</a>	|	`#RRGGBB` = set clock hour marker hex color value *(only in `Scheme 5`)*
 <a id="CT">	CT	</a>	|	`153..500` = set color temperature from warm to cold for CT lights<BR>`+` = increase CT value by 10<BR>`-` = decrease CT value by 10
 <a id="Dimmer">	Dimmer	</a>	|	`0..100` = set dimmer value from 0 to 100%<BR>`+` = increase by 10<BR>`-` = decrease by 10
 <a id="Fade">	Fade	</a>	|	`0` = do not use fade *(default)* <BR>`1` = use fade
@@ -337,16 +337,16 @@ Command			|	Parameters
 <a id="HsbColor3">	HsbColor3	</a>	|	`0..100` = set brightness
 <a id="Led">	Led\<x\>	</a>	|	`#RRGGBB` = set Led\<x\> hex color value where `<x>` is the pixel number *(aplies only to addressable LEDs)*
 <a id="LedTable">	LedTable	</a>	|	`0` = do not use [LED gamma correction](https://learn.adafruit.com/led-tricks-gamma-correction?view=all) *(default)*<BR>`1` = use gamma correction
-<a id="Pixels">	Pixels	</a>	|	`1..512` = set amount of pixels in strip or ring and reset `Rotation` *(aplies only to addressable LEDs)*
-<a id="Rotation">	Rotation	</a>	|	`<value>` = set amount of pixels to rotate (up to `Pixels` value) *(aplies only to addressable LEDs)*
-<a id="Scheme">	Scheme	</a>	|	Light effects<BR>`+` = next scheme<BR>`-` = previous scheme<BR>`0` = single color for LED light *(default)*<BR>`1` = start wake up sequence (same as [`Wakeup`](#wakeup))<BR>`2` = cycle up through colors using Speed option<BR>`3` = cycle down through colors using Speed option<BR>`4` = random cycle through colors using Speed and Fade<BR>**Following schemes are usable only with addressable LEDs, e.g. WS281X, Neopixel**<BR>`5` = clock<BR>`6` = incandescent light pattern<BR>`7` = RGB pattern<BR>`8` = Christmas pattern<BR>`9` = Hannukah pattern<BR>`10` = Kwanzaa pattern<BR>`11` = rainbow pattern<BR>`12` = fire pattern
+<a id="Pixels">	Pixels	</a>	|	`1..512` = set amount of pixels in strip or ring and reset `Rotation` *(applies only to addressable LEDs)*
+<a id="Rotation">	Rotation	</a>	|	`<value>` = set amount of pixels to rotate (up to `Pixels` value) *(applies only to addressable LEDs)*
+<a id="Scheme">	Scheme	</a>	|	Light effects<BR>`+` = next scheme<BR>`-` = previous scheme<BR>`0` = single color for LED light *(default)*<BR>`1` = start wake up sequence (same as [`Wakeup`](#wakeup))<BR>`2` = cycle up through colors using Speed option<BR>`3` = cycle down through colors using Speed option<BR>`4` = random cycle through colors using Speed and Fade<BR>**Following schemes are usable only with addressable LEDs, e.g. WS281X, Neopixel**<BR>`5` = clock mode ([example](https://hackaday.io/project/28194-esp-and-ws2812-based-clock))<BR>`6` = candlelight pattern<BR>`7` = RGB pattern<BR>`8` = Christmas pattern<BR>`9` = Hannukah pattern<BR>`10` = Kwanzaa pattern<BR>`11` = rainbow pattern<BR>`12` = fire pattern
 <a id="Speed">	Speed	</a>	|	`1..20` = set fade speed from fast `1` to very slow `20`<BR>`+` = increase speed<BR>`+` = decrease speed
 <a id="Wakeup">	Wakeup	</a>	|	Start wake up sequence from OFF to stored `Dimmer` value<BR>`0..100` = Start wake up sequence from OFF to provided `Dimmer` value
 <a id="WakeupDuration">	WakeupDuration	</a>	|	`1..3600` = set wake up duration in seconds
-<a id="Width1">	Width1	</a>	|	`0..4` = set LED group width *(applies only in `Scheme 6 - 12`)*
-<a id="Width2">	Width2	</a>	|	`0..30` = set width of the seconds clock hand *(applies only in `Scheme 5`)*
-<a id="Width3">	Width3	</a>	|	`0..30` = set width of the minutes clock hand *(applies only in `Scheme 5`)*
-<a id="Width4">	Width4	</a>	|	`0..30` = set width of the hour clock hand *(applies only in `Scheme 5`)*
+<a id="Width1">	Width1	</a>	|	`0..4` = set LED group width *(only in `Scheme 6 - 12`)*
+<a id="Width2">	Width2	</a>	|	`0..30` = set width of the seconds clock hand *(only in `Scheme 5`)*
+<a id="Width3">	Width3	</a>	|	`0..30` = set width of the minutes clock hand *(only in `Scheme 5`)*
+<a id="Width4">	Width4	</a>	|	`0..30` = set width of the hour clock hand *(only in `Scheme 5`)*
 See also			|	[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on
 
 ### Serial Bridge
