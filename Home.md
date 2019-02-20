@@ -1,33 +1,36 @@
 ## Sonoff-Tasmota
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffbasic.jpg" width="250" align="right" />
 
-Alternative firmware for _ESP8266 based devices_ like [iTead](https://www.itead.cc/) _**Sonoff**_ with **web**, **timers**, 'Over The Air' (**OTA**) firmware updates and **sensors support**, allowing control under **Serial**, **HTTP**, **MQTT** and **KNX**, so as to be used on **Smart Home Systems**. Written for Arduino IDE and PlatformIO.
-## New Devices for Tasmota
-The following device list sorted by date of appearance should inform about new Tasmota compatible devices in the market. After some time of recognition (i.e. 3 month) lines can be deleted during next edit.
+Alternative firmware for **ESP8266** based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/) or [Allterco Shelly](https://shelly.cloud).
+
+Includes **web UI**, **timers**, **rules**, Over The Air firmware updates and **sensors support**. Allows control over **MQTT**, **HTTP**, **Serial**, **KNX** to be used with Smart Home systems. Written for Arduino IDE and PlatformIO.
+
+## New Devices and Features
+*After some time of recognition (i.e. 3 month) lines can be deleted.*
+
 - 2019-02-13 [Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Sonoff-Tasmota
 - 2019-02-08 [Shelly 2.5 - a reengineered Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 - 2019-02-05 [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
+
 ## Supported Devices
-The following devices are officially supported as a Module with Serial, Web and MQTT control:
-- [iTead Sonoff Basic (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-basic)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" width="250" align="right" /> 
-- [iTead Sonoff RF](http://sonoff.itead.cc/en/products/sonoff/sonoff-rf)
+- [iTead Sonoff Basic (R2)](https://www.itead.cc/smart-home/sonoff-wifi-wireless-switch.html)/[RF](https://www.itead.cc/smart-home/sonoff-rf.html)<img src="https://user-images.githubusercontent.com/5904370/53076714-a5cd4780-34f0-11e9-91f6-7ca38cf9e8d2.png" align="right" /> 
 - [iTead Sonoff SV](https://www.itead.cc/sonoff-sv.html)
 - [iTead Sonoff TH10/TH16 with temperature sensor](http://sonoff.itead.cc/en/products/sonoff/sonoff-th)
 - [iTead Sonoff Dual (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-dual)
-- [iTead Sonoff Pow with Energy Monitoring](http://sonoff.itead.cc/en/products/sonoff/sonoff-pow)
-- [iTead Sonoff Pow R2 with Energy Monitoring](http://sonoff.itead.cc/en/products/sonoff/sonoff-pow-r2)
+- [iTead Sonoff POW with Power Monitoring](http://sonoff.itead.cc/en/products/sonoff/sonoff-pow)
+- [iTead Sonoff POW R2 with Power Monitoring](http://sonoff.itead.cc/en/products/sonoff/sonoff-pow-r2)
 - [iTead Sonoff 4CH (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-4ch)
 - [iTead Sonoff 4CH Pro (R2)](http://sonoff.itead.cc/en/products/sonoff/sonoff-4ch-pro)
-- [iTead S20 Smart Socket](http://sonoff.itead.cc/en/products/residential/s20-socket)
-- [Sonoff S22 Smart Socket](https://github.com/arendst/Sonoff-Tasmota/issues/627)
+- [iTead Sonoff S20 Smart Socket](http://sonoff.itead.cc/en/products/residential/s20-socket)
+- [iTead Sonoff S22 Smart Socket](https://github.com/arendst/Sonoff-Tasmota/issues/627)
 - [iTead Sonoff S26 Smart Socket](http://sonoff.itead.cc/en/products/residential/sonoff-s26-smart-plug)
 - [iTead Sonoff S31 Smart Socket with Energy Monitoring](http://sonoff.itead.cc/en/products/residential/sonoff-s31)
 - [iTead Slampher](http://sonoff.itead.cc/en/products/residential/slampher-rf)
 - [iTead Sonoff Touch](http://sonoff.itead.cc/en/products/residential/sonoff-touch)
 - [iTead Sonoff T1](http://sonoff.itead.cc/en/products/residential/sonoff-t1)
 - [iTead Sonoff SC](http://sonoff.itead.cc/en/products/residential/sonoff-sc)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/s31a.jpg" width="250" align="right" /> 
-- [iTead Sonoff Led](http://sonoff.itead.cc/en/products/appliances/sonoff-led)
-- [iTead Sonoff BN-SZ01 Ceiling Led](http://sonoff.itead.cc/en/products/appliances/bn-sz01)
+- [iTead Sonoff LED Driver](http://sonoff.itead.cc/en/products/appliances/sonoff-led)
+- [iTead Sonoff BN-SZ01 Ceiling Led](https://www.itead.cc/bn-sz01.html)
 - [iTead Sonoff B1 (R2)](http://sonoff.itead.cc/en/products/residential/sonoff-b1)
 - [iTead Sonoff iFan02](http://sonoff.itead.cc/en/products/appliances/sonoff-ifan02)
 - [iTead Sonoff RF Bridge 433](http://sonoff.itead.cc/en/products/appliances/sonoff-rf-bridge-433)
@@ -57,26 +60,22 @@ The following devices are officially supported as a Module with Serial, Web and 
 - [Digoo DG-SP202](https://www.mydigoo.com/DIGOO-DG-SP202-3720W-Dual-Outlet-Smart-Socket-p-148.html)
 - [YTF IR Bridge](https://www.amazon.com/gp/product/B07H46LJZK)
 
-for more devices check [Other devices](Other-Devices) and [Templates](Templates)
+For more devices that work with Tasmota check [Other devices](Other-Devices) and [Templates](Templates)
 
 ## Features
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
-The following features are available:
 
-- Multiple devices can be addressed by MQTT `GroupTopic`
-- Firmware upload by OTA or via web page upload
-- Expanded Status messages
-- UDP syslog messages can be filtered on program name starting with `ESP-`
-- The button can send a different MQTT message defined with `ButtonTopic`
-- Initial Wifi setup by user_config.h, Serial, Smartconfig, Wifi manager or WPS config
-- A web server provides control of Sonoff and contains a firmware upload facility
+- Firmware [updates](Upgrade) via OTA or web UI upload
+- Web UI for configuration and control
+- [Rules](Rules) and [Timers](Timers) for on device automation
+- Adding previously unsupported devices with [Templates](Templates)
+- Easy integration in home automation solutions like [openHAB](https://www.openhab.org/), [Home Assistant](https://www.home-assistant.io/), [Domoticz](http://www.domoticz.com/), ...
+- Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [HTTP requests](commands#web) or [serial commands](commands#serial)
 - Support for DHTxx, AM2301 or DS18B20 temperature sensors as used in Sonoff TH10/TH16
-- Support for I2C sensors BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD and SHT1x
-- Telemetry data can be sent using optional different prefix from status messages
-- Native Domoticz MQTT support
-- Easy integration in home automation solutions like openHAB, HomeAssistant, ...
+- Support for I2C sensors BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD, SHT1x, etc
+- [KNX](KNX-features) IP Protocol support for communication with KNX Networks and also device to device
+- Easy Wi-fi setup by user_config.h, serial commands, Smartconfig, Wi-Fi manager or WPS config
 - Wemo and Hue emulation for Amazon Echo (Alexa) support
-- KNX IP Protocol support for communication to KNX Networks and also device to device
 
 ## Community
-See [Community Forum](https://groups.google.com/d/forum/sonoffusers) and [Discord Chat](https://discord.gg/Ks2Kzd4) for additional user experience
+See [Discord Chat](https://discord.gg/Ks2Kzd4) and [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
