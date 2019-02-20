@@ -11,6 +11,7 @@ Add your user templates in the appropriate section, please [resize images](https
 |[Panamalar NX-SM200 16A Plug](https://www.amazon.de/gp/product/B07JBRRW1M/)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|`{"NAME":"NX-SM200","GPIO":[0,255,0,255,56,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}`|
 |[SP201 Based Dual Plugs](https://www.amazon.com/gp/product/B07L63S731)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|`{"NAME":"SP-201","GPIO":[31,0,0,131,17,134,0,0,21,18,132,22,0],"FLAG":0,"BASE":45}`|
 |[UK Power monitoring plug](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07D7C74RQ/)|![TECKIN UK Plug](https://i.postimg.cc/02xRdWH3/TECKIN-419c-Rq0-U6x-L-SL1001.jpg)|`{"NAME":"SM-110","GPIO":[57,255,56,255,0,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}`|
+[VIFLYKOO 3 socket Wifi power strip (Nocovy0428wifide3)](https://www.amazon.de/gp/product/B0779RF8NY)||`{"NAME":"Nocovy0428wifi","GPIO":[0,0,53,0,0,23,0,0,21,56,17,24,22],"FLAG":0,"BASE":18}`|
 
 
 ### Switches/Dimmers
