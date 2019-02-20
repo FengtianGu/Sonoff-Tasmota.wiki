@@ -3,57 +3,36 @@ The Sonoff-Tasmota firmware provides three powerful man machine interfaces: **MQ
 
 ### MQTT
 
-MQTT is the recommended interaction interface. You can find all relevant details regarding MQTT in the [MQTT Essentials](http://www.hivemq.com/mqtt-essentials/) article series. You'll need an MQTT broker in place and should utilize an independent [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools) for troubleshooting. Setting up the basic MQTT environment is out of the scope of this article.
+To send commands and view responses you'll need an [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools).
 
-Please check the specific [MQTT Features](https://github.com/arendst/Sonoff-Tasmota/wiki/MQTT-Features) wiki page to learn more.
+Commands over MQTT are issued by using `cmnd/%topic%/<command> <parameter>`. If there is no `<parameter>` (an empty MQTT message/payload), a query is sent for current status of the `<command>`.
 
-**Example:**
-
-A Sonoff-Tasmota module was configured with the *FullTopic* `tasmota/%topic%/%prefix%/` and the topic setting "sonoff-mylight". We want to switch the light On and Off.
-
-By looking at the commands table below we can learn about the [Power](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#main) command and the TOGGLE option. "Power1" represents the first relay.
-
-* Status query:
-  ```java
-  tasmota/sonoff-mylight/cmnd/Power1 ←      //empty message
-     ↳ tasmota/sonoff-mylight/stat/RESULT → {"POWER1":"OFF"}
-     ↳ tasmota/sonoff-mylight/stat/POWER1 → OFF
-  ```
-  We can see, that the module's first relay is currently turned off.
-
-* Sending a command:
-  ```java
-  tasmota/sonoff-mylight/cmnd/Power1 ← "TOGGLE"
-     ↳ // Power for relay 1 is toggled
-     ↳ tasmota/sonoff-mylight/stat/RESULT → {"POWER1":"ON"}
-     ↳ tasmota/sonoff-mylight/stat/POWER1 → ON
-  ```
-  We've send the toggle command and received the new state confirmation.
-
-**Side Note:** For many commands, an empty payload is a *query*. If you are using *mosquitto_pub*, you can issue an empty payload using the `-n` command line option. If your MQTT client cannot issue an empty payload, you can use the single character "?" instead.
+See [MQTT](MQTT) wiki to find out more.
 
 ### Web 
 
 Commands can be executed via HTTP requests, for example:
 
-```http
+```
 http://sonoff/cm?cmnd=Power%20TOGGLE
 http://sonoff/cm?cmnd=Power%20On
 http://sonoff/cm?cmnd=Power%20off
 http://sonoff/cm?user=admin&password=joker&cmnd=Power%20Toggle
-
 ```
 If you have set a password for web user interface access, this must be included (in plaintext) in the URL of the HTTP request, like so: 
-
 ```
 http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%20On
 ```
-### Serial
+### Console in Web UI
+**Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial port. There you can also follow responses to your commands.
 
-The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.
+### Serial
+If you flashed the device via serial method you can connect to it with a terminal application (e.g. [Termite](https://www.compuphase.com/software_termite.htm), Arduino IDE Serial Monitor) to issue commands and follow responses. This is a practical way to do a `Backlog` setup of your new device.
+
+*The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.*
 
 ## Using Backlog
-`Backlog` command allows executing up to 30 consecutive commands with a single command line. It is a useful feature to avoid numerous device resets when setting up a new device. 
+`Backlog` command allows executing up to 30 consecutive commands with a single command line. It is a useful feature to avoid numerous resets when setting up a new device. 
 
 
 * setting up both Wi-Fi AP's
@@ -75,7 +54,7 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 
 ## Command Overview
 
-**Commands listed are available from version 6.3.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands listed might not work for you.
+**Commands listed are available from version 6.3.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands might not work.
 
 - Every command used without a parameter (payload) returns current setting.
    * `Power` will return the status of Relay1
@@ -84,9 +63,10 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
    * `Power1 1` also turns Relay1 on<BR>
 - Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
    * `Power1` and `Power` both control Relay1<BR>
-
 - In commands with `x..y` value parameters use a number from `x` to `y` range.
-- When a command mentions resetting to *"firmware default"* it means the setting will revert to the one in the flashed binary file. If you used `user_config_override.h` at compile time it will revert to that one.
+- When a command mentions resetting to *"firmware default"* it means the setting will revert to the one in the flashed binary file. If you used `user_config_override.h` at compile time it will revert to those.
+
+**Note:** Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event and other changed device related values. Simply put, results to your commands might be preceded by other messages (for example a `tele/%topic%/STATUS` message that is sent every 300 seconds by default). 
 
 Command tables	|	.	|	.	|	.
 :---:	|	:---:	|	:---:	|	:---:
@@ -335,8 +315,6 @@ Command			|	Description with options
 <a id="VoltRes">	VoltRes	</a>	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
-
-Note: Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event, and other changed device related values. See ["Pushing result using Telemetry"](https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#push-result-using-telemetry) for further descriptions.
 
 ### PWM LED light specific				
 				
