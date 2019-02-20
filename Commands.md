@@ -70,10 +70,10 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 
 Command tables	|	.	|	.	|	.
 :---:	|	:---:	|	:---:	|	:---:
-[Main](#main)	|	[MQTT](#mqtt)	|	[RGB(WW/CW/CT) LED lights](#pwm-led-light-specific)	|	[RF 433Mhz bridge](#sonoff-rf-bridge-433)
-[Management](#management)	|	[Timers](#timers)	|	[Addressable LED lights<BR>(e.g. WS281X, Neopixel)](#addressable-led-specific)	|	[IR remote control](#irremote)
-[Sensor](#sensor)	|	[SetOption Overview](#setoption-overview)	|	[Serial Bridge](#serial-bridge)	|	[MP3 Player](#mp3-player)
-[Wi-Fi](#Wi-Fi)	|	[Power monitoring](#power-monitoring-specific)	|	[Domoticz](#domoticz)	|	[KNX](#knx)
+[Main](#main)	|	[MQTT](#mqtt)	|	[Light](#light)	|	[Domoticz](#domoticz)
+[Management](#management)	|	[Timers](#timers)	|	[RF 433Mhz bridge](#sonoff-rf-bridge-433)	|	[KNX](#knx)
+[Sensor](#sensor)	|	[SetOption Overview](#setoption-overview)	|	[IR remote control](#irremote)	|	[MP3 Player](#mp3-player)
+[Wi-Fi](#Wi-Fi)	|	[Power monitoring](#power-monitoring-specific)	|	[Serial Bridge](#serial-bridge)	|	
 
 ### Main				
 				
@@ -96,7 +96,7 @@ See also			|	[`SetOption11`](#SetOption11) - Swap pushbutton single and double p
 
 ### Management				
 				
-Command			|	Description with options
+Command			|	Parameters
 ---:			|	:---
 <a id="Backlog">	Backlog	</a>	|	List of commands to be executed in sequence separated by  `;`<BR> See [Using Backlog](#using-backlog) for examples.
 <a id="Delay">	Delay	</a>	|	`2..3600` = set delay between two backlog commands with 0.1 second increment
@@ -126,7 +126,7 @@ Command			|	Description with options
 <a id="SerialLog">	SerialLog	</a>	|	Disable hardware serial bridge and<BR>`0` =  disable serial logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages
 <a id="Sleep">	Sleep	</a>	|	`0` = turn sleep off<BR>`1..250` = set sleep duration in mSec to enable [energy saving](energy-saving) *(default = `50`)*
 <a id="State">	State	</a>	|	Show current device state in `%prefix%/%topic%/RESULT` topic
-<a id="Status">	Status	</a>	|	Show abbreviated [status information](JSON-Status-Responses#basic-response)<BR>`0` = show basic status information<BR>`1` = show more status information<BR>`2` = show firmware information<BR>`4` = show memory information<BR>`5` = show network information<BR>`6` = show MQTT information<BR>`7` = show time information<BR>`8` = show connected sensor information<BR>`9` = show power thresholds *(only on modules with power monitoring)*<BR>`10` = same as `Status 8` *(kept for backwards compatibility)*<BR>`11` = show information equal to `TelePeriod` state message
+<a id="Status">	Status	</a>	|	Show abbreviated [status information](JSON-Status-Responses#basic-response)<BR>`0` = show basic status information<BR>`1` = show more status information<BR>`2` = show firmware information<BR>`3` = show logging and telemetry information<BR>`4` = show memory information<BR>`5` = show network information<BR>`6` = show MQTT information<BR>`7` = show time information<BR>`8` = show connected sensor information<BR>`9` = show power thresholds *(only on modules with power monitoring)*<BR>`10` = same as `Status 8` *(kept for backwards compatibility)*<BR>`11` = show information equal to `TelePeriod` state message
 <a id="SysLog">	SysLog	</a>	|	`0` = disable syslog logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages<BR>`4` = show all messages
 <a id="Timezone">	Timezone	</a>	|	`-13..13` = set timezone<BR>`99` = use timezone configured with `TimeDST` and `TimeSTD`
 <a id="TimeDST">	TimeSTD<BR>TimeDST	</a>	|	Set standard (STD) and daylight saving (DST) timezones<BR>`0` = reset timezone parameters to firmware defaults<BR> `H` = hemisphere (`0` = northern hemisphere / `1` = southern hemisphere)<BR>`W` = week (`0` = last week of month, `1..4` = first .. fourth)<BR>`M` = month (`1..12`)<BR>`D` = day of week (`1..7` = sunday saturday saturday<BR>`h` = hour (`0..23`)<BR>`T` = timezone (`-780..780`)(offset from UTC in **MINUTES** - 780min/60min=13hrs)
@@ -243,7 +243,7 @@ Repeat			|	`0` = allow timer only once<BR>`1` = repear timer execution
 Output			|	`1..16` = select an output to be used if no rule is enabled
 Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output<BR>`3` = BLINK output using [BlinkCount](#BlinkCount) parameters or execute a rule when enabled 
 
-## SetOption overview				
+### SetOption overview				
 				
 Command			|	Description with options
 :---:			|	:---
@@ -316,14 +316,18 @@ Command			|	Description with options
 <a id="WattRes">	WattRes	</a>	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
-### PWM LED light specific				
+### Light				
 				
-Command			|	Description with options
+Command			|	Parameters
 ---:			|	:---
 <a id="Channel>">	Channel\<x\>	</a>	|	`0..100` = set channel dimmer value from 0 to 100%
-<a id="Color">	Color	</a>	|	Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CW/WW lights (2 PWM channels)<BR>`#RRGGBB` = set hex color value for RGB lights (3 PWM channels)<BR>`#RRGGBBWW` = set hex color value for RGBW lights (4 PWM channels)<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)
+<a id="Color">	Color	</a>	|	Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CT lights <BR>`#RRGGBB` = set hex color value for RGB lights<BR>`#RRGGBBWW` = set hex color value for RGBW lights<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)
 <a id="Color">	Color	</a>	|	Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white<BR>`+` = next color<BR>`-` = previous color
 <a id="Color2">	Color2	</a>	|	Same as `Color` but adjust to current `Dimmer` value
+<a id="Color3">	Color3	</a>	|	`#RRGGBB` = set seconds clock hand hex color value *(applies only in `Scheme 5`)*
+<a id="Color4">	Color4	</a>	|	`#RRGGBB` = set minutes clock hand hex color value *(applies only in `Scheme 5`)*
+<a id="Color5">	Color5	</a>	|	`#RRGGBB` = set hour clock hand hex color value *(applies only in `Scheme 5`)*
+<a id="Color6">	Color6	</a>	|	`#RRGGBB` = set clock hour marker hex color value *(applies only in `Scheme 5`)*
 <a id="CT">	CT	</a>	|	`153..500` = set color temperature from warm to cold for CT lights<BR>`+` = increase CT value by 10<BR>`-` = decrease CT value by 10
 <a id="Dimmer">	Dimmer	</a>	|	`0..100` = set dimmer value from 0 to 100%<BR>`+` = increase by 10<BR>`-` = decrease by 10
 <a id="Fade">	Fade	</a>	|	`0` = do not use fade *(default)* <BR>`1` = use fade
@@ -331,62 +335,19 @@ Command			|	Description with options
 <a id="HsbColor1">	HsbColor1	</a>	|	`0..360` = set hue
 <a id="HsbColor2">	HsbColor2	</a>	|	`0..100` = set saturation 
 <a id="HsbColor3">	HsbColor3	</a>	|	`0..100` = set brightness
+<a id="Led">	Led\<x\>	</a>	|	`#RRGGBB` = set Led\<x\> hex color value where `<x>` is the pixel number *(aplies only to addressable LEDs)*
 <a id="LedTable">	LedTable	</a>	|	`0` = do not use [LED gamma correction](https://learn.adafruit.com/led-tricks-gamma-correction?view=all) *(default)*<BR>`1` = use gamma correction
-<a id="Scheme">	Scheme	</a>	|	LED light effects<BR>`0` = single color for LED light *(default)*<BR>`1` = start wake up sequence (same as [`Wakeup`](#wakeup))<BR>`2` = cycle up through colors using Speed option<BR>`3` = cycle down through colors using Speed option<BR>`4` = random cycle through colors using Speed and Fade<BR>`+` = next scheme<BR>`-` = previous scheme 
-<a id="Speed">	Speed	</a>	|	Show current fade speed selection
-<a id="Speed">	Speed	</a>	|	`1..20` = set fade speed from fast (`1`) to very slow (`20`)<BR>`+` = increase speed<BR>`+` = decrease speed
+<a id="Pixels">	Pixels	</a>	|	`1..512` = set amount of pixels in strip or ring and reset `Rotation` *(aplies only to addressable LEDs)*
+<a id="Rotation">	Rotation	</a>	|	`<value>` = set amount of pixels to rotate (up to `Pixels` value) *(aplies only to addressable LEDs)*
+<a id="Scheme">	Scheme	</a>	|	Light effects<BR>`+` = next scheme<BR>`-` = previous scheme<BR>`0` = single color for LED light *(default)*<BR>`1` = start wake up sequence (same as [`Wakeup`](#wakeup))<BR>`2` = cycle up through colors using Speed option<BR>`3` = cycle down through colors using Speed option<BR>`4` = random cycle through colors using Speed and Fade<BR>**Following schemes are usable only with addressable LEDs, e.g. WS281X, Neopixel**<BR>`5` = clock<BR>`6` = incandescent light pattern<BR>`7` = RGB pattern<BR>`8` = Christmas pattern<BR>`9` = Hannukah pattern<BR>`10` = Kwanzaa pattern<BR>`11` = rainbow pattern<BR>`12` = fire pattern
+<a id="Speed">	Speed	</a>	|	`1..20` = set fade speed from fast `1` to very slow `20`<BR>`+` = increase speed<BR>`+` = decrease speed
 <a id="Wakeup">	Wakeup	</a>	|	Start wake up sequence from OFF to stored `Dimmer` value<BR>`0..100` = Start wake up sequence from OFF to provided `Dimmer` value
 <a id="WakeupDuration">	WakeupDuration	</a>	|	`1..3600` = set wake up duration in seconds
-See also			|	[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on<BR>
-
-### Addressable LED specific
-
-Command            | Payload    | Description
--------------------|------------|------------------------------------------------------
-Color              | \<red\>,\<green\>,\<blue\> | Set color to decimal values
-Color              | #RRGGBB    | (WS2812x) Set Color to hexadecimal value
-Color              | #RRGGBBWW  | (SK6812) Set Color to hexadecimal value
-Color2             | #\<value\> | Set color to hexadecimal value but adjust to current Dimmer value
-Color3             |            | Show current seconds clock hand color setting as RRGGBB
-Color3             | \<RRGGBB\> | Set seconds clock hand color to RRGGBB hexadecimal value
-Color4             |            | Show current minutes clock hand color setting as RRGGBB
-Color4             | \<RRGGBB\> | Set minutes clock hand color to RRGGBB hexadecimal value
-Color5             |            | Show current hour clock hand color setting as RRGGBB
-Color5             | \<RRGGBB\> | Set hour clock hand color to RRGGBB hexadecimal value
-Color6             |            | Show current marker color setting as RRGGBB
-Color6             | \<RRGGBB\> | Set marker color to RRGGBB hexadecimal value
-Led1..Led\<count\> |            | Show specific led current color as RRGGBB
-Led1..Led\<count\> | \<RRGGBB\> | Set specific led to desired color RRGGBB
-Pixels             |            | Show current pixel count
-Pixels             | \<count\>  | Set amount of pixels in strip or ring up to 512 and reset Rotation
-Rotation           |            | Show current rotation in pixel count
-Rotation           | \<count\>  | Set amount of pixels to rotate strip or ring up to Pixels value
-Scheme             |            | Show current selected scheme
-Scheme             | 0          | (default) Use a single color for all pixels in light/strip/ring
-Scheme             | 1          | (= Wakeup) Start wake up sequence
-Scheme             | 2          | Cycle through RGB colors using speed option
-Scheme             | 3          | Cycle through RBG colors using speed option
-Scheme             | 4          | Random cycle through colors using speed and fade options
-Scheme             | 5          | Show clock
-Scheme             | 6          | Show incandescent pattern
-Scheme             | 7          | Show RGB pattern
-Scheme             | 8          | Show Christmas pattern
-Scheme             | 9          | Show Hanukkah pattern
-Scheme             | 10         | Show Kwanzaa pattern
-Scheme             | 11         | Show rainbow pattern
-Scheme             | 12         | Show fire pattern
-SetOption16        |            | Show LED reverse (clock Scheme)
-SetOption16        | 0          | (default) LED clock-wise mode
-SetOption16        | 1          | Set LED counter-clock-wise mode
-SetOption20        | 1 / on     | Enable changing Dimmer value without turning power on
-Width(1)           |            | Show current led group width
-Width(1)           | 0..4       | Set led group width used by Schemes 6 - 12
-Width2             |            | Show current width of the seconds clock hand 
-Width2             | 0..30      | Set the width of the seconds clock hand 
-Width3             |            | Show current width of the minutes clock hand
-Width3             | 0..30      | Set the width of the minutes clock hand 
-Width4             |            | Show current width of the hour clock hand 
-Width4             | 0..30      | Set the width of the hour clock hand 
+<a id="Width1">	Width1	</a>	|	`0..4` = set LED group width *(applies only in `Scheme 6 - 12`)*
+<a id="Width2">	Width2	</a>	|	`0..30` = set width of the seconds clock hand *(applies only in `Scheme 5`)*
+<a id="Width3">	Width3	</a>	|	`0..30` = set width of the minutes clock hand *(applies only in `Scheme 5`)*
+<a id="Width4">	Width4	</a>	|	`0..30` = set width of the hour clock hand *(applies only in `Scheme 5`)*
+See also			|	[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on
 
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
