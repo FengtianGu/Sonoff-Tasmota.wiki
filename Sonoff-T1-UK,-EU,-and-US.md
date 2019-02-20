@@ -253,6 +253,10 @@ All the flashing pins are in the front top right corner (sorry about covering th
 * Can be flashed via SonOta without problems (Press button #1 for several seconds until the wifi appears).
 * For hardwired flashing: GND, TXD, RXD, and 3.3V connectors are located on the back side of the new PCB, clearly labeled but not longer adjacent to each other.
 
+**Update:**
+* SonOTA,Hardwired flashing fails with New PCB layout, problem was that I found `ESP8285 PIN15_GIPO0` was short with  `ESP8285 PIN14_GIPO2`.Bad soldering from manufacture side,after clearing solder from pin's, flashing was successful. 
+![image](https://user-images.githubusercontent.com/47775538/53097067-3de72300-3529-11e9-9e13-f699a4a564dc.png)
+
 ## US Model: Sonoff T1-US 3C (3-button or 3Gang), the jump-wire method to enter the flash mode:
 * jump the wire as attached picture
 * While keeping the wire connected then plug the FTDI USB to the computer
