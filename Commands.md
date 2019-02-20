@@ -66,7 +66,7 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 - In commands with `x..y` value parameters use a number from `x` to `y` range.
 - When a command mentions resetting to *"firmware default"* it means the setting will revert to the one in the flashed binary file. If you used `user_config_override.h` at compile time it will revert to those.
 
-**Note:** Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event and other changed device related values. Simply put, results to your commands might be preceded by other messages (for example a `tele/%topic%/STATUS` message that is sent every 300 seconds by default). 
+**Note:** Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event and other changed device related values. Simply put, results to your commands might be superseded by other messages (for example a `tele/%topic%/STATUS` message that is sent every 300 seconds by default). 
 
 Command tables	|	.	|	.	|	.
 :---:	|	:---:	|	:---:	|	:---:
