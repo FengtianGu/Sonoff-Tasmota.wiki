@@ -64,7 +64,7 @@
 - **Luminea ZX2820**
 - [**MagicHome LED controllers**](MagicHome-LED-strip-controller)
 - **Manzoku Power Strip**
-- [**Mi Desk Lamp**](https://github.com/arendst/Sonoff-Tasmota/issues/4870)
+- [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
 - [**PS-16-DZ Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/PS-16-DZ-Dimmer)
 - [**Tuya Dimmer**](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer)
 - [**OBI Socket**](OBI-Wifi-Socket)
