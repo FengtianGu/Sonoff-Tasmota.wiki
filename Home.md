@@ -40,13 +40,13 @@ Features **web UI, rules and timers, OTA updates and sensors support**. Allows c
 - [iTead Motor Clockwise/Anticlockwise](https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html)
 - [Electrodragon IoT Relay Board](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
 - [AiLight](http://tinkerman.cat/ailight-hackable-rgbw-light-bulb/) or any [my9291 compatible RGBW LED bulb](http://www.my-semi.com.tw/content/products/product_mean.aspx?id=6)
-- [H801 PWM LED controller](H801) 
+- [H801 5 channel PWM LED controller](H801) 
 - [MagicHome PWM LED controller (aka Flux-Light LED module)](MagicHome-LED-strip-controller)
 - [AriLux AL-LC01, AL-LC06 and AL-LC11 PWM LED controller](https://www.banggood.com/ARILUX-AL-LC01-Super-Mini-LED-WIFI-Smart-RGB-Controller-For-RGB-LED-Strip-Light-DC-9-12V-p-1058603.html)
 - [Supla device - Espablo-inCan mod. for electrical Installation box](https://forum.supla.org/viewtopic.php?f=33&t=2188)
-- [BlitzWolf BW-SHP2 Smart Socket with Energy Monitoring](https://www.banggood.com/BlitzWolf-BW-SHP2-Smart-WIFI-Socket-EU-Plug-220V-16A-Work-with-Amazon-Alexa-Google-Assistant-p-1292899.html) - [Wiki](BlitzWolf-SHP2)
-- [BlitzWolf BW-SHP4 Smart Socket with Energy Monitoring (UK version)](https://www.amazon.co.uk/gp/product/B07GJ26TCQ) - [Wiki](https://github.com/arendst/Sonoff-Tasmota/wiki/BlitzWolf-BW-SHP4-(UK-Version))
-- [BlitzWolf BW-SHP6 Smart Socket with Energy Monitoring](https://www.banggood.com/BlitzWolf-BW-SHP6-EU-Plug-Metering-Version-WIFI-Smart-Socket-220V-240V-10A-Work-with-Amazon-Alexa-p-1356981.html) - [Wiki](BlitzWolf-SHP6)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
+- [BlitzWolf BW-SHP2 EU Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html) - [Wiki](BlitzWolf-SHP2)
+- [BlitzWolf BW-SHP4 UK Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-UK-WIFI-Smart-Socket-p-296.html)
+- [BlitzWolf BW-SHP6 EU Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 - [Luani HVIO board](https://luani.de/projekte/esp8266-hvio/)
 - [Wemos D1 mini](https://wiki.wemos.cc/products:d1:d1_mini)
 - [HuaFan Smart Socket](HuaFan-Smart-Socket)
@@ -55,8 +55,8 @@ Features **web UI, rules and timers, OTA updates and sensors support**. Allows c
 - [OBI Wifi Stecker Schuko](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko/p/2291706) -[Wiki](OBI-Wifi-Socket)
 - [OBI Wifi Stecker Schuko weiß (Rev.2)](https://www.obi.de/hausfunksteuerung/wifi-stecker-schuko-weiss/p/4077806) - [Wiki](OBI-Socket-2)
 - [MI LED Desk Lamp](https://www.mi.com/global/smartlamp/)
-- [SK03 Outdoor Smart Plug](https://oittm.en.alibaba.com/product/60754111905-806706938/Amazon_Alexa_and_Google_Home_Voice_Control_Smart_Electrical_Outlet_Wifi_Outdoor_Waterproof_Socket.html?spm=a2700.icbuShop.84.6.3b9429afYNJbj1) - [Wiki](SK03-Outdoor-Smart-Plug)
-- [Gosund SP1](https://www.amazon.de/gp/product/B0777BWS1P) - [Wiki](Gosund-SP1)
+- [SK03 Outdoor Smart Plug](https://oittm.en.alibaba.com/product/60754111905-806706938/Amazon_Alexa_and_Google_Home_Voice_Control_Smart_Electrical_Outlet_Wifi_Outdoor_Waterproof_Socket.html?spm=a2700.icbuShop.84.6.3b9429afYNJbj1)
+- [Gosund SP1](https://www.amazon.de/gp/product/B0777BWS1P)
 - [Digoo DG-SP202](https://www.mydigoo.com/DIGOO-DG-SP202-3720W-Dual-Outlet-Smart-Socket-p-148.html)
 - [YTF IR Bridge](https://www.amazon.com/gp/product/B07H46LJZK)
 
