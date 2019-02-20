@@ -327,8 +327,7 @@ See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<B
 Command			|	Parameters
 ---:			|	:---
 <a id="Channel>">	Channel\<x\>	</a>	|	`0..100` = set PWM channel dimmer value from 0 to 100%
-<a id="Color">	Color	</a>	|	Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CT lights <BR>`#RRGGBB` = set hex color value for RGB lights<BR>`#RRGGBBWW` = set hex color value for RGBW lights<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)
-<a id="Color">	Color	</a>	|	Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white<BR>`+` = next color<BR>`-` = previous color
+<a id="Color">	Color	</a>	|	Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CT lights <BR>`#RRGGBB` = set hex color value for RGB lights<BR>`#RRGGBBWW` = set hex color value for RGBW lights<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)<BR><BR>Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white<BR>`+` = next color<BR>`-` = previous color
 <a id="Color2">	Color2	</a>	|	Same as `Color` but adjust to current `Dimmer` value
 <a id="Color3">	Color3	</a>	|	`#RRGGBB` = set seconds clock hand hex color value *(only in `Scheme 5`)*
 <a id="Color4">	Color4	</a>	|	`#RRGGBB` = set minutes clock hand hex color value *(only in `Scheme 5`)*
