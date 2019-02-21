@@ -31,7 +31,7 @@ When enabled five new powerful commands are available.
 - ``Var`` provides temporary storage for up to five variables
 - ``Mem`` provides persistent storage for up to five variables
 
-See the [commands description](Commands#rules) for the correct syntax and options.
+See the [commands description](Commands#Rule) for the correct syntax and options.
 
 ## Rule Syntax
 
