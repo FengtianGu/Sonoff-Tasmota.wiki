@@ -24,6 +24,8 @@ To send commands and view responses you'll need an [MQTT client](http://www.hive
 
 Commands over MQTT are issued by using `cmnd/%topic%/<command> <parameter>`. If there is no `<parameter>` (an empty MQTT message/payload), a query is sent for current status of the `<command>`.
 
+[Device MQTT Setup Commands](Commands#mqtt-commands)
+
 See [MQTT](MQTT) wiki to find out more.
 
 ## Web 
