@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 Add your user templates in the appropriate section, please [resize images](https://img-resize.com/) to 150px maximum width and 100px maximum height. 
 
 **No referral links allowed!!!**
