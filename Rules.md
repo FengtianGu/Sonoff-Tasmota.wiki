@@ -25,7 +25,7 @@ Adding Rules is the same as issuing [commands](https://github.com/arendst/Sonoff
 
 When enabled five new powerful commands are available.
 
-- ``Rule\<x\>`` controls the storage of user defined rules. There are 3 separate rules buffers (x = `1..3`), each with a 511 character limit. Each buffer may contain multiple [rules](Rules#rule-syntax).<BR> It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
+- ``Rule<x>`` controls the storage of user defined rules. There are 3 separate rules buffers (x = `1..3`), each with a 511 character limit. Each buffer may contain multiple [rules](Rules#rule-syntax).<BR> It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
 - ``RuleTimer`` provides up to eight timers to be used as countdown event.
 - ``Event`` allows a user to initiate a rule.
 - ``Var`` provides temporary storage for up to five variables
