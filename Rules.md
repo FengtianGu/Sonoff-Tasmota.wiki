@@ -1,9 +1,8 @@
-Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
+Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation. If you're compiling your own firmware `define USE_RULES` has to be enabled in `user_config_override.h`.
 
-_(To use rules the `define USE_RULES` has to be enabled in file user_config_override.h)_<br>
-_(Currently no ``if`` directive or nested rules are supported)_
+***Currently no "IF" directive or nested rules are supported***
 
-## Summary
+# Summary
 - [Introduction](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#introduction)
 - [Rule Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#commands)
 - [Rule Syntax](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#rule-syntax)
@@ -12,17 +11,15 @@ _(Currently no ``if`` directive or nested rules are supported)_
 - [Examples](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#examples)
 - [Changelog of Rules](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#changelog-of-rules)
 
-### Introduction
+## Introduction
 
 Rules expand the available functionality in Sonoff-Tasmota with user flexibility. It allows for different actions on different button, switch or power responses. Rules are stored in flash and therefore will survive a reboot. Rules act on triggers initiated by events like a System Boot or a Timer being activated.
 
 Using rules many issues can be resolved.
 
-Rules can be added directly from the Tasmota Console or By MQTT or by HTTP as any other Tasmota [Command](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands).
+Adding Rules is the same as issuing [commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands).
 
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
-
-### Rule Commands
+## Rule Commands
 
 **To use rules the define USE_RULES has to be enabled in file user_config_override.h**
 
@@ -34,12 +31,9 @@ When enabled five new powerful commands are available.
 - ``Var`` provides temporary storage for up to five variables
 - ``Mem`` provides persistent storage for up to five variables
 
-See the [commands description](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#management) for the correct syntax and options.
+See the [commands description](Commands#rules) for the correct syntax and options.
 
-
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
-
-### Rule Syntax
+## Rule Syntax
 
 A rule is using the following syntax:
 
@@ -51,20 +45,16 @@ Rules can be concatenated and have to be on one line:
 
 Spaces after **on**, around **do** and before **endon** are mandatory. A rule is **not** case sensitive.
 
-Before 6.1.0 20180706, there was one buffer for all rule commands. To store a complete set of commands in the flash memory buffer the ``Rule`` keyword can be used:
-
-``Rule on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
-
-Starting with 6.1.0 20180706, there are three buffers for rule commands. Each of those buffers can be switched on and off individually. Instead of ``Rule`` use  ``Rule[123]``:
+Starting with 6.1.0, there are three buffers for rule commands. Each of those buffers can be switched on and off individually. Instead of ``Rule`` use  ``Rule[123]``:
 
 ``Rule1 on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
 
-## 6.3.0.15 - Added ``BREAK`` as an alternative ``ENDON``
+***6.3.0.15 - Added ``BREAK`` as an alternative ``ENDON``***
 ``BREAK`` will stop the execution for the triggers that follow.
 
 If a trigger that ends with ``BREAK`` fires, then the following triggers of that rule will not be executed. This allows to simulate ``IF..ELSEIF..ELSE..ENDIF``
 
-Example:
+**Example:**
 ```
 IF temp > 85 then
   VAR1 more85
@@ -139,15 +129,12 @@ Which will result in the following output:
 18:01:05 RUL: EVENT#TEMP>81 performs "VAR1 more81"
 18:01:05 RSL: RESULT = {"Var1":"more81"}
 ```
-
-[BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
-
-#### Trigger
+### Trigger
 
 Comparison operators:
 ```
 "=", ">", "<", "|"
-"==", ">=", "<=", "!=" (6.4.1.14)
+"==", ">=", "<=", "!=" (added in 6.4.1.14)
 
 "=" operator is used for string comparison
 "==" operator is used for numerical comparison
@@ -161,11 +148,11 @@ A trigger consists of one of either:
 Tele-[SensorName]#[ValueName]
 ```
 
-Available triggers are:
+Available triggers:
 
 Trigger           | Description                                                               | Min. Version
 ------------------|---------------------------------------------------------------------------|-------------
-System#Boot       | occurs once after mqtt is initialized. Due to command execution it cannot be made available earlier
+System#Boot       | once after MQTT is initialized. Due to command execution it cannot be made available earlier
 Mqtt#Connected    | when MQTT is connected
 Mqtt#Disconnected | when MQTT is disconnected
 Wifi#Connected    | when Wifi is connected                                                    | 6.1.1c
@@ -190,7 +177,7 @@ Analog#A0div10    | when the ``A0`` input changes by more than 1% it provides a 
 VARx#State        | when a the value for a Variable is changed                                | 6.4.1.14
 MEMx#State        | when a the value for a Persistent Variable is changed                     | 6.4.1.14
 
-#### Sensors
+### Sensors
 All connected sensors can be a trigger in the form as they are represented in the TelePeriod or Status 8 JSON message. The format is:
 ```
 [SensorName]#[ValueName]
@@ -210,19 +197,18 @@ Devices using RfReceived (Sonoff Bridge) or IrReceived are also supported based 
 
 To trigger on a sensor at TelePeriod time only you may prefix the sensor with the word ``tele-`` to distinguish it from the above shown trigger. See example 5 below. 
 
-
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
-#### Command
+### Command
 
-A command is any available command listed in the [command list](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands) ,including command Backlog. A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
+A command is any available command listed in the [command list](Commands) , including command [Backlog](Commands#using-backlog). A command parameter may be replaced with variable ``%value%`` to be substituted by the trigger ``<value>``. See example below.
 
-To accomplish a rule with one trigger with several commands, you can use the ``backlog`` command and separated by a ``";"``: (see [backlog](https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#using-backlog)) 
+To accomplish a rule with one trigger with several commands, you can use the ``Backlog`` command and separated by a ``";"``
 
 For example
 ``on [trigger1] do backlog [command1];[command2] ... endon``
 
-#### Variables and Mems
+### Variables
 
 There are 10 available variables in Tasmota, ``var1`` ``var2`` ``var3`` ``var4`` ``var5`` and ``mem1`` ``mem2`` ``mem3`` ``mem4`` ``mem5``. They provide a means to store the trigger ``[value]`` in a string ``var1`` until ``var5`` or ``mem1`` until ``mem5`` to be used in any rule. All ``var`` will be empty strings when the program starts except for ``mem``. The value of ``mem`` persists after a reboot.
 
@@ -249,16 +235,13 @@ Examples:
 
 See example 5 [below](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#5-use-of-variables-and-tele-). 
 
-
-#### Note
-
-**Currently no ``if`` directive or nested rules are supported.**
+***Note Currently no ``if`` directive or nested rules are supported.***
 
 [BackToTop](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#summary)
 
 ------------------------------------------------------------------------------
 
-### Examples
+# Examples
 
 The following examples will explain some use cases.
 
