@@ -1,4 +1,4 @@
-*	[**How to use commands**](#command-overview)			
+*	[**How to use commands**](#how-to-use-commands)			
 *	[**Device Control**](#control)			
 *	[**Management and Configuration**](#management)			
 *	[**Wi-Fi**](#Wi-Fi)			
