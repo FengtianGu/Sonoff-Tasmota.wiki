@@ -148,7 +148,7 @@ Command			|	Parameters
 <a id="AmpRes">	AmpRes	</a>	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="Counter">	Counter\<x\>	</a>	|	`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..64900` = decrease Counter\<x\><BR>`+1..64900` = increase Counter\<x\>
 <a id="CounterDebounce">	CounterDebounce	</a>	|	`0` = turn off counter debounce<BR> `1..3200` = set counter debounce time in msec
-<a id="CounterType">	CounterType\<x\>	</a>	|	<BR>`0` = set Counter\<x\> as pulse Counter<BR>`1` = set Counter\<x\> as pulse Timer
+<a id="CounterType">	CounterType\<x\>	</a>	|	`0` = set Counter\<x\> as pulse Counter<BR>`1` = set Counter\<x\> as pulse Timer
 <a id="EnergyRes">	EnergyRes	</a>	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
 <a id="HumRes">	HumRes	</a>	|	Humidity sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="PressRes">	PressRes	</a>	|	Pressure sensor resolution<BR>`0..3` = maximum number of decimal points
