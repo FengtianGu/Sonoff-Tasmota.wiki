@@ -7,6 +7,7 @@
 * [How to Flash the RF Bridge](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Flash-the-RF-Bridge)  
 * [Flash your Sonoff switch using a RaspberryPi instead of USB-to-TTL serial connector](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi)
 * [Flashing over the original firmware via OTA update](https://github.com/codetheweb/tuyapi/issues/49#issuecomment-452512186)
+* [haus-automatisierung.com - ESP8266 flashen von A - Z](https://www.youtube.com/watch?v=Xfb8Y1R-y1U) - comprehensive flashing tutorial in German only
 
 ### Video Tutorials for Tasmota and Home Automation
 
