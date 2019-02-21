@@ -217,17 +217,17 @@ See also			|	[`SetOption2`](#setoption2) . Add units to status messages<BR>[`Set
 ### Timers
 16 timers are programmable to control a device locally. They can be configured with the Timer\<x\> command followed by a JSON string with optional parameters. For example:
 
-Timer 1 will turn ON POWER1 at exactly 02:23 every Tuesday, Wednesday and Saturday
+* Timer 1 will turn ON POWER1 at exactly 02:23 every Tuesday, Wednesday and Saturday
 ```
 Timer1 {""Arm"":1,""Time"":""02:23"",""Window"":0,""Days"":""--TW--S"",""Repeat"":1,""Output"":1,""Action"":1}
 ```
 
-Timer 4 will TOGGLE POWER2 at a random time within a 30 minute window (value of `15` means a window of +15 and -15 minutes around `Time`) centered around 16:23 on Sunday, Monday, Thursday and Friday and will disable (disarm) after executing.
+* Timer 4 will TOGGLE POWER2 at a random time within a 30 minute window (value of `15` means a window of +15 and -15 minutes around `Time`) centered around 16:23 on Sunday, Monday, Thursday and Friday and will disable (disarm) after executing.
 ```
 Timer4 {""Arm"":1,""Time"":""16:23"",""Window"":15,""Days"":""SM00TF0"",""Repeat"":0,""Output"":2,""Action"":2}
 ```
 
-When `Mode 1` or `Mode 2` is used, `Latitude` and `Longitude` become available. In that case the `Time` value is **always** used as an offset so make sure to set it to `00:00` if no offset is wanted.
+* When `Mode 1` or `Mode 2` is used, `Latitude` and `Longitude` become available. In that case the `Time` value is **always** used as an offset so make sure to set it to `00:00` if no offset is wanted.
 ```
 Timer1 {""Arm"":1,""Mode"":2,""Time"":""-2:23"",""Window"":0,""Days"":""11TW11S"",""Repeat"":1,""Output"":1,""Action"":1}
 ```
