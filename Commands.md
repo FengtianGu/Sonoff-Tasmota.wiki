@@ -1,4 +1,4 @@
-*	[**How to use commands**](#how-to-use-commands)			
+*	[**How to Use Commands**](#how-to-use-commands)			
 *	[**Device Control**](#control)			
 *	[**Management and Configuration**](#management)			
 *	[**Wi-Fi**](#Wi-Fi)			
@@ -69,7 +69,7 @@ Backlog status 1; power 2 on; delay 20; power 2 off; status 4
 http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
 
-# How to use Commands
+# How to Use Commands
 
 **Commands listed are available from version 6.3.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands might not work.
 
@@ -98,7 +98,7 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 |			|	Add up to 8 relays in 1 to 4 interlock groups, each separated by a space. For example<BR> `1,2 3,4` = Group Relay1 and Relay2 in group 1 and Relay3 and Relay4 in group 2 (_note the space between the two group declarations_) <BR> `1,2,3` = group Relay1, Relay2 and Relay3 in a single interlock group <BR>`1 3 2,4` = Relay1 is in group 1, Relay3 in group 2, Relay2 and Relay4 in group 3
 <a id="LedPower">	</a>	LedPower	|	LED power state as on or off <BR> `0` = turn LED OFF and LedState OFF <BR> `1` = turn LED ON and LedState OFF<BR>(Use `Backlog LEDPower 0; SetOption31 1` to disable LED even when Wi-Fi or MQTT is not connected)
 <a id="LedState">	</a>	LedState	|	Manage LED state<BR> `0` = disable use of LED as much as possible <BR> `1` = show power state on LED (LED on when power on) *(inverted for Sonoff Touch/T1)*<BR> `2` = show MQTT subscriptions as a LED blink<BR> `3` = show power state and MQTT subscriptions as a LED blink<BR> `4` = show MQTT publications as a LED blink<BR> `5` = show power state and MQTT publications as a LED blink<BR> `6` = show all MQTT messages as a LED blink<BR> `7` = show power state and MQTT messages as a LED blink<BR>
-<a id="Power">	</a>	Power\<x\>	|	Control Relay\<x\> power state and also resetting PulseTime\<x\><BR> `0` / `off` = turn OFF <BR> `1` / `on` = turn ON <BR> `2` / `toggle` = if relay is `ON` switch to `OFF` and vice versa<BR> `3` / `blink` = toggle power for [BlinkCount](#blinkcount) times each [BlinkTime](#blinktime) duration (at the end of `blink` relay power is returned to pre-blink state)<BR> `4` / `blinkoff` = stop blink sequence and return relay power to pre-blink state
+<a id="Power">	</a>	Power\<x\>	|	Control Relay\<x\> power state and also resetting PulseTime\<x\><BR> `0` / `off` = turn OFF <BR> `1` / `on` = turn ON <BR> `2` / `toggle` = if relay is `ON` switch to `OFF` and vice versa<BR> `3` / `blink` = toggle power for [BlinkCount](#blinkcount) times each [BlinkTime](#blinktime) duration (at the end of `blink`, relay power is returned to pre-blink state)<BR> `4` / `blinkoff` = stop blink sequence and return relay power to pre-blink state
 <a id="PowerOnState">	</a>	PowerOnState	|	Control relay state after powering on or reboot. [More information](PowerOnState-Configuration) <BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted PulseTime mode) <BR>
 <a id="PulseTime">	</a>	PulseTime\<x\>	|	Set PulseTime of relay\<x\> in 0.1 seconds <BR> `0` / `off` = disable use of PulseTime for Relay\<x\> *(default)* <BR> `1..111` = set PulseTime for Relay\<x\> in 0.1 seconds increments <BR> `112..64900` = set PulseTime for Relay\<x\> with 1 seconds increment starting with 12 seconds (add 100 to desired interval in seconds, e.g. 113 = 13 seconds and 220 = 120 seconds) <BR>
 <a id="SwitchDebounce">	</a>	SwitchDebounce	|	User control over switch debounce timing <BR> `40..1000` = set switch debounce time in ms. Default is `40`
@@ -246,96 +246,24 @@ Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output
 
 ### Sensor				
 				
-Command			|	Parameters
-:---			|	:---
+|Command			|	Parameters
+|:---			|	:---
 <a id="Altitude">	</a>	Altitude	|	`-30000..30000` - altitude in meters
 <a id="AmpRes">	</a>	AmpRes	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
-<a id="Counter">	</a>	Counter\<x\>	|	`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..64900` = decrease Counter\<x\><BR>`+1..64900` = increase Counter\<x\>
+<a id="Counter">	</a>	Counter\<x\>	|	`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..-64900` = decrease Counter\<x\><BR>`+1..+64900` = increase Counter\<x\>
 <a id="CounterDebounce">	</a>	CounterDebounce	|	`0` = turn off counter debounce<BR> `1..3200` = set counter debounce time in msec
 <a id="CounterType">	</a>	CounterType\<x\>	|	`0` = set Counter\<x\> as pulse Counter<BR>`1` = set Counter\<x\> as pulse Timer
 <a id="EnergyRes">	</a>	EnergyRes	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
 <a id="HumRes">	</a>	HumRes	|	Humidity sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="PressRes">	</a>	PressRes	|	Pressure sensor resolution<BR>`0..3` = maximum number of decimal points
-<a id="Sensor13">	</a>	Sensor13	|	[INA219](https://github.com/arendst/Sonoff-Tasmota/blob/304ac6fe44c9ba9aca4478036555e9eaa442dc9b/sonoff/xsns_13_INA219.ino) calibration mode<BR>`0` = set INA219 calibration to max 32V and 2A<BR>`1` = set INA219 calibration to max 32V and 1A<BR>`2` = set INA219 calibration to max 16V and 0.4A
-<a id="Sensor15">	</a>	Sensor15	|	Automatic Baseline Correction for [MH-Z19B](MH-Z19B)<BR>`0` = enabled *(default)*<BR>`1` = disabled<BR>`2` = start Zero Point Calibration
-<a id="Sensor27">	</a>	Sensor27	|	[APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity sensor / disable gesture mode *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity sensor<BR> `2` = enable gesture mode with half gain / disable light and proximity sensor<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times
+<a id="Sensor13">	</a>	Sensor13	|	[INA219](http://www.ti.com/product/INA219) low voltage current sensor calibration mode<BR>`0` = set INA219 calibration to max 32V and 2A<BR>`1` = set INA219 calibration to max 32V and 1A<BR>`2` = set INA219 calibration to max 16V and 0.4A
+<a id="Sensor15">	</a>	Sensor15	|	[Automatic Baseline Correction](https://github.com/arendst/Sonoff-Tasmota/blob/c97ea4d9176eb7e87abff5f963a0f1c60f0a5e52/sonoff/xsns_15_mhz19.ino#L47) for [MH-Z19B](MH-Z19B) CO<sup>2</sup> sensor<BR>`0` = disabled<BR>`1` = enabled *(default)*<BR>`2` = disable and start manual calibration from 400 ppm of CO<sup>2</sup><BR>`9` = reset sensor to factory defaults<BR>`1000` = sets measurement range to 1000ppm CO<sup>2</sup><BR>`2000` = sets measurement range to 2000ppm CO<sup>2</sup><BR>`3000` = sets measurement range to 3000ppm CO<sup>2</sup><BR>`5000` = sets measurement range to 5000ppm CO<sup>2</sup>
+<a id="Sensor27">	</a>	Sensor27	|	[APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity sensor / disable gestures *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity sensor<BR> `2` = enable gestures with half gain / disable light and proximity sensor<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times
+<a id="Sensor34">	</a>	Sensor34	|	[HX711 load cell](https://github.com/bogde/HX711) sensor calibration<BR>`1` = reset display to 0<BR>`2` = start calibration<BR>`2 <value>` = set reference weight in grams and start calibration<BR>`3` = show reference weight in grams<BR>`3 <value>` = set reference weight in grams<BR>`4` = show calibrated scale value<BR>`4 <value>` = set calibrated scale value<BR>`5` = show max weigth in gram<BR>`5 <value>` = set max weight in grams<BR>`6` = show item weigth in decigram<BR>`6 <value>` = set item weight in decigrams<BR>
 <a id="TempRes">	</a>	TempRes	|	Temperature sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="VoltRes">	</a>	VoltRes	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO2 sensor
-
-### SetOption overview				
-				
-Command			|	Parameters
-:---:			|	:---
-<a id="SetOption0">	SetOption0	</a>	|	Save power state and use after restart<BR> `0` = disable<BR> `1` = enable *(default)*
-<a id="SetOption1">	SetOption1	</a>	|	Set [button multipress](Control-other-devices) mode to<BR> `0` = allow all button actions *(default)*<BR> `1` = restrict to single, double and hold actions
-<a id="SetOption2">	SetOption2	</a>	|	Add units to status messages<BR>`0` = disabled *(default)*<BR> `1` = enabled
-<a id="SetOption3">	SetOption3	</a>	|	[MQTT](mqtt) <BR>`0` = disable MQTT<BR> `1` = enable MQTT *(default)* 
-<a id="SetOption4">	SetOption4	</a>	|	Return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic
-<a id="SetOption8">	SetOption8	</a>	|	Show temperature in<BR> `0`= Celsius *(default)*<BR> `1` = Fahrenheit
-<a id="SetOption10">	SetOption10	</a>	|	When the device MQTT topic changes <BR> `0` = remove retained message on old topic LWT*(default)*<BR> `1` = send "Offline" to old topic LWT
-<a id="SetOption11">	SetOption11	</a>	|	Swap button single and double press [functionality](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold)<BR> `0` = disabled *(default)*<BR> `1` = enabled
-<a id="SetOption12">	SetOption12	</a>	|	Configuration saving to flash option<BR>`0` = allow dynamic flash save slot rotation *(default)*<BR>`1` = use fixed eeprom flash slot 
-<a id="SetOption13">	SetOption13	</a>	|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).
-<a id="SetOption15">	SetOption15	</a>	|	Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
-<a id="SetOption16">	SetOption16	</a>	|	Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
-<a id="SetOption17">	SetOption17	</a>	|	Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
-<a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with CO2 sensor<BR> `0` = disable light *(default)*<BR>`1` = enable light
-<a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery<BR> `0` = disabled *(default)*<BR> `1` = enabled
-<a id="SetOption20">	SetOption20	</a>	|	Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled
-<a id="SetOption21">	SetOption21	</a>	|	Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled
-<a id="SetOption24">	SetOption24	</a>	|	Show pressure unit in<BR> `0` = hPa *(default)*<BR> `1` = mmHg
-<a id="SetOption26">	SetOption26	</a>	|	Use indexes even when only one relay is present<BR> `0` = messages use POWER *(default)*<BR> `1` = messages use POWER1
-<a id="SetOption28">	SetOption28	</a>	|	RF received data format<BR> `0` = hex *(default)*<BR> `1` = decimal 
-<a id="SetOption29">	SetOption29	</a>	|	IR received data format<BR> `0` = hex *(default)*<BR> `1` = decimal 
-<a id="SetOption30">	SetOption30	</a>	|	Enforce Home Assistant autodiscovery as light<BR> `0` = relays are announced as a switch and PWM as a light *(default)*<BR> `1` = both relays and PWM are announced as light
-<a id="SetOption31">	SetOption31	</a>	|	Disable status LED  blinking during Wi-Fi and MQTT connection problems.[`LedPower`](#LedPower) must be set to `0` for this feature to work.<BR>`0` = LED blinking enabled *(default)*<BR> `1` = LED blinking disabled 
-<a id="SetOption32">	SetOption32	</a>	|	Number of 0.1 seconds to hold button before sending `hold˙ action message. Introduced in 6.4.1.14<BR> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds *(default =`40` (4 seconds))* 
-<a id="SetOption33">	SetOption33	</a>	|	Max power limit can be exceeded by number of seconds before the relay is turned off<BR> `1..250` = set number of seconds *(default = `5`)*
-<a id="SetOption34">	SetOption34	</a>	|	Set [Tuya dimmer device id](https://github.com/arendst/Sonoff-Tasmota/pull/4095)<BR> `0..255' = device id
-<a id="SetOption36">	SetOption36	</a>	|	Boot loop control. Introduced in 6.4.1.13<BR>`0` = disable boot loop control *(default)*<BR> `1..200` = set number of boot loops before restoring default settings
-<a id="SetOption51">	SetOption51	</a>	|	View extra pins for ESP8285 in Module Config<BR>**WARNING** Do not use on ESP8266 devices!!!<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption52">	SetOption52	</a>	|	Control display of optional time offset from UTC in JSON messages<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption53">	SetOption53	</a>	|	Display hostname and IP address in GUI<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption54">	SetOption54	</a>	|	Apply [`SetOption20`](#SetOption20) settings to commands from Tuya device<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption55">	SetOption55	</a>	|	mDNS service<BR>`0` = disable *(default)* <BR> `1` = enable
-<a id="SetOption56">	SetOption56	</a>	|	Wi-Fi network scan to select strongest signal on restart<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption57">	SetOption57	</a>	|	Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption58">	SetOption58	</a>	|	[IR Raw data in JSON message](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption59">	SetOption59	</a>	|	Send `tele/%topic%/STATE` in addition to `stat/%topic%/RESULT` for commands: [`State`](#State), [`Power`](#Power) and any command causing a light to be turned on.<BR>`0` = disable *(default)*<BR> `1` = enable
-<a id="SetOption60">	SetOption60	</a>	|	Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> `0` = dynamic sleep *(default)*<BR> `1` = sleep
-<a id="SetOption61">	SetOption61	</a>	|	Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set. Introduced in 6.4.1.17<BR>`0` = disable *(default)*<BR> `1` = enable
-
-### Power monitoring specific				
-				
-Command			|	Parameters
-:---			|	:---
-<a id="AmpRes">	</a>	AmpRes	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
-<a id="CurrentHigh">	</a>	CurrentHigh	|	`0` = disable current high threshold *(default)*<BR>`<value>` = set current high threshold value in miliamps
-<a id="CurrentLow">	</a>	CurrentLow	|	`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in miliamps
-<a id="CurrentSet">	</a>	CurrentSet	|	`<value>` = auto-calibrate current to target value in mA
-<a id="EnergyRes">	</a>	EnergyRes	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
-<a id="EnergyReset">	</a>	EnergyReset	|	Show Energy Total, Yesterday and Today
-<a id="EnergyReset1">	</a>	EnergyReset1	|	`0..42500` = ((p)re)set Energy Today in Wh
-<a id="EnergyReset2">	</a>	EnergyReset2	|	`0..42500` = ((p)re)set Energy Yesterday in Wh
-<a id="EnergyReset3">	</a>	EnergyReset3	|	`0..42500000` = ((p)re)set Energy Total in Wh
-<a id="FreqRes">	</a>	FreqRes	|	Frequency sensor resolution<BR>`0..3` = maximum number of decimal points
-<a id="FrequencySet">	</a>	FrequencySet	|	`<value>` = auto-calibrate frequency to a target value in Hz
-<a id="MaxPower">	</a>	MaxPower	|	`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
-<a id="MaxPowerHold">	</a>	MaxPowerHold	|	`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
-<a id="MaxPowerWindow">	</a>	MaxPowerWindow	|	`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
-<a id="PowerDelta">	</a>	PowerDelta	|	`0` = disable reporting on power change<BR>`1` = enable reporting on 80% power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message
-<a id="PowerHigh">	</a>	PowerHigh	|	`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message
-<a id="PowerLow">	</a>	PowerLow	|	`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
-<a id="PowerSet">	</a>	PowerSet	|	`<value>` = auto-calibrate power to a target value in W
-<a id="Status">	</a>	Status	|	`8` = show power usage<BR>`9` = show power thresholds
-<a id="VoltageHigh">	</a>	VoltageHigh	|	`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V 
-<a id="VoltageLow">	</a>	VoltageLow	|	`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V 
-<a id="VoltageSet">	</a>	VoltageSet	|	`<value>` = auto-calibrate voltage to a target value in V
-<a id="VoltRes">	</a>	VoltRes	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
-<a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
-See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
 ### Light				
 				
@@ -371,30 +299,6 @@ See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<B
 <a id="Width4">	</a>	Width4	|	`0..30` = set width of the hour clock hand *(only in `Scheme 5`)*
 See also			|	[`SetOption15`](#SetOption15) - Set PWM control<BR>[`SetOption16`](#SetOption16) - Reverse Clock Scheme direction<BR>[`SetOption17`](#SetOption17) - Show [`Color`](#Color) string as hex or decimal<BR>[`SetOption20`](#SetOption20) - Update of Dimmer/Color/CT without turning power on
 
-### Serial Bridge
-Both Hardware and Software Serial Bridge are supported.
- 
-Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
-Software Serial Bridge can use any other GPIO to be selected with command ``GPIO<x> 67``, ``GPIO<x> 68`` or in Module options by setting GPIOs to ``SerBr Tx`` and ``SerBr Rx``. Expect possible communication errors when additional sensors are configured.
-
-|Command			|	Parameters
-|:---			|	:---
-<a id="Baudrate">	</a>	Baudrate	|	`1` = set hardware serial bridge to default baudrate of 115200 bps<BR>`<value>` = set baudrate
-<a id="SBaudrate">	</a>	SBaudrate	|	`1` = set software serial bridge to default baudrate of 9600 bps<BR>`<value>` = set baudrate
-<a id="SerialDelimiter">	</a>	SerialDelimiter	|	Show current serial delimiter
-<a id="SerialDelimiter">	</a>	SerialDelimiter	|	`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter<BR>`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character
-<a id="SerialDelimiter">	</a>	SerialDelimiter	|	Set serial delimiter to escape character code
-<a id="SerialSend">	</a>	SerialSend	|	`<value>` = disable serial logging and send text to serial port ending with `\n`
-<a id="SerialSend2">	</a>	SerialSend2	|	`<value>` = disable serial logging and send text to serial port
-<a id="SerialSend3">	</a>	SerialSend3	|	`<value>` = disable serial logging, replace escape characters and send text to serial port
-<a id="SerialSend4">	</a>	SerialSend4	|	`<value>` = disable serial logging and send binary data to serial port. Data in serial response messages is encoded as hex strings.
-<a id="SerialSend5">	</a>	SerialSend5	|	`<value>` = disable serial logging and send hex text to serial port. Data in serial response messages is encoded as hex strings.
-<a id="SSerialSend">	</a>	SSerialSend	|	`<value>` = send text to software serial port ending with `\n`
-<a id="SSerialSend2">	</a>	SSerialSend2	|	`<value>` = send text to software serial port
-<a id="SSerialSend3">	</a>	SSerialSend3	|	`<value>` = replace escape characters and send text to software serial port
-<a id="SSerialSend4">	</a>	SSerialSend4	|	`<value>` = send binary data to software serial port. Data in serial response messages is encoded as hex strings.
-<a id="SSerialSend5">	</a>	SSerialSend5	|	`<value>` = send hex text to software serial port. Data in serial response messages is encoded as hex strings.
-
 ### Sonoff RF Bridge 
 
 |Command			|	Parameters
@@ -425,6 +329,73 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 |			|	Send IR remote control as RAW command<BR>`<frequency>,<rawdata1>,<rawdata\>,..` 
 |<a id="IRhvac">	</a>	IRhvac	|	Send HVAC IR remote control code as JSON string<Br>`{"Vendor":"<value>","Power":<value>,"Mode":”<value>”, "FanSpeed":”<value>”,"Temp":<value>}`<BR>`"Vendor":"Toshiba"\|"Mitsubishi"\|"LG"\|"Fujitsu"`<BR>`"Power":0\|1`<BR>`"Mode":"Hot"\|"Cold"\|"Dry"\|"Auto"`<BR>`"FanSpeed":"1"\|"2"\|"3"\|"4"\|"5"\|"Auto"\|"Silence"` <BR>`"Temp":17..30`
 |		See also	|	[`SetOption29`](#SetOption29)  - Set IR received data format<BR>[`SetOption58`](#SetOption58) - [IR Raw data in JSON message](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)
+
+### SetOption overview				
+				
+|Command			|	Parameters
+:---:			|	:---
+<a id="SetOption0">	SetOption0	</a>	|	Save power state and use after restart<BR> `0` = disable<BR> `1` = enable *(default)*
+<a id="SetOption1">	SetOption1	</a>	|	Set [button multipress](Control-other-devices) mode to<BR> `0` = allow all button actions *(default)*<BR> `1` = restrict to single, double and hold actions
+<a id="SetOption2">	SetOption2	</a>	|	Add units to status messages<BR>`0` = disabled *(default)*<BR> `1` = enabled
+<a id="SetOption3">	SetOption3	</a>	|	[MQTT](mqtt) <BR>`0` = disable MQTT<BR> `1` = enable MQTT *(default)* 
+<a id="SetOption4">	SetOption4	</a>	|	Return MQTT response as<BR> `0` = RESULT topic *(default)*<BR> `1` = %COMMAND% topic
+<a id="SetOption8">	SetOption8	</a>	|	Show temperature in<BR> `0`= Celsius *(default)*<BR> `1` = Fahrenheit
+<a id="SetOption10">	SetOption10	</a>	|	When the device MQTT topic changes <BR> `0` = remove retained message on old topic LWT*(default)*<BR> `1` = send "Offline" to old topic LWT
+<a id="SetOption11">	SetOption11	</a>	|	Swap button single and double press [functionality](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold)<BR> `0` = disabled *(default)*<BR> `1` = enabled
+<a id="SetOption12">	SetOption12	</a>	|	Configuration saving to flash option<BR>`0` = allow dynamic flash save slot rotation *(default)*<BR>`1` = use fixed eeprom flash slot 
+<a id="SetOption13">	SetOption13	</a>	|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).
+<a id="SetOption15">	SetOption15	</a>	|	Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
+<a id="SetOption16">	SetOption16	</a>	|	Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
+<a id="SetOption17">	SetOption17	</a>	|	Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
+<a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with [CO<sup>2</sup> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
+<a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery<BR> `0` = disabled *(default)*<BR> `1` = enabled
+<a id="SetOption20">	SetOption20	</a>	|	Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled
+<a id="SetOption21">	SetOption21	</a>	|	Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled
+<a id="SetOption24">	SetOption24	</a>	|	Show pressure unit in<BR> `0` = hPa *(default)*<BR> `1` = mmHg
+<a id="SetOption26">	SetOption26	</a>	|	Use indexes even when only one relay is present<BR> `0` = messages use POWER *(default)*<BR> `1` = messages use POWER1
+<a id="SetOption28">	SetOption28	</a>	|	RF received data format<BR> `0` = hex *(default)*<BR> `1` = decimal 
+<a id="SetOption29">	SetOption29	</a>	|	IR received data format<BR> `0` = hex *(default)*<BR> `1` = decimal 
+<a id="SetOption30">	SetOption30	</a>	|	Enforce Home Assistant autodiscovery as light<BR> `0` = relays are announced as a switch and PWM as a light *(default)*<BR> `1` = both relays and PWM are announced as light
+<a id="SetOption31">	SetOption31	</a>	|	Disable status LED  blinking during Wi-Fi and MQTT connection problems.[`LedPower`](#LedPower) must be set to `0` for this feature to work.<BR>`0` = LED blinking enabled *(default)*<BR> `1` = LED blinking disabled 
+<a id="SetOption32">	SetOption32	</a>	|	Number of 0.1 seconds to hold button before sending `hold˙ action message. Introduced in 6.4.1.14<BR> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds *(default =`40` (4 seconds))* 
+<a id="SetOption33">	SetOption33	</a>	|	Max power limit can be exceeded by number of seconds before the relay is turned off<BR> `1..250` = set number of seconds *(default = `5`)*
+<a id="SetOption34">	SetOption34	</a>	|	Set [Tuya dimmer device id](https://github.com/arendst/Sonoff-Tasmota/pull/4095)<BR> `0..255' = device id
+<a id="SetOption36">	SetOption36	</a>	|	Boot loop control. Introduced in 6.4.1.13<BR>`0` = disable boot loop control *(default)*<BR> `1..200` = set number of boot loops before restoring default settings
+<a id="SetOption51">	SetOption51	</a>	|	View extra pins for ESP8285 in Module Config<BR>**WARNING** Do not use on ESP8266 devices!!!<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption52">	SetOption52	</a>	|	Control display of optional time offset from UTC in JSON messages<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption53">	SetOption53	</a>	|	Display hostname and IP address in GUI<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption54">	SetOption54	</a>	|	Apply [`SetOption20`](#SetOption20) settings to commands from Tuya device<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption55">	SetOption55	</a>	|	mDNS service<BR>`0` = disable *(default)* <BR> `1` = enable
+<a id="SetOption56">	SetOption56	</a>	|	Wi-Fi network scan to select strongest signal on restart<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption57">	SetOption57	</a>	|	Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption58">	SetOption58	</a>	|	[IR Raw data in JSON message](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption59">	SetOption59	</a>	|	Send `tele/%topic%/STATE` in addition to `stat/%topic%/RESULT` for commands: [`State`](#State), [`Power`](#Power) and any command causing a light to be turned on.<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption60">	SetOption60	</a>	|	Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> `0` = dynamic sleep *(default)*<BR> `1` = sleep
+<a id="SetOption61">	SetOption61	</a>	|	Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set. Introduced in 6.4.1.17<BR>`0` = disable *(default)*<BR> `1` = enable
+
+### Serial Bridge
+Both Hardware and Software Serial Bridge are supported.
+ 
+Hardware Serial Bridge uses GPIO1 (Tx) and GPIO3 (Rx) pins of your device.
+Software Serial Bridge can use any other GPIO to be selected with command ``GPIO<x> 67``, ``GPIO<x> 68`` or in Module options by setting GPIOs to ``SerBr Tx`` and ``SerBr Rx``. Expect possible communication errors when additional sensors are configured.
+
+|Command			|	Parameters
+|:---			|	:---
+<a id="Baudrate">	</a>	Baudrate	|	`1` = set hardware serial bridge to default baudrate of 115200 bps<BR>`<value>` = set baudrate
+<a id="SBaudrate">	</a>	SBaudrate	|	`1` = set software serial bridge to default baudrate of 9600 bps<BR>`<value>` = set baudrate
+<a id="SerialDelimiter">	</a>	SerialDelimiter	|	Show current serial delimiter
+<a id="SerialDelimiter">	</a>	SerialDelimiter	|	`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter<BR>`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character
+<a id="SerialDelimiter">	</a>	SerialDelimiter	|	Set serial delimiter to escape character code
+<a id="SerialSend">	</a>	SerialSend	|	`<value>` = disable serial logging and send text to serial port ending with `\n`
+<a id="SerialSend2">	</a>	SerialSend2	|	`<value>` = disable serial logging and send text to serial port
+<a id="SerialSend3">	</a>	SerialSend3	|	`<value>` = disable serial logging, replace escape characters and send text to serial port
+<a id="SerialSend4">	</a>	SerialSend4	|	`<value>` = disable serial logging and send binary data to serial port. Data in serial response messages is encoded as hex strings.
+<a id="SerialSend5">	</a>	SerialSend5	|	`<value>` = disable serial logging and send hex text to serial port. Data in serial response messages is encoded as hex strings.
+<a id="SSerialSend">	</a>	SSerialSend	|	`<value>` = send text to software serial port ending with `\n`
+<a id="SSerialSend2">	</a>	SSerialSend2	|	`<value>` = send text to software serial port
+<a id="SSerialSend3">	</a>	SSerialSend3	|	`<value>` = replace escape characters and send text to software serial port
+<a id="SSerialSend4">	</a>	SSerialSend4	|	`<value>` = send binary data to software serial port. Data in serial response messages is encoded as hex strings.
+<a id="SSerialSend5">	</a>	SSerialSend5	|	`<value>` = send hex text to software serial port. Data in serial response messages is encoded as hex strings.
 
 ### MP3 Player
 
