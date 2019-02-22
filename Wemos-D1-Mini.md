@@ -51,7 +51,7 @@ Below a list of devices supported by Tasmota and Wemos
 - [AM312 PIR Motion Sensor](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor)
 - [RCWL 0516 Microwave Radar Sensor](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
 - [TSL2561 Luminosity Sensor](Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
-- [DH1750 Luminosity Sensor](Wemos-D1-Mini-and-DH1750-Luminosity-Sensor)
+- [BH1750 Luminosity Sensor](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor)
 - [WS2812B RGB Shield](Wemos-D1-Mini-and-WS2812B-RGB-Shield)
 - [WS2812B/WS2813B Ledstrip](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip)
 - [VEML6070 UV Sensor](Wemos-D1-Mini-and-VEML6070-UV-Sensor)
