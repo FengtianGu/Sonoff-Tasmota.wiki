@@ -2,7 +2,7 @@
 *	[**Device Control**](#control)			
 *	[**Management and Configuration**](#management)			
 *	[**Wi-Fi**](#Wi-Fi)			
-*	[**MQTT**](#mqtt)			
+*	[**MQTT**](#mqtt-configuration)			
 *	[**Rules**](#rules)			
 *	[**Timers**](#timers)			
 *	[**Sensors**](#sensor)			
