@@ -14,7 +14,7 @@
 *	[**Serial Bridge**](#serial-bridge)			
 *	[**MP3 Player**](#mp3-player)			
 *	[**Domoticz**](#domoticz)			
-*	[**KNX Protocol**](#knx)			
+*	[**KNX IP Protocol**](#knx)			
 
 The Sonoff-Tasmota firmware provides three powerful man machine interfaces:<BR>**MQTT**, **web** and **serial**.
 
@@ -25,8 +25,6 @@ To send commands and view responses you'll need an [MQTT client](http://www.hive
 Commands over MQTT are issued by using `cmnd/%topic%/<command> <parameter>`. If there is no `<parameter>` (an empty MQTT message/payload), a query is sent for current status of the `<command>`.
 
 See [MQTT](MQTT) wiki to find out more.
-
-[Device MQTT Setup Commands](Commands#mqtt-commands)
 
 ## Web 
 
