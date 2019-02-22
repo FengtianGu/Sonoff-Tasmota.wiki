@@ -4,7 +4,11 @@ If you flashed a device which is not listed in the module type list, use [Templa
 
 ## I entered the wrong Wi-Fi password and I have no button to reset config
 If you flashed a light bulb with Tuya OTA flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi config](#Button-usage).
-To solve this you can try creating a new wifi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your tasmota flashed device connect to it. Then simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for ssid2 which you can create as a hotspot on your phone and save.
+
+To solve this you can try creating a new wifi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your tasmota flashed device connect to it. 
+
+Now simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for ssid2 which you can create as a hotspot on your phone and save.
+
 ## Tasmota is sending a lengthy status update (STATUS0 - STATUS11) every 5 seconds. What's going on?
 Turn off TasmoAdmin! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
 
