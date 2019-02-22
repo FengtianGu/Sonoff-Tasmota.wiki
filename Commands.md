@@ -161,7 +161,7 @@ Command			|	Parameters
 <a id="WifiConfig">	</a>	WifiConfig	|	`0` - disable Wi-Fi config but restart (used with alternate AP)<BR>`1` = start smart config for 1 minute and set as current config tool<BR>`2` = start Wi-Fi manager (web server at 192.168.4.1) and set as current config tool<BR>`3` = start WPS config for 1 minute and set as current config tool<BR>`4` = disable Wi-Fi config but retry other AP without restart<BR>`5` = disable Wi-Fi config but retry same AP without restart and flash writes
 See also			|	[`SetOption55`](#Setoption55) - mDNS service control<BR>[`SetOption56`](#Setoption56) - Wi-Fi network scan to select strongest signal on restart<BR>[`SetOption57`](#Setoption57) - Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected
 
-### MQTT commands				
+### MQTT Configuration				
 				
 Command			|	Parameters
 :---			|	:---
@@ -265,7 +265,7 @@ Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output
 <a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2</sub> sensor
 
-### Power monitoring specific				
+### Power Monitoring				
 				
 Command			|	Parameters
 :---			|	:---
