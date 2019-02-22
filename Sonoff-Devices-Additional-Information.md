@@ -3,7 +3,7 @@
 - [**Geekcreit / 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
 - [**B1 / B1 R2**](Sonoff-B1-and-B1-R2)
 - [**Basic**](Sonoff-Basic)
-    - [**BME280**](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
+    - [**BME280 Sensor**](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
 - [**Dual / Dual R2**](Sonoff-Dual-and-Dual-R2)
 - [**iFan02**](Sonoff-iFan02)
 - [**Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)
