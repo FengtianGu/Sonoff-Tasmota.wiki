@@ -244,7 +244,7 @@ Repeat			|	`0` = allow timer only once<BR>`1` = repear timer execution
 Output			|	`1..16` = select an output to be used if no rule is enabled
 Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output<BR>`3` = BLINK output using [BlinkCount](#BlinkCount) parameters or execute a rule when enabled 
 
-### Sensor				
+### [Sensor](Sensor-Configuration)				
 				
 |Command			|	Parameters
 |:---			|	:---
