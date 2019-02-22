@@ -6,7 +6,7 @@
 *	[**Rules**](#rules)			
 *	[**Timers**](#timers)			
 *	[**Sensors**](#sensor)			
-*	[**Power Monitoring**](#power-monitoring-specific)			
+*	[**Power Monitoring**](#power-monitoring)			
 *	[**Lights (PWM and addressable RGB LED lights)**](#light)			
 *	[**RF 433MHz Bridge**](#sonoff-rf-bridge)			
 *	[**IR Remote Control**](#irremote)			
@@ -161,7 +161,7 @@ Command			|	Parameters
 <a id="WifiConfig">	</a>	WifiConfig	|	`0` - disable Wi-Fi config but restart (used with alternate AP)<BR>`1` = start smart config for 1 minute and set as current config tool<BR>`2` = start Wi-Fi manager (web server at 192.168.4.1) and set as current config tool<BR>`3` = start WPS config for 1 minute and set as current config tool<BR>`4` = disable Wi-Fi config but retry other AP without restart<BR>`5` = disable Wi-Fi config but retry same AP without restart and flash writes
 See also			|	[`SetOption55`](#Setoption55) - mDNS service control<BR>[`SetOption56`](#Setoption56) - Wi-Fi network scan to select strongest signal on restart<BR>[`SetOption57`](#Setoption57) - Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected
 
-### MQTT
+### [MQTT](MQTT)
 				
 Command			|	Parameters
 :---			|	:---
@@ -194,7 +194,7 @@ Command			|	Parameters
 <a id="Topic">	</a>	Topic	|	`1` = reset MQTT topic to firmware default (`MQTT_TOPIC`) and restart<BR>`<value>` = set MQTT topic (32 chars max) **and** `ButtonTopic` and restart
 See also			|	[`SetOption2`](#setoption2) - Add units to status messages<BR>[`SetOption4`](#setoption4) - Return MQTT response as RESULT or %COMMAND% topic<BR>[`SetOption10`](#setoption10) - Main topic change behaviour
 
-### Rules				
+### [Rules](Rules)				
 				
 |Command			|	Parameters
 |:---			|	:---
@@ -453,7 +453,7 @@ The MP3 Player driver is based on the one from DF Robot. They named it [DFPlayer
 <a id="DomoticzSensorIdx">	</a>	DomoticzSensorIdx\<x\>	|	Show Domoticz Sensor idx \<x\> (x = `1..5`)<BR>`0` = disable use of Sensor idx \<x\> *(default)*<BR>`<value>` = Show Sensor idx \<x\> 
 <a id="DomoticzSwitchIdx">	</a>	DomoticzSwitchIdx\<x\>	|	Show Domoticz Switch idx \<x\> (x = `1..4`)<BR>`0` = disable use of Switch idx \<x\> *(default)*<BR>`<value>` = Show Switch idx \<x\> (to use enable [SwitchTopic](#switchtopic))
 <a id="DomoticzUpdateTimer">	</a>	DomoticzUpdateTimer	|	Show current update timer value in seconds<BR>`0` = disable sending interrim Domoticz status *(default)*<BR>`1..3600` = send status to Domoticz in defined intervals	
-### KNX
+### [KNX](KNX-Features)
 
 Command			|	Parameters		
 :---			|	:---		
