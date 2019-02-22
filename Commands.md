@@ -266,6 +266,7 @@ Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output
 See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2</sub> sensor
 
 ### Power Monitoring				
+[Tutorial on calibrating](power-monitoring-calibration) your power monitoring sensor.
 				
 Command			|	Parameters
 :---			|	:---
