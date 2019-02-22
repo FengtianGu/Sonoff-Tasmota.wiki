@@ -50,8 +50,6 @@ Work on Fritz Box Fon und WLAN 7112
 
 That's it
 
-
-
 ## Wi-Fi Issues, Arduino Core Versions and Expressif SDK
 
 * For anyone having Wi-Fi problems, please try:
