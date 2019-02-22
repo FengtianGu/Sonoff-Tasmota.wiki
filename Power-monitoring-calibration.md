@@ -3,7 +3,9 @@ You might need to calibrate your power monitoring device as correct measurements
 ## What you need
 - your power monitoring capable device flashed with Tasmota and configured to a correct module/template that supports power monitoring
 - calibrated multimeter (AC capable)
-- A resistive load device such as an incandescent light bulb (we use a 60 W one in the example) - Other load types are not desired because they do not draw a constant amount of power which will result in incorrect calibration results [e.g. Don't use switch mode driven devices such as LED lamps, computer equipment or inductive/capacitive devices such as motors]
+- A resistive load device (we use a 60 W incandescent light bulb in the example) 
+   - resistive load device is any device which draws a constant amount of power such as and incadescent or halogen light bulb(best choice since their power draw is declared on them), electric kettle or electric heater can also be used but it is recommended to use a power meter in conjunction since the load could vary
+   - **Do not** use switch mode driven devices such as LED lamps, computer equipment or inductive/capacitive devices such as motors
 - *(optional)* calibrated power meter (aka Kill A Watt)
 
 ### Step 1
@@ -20,7 +22,7 @@ Verify the **Voltage** reading with the multimeter and if needed change the volt
 ### Step 5
 Verify the **Current** reading by calculating current value (amperage) using formula **P<sub>(W)</sub>/I<sub>(V)</sub>=I<sub>(A)</sub>** and if needed change the current offset in *mA* (mA=A\*1000) with command:<BR>&nbsp;&nbsp;&nbsp;&nbsp;`CurrentSet 254.777`<BR>&nbsp;&nbsp;&nbsp;&nbsp;*(instead of 254.777 enter your calculation value of ***A multiplied by 1000***)*
 ### Step 6
-Confirm the validity of your calibration process your indicated **Power Factor** on the WebUI  of the device should be 1.00 or as close as possible to 1.00 - If it is not want to redo the calibration process to make sure everything required was completed correctly. In theory resistive loads will always provide a **Power Factor** of 1.00
+Confirm the validity of your calibration process checking **Power Factor** from the WebUI which should be `1.00` or as close as possible to `1.00` (In theory resistive loads will always provide a **Power Factor** of 1.00). If that is not the case, we recommend to repeat the calibration process and make sure everything was done correctly. 
 
 Current calculation:   
 ```
