@@ -61,7 +61,7 @@
     - [**Flashing**](Wemos-D1-Mini#flashing-wemos-with-tasmota)
     - [**Configure**](Wemos-D1-Mini#generic-module)
     - [**Usable Pins**](Expanding-Sonoffs#usable-pins)
-    - [**Sensors**](Wemos-D1-Sensors)
+    - [**Sensors**](Wemos-D1-Mini#wemos-and-devices)
 - [**Other Devices**](Other-Devices)
 - [**User templates**](User-created-templates)
 
