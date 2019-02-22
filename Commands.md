@@ -49,22 +49,21 @@ If you flashed the device via serial method you can connect to it with a termina
 *The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.*
 
 ## Using Backlog
-`Backlog` command allows executing up to 30 consecutive commands with a single command line. It is a useful feature to avoid numerous resets when setting up a new device. 
+`Backlog` command allows executing up to 30 consecutive commands with a single command line. It is a useful feature to avoid numerous resets when setting up a new device. You can use it to:
 
-
-* setting up both Wi-Fi AP's
+Set up both Wi-Fi AP's
 ```
 Backlog ssid1 myssid; password1 mypassword; ssid2 myssid2; password2 mypassword2
 ```
-* configuring your MQTT broker, topic and activating a few options
+Configure MQTT broker address, MQTT credentials, device topic and activate a few custom options
 ```
 Backlog mqtthost <yourhost>; mqttuser <user>; mqttpassword <password>; topic <customtopic>; setoption53 1; powerretain on
 ```
-* specific relay control, using backlog like a script
+For specific relay control, using backlog like a script
 ```
 Backlog status 1; power 2 on; delay 20; power 2 off; status 4
 ```
-* using [web](#web) requests *(You have to encode "space" as '%20' and ";" as '%3B')*
+When using [web](#web) requests *(You have to encode "space" as '%20' and ";" as '%3B')*
 ```
 http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
@@ -73,17 +72,23 @@ http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower
 
 **Commands listed are available from version 6.3.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands might not work.
 
-- Every command used without a parameter (payload) returns current setting.
+Every command used without a parameter (payload) returns current setting.
    * `Power` will return the status of Relay1
-- Instead of `0` you can use `off` and instead of `1` you can use `on`.
-   * `Power ON` turns Relay1 on
-   * `Power1 1` also turns Relay1 on<BR>
-- Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
-   * `Power1` and `Power` both control Relay1<BR>
-- In commands with `x..y` value parameters use a number from `x` to `y` range.
-- When a command mentions resetting to *"firmware default"* it means the setting will revert to the one in the flashed binary file. If you used `user_config_override.h` at compile time it will revert to those.
 
-**Note:** Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event, and other changed device related values. Simply put, other messages (for example a `tele/%topic%/STATUS` message that is sent every 300 seconds by default) may precede messages published as a result of your commands. 
+Instead of `0` you can use `off` and instead of `1` you can use `on`.
+   * `Power ON` turns Relay1 on
+   * `Power1 1` also turns Relay1 on
+
+Replace `<x>` in a command with the appropriate index number. Leave it empty to use the first available.
+   * `Power1` and `Power` both control Relay1
+
+In commands with `x..y` value parameters use a number from `x` to `y` range.
+
+When a command mentions resetting to *"firmware default"* it means the setting will revert to the one in the flashed binary file. If you used `user_config_override.h` at compile time it will revert to those.
+
+**Note:** Beside results initiated by a command (synchronous) you can get asynchronous results initiated by rule trigger, telemetry event, commands from other source or changed device values. 
+Simply put, other messages may precede messages published as a result of your commands.
+* a `tele/%topic%/STATUS` message (sent every 300 seconds by default) may appear exactly after you issue `Power off` command and before you receive `stat/%topic%/RESULT = {"POWER":"OFF"}` message.
 
 ### Control				
 				
