@@ -259,13 +259,13 @@ Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output
 <a id="HumRes">	</a>	HumRes	|	Humidity sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="PressRes">	</a>	PressRes	|	Pressure sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="Sensor13">	</a>	Sensor13	|	[INA219](http://www.ti.com/product/INA219) low voltage current sensor calibration mode<BR>`0` = set INA219 calibration to max 32V and 2A<BR>`1` = set INA219 calibration to max 32V and 1A<BR>`2` = set INA219 calibration to max 16V and 0.4A
-<a id="Sensor15">	</a>	Sensor15	|	[Automatic Baseline Correction](https://github.com/arendst/Sonoff-Tasmota/blob/c97ea4d9176eb7e87abff5f963a0f1c60f0a5e52/sonoff/xsns_15_mhz19.ino#L47) for [MH-Z19B](MH-Z19B) CO<sup>2</sup> sensor<BR>`0` = disabled<BR>`1` = enabled *(default)*<BR>`2` = disable and start manual calibration from 400 ppm of CO<sup>2</sup><BR>`9` = reset sensor to factory defaults<BR>`1000` = sets measurement range to 1000ppm CO<sup>2</sup><BR>`2000` = sets measurement range to 2000ppm CO<sup>2</sup><BR>`3000` = sets measurement range to 3000ppm CO<sup>2</sup><BR>`5000` = sets measurement range to 5000ppm CO<sup>2</sup>
+<a id="Sensor15">	</a>	Sensor15	|	[Automatic Baseline Correction](https://github.com/arendst/Sonoff-Tasmota/blob/c97ea4d9176eb7e87abff5f963a0f1c60f0a5e52/sonoff/xsns_15_mhz19.ino#L47) for [MH-Z19B](MH-Z19B) CO<sub>2</sup> sensor<BR>`0` = disabled<BR>`1` = enabled *(default)*<BR>`2` = disable and start manual calibration from 400 ppm of CO<sub>2</sup><BR>`9` = reset sensor to factory defaults<BR>`1000` = sets measurement range to 1000ppm CO<sub>2</sup><BR>`2000` = sets measurement range to 2000ppm CO<sub>2</sup><BR>`3000` = sets measurement range to 3000ppm CO<sub>2</sup><BR>`5000` = sets measurement range to 5000ppm CO<sub>2</sup>
 <a id="Sensor27">	</a>	Sensor27	|	[APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity sensor / disable gestures *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity sensor<BR> `2` = enable gestures with half gain / disable light and proximity sensor<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times
 <a id="Sensor34">	</a>	Sensor34	|	[HX711 load cell](https://github.com/bogde/HX711) sensor calibration<BR>`1` = reset display to 0<BR>`2` = start calibration<BR>`2 <value>` = set reference weight in grams and start calibration<BR>`3` = show reference weight in grams<BR>`3 <value>` = set reference weight in grams<BR>`4` = show calibrated scale value<BR>`4 <value>` = set calibrated scale value<BR>`5` = show max weigth in gram<BR>`5 <value>` = set max weight in grams<BR>`6` = show item weigth in decigram<BR>`6 <value>` = set item weight in decigrams<BR>
 <a id="TempRes">	</a>	TempRes	|	Temperature sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="VoltRes">	</a>	VoltRes	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
-See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO2 sensor
+See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2 sensor
 
 ### Power monitoring specific				
 				
@@ -379,7 +379,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption15">	SetOption15	</a>	|	Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
 <a id="SetOption16">	SetOption16	</a>	|	Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
 <a id="SetOption17">	SetOption17	</a>	|	Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
-<a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with [CO<sup>2</sup> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
+<a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with [CO<sub>2</sup> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
 <a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery<BR> `0` = disabled *(default)*<BR> `1` = enabled
 <a id="SetOption20">	SetOption20	</a>	|	Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled
 <a id="SetOption21">	SetOption21	</a>	|	Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled
