@@ -150,7 +150,7 @@ Tele-[SensorName]#[ValueName]
 
 Available triggers:
 
-Trigger           | Description                                                               | Min. Version
+Trigger           | Description                                                               | Version Introduced
 ------------------|---------------------------------------------------------------------------|-------------
 System#Boot       | once after MQTT is initialized. Due to command execution it cannot be made available earlier
 Mqtt#Connected    | when MQTT is connected
