@@ -42,31 +42,3 @@ In the Configuration -> Configure Module page, select **Module Type: "18 Generic
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/tasmota_module_config.jpg">
 
-# Wemos and Devices
-Below a list of devices supported by Tasmota and Wemos
-- [SHT30 Shield High Precision Humidity ](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature)
-- [DHT22 (DHT21, AM2301, AM2302, AM2321) Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
-- [DHT11 Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
-- [HC-SR501 PIR Motion Sensor](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor)
-- [AM312 PIR Motion Sensor](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor)
-- [RCWL 0516 Microwave Radar Sensor](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
-- [TSL2561 Luminosity Sensor](Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
-- [BH1750 Luminosity Sensor](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor)
-- [WS2812B RGB Shield](Wemos-D1-Mini-and-WS2812B-RGB-Shield)
-- [WS2812B/WS2813B Ledstrip](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip)
-- [VEML6070 UV Sensor](Wemos-D1-Mini-and-VEML6070-UV-Sensor)
-- [BME280 Temperature, Humidity and Pressure Sensor](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor)
-- [BME680 Temperature, Humidity, Pressure and Gas Sensor](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor)
-- [HC-SR04 Ultrasonic Sensor](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
-- [Nova Fitness SDS011 Laser Dust Sensor](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor)
-- [MH-Z19B CO2 Sensor](Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
-- [MPR121 I2C Proximity Capacitive Touch Sensor Controller](MPR121)
-- [LM75AD I2C Temperature Sensor](LM75AD)
-- [Broadcom Avago APDS-9960 Ambient Light and RGB Color Sensing, Proximity Sensing and Gesture Detection Sensor](APDS-9960)
-- [Microchip MCP23008 / MCP23017 I2C GP INPUT](MCP23008-MCP23017)
-- [RDM6300](Wemos-D1-Mini-and-RDM6300)
-- [PCA9685: 16-channel, 12-bit PWM I²C-bus LED controller](PCA9685)
-- [DS3231 External RTC](DS3231---External-RTC)
-- [AZ Instrument 7798 CO<sub>2</sub> Meter Datalogger](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
-- [MGC3130](MGC3130)
-- [PN532](PN532)
