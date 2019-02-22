@@ -265,6 +265,36 @@ Action			|	`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output
 <a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO2 sensor
 
+### Power monitoring specific				
+				
+Command			|	Parameters
+:---			|	:---
+<a id="AmpRes">	</a>	AmpRes	|	Current sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="CurrentHigh">	</a>	CurrentHigh	|	`0` = disable current high threshold *(default)*<BR>`<value>` = set current high threshold value in miliamps
+<a id="CurrentLow">	</a>	CurrentLow	|	`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in miliamps
+<a id="CurrentSet">	</a>	CurrentSet	|	`<value>` = auto-calibrate current to target value in mA
+<a id="EnergyRes">	</a>	EnergyRes	|	Energy sensor resolution<BR>`0..5` = maximum number of decimal points
+<a id="EnergyReset">	</a>	EnergyReset	|	Show Energy Total, Yesterday and Today
+<a id="EnergyReset1">	</a>	EnergyReset1	|	`0..42500` = ((p)re)set Energy Today in Wh
+<a id="EnergyReset2">	</a>	EnergyReset2	|	`0..42500` = ((p)re)set Energy Yesterday in Wh
+<a id="EnergyReset3">	</a>	EnergyReset3	|	`0..42500000` = ((p)re)set Energy Total in Wh
+<a id="FreqRes">	</a>	FreqRes	|	Frequency sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="FrequencySet">	</a>	FrequencySet	|	`<value>` = auto-calibrate frequency to a target value in Hz
+<a id="MaxPower">	</a>	MaxPower	|	`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W
+<a id="MaxPowerHold">	</a>	MaxPowerHold	|	`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off
+<a id="MaxPowerWindow">	</a>	MaxPowerWindow	|	`1` = set default time to 30 seconds to stay power off before re-applying power up to 5 times<BR>`<value>` = set time in seconds to stay power off before re-applying power up to 5 times
+<a id="PowerDelta">	</a>	PowerDelta	|	`0` = disable reporting on power change<BR>`1` = enable reporting on 80% power change<BR>`<value>` = set reporting on percentage power change to send an MQTT telemetry message
+<a id="PowerHigh">	</a>	PowerHigh	|	`0` = disable power high threshold *(default)*<BR>`<value>` = set power high threshold value in W to send an MQTT telemetry message
+<a id="PowerLow">	</a>	PowerLow	|	`0` = disable power low threshold *(default)*<BR>`<value>` = set power low threshold value in W to send an MQTT telemetry message
+<a id="PowerSet">	</a>	PowerSet	|	`<value>` = auto-calibrate power to a target value in W
+<a id="Status">	</a>	Status	|	`8` = show power usage<BR>`9` = show power thresholds
+<a id="VoltageHigh">	</a>	VoltageHigh	|	`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V 
+<a id="VoltageLow">	</a>	VoltageLow	|	`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V 
+<a id="VoltageSet">	</a>	VoltageSet	|	`<value>` = auto-calibrate voltage to a target value in V
+<a id="VoltRes">	</a>	VoltRes	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
+<a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
+See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
+
 ### Light				
 				
 |Command			|	Parameters
