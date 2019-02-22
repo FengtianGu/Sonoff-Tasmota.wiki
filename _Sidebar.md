@@ -15,21 +15,21 @@
 - [**Troubleshooting**](Troubleshooting)
 
 **Usage**
-- [**Supported Commands**](Commands)
+- [**Commands**](Commands)
    - [**Display Commands**](Display-Commands)
+- [**Rules**](Rules)
+   - [**Example Rules**](Rules#examples)
+- [**Templates**](Templates)
+   - [**User created templates**](User-created-templates)        
+- [**MQTT Features**](MQTT)
+- [**KNX Features**](KNX-Features)
 - [**Buttons and Switches**](Buttons-and-Switches)
   - [**Button Functionality**](Button-usage)
   - [**Button Multipress**](Control-other-devices)
   - [**Remote Button**](Control-a-Sonoff-using-a-remote-button)
-- [**KNX Features**](KNX-Features)
-- [**MQTT Features**](MQTT)
 - [**PowerOnState Configuration**](PowerOnState-Configuration)
 - [**Sensor Configuration**](Sensor-Configuration)
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
-- [**Using Rules**](Rules)
-   - [**Example Rules**](Rules#examples)
-- [**Using Templates**](Templates)
-   - [**User created templates**](User-created-templates)        
 - [**Misc. Tips**](Tips)
 
 **Devices - Additional Info**
