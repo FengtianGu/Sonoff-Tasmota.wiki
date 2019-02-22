@@ -194,7 +194,7 @@ Command			|	Parameters
 <a id="SwitchTopic">	</a>	SwitchTopic	|	`0` = disable use of MQTT switch topic<BR>`1` = set MQTT switch topic to `<topic>`<BR>`2` = set MQTT switch topic to firmware default `MQTT_SWITCH_TOPIC`<BR>`<value>` = set MQTT switch topic (32 chars max)
 <a id="TelePeriod">	</a>	TelePeriod	|	`0` = disable telemetry messages<BR>`1` = reset telemetry period to firmware default (`TELE_PERIOD`)<BR>`10..3600` = set telemetry period in seconds *(default = `300`)*
 <a id="Topic">	</a>	Topic	|	`1` = reset MQTT topic to firmware default (`MQTT_TOPIC`) and restart<BR>`<value>` = set MQTT topic (32 chars max) **and** `ButtonTopic` and restart
-See also			|	[`SetOption2`](#setoption2) . Add units to status messages<BR>[`SetOption4`](#setoption4) - Return MQTT response as RESULT or %COMMAND% topic<BR>[`SetOption10`](#setoption10) - Main topic change behaviour
+See also			|	[`SetOption2`](#setoption2) - Add units to status messages<BR>[`SetOption4`](#setoption4) - Return MQTT response as RESULT or %COMMAND% topic<BR>[`SetOption10`](#setoption10) - Main topic change behaviour
 
 ### Rules				
 				
