@@ -67,4 +67,6 @@ Below a list of devices supported by Tasmota and Wemos
 - [RDM6300](Wemos-D1-Mini-and-RDM6300)
 - [PCA9685: 16-channel, 12-bit PWM I²C-bus LED controller](PCA9685)
 - [DS3231 External RTC](DS3231---External-RTC)
-- [AZ Instrument 7798 CO2 Meter Datalogger](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
+- [AZ Instrument 7798 CO<sub>2</sub> Meter Datalogger](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
+- [MGC3130](MGC3130)
+- [PN532](PN532)
