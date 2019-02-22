@@ -25,6 +25,7 @@
 - [**MQTT Features**](MQTT)
 - [**PowerOnState Configuration**](PowerOnState-Configuration)
 - [**Sensor Configuration**](Sensor-Configuration)
+  - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
 - [**Using Rules**](Rules)
    - [**Example Rules**](Rules#examples)
 - [**Using Templates**](Templates)
