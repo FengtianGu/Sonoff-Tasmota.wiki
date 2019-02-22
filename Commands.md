@@ -8,7 +8,7 @@
 *	[**Sensors**](#sensor)			
 *	[**Power Monitoring**](#power-monitoring-specific)			
 *	[**Lights (PWM and addressable RGB LED lights)**](#light)			
-*	[**RF 433Mhz Bridge**](#sonoff-rf-bridge)			
+*	[**RF 433MHz Bridge**](#sonoff-rf-bridge)			
 *	[**IR Remote Control**](#irremote)			
 *	[**SetOption List**](#setoption-overview)			
 *	[**Serial Bridge**](#serial-bridge)			
