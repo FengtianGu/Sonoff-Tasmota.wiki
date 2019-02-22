@@ -26,6 +26,8 @@ Commands over MQTT are issued by using `cmnd/%topic%/<command> <parameter>`. If 
 
 See [MQTT](MQTT) wiki to find out more.
 
+[Device MQTT Setup Commands](Commands#mqtt-commands)
+
 ## Web 
 
 Commands can be executed via HTTP requests, for example:
