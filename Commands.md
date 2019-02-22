@@ -26,7 +26,7 @@ Commands over MQTT are issued by using `cmnd/%topic%/<command> <parameter>`. If 
 
 See [MQTT](MQTT) wiki to find out more.
 
-## Sending commands with web requests
+### Sending commands with web requests
 
 Commands can be executed via web (HTTP) requests, for example:
 
@@ -43,7 +43,7 @@ http://sonoff/cm?&user=put_username_here&password=put_password_here&cmnd=Power%2
 #### Sending commands with Console in web UI
 **Console** menu in Web UI is a convenient place to send commands and it behaves similar to a terminal connection via serial bridge. 
 
-## Sending commands over serial bridge
+### Sending commands over serial bridge
 If you flashed the device via serial method you can connect to it with a terminal application (e.g. [Termite](https://www.compuphase.com/software_termite.htm), Arduino IDE Serial Monitor) to issue commands and follow responses. This is a practical way to do a `Backlog` setup of your new device.
 
 *The serial interface is set to 115200 bps except for Sonoff Dual and the Sonoff RF Bridge where it is set to 19200 bps.*
