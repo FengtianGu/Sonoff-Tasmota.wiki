@@ -21,9 +21,9 @@
 - [**Arilux LC02**](Arilux-LC02)
 - [**Armtronix Dimmers**](Armtronix-Dimmers)
 - **Blitzwolf**
-  - [**Blitzwolf SHP2**](BlitzWolf-SHP2)
-  - [**Blitzwolf SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
-  - [**Blitzwolf SHP6**](BlitzWolf-SHP6)
+  - [**SHP2**](BlitzWolf-SHP2)
+  - [**SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
+  - [**SHP6**](BlitzWolf-SHP6)
 - [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)
 - [**Gosund SP1**](Gosund-SP1)
 - [**H801**](H801)
