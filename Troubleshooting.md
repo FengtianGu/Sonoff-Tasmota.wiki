@@ -40,8 +40,15 @@ With some Wi-Fi routers (i.e. Linksys with DD-WRT), you may have conflicts with 
 
 DD-WRT also has WMM enabled by default.  Disabling WMM can resolve connectivity issues.
 
+**LAMP DEVICES (Log in Failure on WLAN after Flash Procedure)**
 
+The SSID must be correct in Device Seetings and Router Settings
 
+Configure an old Router WITHOUT Encrytion or Authentication and activate DHCP.
+
+Work on Fritz Box Fon und WLAN 7112
+
+That's it
 
 
 
