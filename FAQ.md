@@ -1,8 +1,18 @@
 ## Device not in the Module Type list on the Device Configuration page of Tasmota WebUI
 
 If you flashed a device which is not listed in the module type list, use [Templates](Templates) to configure GPIOs.
-   
 
+## I entered the wrong Wi-Fi password and I have no button to reset config
+If you flashed a light bulb with Tuya OTA flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi config](#Button-usage).
+To solve this you can try creating a new wifi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your tasmota flashed device connect to it. Then simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for ssid2 which you can create as a hotspot on your phone and save.
+## Tasmota is sending a lengthy status update (STATUS0 - STATUS11) every 5 seconds. What's going on?
+Turn off TasmoAdmin! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
+
+## My device randomly switches on and off. Do I have ghosts in my house?
+Most of the issues with random, or "ghost", switching are related to MQTT retain settings. In short, your MQTT broker is retaining a message with the POWER status of the device which gets applied on reboots. [Solution](PowerOnState-Configuration#side-effects-with-using-mqtt-messages) 
+
+[This video by TheHookUp](https://www.youtube.com/watch?v=31IyfM1gygo&t=15s) explains what it is and how to prevent it in only 10 minutes. 
+ 
 ## What is the CFG_HOLDER or Why is my changed config not loaded?
 The CFG_HOLDER is explained [here](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting#cfg_holder-explained)
 
@@ -12,14 +22,6 @@ Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issu
 ## How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
 LedState default value is 1 (on) - Show power state on led.  The LED can be disabled completely with LedState 0 (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota wiki  
 link.  https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#main
-
-## Tasmota is sending a lengthy status update (STATUS0 - STATUS11) every 5 seconds. What's going on?
-Turn off TasmoAdmin! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
-
-## My device randomly switches on and off. Do I have ghosts in my house?
-Most of the issues with random, or "ghost", switching are related to MQTT retain settings. In short, your MQTT broker is retaining a message with the POWER status of the device which gets applied on reboots. [Solution](PowerOnState-Configuration#side-effects-with-using-mqtt-messages) 
-
-[This video by TheHookUp](https://www.youtube.com/watch?v=31IyfM1gygo&t=15s) explains what it is and how to prevent it in only 10 minutes. 
 
 ## I need help
 Check the [Troubleshooting](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting) Section.
