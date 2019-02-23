@@ -41,7 +41,7 @@ For some sensors to show up a power cycle of Sonoff is needed to reset the devic
 
 
 ## I<sup>2</sup>C sensor
-The following I<sup>2</sup>C sensors are supported using ``I<sup>2</sup>C SCL (5)`` and ``I<sup>2</sup>C SDA (6)`` in group 3:
+The following I<sup>2</sup>C sensors are supported using `I<sup>2</sup>C SCL (5)` and `I<sup>2</sup>C SDA (6)` in group 3:
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sensors1.jpg" width="230" align="right" />
 
