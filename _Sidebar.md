@@ -22,7 +22,6 @@
 - [**KNX Features**](KNX-Features)
 - [**Buttons and Switches**](Buttons-and-Switches)
   - [**Button Functionality**](Button-usage)
-- [**Displays**](Displays)
 
 **Device Configuration**
 - [**Supported Devices**](Supported-devices)
@@ -31,6 +30,7 @@
 - [**Adding Sensors**](Supported-Sensors)
   - [**Sensor Configuration**](Sensor-Configuration)
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
+- [**Displays**](Displays)
 
 **Integrations**
 - [**Home Automation Software**](Home-Automation-Integrations)
