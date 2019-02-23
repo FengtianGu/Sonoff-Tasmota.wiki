@@ -45,7 +45,6 @@
 - [**Energy Saving**](Energy-Saving)
 - [**Expand Sonoff Basic to 4MB**](How-to-Expand-Sonoff-Basic-to-4MB-Flash)
 - [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)
-- [**Time Proportioned Output**](Time-Proportioned-Output-support)
 - [**PID Control**](PID-Control-with-Sonoff-Devices)
 - [**Theo's Tips**](Theo's-Tasmota-Tips)
 - [**Various Tips**](Tips)
@@ -55,4 +54,5 @@
 
 **For Developers**
 - [**JSON Status Responses**](JSON-Status-Responses)
-- [**Sensor-API**](Sensor-API)
+- [**Sensor API**](Sensor-API)
+- [**Time Proportioned Output**](Time-Proportioned-Output-support)
