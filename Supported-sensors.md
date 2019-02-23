@@ -1,4 +1,4 @@
-## Supported sensors with tutorials
+## Supported sensors (written for D1 mini but majority of information is generally applicable)
 - [SHT30 Shield High Precision Humidity ](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature)
 - [DHT22 (DHT21, AM2301, AM2302, AM2321) Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
 - [DHT11 Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
@@ -25,3 +25,15 @@
 - [AZ Instrument 7798 CO<sub>2</sub> Meter Datalogger](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
 - [MGC3130](MGC3130)
 - [PN532](PN532)
+
+## Expanding your devices
+- [**PZEM004T Energy Monitors**](PZEM004T-Energy-Monitoring-Custom-Devices)
+- [**DIY IR remote control**](https://github.com/altelch/SonoffIR "IR extension")
+- [**S20 sensor**](https://github.com/arendst/Sonoff-Tasmota/issues/670)
+- [**Wiring additional things to a module**](Expanding-Sonoffs)
+- [**Remote Button Control**](Control-a-Sonoff-using-a-remote-button)
+- [**Sonoff Basic DHT11 Wiring**](DHT11-Wiring---Sonoff-Basic)
+- [**Expand Sonoff 4CH with jack plug**](Expanding-4CH)
+- [**Defining new module types**](Adding-new-Module-types)
+- [**GPIO Locations**](GPIO-Locations)
+- [**Usable Pins**](Expanding-Sonoffs#usable-pins)
