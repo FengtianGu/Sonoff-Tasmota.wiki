@@ -1,7 +1,7 @@
 ## Devices officially supported in firmware:
 <img src="https://user-images.githubusercontent.com/5904370/53279262-400ad680-370f-11e9-8449-742fbfac5908.png" align="right" />
 
-- **Sonoff**
+- **iTead Sonoff**
   - [**4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
   - [**4CH DIY**](Sonoff-4CH-DIY)
   - [**2CH / Geekcreit 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
