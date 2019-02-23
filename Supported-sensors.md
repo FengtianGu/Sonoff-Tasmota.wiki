@@ -14,17 +14,17 @@
   - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
 - [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor<img src="https://user-images.githubusercontent.com/5904370/53279561-cfb18480-3711-11e9-9889-76ab1d6eafcb.png" width="250" align="right" />
 
-- [**DS3231**](DS3231---External-RTC) I²C Real-Time-Clock I<sup>2</sup>
+- [**DS3231**](DS3231---External-RTC) I<sup>2</sup>C Real-Time-Clock
 - [**HC-SR04**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
 - [**HC-SR501**](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor) PIR Motion Sensor
 - [**IR Remote Control**](https://github.com/altelch/SonoffIR) DIY 
-- [**LM75AD**](LM75AD)  I²C Temperature Sensor
+- [**LM75AD**](LM75AD)  I<sup>2</sup>C Temperature Sensor
 - [**MGC3130**](MGC3130) 3D Tracking and Gesture Controller
 - [**MH-Z19B**](Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial) CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="250" align="right" />
-- [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I²C I/O Expander
-- [**MPR121**](MPR121) I²C Proximity Capacitive Touch Sensor Controller
+- [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I<sup>2</sup>C I/O Expander
+- [**MPR121**](MPR121) I<sup>2</sup>C Proximity Capacitive Touch Sensor Controller
 - [**Nova Fitness SDS011**](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor) Laser Dust Sensor
-- [**PCA9685**](PCA9685) 16-channel, 12-bit PWM I²C-bus LED controller
+- [**PCA9685**](PCA9685) 16-channel, 12-bit PWM I<sup>2</sup>C-bus LED controller
 - [**PN532**](PN532) NFC/RFID controller
 - [**PZEM004T**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor<img src="https://user-images.githubusercontent.com/5904370/53279642-7433c680-3712-11e9-9aa2-7fd1adce3def.png" width="250" align="right" />
 - [**RCWL 0516**](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)  Microwave Radar Presence detection
