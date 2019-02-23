@@ -21,10 +21,9 @@
 - [**Sonoff Touch**](Sonoff-Touch)
 - [**Arilux LC02**](Arilux-LC02)
 - [**Armtronix Dimmers**](Armtronix-Dimmers)
-- **Blitzwolf**
-  - [**SHP2**](BlitzWolf-SHP2)
-  - [**SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
-  - [**SHP6**](BlitzWolf-SHP6)
+- [**Blitzwolf BW-SHP2**](BlitzWolf-SHP2)
+- [**Blitzwolf BW-SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
+- [**Blitzwolf BW-SHP6**](BlitzWolf-SHP6)
 - [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)
 - [**Gosund SP1**](Gosund-SP1)<img src="https://user-images.githubusercontent.com/5904370/53279089-f968ac80-370d-11e9-8464-ce9d1c9c679c.jpg" width="250" align="right" />
 - [**H801 LED Controller**](H801)
@@ -36,8 +35,8 @@
 - [**PS-16-DZ Dimmer**](PS-16-DZ-Dimmer)
 - [**Tuya Dimmer**](Tuya-Dimmer)
 - [**OBI Socket**](OBI-Wifi-Socket)
-    - [**OBI Socket 2**](OBI-Socket-2)
-    - [**OBI Socket IP44 (Black)**](OBI-Wifi-Socket-IP44)
+- [**OBI Socket 2**](OBI-Socket-2)
+- [**OBI Socket IP44 (Black)**](OBI-Wifi-Socket-IP44)
 - [**Shelly 1 and 2**](Shelly-1-and-2)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 - [**SK03 Outdoor Smart Plug**](SK03-Outdoor-Smart-Plug)
 - [**Teckin SP10 Smart Socket**](Teckin-sp10)
