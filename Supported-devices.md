@@ -1,4 +1,6 @@
 ## Devices officially supported in firmware:
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffbasic.jpg" width="250" align="right" />
+
 - [**Sonoff 4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
 - [**Sonoff 4CH DIY**](Sonoff-4CH-DIY)
 - [**Sonoff / Geekcreit 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
@@ -7,7 +9,7 @@
     - [**BME280**](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
 - [**Sonoff Dual / Dual R2**](Sonoff-Dual-and-Dual-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
-- [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)
+- [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)<img src="https://user-images.githubusercontent.com/5904370/53076714-a5cd4780-34f0-11e9-91f6-7ca38cf9e8d2.png" align="right" /> 
 - [**Sonoff PSA**](Sonoff-PSA)
 - [**Sonoff RF and Slampher**](Sonoff-RF)
 - [**Sonoff RF Bridge 433**](Sonoff-RF-Bridge-433)
@@ -24,7 +26,7 @@
   - [**SHP2**](BlitzWolf-SHP2)
   - [**SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
   - [**SHP6**](BlitzWolf-SHP6)
-- [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)
+- [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
 - [**Gosund SP1**](Gosund-SP1)
 - [**H801**](H801)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
@@ -37,7 +39,7 @@
 - [**OBI Socket**](OBI-Wifi-Socket)
     - [**OBI Socket 2**](OBI-Socket-2)
     - [**OBI Socket IP44 (Black)**](OBI-Wifi-Socket-IP44)
-- [**Shelly 1 and 2**](Shelly-1-and-2)
+- [**Shelly 1 and 2**](Shelly-1-and-2)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 - [**SK03 Outdoor Smart Plug**](SK03-Outdoor-Smart-Plug)
 - [**Teckin SP10 Smart Socket**](Teckin-sp10)
 - [**YTF IR Bridge**](YTF-IR-Bridge)
