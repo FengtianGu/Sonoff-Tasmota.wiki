@@ -44,10 +44,10 @@
 - [**MQTT Overview**](MQTT-Overview)
 - [**MQTT Retained Messages**](PowerOnState-Configuration)
 - [**Energy Saving**](Energy-Saving)
-- [**Expand Sonoff Basic to 4MB Flash**](How-to-Expand-Sonoff-Basic-to-4MB-Flash)
+- [**Expand Sonoff Basic to 4MB**](How-to-Expand-Sonoff-Basic-to-4MB-Flash)
 - [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)
-- [**Time Proportioned Output support**](Time-Proportioned-Output-support)
-- [**PID Control with Sonoff Devices**](PID-Control-with-Sonoff-Devices)
+- [**Time Proportioned Output**](Time-Proportioned-Output-support)
+- [**PID Control**](PID-Control-with-Sonoff-Devices)
 - [**Theo's Tips**](Theo's-Tasmota-Tips)
 - [**Various Tips**](Tips)
 - **3D Printed Cases**
