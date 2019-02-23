@@ -30,7 +30,7 @@
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Luminea LED Controller**](Luminea-ZX-2844-675-(RGBW-LED-Controller))
 - [**MagicHome LED Controller**](MagicHome-LED-strip-controller)
-- **4 AC + 4 USB EU Plug Smart Power Strip** - [Amazon](https://www.amazon.de/Steckdosenleiste-AOFO-Mehrfachsteckdose-%C3%9Cberspannungsschutz-Sprachsteuerung/dp/B07GBSD11P/)
+- [**WT003-EU 4 AC + 4 USB Outlet Tuya Power Strip EU**](https://github.com/arendst/Sonoff-Tasmota/pull/4590)
 - [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
 - [**PS-16-DZ Dimmer**](PS-16-DZ-Dimmer)
 - [**Tuya Dimmer**](Tuya-Dimmer)
