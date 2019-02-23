@@ -439,7 +439,7 @@ The MP3 Player driver is based on the one from DF Robot. They named it [DFPlayer
 |Command			|	Parameters
 |:---			|	:---
 <a id="MP3DAC">	</a>	MP3DAC	|	`0` = DAC on *(default)*<BR>`1` = DAC off
-<a id="MP3Device">	</a>	MP3Device	|	Specify playback device<BR>`1` = USB<BR>`2` = SD Card *(default (also defaults on reset or power cycle)))*
+<a id="MP3Device">	</a>	MP3Device	|	Specify playback device<BR>`1` = USB<BR>`2` = SD Card *(default (also defaults on reset or power cycle))*
 <a id="MP3EQ">	</a>	MP3EQ	|	Set equalizer mode:<BR>`0` = normal<BR>`1` = pop<BR>`2` = rock<BR>`3` = jazz<BR>`4` = classic<BR>`5` = bass)
 <a id="MP3Pause">	</a>	MP3Pause	|	Pause
 <a id="MP3Play">	</a>	MP3Play	|	Play, works as a normal play on a real MP3 Player, starts at first mp3 file
