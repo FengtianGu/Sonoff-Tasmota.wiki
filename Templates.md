@@ -75,13 +75,14 @@ The device will reboot with a name reflecting your template name and `Module 0` 
 ![It is finished](https://i.postimg.cc/8kqMRCRQ/templat-step4.png)
 
 ## Template configuration with commands
-A user provided template can be stored in Sonoff-Tasmota using the ``Template`` command. It has the following options.
+A user provided template can be stored in Sonoff-Tasmota using the ``Template`` command. It has the following parameters.
 
-Command  | Payload  | Description
----------|----------|---------------------------------------
-Template |          | Show current user template
-Template | 0        | Copy active module template to user template
-Template | 1..69    | Copy hard-coded module template to user template
+|Parameter|  Description |
+|---------|----------|
+` `|Show current Template
+`0`|Create template from active module
+`1..69`|Create template from a supported module
+`{ ... }`|Aplly template written in a JSON string												
 
 ``Template {"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}`` stores a complete template based on the Generic module
 
