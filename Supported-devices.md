@@ -48,5 +48,7 @@
     - [**Configure**](Wemos-D1-Mini#generic-module)
     - [**Usable Pins**](Expanding-Sonoffs#usable-pins)
 
-- [**Unsupported Devices**](Other-Devices) - Devices known to work with existing modules
-- [**Device Templates**](User-created-templates) - Community submitted templated devices
+### [**Unsupported Devices**](Other-Devices) 
+Devices known to work with existing modules
+### [**Device Templates**](User-created-templates) 
+Community submitted templated devices
