@@ -1,8 +1,8 @@
-Using the [Sleep command](Commands#sleep) you can instruct Tasmota to sleep for the set milliseconds in its main cycle. While sleeping your device will consume less power.
+Using the [Sleep](Commands#sleep) command you can instruct Tasmota to sleep for the set milliseconds in its main cycle. While sleeping your device will consume less power.
 
 As of 6.3.0.15 [Dynamic Sleep](Dynamic%20Sleep) is enabled by default with a value of 50. To continue using Normal Sleep you may disable it by using the command:
 
-`SetOption60 1`
+`[SetOption60](Commands#setoption60) 1`
 
 [Click here to see the Wiki for Dynamic Sleep](Dynamic%20Sleep)
 
@@ -13,17 +13,17 @@ If your Sonoff needs to do something continuously, this will be affected. E.g. S
 > From the release notes:
 > Expect overall button/key/switch misses and wrong values on Sonoff Pow
 
-Also, if using KNX IP Protocol, sleep needs to be 0 in order to avoid losing any telegram.
+Also, if using [KNX IP Protocol](KNX-Features), `Sleep` needs to be 0 in order to avoid losing any telegram.
 
 **Notes:**
-- Starting with Tasmota 6.1.1.12 `Sleep` &ne; `0` has no anymore impact on realtime related commands like `Uptime`, `Delay`, `PulseTime`, `TelePeriod` and `Blinktime`.
+- Starting with Tasmota 6.1.1.12 `Sleep` &ne; `0` has no impact on real time related commands like `Uptime`, `Delay`, `[PulseTime](Commands#pulsetime)`, `[TelePeriod](Commands#teleperiod)` and `[Blinktime](Commands#blinktime)`.
 - As the WiFi Modem on an ESP8266 is the major consumer - using Sleep with WiFi AP mode enabled is more or less without effect.
 
 ## Sonoff power consumption and measurement
 
 The result of the most low price plug-in home energy meters are very imprecise for power consumption &lt; 10 W and become more and more imprecise for power consumption like Sonoff devices have (&lt; 1.5 W); furthermore the results of such meters are depending very strong of the load type (capacitive/inductive) and is absolutely imprecise for non-ohmic load types having switch-mode power supply like Sonoff devices.
 
-Additional to that, using Sleep - which periodically cycles the power of the Sonoff between 20% and 100% - the result of such meters are more or less useless.
+Additional to that, using `Sleep` - which periodically cycles the power of the Sonoff between 20% and 100% - the result of such meters are more or less useless.
 
 ## Example of power consumption
 
