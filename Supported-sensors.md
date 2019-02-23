@@ -2,41 +2,41 @@
 
 ## Adding sensors
 *(written for D1 mini but majority of information applies to other devices)*
-- [SHT30 Shield High Precision Humidity ](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature)
-- [DHT22 (DHT21, AM2301, AM2302, AM2321) Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
-- [DHT11 Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
-  - - [Sonoff Basic DHT11 wiring](DHT11-Wiring---Sonoff-Basic)
-- [HC-SR501 PIR Motion Sensor](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor)
-- [AM312 PIR Motion Sensor](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor)
-- [RCWL 0516 Microwave Radar Sensor](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
-- [TSL2561 Luminosity Sensor](Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor)
-- [BH1750 Luminosity Sensor](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor)
-- [WS2812B RGB Shield](Wemos-D1-Mini-and-WS2812B-RGB-Shield)
-- [WS2812B/WS2813B Ledstrip](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip)
-- [VEML6070 UV Sensor](Wemos-D1-Mini-and-VEML6070-UV-Sensor)
-- [BME280 Temperature, Humidity and Pressure Sensor](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor)
-  - [Adding BME280 to Sonoff Basic](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
-- [BME680 Temperature, Humidity, Pressure and Gas Sensor](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor)
-- [HC-SR04 Ultrasonic Sensor](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
-- [Nova Fitness SDS011 Laser Dust Sensor](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor)
-- [MH-Z19B CO2 Sensor](Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial)
-- [MPR121 I2C Proximity Capacitive Touch Sensor Controller](MPR121)
-- [LM75AD I2C Temperature Sensor](LM75AD)
-- [Broadcom Avago APDS-9960 Ambient Light and RGB Color Sensing, Proximity Sensing and Gesture Detection Sensor](APDS-9960)
-- [Microchip MCP23008 / MCP23017 I2C GP INPUT](MCP23008-MCP23017)
-- [RDM6300](Wemos-D1-Mini-and-RDM6300)
-- [PCA9685: 16-channel, 12-bit PWM I²C-bus LED controller](PCA9685)
-- [DS3231 External RTC](DS3231---External-RTC)
-- [AZ Instrument 7798 CO<sub>2</sub> Meter Datalogger](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger)
-- [MGC3130](MGC3130)
-- [PN532](PN532)
+- [**AM312**](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor) PIR Motion Sensor
+- [**AZ Instrument 7798**](Wemos-D1-Mini-and-AZ-Instrument-7798-CO2-Meter-Datalogger) CO<sub>2</sub> Meter Datalogger
+- [**BH1750**](Wemos-D1-Mini-and-BH1750-Luminosity-Sensor) Luminosity Sensor
+- [**BME280**](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor) Temperature, Humidity and Pressure Sensor
+   - [Sonoff Basic Wiring](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
+- [**BME680**](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor) Temperature, Humidity, Pressure and Gas Sensor
+- [**Broadcom Avago APDS-9960**](APDS-9960)  Ambient Light, RGB Color and Proximity Sensor with Gesture Detection
+- [**DHT11**](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor
+  - [Sonoff Basic wiring](DHT11-Wiring---Sonoff-Basic)
+- [**DHT22 (DHT21, AM2301, AM2302, AM2321)**](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature) Humidity & Temperature Sensor
+- [**DS3231**](DS3231---External-RTC) I²C Real-Time-Clock
+- [**HC-SR04**](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor) Ultrasonic Sensor
+- [**HC-SR501**](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor) PIR Motion Sensor
+- [**IR Remote Control**](https://github.com/altelch/SonoffIR) DIY 
+- [**LM75AD**](LM75AD)  I²C Temperature Sensor
+- [**MGC3130**](MGC3130) 3D Tracking and Gesture Controller
+- [**MH-Z19B**](Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial) CO<sub>2</sub> Sensor
+- [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I²C I/O Expander
+- [**MPR121**](MPR121) I²C Proximity Capacitive Touch Sensor Controller
+- [**Nova Fitness SDS011**](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor) Laser Dust Sensor
+- [**PCA9685**](PCA9685) 16-channel, 12-bit PWM I²C-bus LED controller
+- [**PN532**](PN532) NFC/RFID controller
+- [**PZEM004T**](PZEM004T-Energy-Monitoring-Custom-Devices) Energy Monitor
+- [**RCWL 0516**](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)  Microwave Radar Presence detection
+- [**RDM6300**](Wemos-D1-Mini-and-RDM6300) 125Khz RFID Module
+- [**SHT30**](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature) Humidity & Temperature Sensor
+- [**TSL2561**](Wemos-D1-Mini-and-TSL2561-Luminosity-Sensor) Luminosity Sensor
+- [**VEML6070**](Wemos-D1-Mini-and-VEML6070-UV-Sensor)  UV Sensor
+- [**WS2812B**](Wemos-D1-Mini-and-WS2812B-RGB-Shield) RGB Shield
+- [**WS2812B/WS2813B**](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip) LED Strip
 
 ## Expanding your devices
-- [PZEM004T Energy Monitors](PZEM004T-Energy-Monitoring-Custom-Devices)
-- [DIY IR remote control](https://github.com/altelch/SonoffIR "IR extension")
-- [S20 sensor](https://github.com/arendst/Sonoff-Tasmota/issues/670)
 - [Wiring additional things to a module](Expanding-Sonoffs)
-- [Remote Button Control](Control-a-Sonoff-using-a-remote-button)
+- [Push Button Wiring and Control](Control-a-Sonoff-using-a-remote-button)
+- [Expand Sonoff S20 with a jack plug](https://github.com/arendst/Sonoff-Tasmota/issues/670)
 - [Expand Sonoff 4CH with a jack plug](Expanding-4CH)
 - [Modify KaKu to WKaKu Power Socket](Modify-KaKu-to-WKaKu-Power-Socket)
 - [Defining new module types](Adding-new-Module-types)
