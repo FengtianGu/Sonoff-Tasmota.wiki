@@ -148,8 +148,8 @@ Command			|	Parameters
 	
 ### Wi-Fi				
 				
-Command			|	Parameters
-:---			|	:---
+|Command			|	Parameters
+|:---			|	:---
 <a id="AP">	</a>	AP	|	`0` = switch to other Wi-Fi Access Point<BR>`1`= select Wi-Fi Access Point 1<BR>`2`= select Wi-Fi Access Point 2
 <a id="Hostname">	</a>	Hostname	|	`1` = reset hostname to `MQTT_TOPIC-<4digits>` and restart<BR>`<value>` = set hostname (32 char limit) and restart. If hostname contains `%` it will be reset to the default instead.
 <a id="IPAddress1">	</a>	IPAddress1	|	`0.0.0.0.` = use dynamic IP address (DHCP)<BR>`XXX.XXX.XXX.XXX` = set static IP address
@@ -163,7 +163,7 @@ Command			|	Parameters
 <a id="WebPassword">	</a>	WebPassword	|	Show current web server password<BR>`0` = disable use of password for WebUI<BR>`1` = reset password to firmware default (`WEB_PASSWORD`)<BR>`<value>` = set WebUI password for user `WEB_USERNAME` (32 char limit)
 <a id="WebSend">	</a>	WebSend	|	Send a command to Tasmota host. If a command starts with a `\` it will be used as a link.<BR>`[<host>:<port>,<user>:<password>] <command>`<BR>`<host>` = hostname or IP address.<BR>`<port>` = port for the device if not the default `80`<BR>`<user>` = enter username of the device you're sending the command to<BR>`<password>` = enter password of the device you're sending the command to<BR>`<command>` = command and payload<BR>*example: `[sonoff] POWER1 ON` sends `http://sonoff/cm?cmnd=POWER1 ON`*
 <a id="WebServer">	</a>	WebServer	|	`0` = stop web server<BR>`1` = start web server in user mode<BR>`2` = start web server in admin mode
-<a id="WifiConfig">	</a>	WifiConfig	|	`0` - disable Wi-Fi config but restart (used with alternate AP)<BR>`1` = start smart config for 1 minute and set as current config tool<BR>`2` = start Wi-Fi manager (web server at 192.168.4.1) and set as current config tool<BR>`3` = start WPS config for 1 minute and set as current config tool<BR>`4` = disable Wi-Fi config but retry other AP without restart<BR>`5` = disable Wi-Fi config but retry same AP without restart and flash writes
+<a id="WifiConfig">	</a>	WifiConfig	|	`0` - disable Wi-Fi config but restart (used with alternate AP)<BR>`1` = start smart config for 1 minute and set as current config tool<BR>`2` = start Wi-Fi manager (web server at 192.168.4.1) and set as current config tool<BR>`3` = start WPS config for 1 minute and set as current config tool<BR>`4` = disable Wi-Fi config but retry other AP without restart<BR>`5` = disable Wi-Fi config but retry same AP without restart and flash writes<BR>`7` = start  Wi-Fi manager (web server at 192.168.4.1) with only option to reset device settings and set as current config tool *(Introduced in 6.4.1.18)*
 See also			|	[`SetOption55`](#Setoption55) - mDNS service control<BR>[`SetOption56`](#Setoption56) - Wi-Fi network scan to select strongest signal on restart<BR>[`SetOption57`](#Setoption57) - Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected
 
 ### [MQTT](MQTT)
@@ -378,12 +378,12 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption10">	SetOption10	</a>	|	When the device MQTT topic changes <BR> `0` = remove retained message on old topic LWT *(default)*<BR> `1` = send "Offline" to old topic LWT
 <a id="SetOption11">	SetOption11	</a>	|	Swap button single and double press [functionality](https://github.com/arendst/Sonoff-Tasmota/wiki/Control-other-devices#double-press--hold)<BR> `0` = disabled *(default)*<BR> `1` = enabled
 <a id="SetOption12">	SetOption12	</a>	|	Configuration saving to flash option<BR>`0` = allow dynamic flash save slot rotation *(default)*<BR>`1` = use fixed eeprom flash slot 
-<a id="SetOption13">	SetOption13	</a>	|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see SetOption32).
+<a id="SetOption13">	SetOption13	</a>	|	Allow immediate action on single button press<BR>`0` = single, multi-press and hold button actions *(default)*<BR> `1` = only single press action for immediate response. Disable by holding for 4 x key hold time (see [`SetOption32`](#setoption32)).
 <a id="SetOption15">	SetOption15	</a>	|	Set PWM control for LED lights<BR>`0` = basic PWM control<BR>`1` = control with [`Color`](#Color) or [`Dimmer`](#Dimmer) commands
 <a id="SetOption16">	SetOption16	</a>	|	Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
 <a id="SetOption17">	SetOption17	</a>	|	Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
 <a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with [CO<sub>2</sub> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
-<a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery.<BR>***WARNING on versions 6.4.1.x enabling may cause a watchdog reset if used on a device with a configured sensor*** <BR> `0` = disabled *(default)*<BR> `1` = enabled and also sets [`SetOption59`](#setoption59)`= 1`<BR>If you enable and then disable `SetOption19`, doing so does not set [`SetOption59`](#setoption51)`= 0` and does not revert to default `%prefix%/%topic%/` [`FullTopic`](#fulltopic)
+<a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery.<BR>***WARNING*** On version 6.4.1.x enabling may cause a watchdog reset if used on a device with a configured sensor <BR> `0` = disabled *(default)*<BR> `1` = enabled and also sets [`SetOption59`](#setoption59)`= 1`<BR>If you enable and then disable `SetOption19`, doing so does not set [`SetOption59`](#setoption51)`= 0` and does not revert to default `%prefix%/%topic%/` [`FullTopic`](#fulltopic)
 <a id="SetOption20">	SetOption20	</a>	|	Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled
 <a id="SetOption21">	SetOption21	</a>	|	Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled
 <a id="SetOption24">	SetOption24	</a>	|	Show pressure unit in<BR> `0` = hPa *(default)*<BR> `1` = mmHg
@@ -407,6 +407,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption59">	SetOption59	</a>	|	Send `tele/%topic%/STATE` in addition to `stat/%topic%/RESULT` for commands: [`State`](#State), [`Power`](#Power) and any command causing a light to be turned on.<BR>`0` = disable *(default)*<BR> `1` = enable
 <a id="SetOption60">	SetOption60	</a>	|	Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> `0` = dynamic sleep *(default)*<BR> `1` = sleep
 <a id="SetOption61">	SetOption61	</a>	|	Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set. Introduced in 6.4.1.17<BR>`0` = disable *(default)*<BR> `1` = enable
+<a id="SetOption62">	SetOption62	</a>	|	Introduced in 6.4.1.18<BR>`0` = disable *(default)*<BR> `1` = don't use retain flag on `HOLD` messages
 
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
