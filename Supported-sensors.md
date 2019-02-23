@@ -42,3 +42,4 @@
 - [Defining new module types](Adding-new-Module-types)
 - [GPIO Locations](GPIO-Locations)
 - [Usable Pins](Expanding-Sonoffs#usable-pins)
+- [Sensor API Documentation](Sensor-API)
