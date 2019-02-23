@@ -510,7 +510,7 @@ OPTION	|	OPTION Value	|	OPTION	|	OPTION Value
 <a id="DisplayFont">	</a>	DisplayFont	|	(reserved command, currently unsupported)		
 						
 ## DisplayMode Parameters						
-The display driver is able to display predefined setups of text or user defined text. To display user defined text using `DisplayText` command set `DisplayMode` to `0` (also `1` for `DisplayModel 3` (Dot-Matrix)).						
+The display driver is able to display predefined setups of text or user defined text. To display text using `DisplayText` set `DisplayMode` to `0` (also `1` for `DisplayModel 3` (Dot-Matrix)).						
 						
 Parameter	|	LCD Display	|	OLED Display	|	TFT Display
 ------------	|	----------------------	|	-----------------------------------	|	----------------------------
