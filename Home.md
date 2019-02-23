@@ -67,7 +67,7 @@ For more devices that work with Tasmota check [Other devices](Other-Devices) and
 
 - Firmware [updates](Upgrade) via OTA or web UI upload
 - Web UI for configuration and control
-- [Rules](Rules) and [Timers](Timers) for on device automation
+- [Rules](Rules) and [Timers](commands#Timers) for on device automation
 - Adding previously unsupported devices with [Templates](Templates)
 - Easy integration in home automation solutions like [openHAB](https://www.openhab.org/), [Home Assistant](https://www.home-assistant.io/), [Domoticz](http://www.domoticz.com/), ...
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [HTTP requests](commands#web) or [serial commands](commands#serial)
