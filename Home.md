@@ -44,7 +44,7 @@ Features **web UI, rules and timers, OTA updates and sensors support**. Allows c
 - [MagicHome PWM LED controller (aka Flux-Light LED module)](MagicHome-LED-strip-controller)
 - [AriLux AL-LC01, AL-LC06 and AL-LC11 PWM LED controller](https://www.banggood.com/ARILUX-AL-LC01-Super-Mini-LED-WIFI-Smart-RGB-Controller-For-RGB-LED-Strip-Light-DC-9-12V-p-1058603.html)
 - [Supla device - Espablo-inCan mod. for electrical Installation box](https://forum.supla.org/viewtopic.php?f=33&t=2188)
-- [BlitzWolf BW-SHP2 EU Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html) - [Wiki](BlitzWolf-SHP2)
+- [BlitzWolf BW-SHP2 EU Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)
 - [BlitzWolf BW-SHP4 UK Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-UK-WIFI-Smart-Socket-p-296.html)
 - [BlitzWolf BW-SHP6 EU Smart Socket with Power Monitoring](https://www.blitzwolf.com/2300W-EU-WIFI-Smart-Socket-p-300.html)<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 - [Luani HVIO board](https://luani.de/projekte/esp8266-hvio/)
