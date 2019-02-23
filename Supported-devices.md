@@ -28,7 +28,7 @@
 - [**Gosund SP1**](Gosund-SP1)<img src="https://user-images.githubusercontent.com/5904370/53279089-f968ac80-370d-11e9-8464-ce9d1c9c679c.jpg" width="250" align="right" />
 - [**H801 LED Controller**](H801)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
-- **Luminea LED Controller**](Luminea-ZX-2844-675-(RGBW-LED-Controller)
+- [**Luminea LED Controller**](Luminea-ZX-2844-675-(RGBW-LED-Controller)
 - [**MagicHome LED Controller**](MagicHome-LED-strip-controller)
 - **Manzoku Power Strip**
 - [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
