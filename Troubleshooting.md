@@ -64,7 +64,7 @@ Erase all flash using esptool.py or esptool.exe and flash again by wire (as expl
 
 * For anyone having mqtt disconnections with core v2.5.0, please try in the console:
 
-`sleep 0`
+`Sleep 0`
 
 * If any of the previous solutions don't work in your network please use latest Tasmota version with core v2.3.0:
 
