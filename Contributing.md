@@ -1,11 +1,23 @@
+***Any contribution helps our team and makes Tasmota better for the entire community!***
+
+We need:
+- tutorials on flashing and configuring (especially for devices that don't have one yet)
+- your DIY projects featuring Tasmota
+- new device templates 
+- spelling mistake, broken links and other fixes
+
 # Adding devices to the wiki
 
-***Do not edit the sidebar!!!*** Only [supported devices](https://github.com/arendst/Sonoff-Tasmota/blob/b4b1ee9177202f58a68f52d6acce6e795a27ac54/sonoff/sonoff_template.h#L248) are linked in the sidebar. 
+***Please do not edit the sidebar with new devices.*** 
 
-Create a link to your new device page in [Other devices](Other-devices) under the appropriate section.
+If adding a device with a flashing and configuration tutorila create a link to your new device page in [Other Devices](Other-devices) under the appropriate section or if it is a supported module add in [Supported Devices](Supported-devices).
 
-When creating a device page use the [New device page](New-device-page) as a template. If you do not supply the basic required information the page will be deleted. 
+When creating a device page you may use the [New device page](New-device-page) as a template. If you do not supply the basic required information the page will be deleted. 
+
+If its a new(ish) and unique device on the market you can add a link to it on the [Home](wiki) page.
 
 # Editing the wiki
 If you spot an error in an article use the *Edit* function to correct it. Make sure you write a short description on what you've changed in *Edit message* input box before clicking *Save page*.
 
+# Writing guides
+Whenever you feel is a good guide or an article that would help other users just click the New Page icon and write.
