@@ -2,7 +2,7 @@ See [development build changelog](https://github.com/arendst/Sonoff-Tasmota/blob
 
 ## Version 6.4.1 20181225
 * Add Slovak language.
-* Add support for AZ-Instrument 7798 CO2 meter/datalogger
+* Add support for AZ-Instrument 7798 CO<sub>2</sub> meter/datalogger
 
 ## Version 6.4.0 20181217
 ### Devices
@@ -13,7 +13,7 @@ See [development build changelog](https://github.com/arendst/Sonoff-Tasmota/blob
 * Add support for GPIO02 for newer Sonoff Basic
 * Add support for Manzoku Power Strip 
 ### Peripherals
-* Add support for I2C MGC3130 Electric Field Effect sensor 
+* Add support for I<sup>2</sup>C MGC3130 Electric Field Effect sensor 
 * Add support for SDM220
 ### Commands
 * Add command SetOption24 0/1 to select pressure unit as hPa or mmHg
