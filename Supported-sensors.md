@@ -38,7 +38,7 @@
 - [Remote Button Control](Control-a-Sonoff-using-a-remote-button)
 - [Sonoff Basic DHT11 Wiring](DHT11-Wiring---Sonoff-Basic)
 - [Expand Sonoff 4CH with jack plug](Expanding-4CH)ž
-- [**Modify KaKu to WKaKu Power Socket**](Modify-KaKu-to-WKaKu-Power-Socket)
+- [Modify KaKu to WKaKu Power Socket](Modify-KaKu-to-WKaKu-Power-Socket)
 - [Defining new module types](Adding-new-Module-types)
 - [GPIO Locations](GPIO-Locations)
 - [Usable Pins](Expanding-Sonoffs#usable-pins)
