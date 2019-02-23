@@ -23,7 +23,6 @@
 - [**KNX Features**](KNX-Features)
 - [**Buttons and Switches**](Buttons-and-Switches)
   - [**Button Functionality**](Button-usage)
-  - [**Button Multipress**](Control-other-devices)
 
 **Device Configuration**
 - [**Supported Devices**](Supported-devices)
