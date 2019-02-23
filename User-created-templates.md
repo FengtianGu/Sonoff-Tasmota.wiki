@@ -26,7 +26,8 @@ Add your user templates in the appropriate section, please [resize images](https
 |[Merkury BR30 65W Tunable White Bulb](https://www.walmart.com/ip/Merkury-Innovations-BR30-Smart-Light-Bulb-65W-Tunable-White-LED-1-Pack/404320234)|![MI-BW905-999W](https://i.postimg.cc/yNkmWdpy/MI-BW905-999-W.jpg)|`{"NAME":"MI-BW905-999W","GPIO":[0,0,0,0,37,37,0,0,38,0,0,0,0],"FLAG":0,"BASE":18}`
 |[Electrodragon ESP LED Strip Board](https://www.electrodragon.com/product/esp-led-strip-board/)|![ESP LED Strip](https://1436477554.rsc.cdn77.org/wp-content/uploads/2017/06/ESP-LED-Strip-Board-04.jpg)|`{"NAME":"ED LedStrip","GPIO":[0,0,0,0,0,0,0,0,39,38,0,37,0],"FLAG":1,"BASE":18}`
 |[Feit Electric RGBW Bulb (note BGR color order)](https://www.feit.com/products/bulbs/smart-wifi-light-bulb/smart-wifi-bulb-color-changing-tunable-white-2/)|![OM60/RGBW/CA/AG](https://i.postimg.cc/Lsy8yhhV/9069d0d126e191d54784a2cd6602bc26.jpg)|`{"NAME":"OM60/RGBW","GPIO":[255,255,255,255,140,37,0,0,38,142,141,255,255],"FLAG":0,"BASE":18}`
-|[Feit Electric BR30 Bulb](https://www.amazon.com/Feit-Electric-Equivalent-BR30-927CA/dp/B07GG5ZV5Y)|![OM60/RGBW/CA/AG](https://i.postimg.cc/CLHysLxR/31-Xm-TZm-Jjx-L.jpg)|`{"NAME":"Feit BR30 WW","GPIO":[0,0,0,0,0,37,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
+|[Feit Electric WiFi LED Dimmable 65W Equivalent Soft White (2700K) Light](https://www.amazon.com/Feit-Electric-Equivalent-BR30-927CA/dp/B07GG5ZV5Y)|![BR30/927CA/AG](https://i.postimg.cc/CLHysLxR/31-Xm-TZm-Jjx-L.jpg)|`{"NAME":"Feit BR30 WW","GPIO":[0,0,0,0,0,37,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
+|[Feit Electric WiFi LED Dimmable 65W Equivalent Daylight (10K) Light](https://www.amazon.com/Feit-Electric-BR30-950CA-AG/dp/B07GFYYTDP)|![BR30/950CA/AG](https://i.postimg.cc/WpmjX79p/asdfasdfasf.png)|`{"NAME":"Feit BR30 CW","GPIO":[0,0,0,0,0,37,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
 
 ### Miscellaneous
 |Device name|Device image|Template
