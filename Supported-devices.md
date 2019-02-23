@@ -1,19 +1,18 @@
 ## Devices officially supported in firmware:
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffbasic.jpg" width="250" align="right" />
+<img src="https://user-images.githubusercontent.com/5904370/53279262-400ad680-370f-11e9-8449-742fbfac5908.png" align="right" />
 
 - [**Sonoff 4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
 - [**Sonoff 4CH DIY**](Sonoff-4CH-DIY)
 - [**Sonoff / Geekcreit 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
 - [**Sonoff B1 / B1 R2**](Sonoff-B1-and-B1-R2)
-- [**Sonoff Basic**](Sonoff-Basic)
-    - [**BME280**](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
+- [**Sonoff Basic (R2)**](Sonoff-Basic)
 - [**Sonoff Dual / Dual R2**](Sonoff-Dual-and-Dual-R2)
 - [**Sonoff iFan02**](Sonoff-iFan02)
-- [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)<img src="https://user-images.githubusercontent.com/5904370/53076714-a5cd4780-34f0-11e9-91f6-7ca38cf9e8d2.png" align="right" /> 
+- [**Sonoff Pow / Pow R2**](Sonoff-Pow-and-Pow-R2)
 - [**Sonoff PSA**](Sonoff-PSA)
 - [**Sonoff RF and Slampher**](Sonoff-RF)
 - [**Sonoff RF Bridge 433**](Sonoff-RF-Bridge-433)
-- [**Sonoff S20 Smart Socket**](Sonoff-S20-Smart-Socket)
+- [**Sonoff S20 Smart Socket**](Sonoff-S20-Smart-Socket)<img src="https://user-images.githubusercontent.com/5904370/53279217-8c561680-370f-11e9-8150-59acedcb8f37.png" align="right"/> 
 - [**Sonoff S26 Smart Socket**](Sonoff-S26-Smart-Socket)
 - [**Sonoff S31**](Sonoff-S31)
 - [**Sonoff SC**](Sonoff-SC)
@@ -26,12 +25,12 @@
   - [**SHP2**](BlitzWolf-SHP2)
   - [**SHP4**](BlitzWolf-BW-SHP4-(UK-Version))
   - [**SHP6**](BlitzWolf-SHP6)
-- [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right" />
-- [**Gosund SP1**](Gosund-SP1)
-- [**H801**](H801)
+- [**Digoo DG-SP202**](https://github.com/arendst/Sonoff-Tasmota/pull/4891)
+- [**Gosund SP1**](Gosund-SP1)<img src="https://user-images.githubusercontent.com/5904370/53279089-f968ac80-370d-11e9-8464-ce9d1c9c679c.jpg" width="250" align="right" />
+- [**H801 LED Controller**](H801)
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - **Luminea ZX2820**
-- [**MagicHome LED controllers**](MagicHome-LED-strip-controller)
+- [**MagicHome LED Controller**](MagicHome-LED-strip-controller)
 - **Manzoku Power Strip**
 - [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
 - [**PS-16-DZ Dimmer**](PS-16-DZ-Dimmer)
