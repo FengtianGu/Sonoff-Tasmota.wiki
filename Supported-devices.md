@@ -30,7 +30,7 @@
 - [**HuaFan Smart Socket**](HuaFan-Smart-Socket)
 - [**Luminea LED Controller**](Luminea-ZX-2844-675-(RGBW-LED-Controller))
 - [**MagicHome LED Controller**](MagicHome-LED-strip-controller)
-- **Manzoku Power Strip**
+- **4 AC and 4 USB Plugs Smart Power Strip**
 - [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
 - [**PS-16-DZ Dimmer**](PS-16-DZ-Dimmer)
 - [**Tuya Dimmer**](Tuya-Dimmer)
