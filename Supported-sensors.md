@@ -5,6 +5,7 @@
 - [SHT30 Shield High Precision Humidity ](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature)
 - [DHT22 (DHT21, AM2301, AM2302, AM2321) Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
 - [DHT11 Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
+  - - [Sonoff Basic DHT11 wiring](DHT11-Wiring---Sonoff-Basic)
 - [HC-SR501 PIR Motion Sensor](Wemos-D1-Mini-and-HC-SR501-PIR-Motion-Sensor)
 - [AM312 PIR Motion Sensor](Wemos-D1-Mini-and-AM312-PIR-Motion-Sensor)
 - [RCWL 0516 Microwave Radar Sensor](Wemos-D1-Mini-and-RCWL-0516-Microwave-Radar-Sensor)
@@ -36,8 +37,7 @@
 - [S20 sensor](https://github.com/arendst/Sonoff-Tasmota/issues/670)
 - [Wiring additional things to a module](Expanding-Sonoffs)
 - [Remote Button Control](Control-a-Sonoff-using-a-remote-button)
-- [Sonoff Basic DHT11 Wiring](DHT11-Wiring---Sonoff-Basic)
-- [Expand Sonoff 4CH with jack plug](Expanding-4CH)ž
+- [Expand Sonoff 4CH with a jack plug](Expanding-4CH)
 - [Modify KaKu to WKaKu Power Socket](Modify-KaKu-to-WKaKu-Power-Socket)
 - [Defining new module types](Adding-new-Module-types)
 - [GPIO Locations](GPIO-Locations)
