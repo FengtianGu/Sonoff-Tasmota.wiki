@@ -15,7 +15,6 @@
 
 **Usage**
 - [**Commands**](Commands)
-   - [**On Displays**](Display-Commands)
 - [**Rules**](Rules)
 - [**Templates**](Templates)
    - [**User Created**](User-created-templates)        
@@ -23,6 +22,7 @@
 - [**KNX Features**](KNX-Features)
 - [**Buttons and Switches**](Buttons-and-Switches)
   - [**Button Functionality**](Button-usage)
+- [**Displays**](Displays)
 
 **Device Configuration**
 - [**Supported Devices**](Supported-devices)
