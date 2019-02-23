@@ -34,7 +34,7 @@
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
 
 **Integrations**
-- [**Home Automation Software**](Home-Automation-Software)
+- [**Home Automation Software**](Home-Automation-Integrations)
 - [**OctoPrint**](Octoprint)
 - [**TasmoAdmin**](TasmoAdmin)
 - [**Tasmota Device Manager**](Tasmota-Device-Manager)
