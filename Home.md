@@ -71,11 +71,11 @@ For more devices that work with Tasmota check [Other devices](Other-Devices) and
 - Adding previously unsupported devices with [Templates](Templates)
 - Easy integration in home automation solutions like [openHAB](https://www.openhab.org/), [Home Assistant](https://www.home-assistant.io/), [Domoticz](http://www.domoticz.com/), ...
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [HTTP requests](commands#web) or [serial commands](commands#serial)
-- Support for DHTxx, AM2301 or DS18B20 temperature sensors as used in Sonoff TH10/TH16
-- Support for I2C sensors BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD, SHT1x, etc
+- Support for DHTxx, AM2301 or DS18B20 temperature [sensors](supported-sensors) as used in Sonoff TH10/TH16
+- Support for I2C [sensors](supported-sensors) BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD, SHT1x, etc
 - [KNX](KNX-features) IP Protocol support for communication with KNX Networks and also device to device
 - Easy Wi-fi setup by user_config.h, serial commands, Smartconfig, Wi-Fi manager or WPS config
-- Wemo and Hue emulation for Amazon Echo (Alexa) support
+- Wemo and Hue emulation for [Amazon Echo](Alexa) (Alexa) support
 
 ## Community
 See [Discord Chat](https://discord.gg/Ks2Kzd4) and [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
