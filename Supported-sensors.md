@@ -1,4 +1,7 @@
-## Supported sensors (written for D1 mini but majority of information is generally applicable)
+### [List of supported sensors](Sensors-Supported-by-Tasmota)
+
+## Adding sensors
+*(written for D1 mini but majority of information applies to other devices)*
 - [SHT30 Shield High Precision Humidity ](Wemos-D1-Mini-and-SHT30-Shield-High-Precision-Humidity-&-Temperature)
 - [DHT22 (DHT21, AM2301, AM2302, AM2321) Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT22-(DHT21,-AM2301,-AM2302,-AM2321)-Shield-Humidity-&-Temperature)
 - [DHT11 Shield Humidity & Temperature](Wemos-D1-Mini-and-DHT11-Shield-Humidity-&-Temperature)
@@ -11,6 +14,7 @@
 - [WS2812B/WS2813B Ledstrip](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip)
 - [VEML6070 UV Sensor](Wemos-D1-Mini-and-VEML6070-UV-Sensor)
 - [BME280 Temperature, Humidity and Pressure Sensor](Wemos-D1-Mini-and-BME280-Temperature,-Humidity-and-Pressure-Sensor)
+  - [Adding BME280 to Sonoff Basic](BME280-Temperature,-Humidity-and-Pressure-Sensor-and-Sonoff-Basic-with-Tasmota)
 - [BME680 Temperature, Humidity, Pressure and Gas Sensor](Wemos-D1-Mini-and-BME680-Temperature,-Humidity,-Pressure-and-Gas-Sensor)
 - [HC-SR04 Ultrasonic Sensor](Wemos-D1-Mini-and-HC-SR04-Ultrasonic-Sensor)
 - [Nova Fitness SDS011 Laser Dust Sensor](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor)
@@ -27,13 +31,14 @@
 - [PN532](PN532)
 
 ## Expanding your devices
-- [**PZEM004T Energy Monitors**](PZEM004T-Energy-Monitoring-Custom-Devices)
-- [**DIY IR remote control**](https://github.com/altelch/SonoffIR "IR extension")
-- [**S20 sensor**](https://github.com/arendst/Sonoff-Tasmota/issues/670)
-- [**Wiring additional things to a module**](Expanding-Sonoffs)
-- [**Remote Button Control**](Control-a-Sonoff-using-a-remote-button)
-- [**Sonoff Basic DHT11 Wiring**](DHT11-Wiring---Sonoff-Basic)
-- [**Expand Sonoff 4CH with jack plug**](Expanding-4CH)
-- [**Defining new module types**](Adding-new-Module-types)
-- [**GPIO Locations**](GPIO-Locations)
-- [**Usable Pins**](Expanding-Sonoffs#usable-pins)
+- [PZEM004T Energy Monitors](PZEM004T-Energy-Monitoring-Custom-Devices)
+- [DIY IR remote control](https://github.com/altelch/SonoffIR "IR extension")
+- [S20 sensor](https://github.com/arendst/Sonoff-Tasmota/issues/670)
+- [Wiring additional things to a module](Expanding-Sonoffs)
+- [Remote Button Control](Control-a-Sonoff-using-a-remote-button)
+- [Sonoff Basic DHT11 Wiring](DHT11-Wiring---Sonoff-Basic)
+- [Expand Sonoff 4CH with jack plug](Expanding-4CH)ž
+- [**Modify KaKu to WKaKu Power Socket**](Modify-KaKu-to-WKaKu-Power-Socket)
+- [Defining new module types](Adding-new-Module-types)
+- [GPIO Locations](GPIO-Locations)
+- [Usable Pins](Expanding-Sonoffs#usable-pins)
