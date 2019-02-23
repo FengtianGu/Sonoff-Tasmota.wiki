@@ -1,5 +1,3 @@
-# Display Commands
-
 The display driver supports the following commands:
 
 Command          | Payload      | Description
