@@ -15,7 +15,7 @@
 
 **Usage**
 - [**Commands**](Commands)
-   - [**Commands for Displays**](Display-Commands)
+   - [**On Displays**](Display-Commands)
 - [**Rules**](Rules)
 - [**Templates**](Templates)
    - [**User Created**](User-created-templates)        
