@@ -45,7 +45,6 @@ buttontopic ceilingfan
 setoption11 1
 ```
 
-Taken from the discussion:
-[https://github.com/arendst/Sonoff-Tasmota/issues/200#issuecomment-343756826](https://github.com/arendst/Sonoff-Tasmota/issues/200#issuecomment-343756826)
+Taken from the [issue #200](https://github.com/arendst/Sonoff-Tasmota/issues/200#issuecomment-343756826) discussion.
 
 [Example using Rules](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#16-using-an-external-button-with-single-press---double-press-and-hold)
