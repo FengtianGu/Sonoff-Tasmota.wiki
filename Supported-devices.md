@@ -4,7 +4,7 @@
 - **Sonoff**
   - [**4CH / 4CH Pro**](Sonoff-4CH-and-4CH-Pro)
   - [**4CH DIY**](Sonoff-4CH-DIY)
-  - [**/ Geekcreit 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
+  - [**2CH / Geekcreit 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
   - [**B1 / B1 R2**](Sonoff-B1-and-B1-R2)
   - [**Basic (R2)**](Sonoff-Basic)
   - [**Dual / Dual R2**](Sonoff-Dual-and-Dual-R2)
