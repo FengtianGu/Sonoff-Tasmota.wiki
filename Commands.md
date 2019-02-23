@@ -121,7 +121,7 @@ Command			|	Parameters
 <a id="Gpios">	</a>	Gpios	|	Show list of available sensors and devices by name and index 
 <a id="Gpio">	</a>	Gpio	|	Show current GPIO usage for current module
 <a id="Gpio">	</a>	Gpio\<x\>	|	`<sensor>` = configure [sensor](https://github.com/arendst/Sonoff-Tasmota/blob/0658ae19599e88432bbb20348f1d49279276acd7/sonoff/sonoff_template.h#L192) to Gpio\<x\>
-<a id="I2Cscan">	</a>	I2Cscan	|	Scan I2C bus and show addresses for found devices
+<a id="I2Cscan">	</a>	I2Cscan	|	Scan I<sup>2</sup>C bus and show addresses for found devices
 <a id="LogHost">	</a>	LogHost	|	`1`= reset [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) host to firmware default (`SYS_LOG_HOST`)<BR>`<value>` = set syslog host (32 chars max)
 <a id="LogPort">	</a>	LogPort	|	`1`= reset [syslog](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html) port to firmware default (`SYS_LOG_PORT`)<BR>`2..32766` = set syslog port
 <a id="Modules">	</a>	Modules	|	Show available modules by name and index
@@ -383,7 +383,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption16">	SetOption16	</a>	|	Set addressable LED Clock scheme parameter<BR> `0` = clock-wise mode *(default)*<BR> `1` = counter-clock-wise mode
 <a id="SetOption17">	SetOption17	</a>	|	Show [`Color`](#Color) string as<BR> `0` = hex string *(default)*<BR> `1` = comma-separated decimal string
 <a id="SetOption18">	SetOption18	</a>	|	Set status of signal light paired with [CO<sub>2</sub> sensor](#sensor14)<BR> `0` = disable light *(default)*<BR>`1` = enable light
-<a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery.<BR>***WARNING*** On version 6.4.1.x enabling may cause a watchdog reset if used on a device with a configured sensor <BR> `0` = disabled *(default)*<BR> `1` = enabled and also sets [`SetOption59`](#setoption59)`= 1`<BR>If you enable and then disable `SetOption19`, doing so does not set [`SetOption59`](#setoption51)`= 0` and does not revert to default `%prefix%/%topic%/` [`FullTopic`](#fulltopic)
+<a id="SetOption19">	SetOption19	</a>	|	[Home Assistant](Home-Assistant) automatic discovery.<BR>***WARNING*** On version 6.4.1.x enabling may cause a watchdog reset if used on a device with a configured sensor <BR> `0` = disabled *(default)*<BR> `1` = enabled and also sets [`SetOption59`](#setoption59)`= 1`<BR>If you enable and then disable `SetOption19`, doing so does not set [`SetOption59`](#setoption59)`= 0` and does not revert to default `%prefix%/%topic%/` [`FullTopic`](#fulltopic)
 <a id="SetOption20">	SetOption20	</a>	|	Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled
 <a id="SetOption21">	SetOption21	</a>	|	Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled
 <a id="SetOption24">	SetOption24	</a>	|	Show pressure unit in<BR> `0` = hPa *(default)*<BR> `1` = mmHg
