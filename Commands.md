@@ -90,6 +90,8 @@ When a command mentions resetting to *"firmware default"* it means the setting w
 Simply put, other messages may precede messages published as a result of your commands.
 * a `tele/%topic%/STATUS` message (sent every 300 seconds by default) may appear exactly after you issue `Power off` command and before you receive `stat/%topic%/RESULT = {"POWER":"OFF"}` message.
 
+[Back to Top](Commands)
+
 ### Control				
 				
 |Command			|	Parameters
