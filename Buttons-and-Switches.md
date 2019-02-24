@@ -38,7 +38,7 @@ It only send commands (directly to the corresponding relay or via MQTT to a topi
 
 ## [SwitchMode](Commands#switchmode)
 
-You can change the mode for a switch by executing a [command](Commands) in the web console, via HTTP, via MQTT or via serial.
+You can change the mode for a switch by executing a [command](Commands#switchmode) in the web console, via HTTP, via MQTT or via serial.
 
 ### SwitchMode 1 and 2
 
