@@ -34,7 +34,7 @@ Add your user templates in the appropriate section, please [resize images](https
 ### Switches/Dimmers
 |Device name|Device image|Template|
 |:---|:---:|:----------------------------------------------------------------------
-|    |     |         
+|[Martin Jerry 15A Switch - US 1 Gang](https://www.amazon.com/Martin-Jerry-Devices-required-installation/dp/B07GSTJ8TV)|![Martin Jerry 15A Switch - US 1 Gang](https://raw.githubusercontent.com/digiblur/Sonoff-Tasmota/development/jpgs/MJSwitch2.jpg)|`{"NAME":"MJ Switch","GPIO":[255,255,255,255,57,56,255,255,21,17,255,255,255],"FLAG":0,"BASE":18}`|
 
 ### Miscellaneous
 |Device name|Device image|Template
