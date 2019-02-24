@@ -80,7 +80,7 @@ The switch will send a command when changing to `ON`. Nothing happens when chang
 When connecting a [momentary switch](https://en.wikipedia.org/wiki/Switch#Biased_switches) (a push button) you want to use `SwitchMode=3` or `SwitchMode=4`.  
 `SwitchMode=4` is the same as the default behavior (`SwitchMode=0`) for Sonoff devices.
 
-## [`SwitchTopic`](Commands#switchtopic)
+## [SwitchTopic](Commands#switchtopic)
 
 ### `SwitchTopic 0`
 
