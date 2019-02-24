@@ -5,7 +5,7 @@ Add your user templates in the appropriate section, please [resize images](https
 ### Plugs/sockets
 |Device name|Device image|Template
 |:---|:---:|:----------------------------------------------------------------------
-|[AVATAR Smart Plug 10A](https://www.amazon.de/Avatar-Controls-Steckdosen-Energie%C3%BCberwachung-kompatibel/dp/B07D74ZGF8/)|![AVATAR Smart Plug](https://i.postimg.cc/0QWw9x6V/Bildschirmfoto-2019-02-23-um-18-38-29.png)|`{"NAME":"AWP07L","GPIO":[56,255,255,255,255,134,255,255,130,17,132,21,255],"FLAG":1,"BASE":18}`|
+|[AVATAR/AISIRER Smart Plug 10A](https://www.amazon.de/Avatar-Controls-Steckdosen-Energie%C3%BCberwachung-kompatibel/dp/B07D74ZGF8/)|![AVATAR Smart Plug](https://i.postimg.cc/0QWw9x6V/Bildschirmfoto-2019-02-23-um-18-38-29.png)|`{"NAME":"AWP07L","GPIO":[56,255,255,255,255,134,255,255,130,17,132,21,255],"FLAG":1,"BASE":18}`|
 |[RGB Smart Plug 16A](https://www.aliexpress.com/item/ET-Smart-Plug-Wifi-Socket-With-Switch-Phone-APP-Voice-Remote-Control-Monitor-Smart-Timing-Switch/32964036349.html?spm=a2g0s.9042311.0.0.6ce44c4da0LQpv)|![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|`{"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}`|
 |[Panamalar NX-SM200 16A Plug](https://www.amazon.de/gp/product/B07JBRRW1M/)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|`{"NAME":"NX-SM200","GPIO":[0,255,0,255,56,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}`|
 |[SP201 Based Dual Plugs](https://www.amazon.com/gp/product/B07L63S731)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|`{"NAME":"SP-201","GPIO":[31,0,0,131,17,134,0,0,21,18,132,22,0],"FLAG":0,"BASE":45}`|
