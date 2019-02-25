@@ -33,7 +33,23 @@ To be able to flash the Tasmota firmware you need to get into flash mode. Theref
 ## **⚠️️WARNING⚠️️**
 Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user guide is [incorrect](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f). The mains connections are as shown in the image above for all versions of the switch. The labels on the V2 switches are [wrong](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f)!
 
+# Shelly 2
+(Theo:) No idea why the Shelly 2 info had to disappear as it is totally different from Shelly 2.5...
+
+An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
+
+## [Note](https://www.facebook.com/groups/1686781668087857/permalink/1833508573415165/?comment_id=1835925196506836&reply_comment_id=1836026566496699&comment_tracking=%7B%22tn%22%3A%22R1%22%7D)
+  per Dimitar Dimitrov (Shelly's Facebook board moderator) - "You can order Shelly2 without glued shells. You can glue later."
+
+## Templates as of v6.4.1.17
+The inbuilt template equals the following:
+{"NAME":"Shelly 2","GPIO":[0,135,0,136,21,22,0,0,9,0,10,137,0],"FLAG":0,"BASE":47}
+An alternative template without switch pull-up is:
+{"NAME":"Shelly 2n","GPIO":[0,135,0,136,21,22,0,0,82,0,83,137,0],"FLAG":0,"BASE":47}
+
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
+(Theo) Not supported yet as it is not even release (!?)
+
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the original Shelly 2.
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size2.jpg" height="250" />
