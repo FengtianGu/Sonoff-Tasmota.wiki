@@ -29,24 +29,26 @@ Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issu
 ## I modified the Web Admin password (`Configure Other`) and now I cannot access the web interface.
 You set up a password for the web interface, you can login with the username `admin` and the password you entered.
 
-If you don't remember that password, you can reset it using the [`WebPassword`](Commands#webpassword) command.
+If you don't remember that password, There are a few options you can try to gain access to the web interface again.
 
-- Option 1: You have serial connection to the device: Execute `WebPassword 0` using a serial terminal interface.
+1. Reset the password it using the [`WebPassword`](Commands#webpassword) command.
 
-- Option 2: You have configured MQTT: Send `0` to `cmnd/<device-topic>/WebPassword`.  You can send it from any [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools). You can also use another Tasmota device using the [`Publish`](Commands#publish) command - Execute `Publish cmnd/<device-topic>/WebPassword 0` from that device's Console.
+   - If you have serial connection to the device: Execute `WebPassword 0` using a serial terminal interface.
 
-- Option 3 if the options above are not available:
-  Since Tasmota uses GET request for forms, the password may be in your browser history. Look there for entries with the name you configured for the device. For example, in the following link:
+   - If you have configured MQTT: Send `0` to `cmnd/<device-topic>/WebPassword`.  You can send it from any [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools). You can also use another Tasmota device using the [`Publish`](Commands#publish) command - Execute `Publish cmnd/<device-topic>/WebPassword 0` from that device's Console.
 
-  ```http://[device-ip]/co?t1={"NAME":"Generic"'"GPIO":[23'22'24'17'134'132'0'0'131'52'21'0'0]'"FLAG":0'"BASE":67}&p1=SecretPassword&b1=on&a1=Sonoff&a2=Sonoff2&a3=Sonoff3&a4=Sonoff4&b2=0&save=```
+2. If the options above are not available:
+   Since Tasmota uses GET request for forms, the password may be in your browser history. Look there for entries with the name you configured for the device. For example, in the following link:
 
-  the `p1` parameter contains the password for web interface (`SecretPassword` in this case).
+   ```http://[device-ip]/co?t1={"NAME":"Generic"'"GPIO":[23'22'24'17'134'132'0'0'131'52'21'0'0]'"FLAG":0'"BASE":67}&p1=SecretPassword&b1=on&a1=Sonoff&a2=Sonoff2&a3=Sonoff3&a4=Sonoff4&b2=0&save=```
 
-  _Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., "\{" = '\%7B', etc.)_
+   the `p1` parameter contains the password for web interface (`SecretPassword` in this case).
 
-- Option 4: If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing this command in the console), you can reset the device by booting it without available Wi-Fi network then resetting it from the WifiManager.
+   _Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., "\{" = '\%7B', etc.)_
 
-- Option 5: If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
+3. If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing [`WiFiConfig`](Commands#wificonfig) in the Console), you can reset the device by booting it without it's configured Wi-Fi network available then resetting it from the WifiManager.
+
+4. If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
 ## I need help
 Check the [Troubleshooting](Troubleshooting) Section.
