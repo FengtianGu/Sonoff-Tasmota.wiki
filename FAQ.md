@@ -9,7 +9,7 @@ To solve this you can try creating a new Wi-Fi AP with the same SSID and no (non
 
 Now simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for `ssid2` which you can create as a hotspot on your phone and save.
 
-## Tasmota is sending a lengthy status update (`STATUS0` - `STATUS11`) every 5 seconds. What's going on?
+## Tasmota is sending a lengthy status update (`STATUS` - `STATUS11`) every 5 seconds. What's going on?
 Turn off [TasmoAdmin](TasmoAdmin)! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
 
 ## My device randomly switches on and off. Do I have ghosts in my house?
@@ -26,7 +26,7 @@ Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issu
 ## How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
 [`LedState`](Commands#ledtate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota [wiki](./).
 
-## I modified the Web Admin password (Configure Other) and now I cannot access the web interface.
+## I modified the Web Admin password (`Configure Other`) and now I cannot access the web interface.
 You set up a password for the web interface, you can login with the username `admin` and the password you entered.
 
 If you don't remember that password, you can reset it using the [`WebPassword`](Commands#webpassword) command.
