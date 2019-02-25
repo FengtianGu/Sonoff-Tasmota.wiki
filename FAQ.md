@@ -36,7 +36,7 @@ If you don't remember that password, you can reset it using the [`WebPassword`](
 - Option 2: You have configured MQTT: Send `0` to `cmnd/<device-topic>/WebPassword`.  You can send it from any [MQTT client](http://www.hivemq.com/blog/seven-best-mqtt-client-tools). You can also use another Tasmota device using the [`Publish`](Commands#publish) command - Execute `Publish cmnd/<device-topic>/WebPassword 0` from that device's Console.
 
 - Option 3 if the options above are not available:
-  Since Tasmota uses GET request for forms the password may be in your browser history. Look there for entries with name you configured for the device. For example, in the following link:
+  Since Tasmota uses GET request for forms, the password may be in your browser history. Look there for entries with name you configured for the device. For example, in the following link:
 
   ```http://[device-ip]/co?t1={"NAME":"Generic"'"GPIO":[23'22'24'17'134'132'0'0'131'52'21'0'0]'"FLAG":0'"BASE":67}&p1=SecretPassword&b1=on&a1=Sonoff&a2=Sonoff2&a3=Sonoff3&a4=Sonoff4&b2=0&save=```
 
