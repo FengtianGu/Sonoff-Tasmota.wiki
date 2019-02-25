@@ -397,6 +397,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption33">	SetOption33	</a>	|	Max power limit can be exceeded by number of seconds before the relay is turned off<BR> `1..250` = set number of seconds *(default = `5`)*
 <a id="SetOption34">	SetOption34	</a>	|	Set [Tuya dimmer device id](https://github.com/arendst/Sonoff-Tasmota/pull/4095)<BR> `0..255' = device id
 <a id="SetOption36">	SetOption36	</a>	|	Boot loop control. Introduced in 6.4.1.13<BR>`0` = disable boot loop control *(default)*<BR> `1..200` = set number of boot loops before restoring default settings
+<a id="SetOption37">	SetOption37	</a>	|	Color remapping for led channels. Introduced in 6.4.1.19<br>`0` = disabled<br>1...119 = according to [this spreadheet](https://docs.google.com/spreadsheets/d/1ovEWyUBObOYYAl8ey6K6LffHhiniRXuIq7iivyxmyEU/edit#gid=0) 
 <a id="SetOption51">	SetOption51	</a>	|	View extra pins for ESP8285 in Module Config<BR>**WARNING** Do not use on ESP8266 devices!!!<BR>`0` = disable *(default)*<BR> `1` = enable
 <a id="SetOption52">	SetOption52	</a>	|	Control display of optional time offset from UTC in JSON messages<BR>`0` = disable *(default)*<BR> `1` = enable
 <a id="SetOption53">	SetOption53	</a>	|	Display hostname and IP address in GUI<BR>`0` = disable *(default)*<BR> `1` = enable
