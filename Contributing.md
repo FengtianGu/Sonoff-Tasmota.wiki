@@ -6,6 +6,12 @@ We need:
 - new device templates 
 - spelling mistake, broken links and other fixes
 
+# Removing information
+
+***Do not remove information about deprecated or discontinued devices.***
+
+The information available is still needed for devices in the field (like Shelly 2) and loss of information makes them unusable in case of debugging or fault analysis.
+
 # Adding devices to the wiki
 
 ***Please do not edit the sidebar with new devices.*** 
