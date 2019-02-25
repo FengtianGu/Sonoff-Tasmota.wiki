@@ -329,6 +329,10 @@ sensor:
     state_topic: "stat/pow1/STATUS8"
     value_template: "{{ value_json.StatusPWR.Factor }}"
 ```
+Complete tutorial on a power monitoring plug setup:
+
+
+[![Laundry sensor](https://img.youtube.com/vi/ktHQrhAF8VQ/0.jpg)](https://www.youtube.com/watch?v=ktHQrhAF8VQ)
 
 ## Configure Lights
 Use the [`light.mqtt`](https://www.home-assistant.io/components/light.mqtt/) component.
