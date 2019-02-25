@@ -40,7 +40,7 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of r
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
 ## [Note](https://www.facebook.com/groups/1686781668087857/permalink/1833508573415165/?comment_id=1835925196506836&reply_comment_id=1836026566496699&comment_tracking=%7B%22tn%22%3A%22R1%22%7D)
-  per Dimitar Dimitrov (Shelly's Facebook board moderator) - "You can order Shelly2 without glued shells. You can glue later."
+  per Dimitar Dimitrov (Shelly's Facebook board moderator) - "You could order Shelly2 without glued shells. You can glue later."
 
 ## Templates as of v6.4.1.17
 The inbuilt template equals the following:<br>
