@@ -3,7 +3,7 @@
 If you flashed a device which is not listed in the module type list, use [Templates](Templates) to configure GPIOs.
 
 ## I entered the wrong Wi-Fi password and I have no button to reset config
-If you flashed a light bulb with [Tuya OTA](Tuya-OTA) flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi Config](Button-usage).
+If you flashed a light bulb with [Tuya OTA](Tuya-OTA) flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi Manager](Button-usage).
 
 To solve this you can try creating a new Wi-Fi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your Tasmota flashed device connect to it. 
 
@@ -46,7 +46,7 @@ If you don't remember that password, There are a few options you can try to gain
 
    _Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., "\{" = '\%7B', etc.)_
 
-3. If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing [`WiFiConfig`](Commands#wificonfig) in the Console), you can reset the device by booting it without its configured Wi-Fi network available and then resetting it from the WifiManager.
+3. If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing [`WiFiConfig`](Commands#wificonfig) in the Console), you can reset the device by booting it without its configured Wi-Fi network available and then resetting it from the [Wi-Fi Manager](Button-usage).
 
 4. If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
