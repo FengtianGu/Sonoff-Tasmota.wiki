@@ -1,9 +1,11 @@
 <img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
-The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7
+The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7<br>
+The Shelly 2.5 is not yet supported
 
 * [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
 * [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
+* Shelly 2 sales discontinued 
 * [Allterco Shelly 2.5 Product Page](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 * [Allterco Shelly 2.5 Shop](https://shelly.cloud/product/wifi-smart-home-automation-shelly-25-switch-relay-roller-shutter/)
 * [Initial issue](https://github.com/arendst/Sonoff-Tasmota/issues/2789)
@@ -34,22 +36,19 @@ To be able to flash the Tasmota firmware you need to get into flash mode. Theref
 Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user guide is [incorrect](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f). The mains connections are as shown in the image above for all versions of the switch. The labels on the V2 switches are [wrong](https://gallery.mailchimp.com/0d9bf8d9ddf1b29f33cb71ba5/images/cb16c7b5-5887-4ef2-b6c1-6e90ccaf648a.png?mc_cid=0a274764f3&mc_eid=05c10a130f)!
 
 # Shelly 2
-(Theo:) No idea why the Shelly 2 info had to disappear as it is totally different from Shelly 2.5...
-
-An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.
+An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.<br>
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
 ## [Note](https://www.facebook.com/groups/1686781668087857/permalink/1833508573415165/?comment_id=1835925196506836&reply_comment_id=1836026566496699&comment_tracking=%7B%22tn%22%3A%22R1%22%7D)
   per Dimitar Dimitrov (Shelly's Facebook board moderator) - "You can order Shelly2 without glued shells. You can glue later."
 
 ## Templates as of v6.4.1.17
-The inbuilt template equals the following:
-{"NAME":"Shelly 2","GPIO":[0,135,0,136,21,22,0,0,9,0,10,137,0],"FLAG":0,"BASE":47}
-An alternative template without switch pull-up is:
+The inbuilt template equals the following:<br>
+{"NAME":"Shelly 2","GPIO":[0,135,0,136,21,22,0,0,9,0,10,137,0],"FLAG":0,"BASE":47}<br>
+An alternative template without switch pull-up is:<br>
 {"NAME":"Shelly 2n","GPIO":[0,135,0,136,21,22,0,0,82,0,83,137,0],"FLAG":0,"BASE":47}
 
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
-(Theo) Not supported yet as it is not even release (!?)
-
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the original Shelly 2.
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size2.jpg" height="250" />
@@ -62,11 +61,6 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 **New** Shelly 2.5 model comes with a partially exposed programming/debug header which can be used to flash Tasmota on the device. A USB-to-UART adapter is needed as well as a reliable 3.3V with at least 350 mA drive capability. The following diagram shows the device pinout and power source voltage selection jumper.
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png" height="250" />
-
-
-Shelly 2 - _Allterco sales discontinued_
-<br>An ESP8266 with 2MB flash dual relay device with Energy Monitoring 45mm "round" in size.
-<br><img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
 ## Flash mode
 To be able to flash the Tasmota firmware you need to get into flash mode. Therefore connect a wire from GPIO0 to ground. For further information have a look at [bringing-the-module-in-flash-mode](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation#bringing-the-module-in-flash-mode).
