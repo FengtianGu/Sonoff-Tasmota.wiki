@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=https://blakadder.github.io/templates/" />
+<p>Moved to <a href="https://blakadder.github.io/templates/">https://blakadder.github.io/templates/</a></p>
