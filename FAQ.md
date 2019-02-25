@@ -18,14 +18,13 @@ Most of the issues with random, or "ghost", switching are related to MQTT retain
 [This video by TheHookUp](https://www.youtube.com/watch?v=31IyfM1gygo&t=15s) explains what it is and how to prevent it in only 10 minutes. 
  
 ## What is the CFG_HOLDER or Why is my changed config not loaded?
-The CFG_HOLDER is explained [here](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting#cfg_holder-explained)
+The CFG_HOLDER is explained [here](Troubleshooting#cfg_holder-explained)
 
 ## Alexa says "Device does not respond" after Update to FW > 5.12.0
-Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) or go back to [ExpressIf library 2.3.0](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting#wifi-issues-fw--512x-expressif-versions)
+Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) or go back to [ExpressIf library 2.3.0](Troubleshooting#wifi-issues-fw--512x-expressif-versions)
    
 ## How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
-LedState default value is 1 (on) - Show power state on led.  The LED can be disabled completely with LedState 0 (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota wiki  
-link.  https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#main
+[`LedState`](Commands#ledtate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota wiki [link](Commands).
 
 ## I modified the Web Admin password (Configure Other) and now I cannot access the web interface.
 You set up a password for the web interface, you can login with the username `admin` and the password you entered.
@@ -50,4 +49,4 @@ If you don't remember that password, you can reset it using the [`WebPassword`](
 - Option 5: If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
 ## I need help
-Check the [Troubleshooting](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting) Section.
+Check the [Troubleshooting](Troubleshooting) Section.
