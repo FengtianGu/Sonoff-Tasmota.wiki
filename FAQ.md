@@ -44,7 +44,7 @@ If you don't remember that password, you can reset it using the [`WebPassword`](
 
   _Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., "\{" = '\%7B', etc.)_
 
-- Option 4: If you are using [Wifi Config](Button-usage) as your Wi-Fi connection backup tool, you can reset the device using `WiFiConfig 7` when there is no Wi-Fi connection available.
+- Option 4: If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing this command in the console), you can reset the device by booting it without available Wi-Fi network then resetting it from the WifiManager.
 
 - Option 5: If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
