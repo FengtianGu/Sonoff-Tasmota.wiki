@@ -48,7 +48,7 @@ If you don't remember that password, There are a few options you can try to gain
 
 3. If you had set up `WifiConfig 7` as your Wi-Fi fallback method (by previously executing [`WiFiConfig`](Commands#wificonfig) in the Console),  you can reset the device by booting it into Wi-Fi Manager mode. You can do this a couple of ways:
    - If the SSID configured in the device is not available (e.g., turn off the router), the device will fallback to that restricted Wi-Fi Manager Mode
-   - If your device has a physical pushbutton, try to put the device into Wi-Fi Manager mode with four short presses as detailed [here](Button-usage)
+   - If your device has a physical pushbutton, try to put the device into Wi-Fi Manager mode with four short presses as detailed [here](Button-usage#4-short-presses)
 
 4. If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
