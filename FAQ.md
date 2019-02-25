@@ -3,7 +3,7 @@
 If you flashed a device which is not listed in the module type list, use [Templates](Templates) to configure GPIOs.
 
 ## I entered the wrong Wi-Fi password and I have no button to reset config
-If you flashed a light bulb with Tuya OTA flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi config](#Button-usage).
+If you flashed a light bulb with Tuya OTA flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi Config](Button-usage).
 
 To solve this you can try creating a new wifi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your tasmota flashed device connect to it. 
 
@@ -43,7 +43,7 @@ You set up a password for the web interface, you can login with the username `ad
 
   Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., \{ = \%7B, etc.)
 
-- Option 4: If you are using [`WifiConfig`](Commands#wificonfig) as your Wi-Fi connection backup tool, you can reset the device using `WiFiConfig 7` when there is no Wi-Fi connection available.
+- Option 4: If you are using [Wifi Config](Button-usage) as your Wi-Fi connection backup tool, you can reset the device using `WiFiConfig 7` when there is no Wi-Fi connection available.
 
 - Option 5: If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
