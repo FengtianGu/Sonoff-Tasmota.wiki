@@ -24,7 +24,7 @@ The CFG_HOLDER is explained [here](Troubleshooting#cfg_holder-explained)
 Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) or go back to [ExpressIf library 2.3.0](Troubleshooting#wifi-issues-fw--512x-expressif-versions)
    
 ## How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
-[`LedState`](Commands#ledtate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota [wiki](/).
+[`LedState`](Commands#ledtate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota [wiki](./).
 
 ## I modified the Web Admin password (Configure Other) and now I cannot access the web interface.
 You set up a password for the web interface, you can login with the username `admin` and the password you entered.
