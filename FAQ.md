@@ -5,17 +5,17 @@ If you flashed a device which is not listed in the module type list, use [Templa
 ## I entered the wrong Wi-Fi password and I have no button to reset config
 If you flashed a light bulb with Tuya OTA flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi Config](Button-usage).
 
-To solve this you can try creating a new wifi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your tasmota flashed device connect to it. 
+To solve this you can try creating a new Wi-Fi AP with the same SSID and no (none) authentication. Use an old router, a mobile phone or, if you're desperate, change the settings on your main router (but remember to turn authentication back on when you're done. Depending on the router/phone it will ignore the wrong Wi-Fi password since authentication is set to none and let your Tasmota flashed device connect to it. 
 
-Now simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for ssid2 which you can create as a hotspot on your phone and save.
+Now simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for `ssid2` which you can create as a hotspot on your phone and save.
 
-## Tasmota is sending a lengthy status update (STATUS0 - STATUS11) every 5 seconds. What's going on?
-Turn off TasmoAdmin! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
+## Tasmota is sending a lengthy status update (`STATUS0` - `STATUS11`) every 5 seconds. What's going on?
+Turn off [TasmoAdmin](TasmoAdmin)! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
 
 ## My device randomly switches on and off. Do I have ghosts in my house?
 Most of the issues with random, or "ghost", switching are related to MQTT retain settings. In short, your MQTT broker is retaining a message with the POWER status of the device which gets applied on reboots. [Solution](PowerOnState-Configuration#side-effects-with-using-mqtt-messages) 
 
-[This video by TheHookUp](https://www.youtube.com/watch?v=31IyfM1gygo&t=15s) explains what it is and how to prevent it in only 10 minutes. 
+This short [10 minute video by TheHookUp](https://www.youtube.com/watch?v=31IyfM1gygo&t=15s) explains what it is and how to prevent it. 
  
 ## What is the CFG_HOLDER or Why is my changed config not loaded?
 The CFG_HOLDER is explained [here](Troubleshooting#cfg_holder-explained)
@@ -24,7 +24,7 @@ The CFG_HOLDER is explained [here](Troubleshooting#cfg_holder-explained)
 Use this [Workaround](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) or go back to [ExpressIf library 2.3.0](Troubleshooting#wifi-issues-fw--512x-expressif-versions)
    
 ## How do I invert the output of the green LED on the Sonoff basic so the LED is on when the relay is off?
-[`LedState`](Commands#ledtate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota wiki [link](Commands).
+[`LedState`](Commands#ledtate) default value is `1` (on) - Show power state on LED. The LED can be disabled completely with `LedState 0` (off).  However, there is no option to invert the output of the green LED on the Sonoff basic according to the Sonoff-Tasmota [wiki](/).
 
 ## I modified the Web Admin password (Configure Other) and now I cannot access the web interface.
 You set up a password for the web interface, you can login with the username `admin` and the password you entered.
