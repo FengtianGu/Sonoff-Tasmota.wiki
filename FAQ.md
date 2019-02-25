@@ -28,7 +28,9 @@ LedState default value is 1 (on) - Show power state on led.  The LED can be disa
 link.  https://github.com/arendst/Sonoff-Tasmota/wiki/Commands#main
 
 ## I modified the Web Admin password (Configure Other) and now I cannot access the web interface.
-You set up a password for the web interface, you can login with the username `admin` and the password you entered. If you don't remember that password, you can reset it using the [`WebPassword`](Commands#webpassword) command.
+You set up a password for the web interface, you can login with the username `admin` and the password you entered.
+
+If you don't remember that password, you can reset it using the [`WebPassword`](Commands#webpassword) command.
 
 - Option 1: You have serial connection to the device: Execute `WebPassword 0` using a serial terminal interface.
 
