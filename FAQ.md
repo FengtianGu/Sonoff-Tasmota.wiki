@@ -36,11 +36,12 @@ You set up a password for the web interface, you can login with the username `ad
 
 - Option 3 if the options above are not available:
   Since Tasmota uses GET request for forms the password may be in your browser history. Look there for entries with name you configured for the device. For example, in the following link:
+
   ```http://\[device-ip\]/co?t1={"NAME":"Generic"'"GPIO":[23'22'24'17'134'132'0'0'131'52'21'0'0]'"FLAG":0'"BASE":67}&p1=SecretPassword&b1=on&a1=Sonoff&a2=Sonoff2&a3=Sonoff3&a4=Sonoff4&b2=0&save=```
 
   the p1 parameter contains the password for web interface (`SecretPassword` in this case).
 
-  Note: special characters may be appear as the character's corresponding ASCII hexadecimal codes (e.g., \{ = \%7B, etc.)
+  Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., \{ = \%7B, etc.)
 
 - Option 4: If you are using [`WifiConfig`](Commands#wificonfig) as your Wi-Fi connection backup tool, you can reset the device using `WiFiConfig 7` when there is no Wi-Fi connection available.
 
