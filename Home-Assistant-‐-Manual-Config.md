@@ -194,7 +194,7 @@ Configure the module, and on the Console run:\
 switch:
   - platform: mqtt
     name: "Sonoff power"
-    state_topic: "tele/sonoff/STATE"
+    state_topic: "stat/sonoff/RESULT"
     value_template: "{{ value_json.POWER }}"
     command_topic: "cmnd/sonoff/POWER"
     availability_topic: "tele/sonoff/LWT"
