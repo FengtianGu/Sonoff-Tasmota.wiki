@@ -40,6 +40,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [TMRLife Plug or Home Awesome Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Home-Awesome-Breathing-Light-Smart-Plug-Mini-TMRLIFE-%5B2-PACK%5D-WiFi-Smart-Plug)
 - [SmartPlug AISIRER, AVATAR with POW](https://github.com/arendst/Sonoff-Tasmota/wiki/SmartPlug-with-POW-(AISIRER,-AVATAR))
 - [SmartPlug NEO COOLCAM NAS WR01W](https://github.com/arendst/Sonoff-Tasmota/wiki/NEO-COOLCAM-NAS-WR01W)
+- [Slitinto NX SP202](https://github.com/arendst/Sonoff-Tasmota/wiki/Slitinto-NX-SP202)
 
 ### Wall Switches/Dimmers
 - [KS-602 based switches like GresaTek, Jesiya, NewRice, Lyasi etc](https://ucexperiment.wordpress.com/2017/11/14/reprogramming-a-lyasi-wifi-wall-switch-with-esp8285/) 
