@@ -31,7 +31,7 @@ You set up a password for the web interface, you can login with the username `ad
 
 If you don't remember that password, There are a few options you can try to gain access to the web interface again.
 
-1. Reset the password it using the [`WebPassword`](Commands#webpassword) command.
+1. Reset the password using the [`WebPassword`](Commands#webpassword) command.
 
    - If you have serial connection to the device: Execute `WebPassword 0` using a serial terminal interface.
 
