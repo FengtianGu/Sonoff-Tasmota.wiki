@@ -39,4 +39,4 @@ The required permutation can be configured via `SetOptions37 n`, where `n` is th
 | 112 | W<sub>w</sub>,B,W<sub>c</sub>,R,G |113 | W<sub>w</sub>,B,W<sub>c</sub>,G,R |114 | W<sub>w</sub>,W<sub>c</sub>,R,G,B |115 | W<sub>w</sub>,W<sub>c</sub>,R,B,G |
 | 116 | W<sub>w</sub>,W<sub>c</sub>,G,R,B |117 | W<sub>w</sub>,W<sub>c</sub>,G,B,R |118 | W<sub>w</sub>,W<sub>c</sub>,B,R,G |119 | W<sub>w</sub>,W<sub>c</sub>,B,G,R |
 
-Source: [this spreadheet](https://docs.google.com/spreadsheets/d/1ovEWyUBObOYYAl8ey6K6LffHhiniRXuIq7iivyxmyEU)
+Source: [this spreadsheet](https://docs.google.com/spreadsheets/d/1ovEWyUBObOYYAl8ey6K6LffHhiniRXuIq7iivyxmyEU)
