@@ -46,7 +46,7 @@ If you don't remember that password, There are a few options you can try to gain
 
    _Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., "\{" = '\%7B', etc.)_
 
-3. If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing [`WiFiConfig`](Commands#wificonfig) in the Console), you can reset the device by booting it without it's configured Wi-Fi network available then resetting it from the WifiManager.
+3. If you had set up `WifiConfig 7` as no Wi-Fi fallback method (by previously executing [`WiFiConfig`](Commands#wificonfig) in the Console), you can reset the device by booting it without its configured Wi-Fi network available and then resetting it from the WifiManager.
 
 4. If nothing helps, then you have to [upload the firmware](Upload) again with a utility such as [ESPtool](Upload#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
