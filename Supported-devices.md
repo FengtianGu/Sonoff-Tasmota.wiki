@@ -49,5 +49,5 @@
 
 ### [**Unsupported Devices**](Other-Devices) 
 Devices known to work with existing modules
-### [**Device Templates**](User-created-templates) 
+### [**Device Templates**](https://blakadder.github.io/templates/) 
 Community submitted templated devices
