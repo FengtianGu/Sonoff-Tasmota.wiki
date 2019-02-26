@@ -17,7 +17,7 @@
 - [**Commands**](Commands)
 - [**Rules**](Rules)
 - [**Templates**](Templates)
-   - [**User Created**](https://blakadder.github.io/templates/)        
+   - [**User Created**](User-created-templates)        
 - [**MQTT Features**](MQTT)
 - [**KNX Features**](KNX-Features)
 - [**Buttons and Switches**](Buttons-and-Switches)
