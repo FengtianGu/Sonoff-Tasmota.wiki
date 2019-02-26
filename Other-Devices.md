@@ -58,6 +58,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [Luminea-ZX-2844-675](https://github.com/arendst/Sonoff-Tasmota/wiki/Luminea-ZX-2844-675-(RGBW-LED-Controller))
 - [Mirabella Genio Smart Bulb](Mirabella-Genio-Bulb)
 - [Kohree VHP560 Smart Light Compatible, RGBCW Wi-Fi LED Bulb A19](https://github.com/arendst/Sonoff-Tasmota/wiki/Kohree-VHP560-Smart-Light-Compatible,-RGBCW-Wi-Fi-LED-Bulb-A19)
+- [Novostella B22 RGBW Smart Light](https://github.com/arendst/Sonoff-Tasmota/wiki/Novostella-B22-RGB-LED-Colour-WiFi-Smart-Bulb)
 - [Xiaomi Mi Desk Lamp](https://github.com/arendst/Sonoff-Tasmota/wiki/Xiaomi-Mi-Desk-Lamp)
 
 ### Out of production devices
