@@ -13,6 +13,7 @@ Add your user templates in the appropriate section, please [resize images](https
 |[WAZA Smart Plug 10A](https://www.amazon.it/gp/product/B07BXTYVJ9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)|![WAZA Smart Plug](https://images-na.ssl-images-amazon.com/images/I/31g4uLv1pTL._SS40_.jpg)|`{"NAME":"WAZA","GPIO":[0,0,0,0,21,17,0,0,56,0,0,0,0],"FLAG":1,"BASE":18}`|
 |[Tuya Esicoo Smart Plug 10A Model YX-WS01](https://www.amazon.com/Compatible-Assistant-Required-Electric-Anywhere/dp/B07DYMS1L3)|![Tuya Esicoo Smart Plug 10A Model YX-WS01](https://raw.githubusercontent.com/digiblur/Sonoff-Tasmota/development/jpgs/Esicoo.jpg)|`{"NAME":"Esicoo Plug","GPIO":[255,17,255,255,255,255,255,255,255,56,21,255,255],"FLAG":0,"BASE":18}`|
 |[DWFeng Mini Smart Socket 10A Model AWP02L-N](https://www.amazon.com/gp/product/B07J4QK88D/)|![DWFeng Mini Smart Socket 10A Model: AWP02L-N](https://images-na.ssl-images-amazon.com/images/I/31CFJYNbbLL.jpg)|`{"NAME":"AWP02L-N","GPIO":[255,255,56,255,255,255,255,255,255,17,255,21,255],"FLAG":0,"BASE":18}`|
+|[SONOFF® S22 10A/2200W Smart Socket Model-S22](https://www.amazon.com/SONOFF-Wireless-Remote-Control-Automatic/dp/B0752ZP5CC)|![SONOFF® S22 10A/2200W Smart Socket Model-S22](https://images-na.ssl-images-amazon.com/images/I/416ns1RF3DL.jpg)|`{"NAME":"Sonoff S22","GPIO":[17,255,0,255,255,0,0,0,21,56,255,0,0],"FLAG":0,"BASE":4}`|
 
 ### Power Strips
 |Device name|Device image|Template|
