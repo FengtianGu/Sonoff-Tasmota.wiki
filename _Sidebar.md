@@ -17,7 +17,6 @@
 - [**Commands**](Commands)
 - [**Rules**](Rules)
 - [**Templates**](Templates)
-   - [**User Created**](https://blakadder.github.io/templates/)        
 - [**MQTT Features**](MQTT)
 - [**KNX Features**](KNX-Features)
 - [**Buttons and Switches**](Buttons-and-Switches)
@@ -26,7 +25,7 @@
 **Device Configuration**
 - [**Supported Devices**](Supported-devices)
 - [**Other Devices**](Other-Devices)
-- [**Device Templates**](User-created-templates)
+- [**Device Templates**](https://blakadder.github.io/templates/)
 - [**Adding Sensors**](Supported-Sensors)
   - [**Sensor Configuration**](Sensor-Configuration)
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
