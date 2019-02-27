@@ -17,6 +17,10 @@ This results in a fully functional device when using the BlitzWolf SHP2 config.
 
 Consider this risky until more users report supported! (I have tested on 2 devices with success.)
 
+### Flashing over serial guide by Marcus Bennett:
+
+[![Flashing over serial](https://img.youtube.com/vi/7vjpcEedEBI/0.jpg)](https://www.youtube.com/watch?v=7vjpcEedEBI)
+
 ## How to disassemble if desired:
 
 If you wish to confirm you have the same hardware the Teckin SP23 can be opened by hitting each side of the plug at the lip with a rubber mallet or similar. This will leave a visually unblemished enclosure which can be resecured with superglue or similar.
