@@ -18,7 +18,7 @@ Green is on GPIO12
 Blue is on GPIO5
 White is on GPIO13
 
-The pushbutton is GPIO13.  Assign it to Switch1 for local on/off control.
+The pushbutton is GPIO13.  Assign it to Button1 for local on/off control.
 
 You can configure it as a "generic module"
 
@@ -30,7 +30,7 @@ And set the GPIO as follow:
 | G | GPIO 12 | PWM2 |
 | B | GPIO 5 | PWM3 |
 | W | GPIO 0 | PWM4 |
-| PushButton |GPIO 13 | Switch1 |
+| PushButton |GPIO 13 | Button1 |
 
 ## Serial Connection
 
