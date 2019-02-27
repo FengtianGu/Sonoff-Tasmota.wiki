@@ -149,10 +149,13 @@ The version of T1 1/2/3CH US which is currently being shipped by Sonoff China wo
 
 
 ## Flashing the easy way
+### Video tutorial by Marcus Bennett
+[![Video tutorial](https://img.youtube.com/vi/AqTIoxF49K0/0.jpg)](https://www.youtube.com/watch?v=AqTIoxF49K0)
 
-Note: It seems that Sonoff is trying to seal off the ESP using some glue see image:
-https://drive.google.com/open?id=167_S0lriUYjF66sDj9U2ifA3Uzlb6_ns
+## Flashing issues
+It seems that Sonoff is trying to seal off the ESP using some glue see image:
 
+![Glue on the chip](https://i.postimg.cc/Y2YrTG5S/IMG-20180910-233750.jpg)
 
 Using a CP2102 USB to TTL connect RX->TX | TX->RX | 3.3v->3.3 | GND->GND 
 
