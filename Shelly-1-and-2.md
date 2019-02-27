@@ -108,3 +108,5 @@ To disable pullups either use command SetOption62 1 or select the option from th
 
 Refer to the following issue: https://github.com/arendst/Sonoff-Tasmota/issues/4841
 
+## Video tutorial by digiblurDIY
+[![](http://img.youtube.com/vi/mSENAY9_AlI/0.jpg)](http://www.youtube.com/watch?v=mSENAY9_AlI "")
