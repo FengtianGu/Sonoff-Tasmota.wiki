@@ -11,8 +11,15 @@
 
 ### Video tutorials
 * [Sonoff Tasmota installation and configuration tutorial](https://www.youtube.com/watch?v=IcOFeIcLFFo)
-* [Fastest way to flash Sonoff devices](https://www.youtube.com/watch?v=UDnNI5wkNNY)
-* [Flashing Tasmota on Sonoff TH16](https://www.youtube.com/watch?v=exEmeyAwbmI)
+* [Fastest way to flash Sonoff devices](https://www.youtube.com/watch?v=UDnNI5wkNNY) using EspEasy
+* [How to flash a Sonoff](https://www.youtube.com/watch?v=-9zNS-ljDzo) using Arduino IDE
+* [Flashing Tasmota on Sonoff TH16](https://www.youtube.com/watch?v=exEmeyAwbmI) using Arduino IDE
+* [Flashing Shelly 1](https://www.youtube.com/watch?v=O5MT5t1DT6A) using EspEasy
+
+* [Sonoff Basic as UK Light Switch](https://www.youtube.com/watch?v=XM03KvdP-uA)
+
+### Non-English Tutorials
+* [Tuya Geräte Flashen](https://www.youtube.com/watch?v=0MAPHmvPGFM)
 
 ### YouTube Channels covering Tasmota and home automation
 
