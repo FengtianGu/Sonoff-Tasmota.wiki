@@ -7,7 +7,6 @@
 * [How to Flash the RF Bridge](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Flash-the-RF-Bridge)  
 * [Flash your Sonoff switch using a RaspberryPi instead of USB-to-TTL serial connector](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi)
 * [Flashing over the original firmware via OTA update](https://github.com/codetheweb/tuyapi/issues/49#issuecomment-452512186)
-* [haus-automatisierung.com - ESP8266 flashen von A - Z](https://www.youtube.com/watch?v=Xfb8Y1R-y1U) - comprehensive flashing tutorial in German only
 
 ### Video tutorials
 * [Sonoff Tasmota installation and configuration tutorial](https://www.youtube.com/watch?v=IcOFeIcLFFo)
@@ -16,11 +15,12 @@
 * [Flashing Tasmota on Sonoff TH16](https://www.youtube.com/watch?v=exEmeyAwbmI) using Arduino IDE
 * [Flashing Shelly 1](https://www.youtube.com/watch?v=O5MT5t1DT6A) using EspEasy
 
+* [True 3-Way Smart Switch](https://www.youtube.com/watch?v=9LIaDN7Nx2E&t=1s)
 * [Sonoff Basic as UK Light Switch](https://www.youtube.com/watch?v=XM03KvdP-uA)
 
 ### Non-English Tutorials
-* [Tuya Geräte Flashen](https://www.youtube.com/watch?v=0MAPHmvPGFM)
-
+* DE - [Tuya Geräte Flashen](https://www.youtube.com/watch?v=0MAPHmvPGFM)
+* DE - [ESP8266 flashen von A - Z](https://www.youtube.com/watch?v=Xfb8Y1R-y1U)
 ### YouTube Channels covering Tasmota and home automation
 
 * [DrZzs - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
