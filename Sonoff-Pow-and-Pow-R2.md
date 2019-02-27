@@ -29,6 +29,9 @@ As always, you need to access the serial interface.
 
 Note - After the module type is changed to "Sonoff Pow" or "Sonoff Pow R2" using the "module" command, the serial port is no longer available for entering configuration commands because the serial port is used to communicate to the power measurement chip.  Make sure you have set up your network connection before doing this.
 
+### Video tutorial by alsolh
+[![](http://img.youtube.com/vi/fqOJjA6Pph0/0.jpg)](http://www.youtube.com/watch?v=fqOJjA6Pph0 "")
+
 ## Calibration
 Sonoff Pow might need calibration as correct measurements are influenced by hardware and timing differences.
 
