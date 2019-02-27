@@ -150,7 +150,8 @@ The version of T1 1/2/3CH US which is currently being shipped by Sonoff China wo
 
 ## Flashing the easy way
 ### Video tutorial by Marcus Bennett
-[![Video tutorial](https://img.youtube.com/vi/AqTIoxF49K0/0.jpg)](https://www.youtube.com/watch?v=AqTIoxF49K0)
+[![T1 UK 1-gang](https://img.youtube.com/vi/AqTIoxF49K0/0.jpg)](https://www.youtube.com/watch?v=AqTIoxF49K0)
+[![T1 UK 2-gang](https://img.youtube.com/vi/Jldt7ZTkPb0/0.jpg)](https://www.youtube.com/watch?v=Jldt7ZTkPb0)
 
 ## Flashing issues
 It seems that Sonoff is trying to seal off the ESP using some glue see image:
