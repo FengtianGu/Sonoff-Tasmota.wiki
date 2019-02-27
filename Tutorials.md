@@ -9,17 +9,20 @@
 * [Flashing over the original firmware via OTA update](https://github.com/codetheweb/tuyapi/issues/49#issuecomment-452512186)
 * [haus-automatisierung.com - ESP8266 flashen von A - Z](https://www.youtube.com/watch?v=Xfb8Y1R-y1U) - comprehensive flashing tutorial in German only
 
-### Video Tutorials for Tasmota and Home Automation
+### Video tutorials
+* [Sonoff Tasmota installation and configuration tutorial](https://www.youtube.com/watch?v=IcOFeIcLFFo)
+* [Fastest way to flash Sonoff devices](https://www.youtube.com/watch?v=UDnNI5wkNNY)
+* [Flashing Tasmota on Sonoff TH16](https://www.youtube.com/watch?v=exEmeyAwbmI)
+
+### YouTube Channels covering Tasmota and home automation
 
 * [DrZzs - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng/videos)
 * [Super House - Home Automation Tutorials](https://www.youtube.com/user/SuperHouseTV/videos)
-   *  [Sonoff Tasmota installation and configuration tutorial](https://www.youtube.com/watch?v=IcOFeIcLFFo)
 * [The Hook Up - Home Automation Tutorials](https://www.youtube.com/channel/UC2gyzKcHbYfqoXA5xbyGXtQ/videos)
 * [BRUH Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w/videos)
 * [Burns Home Automation - Home Automation Tutorials](https://www.youtube.com/channel/UCSKQutOXuNLvFetrKuwudpg/videos)
 * [Step to Step Tutorials - Hobbytronics Tutorials](https://hobbytronics.pk/blog/)
 * [DigiblurDIY - Great and Easy Tasmota related Videos](https://www.youtube.com/channel/UC5ZdPKE2ckcBhljTc2R_qNA/videos)
-* [ViciousComputers - Fastest way to flash Sonoff devices](https://www.youtube.com/watch?v=UDnNI5wkNNY)
 
 ### Advanced Guides
 
