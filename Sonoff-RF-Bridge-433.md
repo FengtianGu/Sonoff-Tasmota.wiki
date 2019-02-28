@@ -46,7 +46,7 @@ Tasmota provides default remote control commands to all 16 keys so you can start
 
 See [Supported Commands](Commands#sonoff-rf-bridge) for available Sonoff RF Bridge 433 specific commands.
 
-**IMPORTANT:** In the Module configuration GPIO4 and GPIO5 must be left as **00 None**
+**IMPORTANT:** In the Module configuration GPIO4 and GPIO5 must be left as **`00 None`**
 
 ## RF Firmware Upgrade
 **Attention ⚠️️⚠️️⚠️️ There are 2 versions of the `Sonoff RF Bridge 433`: the `R1` and the `R2 V1.0`. Wiring for `R2 V1.0` RF firmware flashing shown on the right.
