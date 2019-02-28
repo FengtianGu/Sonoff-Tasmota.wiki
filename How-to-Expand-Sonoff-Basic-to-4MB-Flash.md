@@ -52,7 +52,7 @@ Finally, heat and solder the other pins to the board.
 
 ![enter image description here](http://forum.creationx.de/index.php?attachment/1077-4mb-auf-platine-jpg/)
 
-You can also use a hot air pistol (don't know the english name sry), this would be much safer, but also more expensive ([Amazon](https://www.amazon.de/italtronik-L%C3%B6tstation-Yihua-Hei%C3%9Fluft-Eingabestift/dp/B06VWMKDQQ)).
+You can also use a hot air rework station, this would be much safer, but also more expensive ([Amazon](https://www.amazon.de/italtronik-L%C3%B6tstation-Yihua-Hei%C3%9Fluft-Eingabestift/dp/B06VWMKDQQ)).
 Be sure to protect the rest of the board if using the air pistol!
 ![enter image description here](http://forum.creationx.de/index.php?attachment/840-ausbau-jpg/)
 
