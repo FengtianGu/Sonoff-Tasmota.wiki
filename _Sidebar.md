@@ -27,6 +27,7 @@
 - [**Supported Devices**](Supported-devices)
 - [**Other Devices**](Other-Devices)
 - [**Device Templates**](User-created-templates)
+- [**blakadder's Device Templates**](https://blakadder.github.io/templates/)
 - [**Adding Sensors**](Supported-Sensors)
   - [**Sensor Configuration**](Sensor-Configuration)
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
