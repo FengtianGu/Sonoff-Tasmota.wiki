@@ -97,6 +97,7 @@ Process:
   
 a) Run bitbuckedconverter.py -f console.txt
    - Each line of console.txt will be converted into a B0 string and displayed
+
 b) Run bitbuckedconverter.py -f console.txt -e
    - Each line of console.txt will be converted into a B0 string and send to the Bridge.
 
