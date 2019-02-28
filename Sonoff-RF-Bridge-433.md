@@ -44,7 +44,7 @@ The bridge is able to learn up to 16 different remote control commands of fixed 
 
 Tasmota provides default remote control commands to all 16 keys so you can start using the bridge with a Sonoff 4CH Pro or Sonoff RF device without having the bridge have to learn remote control commands.
 
-See [Supported Commands](Commands#sonoff-rf-bridge-433) for available Sonoff RF Bridge 433 specific commands.
+See [Supported Commands](Commands#sonoff-rf-bridge) for available Sonoff RF Bridge 433 specific commands.
 
 **IMPORTANT:** In the Module configuration GPIO4 and GPIO5 must be left as **00 None**
 
