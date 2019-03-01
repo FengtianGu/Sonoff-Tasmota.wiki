@@ -299,7 +299,7 @@ See also			|	[`SetOption8`](#SetOption8)  - Show temperature in Celsius *(defaul
 <a id="VoltageSet">	</a>	VoltageSet	|	`<value>` = [calibrate](power-monitoring-calibration) voltage to a target value in V
 <a id="VoltRes">	</a>	VoltRes	|	Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 <a id="WattRes">	</a>	WattRes	|	Power sensor resolution<BR>`0..3` = maximum number of decimal points
-See Also			|	[`SetOption8`](#SetOption8) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
+See Also			|	[`SetOption21`](#SetOption21) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
 ### Light				
 				
