@@ -3,9 +3,6 @@
     <head>
         <meta charset="UTF-8">
         <meta http-equiv="refresh" content="0; url=https://blakadder.github.io/templates/">
-        <script type="text/javascript">
-            window.location.href = "https://blakadder.github.io/templates/"
-        </script>
         <title>Page Redirection</title>
     </head>
     <body>
