@@ -9,6 +9,7 @@ By DEFAULT the relay(s) will power on with the last saved state on a reboot/rest
 ## Side effects with using MQTT messages
 
 If MQTT is defined and PowerRetain is used the last state will be stored permanently in MQTT database.
+
 | | |
 |-|-|
 [PowerRetain](Commands#powerretain)	| Show current MQTT power retain state.<BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update
