@@ -1,11 +1,1 @@
-<!DOCTYPE HTML>
-<html lang="en-US">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="refresh" content="0; url=https://blakadder.github.io/templates/">
-    </head>
-    <body>
-        <!-- Note: don't tell people to `click` the link, just tell them that it is a link. -->
-        If you are not redirected automatically, follow this <a href='https://blakadder.github.io/templates/'>link to new templates repository</a>.
-    </body>
-</html>
+Follow this <a href='https://blakadder.github.io/templates/'>link to new templates repository</a>.
