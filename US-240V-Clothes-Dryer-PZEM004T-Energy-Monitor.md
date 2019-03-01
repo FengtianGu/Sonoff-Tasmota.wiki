@@ -29,7 +29,7 @@ As most parts are connected to high voltage AC it is recommended to fit the hard
 
 ## Software configuration
 
-[Module Template](Templates)
+[Module Template](Templates)<BR>
 `{"NAME":"HW-655 PZEM","GPIO":[0,63,0,62,0,0,0,0,0,0,0,0,0],"FLAG":0,"BASE":18}`
 
 Use the module template to configure the GPIO's for hardware serial connection.
