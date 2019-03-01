@@ -2,22 +2,16 @@
 
 | | |
 |-|-|
-|[`PowerOnState`](Commands#poweronstate) | Show current relay power on state.<BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted [PulseTime](Commands#pulsetime) mode)|
+|[`PowerOnState`](Commands#poweronstate) | Show current relay power on state.<BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted [`PulseTime`](Commands#pulsetime) mode)|
 
-
-`PowerOnState     | Show current relay power on state`  
-`PowerOnState     | 0 | off      | Keep relay(s) off after power on`  
-`PowerOnState     | 1 | on       | Turn relay(s) on after power on`  
-`PowerOnState     | 2 | toggle   | Toggle relay(s) on from last saved`  
-`PowerOnState     | 3            | (default) Turn relay(s) on as last saved`  
-`PowerOnState     | 4            | Turn relay(s) on and disable further relay control`  
-`PowerOnState     | 5            | After a pulsetime period, Turn relay(s) on and disable further relay control`
-
-by DEFAULT the relay(s) will power on with the last saved state on a reboot/restart.
+By DEFAULT the relay(s) will power on with the last saved state on a reboot/restart.
 
 ## Side effects with using MQTT messages
 
 If MQTT is defined and PowerRetain is used the last state will be stored permanently in MQTT database.
+| | |
+|-|-|
+[PowerRetain](Commands#powerretain)	| Show current MQTT power retain state.<BR> `0` / `off` = disable MQTT power retain on status update *(default)* <BR> `1` / `on` = enable MQTT power retain on status update
 
 `PowerRetain  |              | Show current MQTT power retain state`  
 `PowerRetain  | 0 | off      | (default) Disable MQTT power retain on status update`  
