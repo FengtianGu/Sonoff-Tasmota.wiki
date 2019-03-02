@@ -4,7 +4,7 @@ Starting with version **5.12.0l** Sonoff-Tasmota optionally provides Rules heavi
 
 # Summary
 - [Introduction](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#introduction)
-- [Rule Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#commands)
+- [Rule Commands](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#rule-commands)
 - [Rule Syntax](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#rule-syntax)
    - [Trigger](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#trigger)
    - [Command](https://github.com/arendst/Sonoff-Tasmota/wiki/Rules#command)
