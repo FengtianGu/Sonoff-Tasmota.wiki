@@ -41,9 +41,9 @@ All measurements were done with
 - WiFi STA mode, enabled and connected (70%)
 - MQTT enabled and connected
 - Syslog enabled and connected
-- `Teleperiod 60` for debugging
-- relays off
-- measure period of 24-56 h to reduce measuring fault
+- `TelePeriod 60` for debugging
+- Relays off
+- Measurement period of 24-56 hours to reduce measurement discrepancies
 
 The first impression is that a higher sleep value reduce the consumption, but slightly. The second result is that using `Sleep <value>` (`value` &ne; 0, e. g. 1) is enough reducing the power consumption at minimum 1/3 up to 45 % (value=200).
 
