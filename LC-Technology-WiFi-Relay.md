@@ -19,6 +19,7 @@ To configure an LC Technology ESP8266 Relay X2, use the following settings...
 * Enable rule1 (type ``rule1 1`` in the tasmota console)
 * Enable rule2 (type ``rule2 1`` in the tasmota console)
 * Add the following rules typing in the console:
+
 ``Rule1 on System#Boot do Baudrate 9600 endon on Power1#State=1 do SerialSend5 A00101A2 endon on Power1#State=0 do SerialSend5 A00100A1 endon``
 
 ``Rule2 on Power2#State=1 do SerialSend5 A00201A3 endon on Power2#State=0 do SerialSend5 A00200A2 endon``
