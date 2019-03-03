@@ -27,7 +27,7 @@ To check, if there is a retain value set for the power switch monitor topic `cmn
 
 Using mosquitto:
 
-`mosquitto_sub -p 1883 -u <username> -P <password> -t cmnd/+/power`
+`mosquitto_sub -p 1883 -v -u <username> -P <password> -t cmnd/+/power`
 
 If there are retained messages there should be an output similar to: (the "r1" shows that this message was retained)
 
