@@ -393,7 +393,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption29">	SetOption29	</a>	|	IR received data format<BR> `0` = hex *(default)*<BR> `1` = decimal 
 <a id="SetOption30">	SetOption30	</a>	|	Enforce Home Assistant autodiscovery as light<BR> `0` = relays are announced as a switch and PWM as a light *(default)*<BR> `1` = both relays and PWM are announced as light
 <a id="SetOption31">	SetOption31	</a>	|	Disable status LED  blinking during Wi-Fi and MQTT connection problems.[`LedPower`](#LedPower) must be set to `0` for this feature to work.<BR>`0` = LED blinking enabled *(default)*<BR> `1` = LED blinking disabled 
-<a id="SetOption32">	SetOption32	</a>	|	Number of 0.1 seconds to hold button before sending `hold˙ action message. Introduced in 6.4.1.14<BR> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds *(default =`40` (4 seconds))* 
+<a id="SetOption32">	SetOption32	</a>	|	Number of 0.1 seconds to hold button before sending `hold` action message. Introduced in 6.4.1.14<BR> `1..100` to set Key Hold Time from 0.1 seconds to 10 seconds *(default =`40` (4 seconds))* 
 <a id="SetOption33">	SetOption33	</a>	|	Max power limit can be exceeded by number of seconds before the relay is turned off<BR> `1..250` = set number of seconds *(default = `5`)*
 <a id="SetOption34">	SetOption34	</a>	|	Set [Tuya dimmer device id](https://github.com/arendst/Sonoff-Tasmota/pull/4095)<BR> `0..255' = device id
 <a id="SetOption36">	SetOption36	</a>	|	Boot loop control. Introduced in 6.4.1.13<BR>`0` = disable boot loop control<BR> `1..200` = set number of boot loops before restoring default settings  *(default = `1`)*
