@@ -105,4 +105,4 @@ sensor:
 ```
 
 ## Attention
-Consider flashing your device risky as only two successfully flashed devices have been reported (21/01/2019).
+Consider flashing your device risky as only four successfully flashed devices have been reported (04/03/2019).
