@@ -75,7 +75,7 @@ Rule1
 on event#temp>85 do VAR1 more85 endon
 on event#temp>83 do VAR1 more83 endon
 on event#temp>81 do VAR1 more81 endon
-on event#temp==81 do VAR1 equal81 endon
+on event#temp=81 do VAR1 equal81 endon
 on event#temp<81 do VAR1 less81 endon
 ```
 
