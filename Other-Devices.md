@@ -33,7 +33,6 @@ When adding a device please use [New device page](New-device-page) as a template
 - [Oittm Smart Plug](https://github.com/arendst/Sonoff-Tasmota/wiki/Oittm-Smart-Plug)
 - [Mirabella Genio Smart Plug](Mirabella-Genio-Smart-Plug)
 - [CE Smart Home™ Garden Power Stake](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home™-Garden-Power-Stake)
-- [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) Tuya based Compact US Socket. Flashed using [TuyOTA](https://github.com/SynAckFin/TuyOTA). ([Configuration](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455781870))
 - [4CH-Wifi-Socket-with-USB-Charger-(TYWE2S)](https://github.com/arendst/Sonoff-Tasmota/wiki/4CH-Wifi-Socket-with-USB-Charger-(TYWE2S))
 - [Anoopsyche JH-G01B1](https://github.com/arendst/Sonoff-Tasmota/issues/5066#issuecomment-458741056)
 - [RGB Smart Socket with Power Monitor 16A EU](https://github.com/arendst/Sonoff-Tasmota/wiki/RGB-Smart-Plug-16A)
