@@ -22,7 +22,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [Burnett BN K01 Smart Socket](https://github.com/arendst/Sonoff-Tasmota/wiki/Burnett-BN-K01)
 - [Teckin SP23](https://github.com/arendst/Sonoff-Tasmota/wiki/Teckin-SP23)
 - [LA-WF3 Wifi Plug (TYWE2S) - Costco ](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
-- [Tuya (No-Name) Smart Plug with ESP8266MOD and ESP-12F chips](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-Models-ESP8266MOD-by-AI-THINKER-and-ESP-12F-by-TUYA-LN-0026)
+- [No-Brand Smart Plug with Tuya-based ESP8266MOD and ESP-12F modules](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Smart-Plug-Models-ESP8266MOD-by-AI-THINKER-and-ESP-12F-by-TUYA-LN-0026)
 - [WiOn 50055 Indoor Wi-Fi Switch With USB](https://wionproducts.com/product/wion-indoor-wi-fi-switch-usb/) (support for relay and switch only - no power monitoring yet. See status [here](https://github.com/arendst/Sonoff-Tasmota/issues/82).)
 - [SM-SO301 4 mains Power Strip with 4 USB ports](https://github.com/arendst/Sonoff-Tasmota/wiki/SM-SO301)
 - [LeFun SK2 Smart Power Strip with 4 Mains + 4 USB](https://github.com/arendst/Sonoff-Tasmota/wiki/LeFun-SK2-Smart-Power-Strip-(Model-ZLD-44USA-W))
