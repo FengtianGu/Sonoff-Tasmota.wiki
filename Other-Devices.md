@@ -6,7 +6,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [PowStro](PowStro) - Sonoff Basic clone
 - [SmartHome](SmartHome) - Sonoff Basic clone
 - [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
-- [WL-SW01_10 WiFi Smart Switch](https://github.com/arendst/Sonoff-Tasmota/wiki/WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
+- [WL-SW01_10 WiFi Smart Switch](WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
 - [Canwing CW001 5A](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 - [LC Technology WiFi Relay](https://github.com/arendst/Sonoff-Tasmota/wiki/LC-Technology-WiFi-Relay)
 - [EXS Relay V3.1 & V5.1](https://github.com/arendst/Sonoff-Tasmota/wiki/EXS-Relay-V3.1-&-V5.1)
