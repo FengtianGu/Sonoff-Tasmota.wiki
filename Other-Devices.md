@@ -23,7 +23,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [Teckin SP23](Teckin-SP23)
 - [LA-WF3 Wifi Plug (Tuya TYWE2S) - Costco ](CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
 - [No-Brand Smart Plug with Tuya-based ESP8266MOD and ESP-12F modules](Tuya-Smart-Plug-Models-ESP8266MOD-by-AI-THINKER-and-ESP-12F-by-TUYA-LN-0026)
-- [WiOn 50055 Indoor Wi-Fi Switch With USB](https://wionproducts.com/product/wion-indoor-wi-fi-switch-usb/) (support for relay and switch only - no power monitoring yet. See status [here #82](https://github.com/arendst/Sonoff-Tasmota/issues/82).)
+- [WiOn 50055 Indoor Wi-Fi Switch With USB](https://wionproducts.com/product/wion-indoor-wi-fi-switch-usb/) (support for relay and switch only - no power monitoring yet. See status here #82.)
 - [SM-SO301 4 mains Power Strip with 4 USB ports](SM-SO301)
 - [LeFun SK2 Smart Power Strip with 4 Mains + 4 USB](LeFun-SK2-Smart-Power-Strip-(Model-ZLD-44USA-W))
 - [meross MSS425 Smart Power Strip](meross-MSS425)
