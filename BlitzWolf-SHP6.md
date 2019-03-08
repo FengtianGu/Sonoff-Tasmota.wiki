@@ -53,7 +53,8 @@ Flash Tasmota.
 Select the correct configuration under **Configuration -> Configure Module**
 
 ### As an alternative for steps 1 to 5: 
-A programming adapter could be an option, which requires no soldering or significant disassembly.
+The following programming adapter could be an option, which requires no soldering or significant disassembly.
+And significantly reduces the effort of reflashing multiple SHP-6 units.
 [[http://www.thingiverse.com/thing:3476167]]
 
 
