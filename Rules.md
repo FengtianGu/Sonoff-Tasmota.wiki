@@ -62,7 +62,7 @@ ELSEIF temp > 83 then
   VAR1 more83
 ELSEIF temp > 81 then
   VAR1 more81
-ELSEIF temp == 81 then
+ELSEIF temp = 81 then
   VAR1 equal81
 ELSE
   VAR1 less81
@@ -82,7 +82,7 @@ on event#temp<81 do VAR1 less81 endon
 This is the output in the console:
 ```
 19:43:18 CMD: rule
-19:43:18 MQT: stat/living/RESULT = {"Rule1":"ON","Once":"ON","StopOnError":"OFF","Free":322,"Rules":"on event#temp>85 do VAR1 more85 endon on event#temp>83 do VAR1 more83 endon on event#temp>81 do VAR1 more81 endon on event#temp==81 do VAR1 equal81 endon on event#temp<81 do VAR1 less81 endon"}
+19:43:18 MQT: stat/living/RESULT = {"Rule1":"ON","Once":"ON","StopOnError":"OFF","Free":322,"Rules":"on event#temp>85 do VAR1 more85 endon on event#temp>83 do VAR1 more83 endon on event#temp>81 do VAR1 more81 endon on event#temp=81 do VAR1 equal81 endon on event#temp<81 do VAR1 less81 endon"}
 
 19:43:24 CMD: event temp=10
 19:43:24 MQT: stat/living/RESULT = {"Event":"Done"}
@@ -105,14 +105,14 @@ Rule
 on event#temp>85 do VAR1 more85 break
 on event#temp>83 do VAR1 more83 break
 on event#temp>81 do VAR1 more81 endon
-on event#temp==81 do VAR1 equal81 endon
+on event#temp=81 do VAR1 equal81 endon
 on event#temp<81 do VAR1 less81 endon
 ```
 
 Which will result in the following output:
 ```
 18:00:17 CMD: rule
-18:00:17 RSL: RESULT = {"Rule1":"ON","Once":"OFF","StopOnError":"OFF","Free":321,"Rules":"on event#temp>85 do VAR1 more85 break on event#temp>83 do VAR1 more83 break on event#temp>81 do VAR1 more81 endon on event#temp==81 do VAR1 equal81 endon on event#temp<81 do VAR1 less81 endon"}
+18:00:17 RSL: RESULT = {"Rule1":"ON","Once":"OFF","StopOnError":"OFF","Free":321,"Rules":"on event#temp>85 do VAR1 more85 break on event#temp>83 do VAR1 more83 break on event#temp>81 do VAR1 more81 endon on event#temp=81 do VAR1 equal81 endon on event#temp<81 do VAR1 less81 endon"}
 
 18:00:25 CMD: event temp=10
 18:00:25 RSL: RESULT = {"Event":"Done"}
@@ -161,7 +161,7 @@ Time#Initialized  | once when NTP is initialized and time is in sync
 Time#Initialized>120 | once when NTP is initialized and time is in sync after 02:00           | 6.1.0
 Time#Set          | every hour when NTP makes time in sync
 Time#Minute       | every minute
-Time#Minute==241  | every day once at 04:01 (= 241 minutes after midnight)                    | 6.1.0
+Time#Minute==241  | every day once at 04:01 (241 minutes after midnight)                      | 6.1.0
 Time#Minute\|5    | every five minutes                                                        | 6.1.1.6
 Clock#Timer=3     | when global ``Timer3`` is activated
 Rules#Timer=1     | when countdown ``RuleTimer1`` expires
