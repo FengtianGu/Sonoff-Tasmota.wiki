@@ -53,10 +53,11 @@ Flash Tasmota.
 Select the correct configuration under **Configuration -> Configure Module**
 
 ### As an alternative for steps 2 to 5: 
-The following programming adapter could be an option, which requires no soldering or significant disassembly.
-And significantly reduces the effort of reflashing multiple SHP-6 units.
-[[http://www.thingiverse.com/thing:3476167]]
+The following programming adapter could be an option, which requires no soldering or significant disassembly on the SHP-6.
 [[https://cdn.thingiverse.com/renders/e2/cc/49/cc/6a/298542652c3ba493b6d4a284ed505efe_preview_featured.jpg]]
+It significantly reduces the effort of reflashing multiple SHP-6 units.
+[[http://www.thingiverse.com/thing:3476167]]
+
 
 
 **Module Type:** BlitzWolf SHP
