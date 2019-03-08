@@ -67,12 +67,15 @@ When there:
 2. Make sure you **check Activate**
 3. Click on **Save**. 
 
-
 ![Template configuration](https://i.postimg.cc/sxfCBzTM/templat-step3.png)
 
 The device will reboot with a name reflecting your template name and `Module 0` selected which has your new template stored.
 
 ![It is finished](https://i.postimg.cc/8kqMRCRQ/templat-step4.png)
+## Merge Template and module settings
+***Introduced in version 6.4.1.20***
+
+You can set up your device in module **Configuration - Configure Module** and use command `Template 255` to merge the settings from Configure Module with current template into a new Template named "Merged".
 
 ## Template configuration with commands
 A user provided template can be stored in Sonoff-Tasmota using the ``Template`` command. It has the following parameters.
