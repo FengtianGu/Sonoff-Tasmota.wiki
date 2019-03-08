@@ -52,6 +52,11 @@ Flash Tasmota.
 ### Step 9
 Select the correct configuration under **Configuration -> Configure Module**
 
+### As an alternative for steps 1 to 5: 
+A programming adapter could be an option, which requires no soldering or significant disassembly.
+[[http://www.thingiverse.com/thing:3476167]]
+
+
 **Module Type:** BlitzWolf SHP
 [[https://i.imgur.com/UCs6ASh.png|Tasmota SHP6 Configuration]]
 
