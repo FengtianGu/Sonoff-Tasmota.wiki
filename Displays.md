@@ -49,8 +49,8 @@ via the `d` command or automatically at the end of the command.
 
 ### Positioning
 
-`l _p_` = sets a character line to print at<BR>
-`c _p_` = sets a character column to print at<BR>
+`l _p_` = sets a character line to print at (on LCD display _p_ = {0&hellip;}, on TFT display _p_ = {1&hellip;})<BR>
+`c _p_` = sets a character column to print at (on LCD display _p_ = {0&hellip;}, on TFT display _p_ = {1&hellip;})<BR>
 `x _p_` = sets the x position for consecutive prints<BR>
 `y _p_` = sets the y position for consecutive prints<BR>
 
