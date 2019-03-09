@@ -1,3 +1,11 @@
+**Update March 9th 2019 - I was able to flash this device OTA using Tuya-Convert.
+
+GPIO2 = Green LED Inverse
+GPIO5 = Button1
+GPIO12 = Relay2
+GPIO13 = Relay1
+GPIO16 = Button2
+
 Adding this page as a means to notify the community regarding the failed efforts to flash TASMOTA on this device.
 
 While this ESP8266 device has a really attractive form factor and functionality (in-wall, single gang, dual outlet, individually controlled), efforts to flash TASMOTA onto the device were not successful.
