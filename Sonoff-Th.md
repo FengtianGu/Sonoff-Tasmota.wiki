@@ -5,7 +5,7 @@ Itead Wiki: https://www.itead.cc/wiki/Sonoff_TH_10/16
 ![](https://smartlife.tech/blog/wp-content/uploads/2017/06/SonoffTHDiagram-1.jpg)
 
 **One Relay:** 
-rated to 10 or 16 amps (Input voltage: 90~ 250V AC)
+Sonoff Th rated at 10 or 16 amps (Input voltage: 90~ 250V AC)
 
 **One Jack socket 2.5mm:** 
 The jack socket make the most interesting difference to a Sonoff Basic. The jack socket connects clean to GPIO14. 
