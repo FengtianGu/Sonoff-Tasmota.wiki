@@ -370,7 +370,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 				
 |Command			|	Parameters
 :---:			|	:---
-<a id="SetOption0">	SetOption0	</a>	|	Save power state and use after restart<BR> `0` = disable<BR> `1` = enable *(default)*
+<a id="SetOption0">	SetOption0	</a>	|	Save power state and use after restart (=SaveState)<BR> `0` = disable<BR> `1` = enable *(default)*
 <a id="SetOption1">	SetOption1	</a>	|	Set [button multipress](Control-other-devices) mode to<BR> `0` = allow all button actions *(default)*<BR> `1` = restrict to single, double and hold actions
 <a id="SetOption2">	SetOption2	</a>	|	Add units to status messages<BR>`0` = disabled *(default)*<BR> `1` = enabled
 <a id="SetOption3">	SetOption3	</a>	|	[MQTT](mqtt) <BR>`0` = disable MQTT<BR> `1` = enable MQTT *(default)* 
