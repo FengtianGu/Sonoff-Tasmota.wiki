@@ -14,7 +14,7 @@ One red, one blue
 Sonoff Th with relay rated to 10 or 16 amps (Input voltage: 90~ 250V AC)
 
 **One jack socket 2.5mm:** 
-The jack socket marks most important difference to the "Sonoff Basic" model. The jack socket connects to GPIO14. 
+The jack socket marks most important difference to the model "Sonoff Basic". The jack socket connects to GPIO14. 
 
 **Sonoff sensors with 2.5mm jack:**
 Sonoff sells 3 sensors with 2.5mm jack, which are offered to use with the Sonoff Th. Sonoff TH Sensor Si7021 / Sonoff TH Sensor-AM2301 / Sonoff Temp Sensor-DS18B20. Lengs of the wires are approximately 47cm. The DS18b20 come with a wire length of approximately 1m. 
