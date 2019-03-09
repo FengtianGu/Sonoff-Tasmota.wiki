@@ -45,7 +45,7 @@
 - [**Wemos D1 R1 & R2**](Wemos-D1-R1-&-R2)
 - [**Wemos D1 Mini**](Wemos%20D1%20Mini)
     - [**Flashing**](Wemos-D1-Mini#flashing-wemos-with-tasmota)
-    - [**Configure**](Wemos-D1-Mini#generic-module)
+    - [**Configuration**](Wemos-D1-Mini#generic-module)
     - [**Usable Pins**](Expanding-Sonoffs#usable-pins)
 
 ### [**Unsupported Devices**](Other-Devices) 
