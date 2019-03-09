@@ -13,4 +13,10 @@ The jack socket make the most interesting difference to a Sonoff Basic. The jack
 **Sonoff sensors with 2.5mm jack:**
 Sonoff sells 3 sensors with 2.5mm jack, which are offered to use with the Sonoff Th. Sonoff TH Sensor Si7021 / Sonoff TH Sensor-AM2301 / Sonoff Temp Sensor-DS18B20. Lengs of the wires are approximately 47cm. The DS18b20 come with a wire length of approximately 1m. 
 
-**It's important to clarify: Out of the box a Si7021 sensor is a i2C device. The "Sonoff Si7021 sensor" is BASED on an Si7021. To make this sensor plug&play on a Sonoff Th together with the other two sensors sold by Sonoff, an 8-bit MCU is added on the board. This changes the i2C communication of an Si7021 sensor over to a  1-wire communication!**
+**It's important to clarify: Out of the box a Si7021 sensor is a i2C device. The "Sonoff Si7021 sensor" is BASED on an Si7021. To make this sensor plug&play on a Sonoff Th together with the other two sensors sold by Sonoff, an 8-bit MCU is added on the board. This changes the i2C communication of an Si7021 sensor over to a  1-wire communication!** Keep that in mind if you connect a "Sonoff SI7021 sensor" to a self built Esp8266 device. 
+
+Sonoff Th with Sonoff TH Sensor Si7021 / Sonoff TH Sensor-AM2301 / Sonoff Temp Sensor-DS18B20 is supported in Tasmota. Just choose Sonoff Th and select under GPIO14 the sensor you have connected. 
+
+**NOT SUPPORTED up to know:** The Si7021 contains an integrated resistive heating element that may be used to drive off condensation. It's recommend enabling the heater when the humidity readings are >80%. Over 80% readings become unreliable.  
+
+https://www.silabs.com/documents/public/data-sheets/Si7021-A20.pdf
