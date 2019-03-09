@@ -17,6 +17,6 @@ Sonoff sells 3 sensors with 2.5mm jack, which are offered to use with the Sonoff
 
 Sonoff Th with Sonoff TH Sensor Si7021 / Sonoff TH Sensor-AM2301 / Sonoff Temp Sensor-DS18B20 is supported in Tasmota. Just choose Sonoff Th and select under GPIO14 the sensor you have connected. 
 
-**NOT SUPPORTED up to know:** The Si7021 contains an integrated resistive heating element that may be used to drive off condensation. It's recommend enabling the heater when the humidity readings are >80%. Over 80% readings become unreliable.  
+**NOT SUPPORTED up to now:** The Si7021 contains an integrated resistive heating element that may be used to drive off condensation. It's recommend enabling the heater when the humidity readings are >80%. Over 80% readings become unreliable.  
 
 https://www.silabs.com/documents/public/data-sheets/Si7021-A20.pdf
