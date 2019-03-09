@@ -5,7 +5,7 @@ Itead Wiki: https://www.itead.cc/wiki/Sonoff_TH_10/16
 ![](https://smartlife.tech/blog/wp-content/uploads/2017/06/SonoffTHDiagram-1.jpg)
 
 **Model:**
-Sonoff Th 10 oder 16 / Ver 2.0 
+Sonoff Th 10 oder 16 / Ver 2.0 (year 2017/2018/2019)
 
 **Led:**
 One red, one blue 
