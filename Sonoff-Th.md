@@ -4,11 +4,17 @@ Itead Wiki: https://www.itead.cc/wiki/Sonoff_TH_10/16
 
 ![](https://smartlife.tech/blog/wp-content/uploads/2017/06/SonoffTHDiagram-1.jpg)
 
-**One Relay:** 
-Sonoff Th rated at 10 or 16 amps (Input voltage: 90~ 250V AC)
+**Model:**
+Sonoff Th 10 oder 16 / Ver 2.0 
 
-**One Jack socket 2.5mm:** 
-The jack socket make the most interesting difference to a Sonoff Basic. The jack socket connects clean to GPIO14. 
+**Led:**
+One red, one blue 
+
+**One relay:** 
+Sonoff Th with relay rated to 10 or 16 amps (Input voltage: 90~ 250V AC)
+
+**One jack socket 2.5mm:** 
+The jack socket marks most important difference to the "Sonoff Basic" model. The jack socket connects to GPIO14. 
 
 **Sonoff sensors with 2.5mm jack:**
 Sonoff sells 3 sensors with 2.5mm jack, which are offered to use with the Sonoff Th. Sonoff TH Sensor Si7021 / Sonoff TH Sensor-AM2301 / Sonoff Temp Sensor-DS18B20. Lengs of the wires are approximately 47cm. The DS18b20 come with a wire length of approximately 1m. 
