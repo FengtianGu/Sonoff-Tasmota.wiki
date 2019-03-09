@@ -10,6 +10,9 @@ Sonoff Th 10 oder 16 / Ver 2.0 (year 2017/2018/2019)
 **Led:**
 One red, one blue 
 
+**Button:**
+One button connected to GPIO 0
+
 **One relay:** 
 Sonoff Th with relay rated to 10 or 16 amps (Input voltage: 90~ 250V AC)
 
