@@ -3,7 +3,7 @@ This ESP8266 device has a really attractive form factor and functionality (in-wa
 * [Ali Express](https://www.alibaba.com/product-detail/New-Design-2-way-Double-Power_60817067611.html?spm=a2700.7724857.normalList.54.4dfd645aBY3qAH) (10 minimum)
 * [Amazon](https://www.amazon.com/dp/B07JZ124FK)
 
-@DavinKD was able to flash this device OTA using Tuya-Convert.
+[@DavinKD](https://github.com/DavinKD) was able to flash this device OTA using Tuya-Convert.
 
 - GPIO2 = Green LED Inverse
 - GPIO5 = Button1
