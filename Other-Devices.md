@@ -29,7 +29,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [meross MSS425 Smart Power Strip](meross-MSS425)
 - [Gosund SP1](Gosund-SP1)
 - [SWB1 Wi-Fi Smart Power Strip](SWB1-Smart-Power-Strip)
-- [Kesen KS-604S Dual Outlet - FAIL](Kesen-KS-604S)
+- [Kesen KS-604S Dual Outlet](Kesen-KS-604S)
 - [Oittm Smart Plug](Oittm-Smart-Plug)
 - [Mirabella Genio Smart Plug](Mirabella-Genio-Smart-Plug)
 - [CE Smart Home™ Garden Power Stake](CE-Smart-Home™-Garden-Power-Stake)
