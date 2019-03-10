@@ -112,7 +112,7 @@ Property name | Property value description
 NAME          | Up to 14 characters for the Module name
 [GPIO](#gpio) | Up to 13 decimal numbers from 0 to 255 representing GPIO0 to GPIO5, GPIO09, GPIO10 and GPIO12 to GPIO16
 [FLAG](#flag) | 8 bit mask flag register
-[BASE}(#base) | Module number of a hard-coded device to be used when device specific functionality is needed
+[BASE](#base) | Module number of a hard-coded device to be used when device specific functionality is needed
 
 ## GPIO
 
