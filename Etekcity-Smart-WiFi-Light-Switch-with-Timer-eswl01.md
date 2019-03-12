@@ -1,16 +1,16 @@
 ![](https://image.etekcity.com/thumb/201812/03/0a4d255b08c621db6e3c52d139d6e484.jpg-2000-2000.jpg)
 
-successfully flashed Tasmota the 3rd party Firmware on those.
-
-SlickDeals had a deal 2 for 26$
-
-To put unit into Flashing mode short GIO00 withy GRND
-
+Generic Config
 GPIO5  Led1 
 GPIO13 Relay1
 
 Setting GPIO14 to Button1 works but causes the switch to reset. 
 
+successfully flashed Tasmota the 3rd party Firmware on those.
+
+SlickDeals had a deal 2 for 26$
+
+To put unit into Flashing mode short GIO00 withy GRND
 
 ![](https://i.redd.it/khwbswnkcmh21.jpg)
 
