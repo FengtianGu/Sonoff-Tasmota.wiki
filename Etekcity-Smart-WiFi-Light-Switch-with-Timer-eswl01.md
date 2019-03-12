@@ -6,7 +6,7 @@ SlickDeals had a deal 2 for 26$
 
 To put unit into Flashing mode short GIO00 withy GRND
 
-GPIO5  Led1
+GPIO5  Led1 
 GPIO13 Relay1
 
 Setting GPIO14 to Button1 works but causes the switch to reset. 
