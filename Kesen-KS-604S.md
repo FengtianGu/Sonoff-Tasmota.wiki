@@ -1,7 +1,8 @@
 This ESP8266 device has a really attractive form factor and functionality (in-wall, single gang, dual outlet, individually controlled).
 
-* [Ali Express](https://www.alibaba.com/product-detail/New-Design-2-way-Double-Power_60817067611.html?spm=a2700.7724857.normalList.54.4dfd645aBY3qAH) (10 minimum)
+* [Ali Express](https://www.aliexpress.com/item/Smart-WiFi-USB-Charger-Wall-Outlet-High-Speed-Voice-Control-Dual-Outlets-Individually-Surge-Protection-Remote/32976742669.html)
 * [Amazon](https://www.amazon.com/dp/B07JZ124FK)
+* [Alibaba](https://www.alibaba.com/product-detail/New-Design-2-way-Double-Power_60817067611.html?spm=a2700.7724857.normalList.54.4dfd645aBY3qAH) (10 minimum)
 
 [@DavinKD](https://github.com/DavinKD) was able to flash this device OTA using Tuya-Convert.
 
