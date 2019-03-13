@@ -1,7 +1,7 @@
 ## Sonoff-Tasmota
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffbasic.jpg" width="250" align="right" />
 
-Alternative firmware for **ESP8266** based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/) or [Allterco Shelly](https://shelly.cloud).
+Alternative firmware for [**ESP8266**](https://en.wikipedia.org/wiki/ESP8266) based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/) or [Allterco Shelly](https://shelly.cloud).
 
 Features **web UI, rules and timers, OTA updates, custom device templates and sensors support**. Allows control over **MQTT**, **HTTP**, **Serial** and **KNX** for integrations with smart home systems. Written for Arduino IDE and PlatformIO.
 
@@ -72,7 +72,7 @@ For more devices that work with Tasmota check [Other devices](Other-Devices) and
 - Easy integration in home automation solutions like [openHAB](https://www.openhab.org/), [Home Assistant](https://www.home-assistant.io/), [Domoticz](http://www.domoticz.com/), ...
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [HTTP requests](commands#web) or [serial commands](commands#serial)
 - Support for DHTxx, AM2301 or DS18B20 temperature [sensors](supported-sensors) as used in Sonoff TH10/TH16
-- Support for I2C [sensors](supported-sensors) BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD, SHT1x, etc
+- Support for I<sup>2</sup>C [sensors](supported-sensors) BH1750, BME280, BMP280, HTU21, SI70xx, LM75AD, SHT1x, etc
 - [KNX](KNX-features) IP Protocol support for communication with KNX Networks and also device to device
 - Easy Wi-fi setup by user_config.h, serial commands, Smartconfig, Wi-Fi manager or WPS config
 - Wemo and Hue emulation for [Amazon Echo](Alexa) (Alexa) support
