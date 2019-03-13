@@ -4,7 +4,7 @@ Generic Config\
 GPIO5  Led1\
 GPIO13 Relay1\
 GPIO14 Switch1\
-Execute switchmode1 4 in console.
+Execute switchmode1 3 in console.
 
 To put unit into Flashing mode short GIO0 with GND
 
