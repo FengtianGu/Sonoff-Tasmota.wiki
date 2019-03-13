@@ -6,7 +6,7 @@ GPIO13 Relay1\
 GPIO14 Switch1\
 Execute switchmode1 3 in console.
 
-To put unit into Flashing mode short GIO0 with GND
+To put unit into flashing mode, short GPIO0 with GND
 
 ![](https://i.redd.it/khwbswnkcmh21.jpg)
 
