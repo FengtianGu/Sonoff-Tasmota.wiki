@@ -214,7 +214,7 @@ template we used the BlitzWolf SHP (45) module as BASE since the power monitorin
 The following table lists hard-coded device specific functionality. Notice that not all device modules need special programming.
 
 BASE	|	Module	|	Description
----	|	---	|	#VALUE!
+---	|	---	|	---
 1	|	Sonoff Basic	|	
 2	|	Sonoff RF	|	
 3	|	Sonoff SV	|	
@@ -283,6 +283,6 @@ BASE	|	Module	|	Description
 66	|	Mi Desk Lamp	|	Process rotary and Button1 data specific to this device
 67	|	SP10	|	
 68	|	WAGA CHCZ02MB	|	
-69	|	SYF05		
+69	|	SYF05		|
 
 
