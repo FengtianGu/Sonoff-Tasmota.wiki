@@ -51,6 +51,7 @@ When adding a device please use [New device page](New-device-page) as a template
 - [Martin Jerry MJ-SD01 Smart Dimmer](Martin-Jerry-MJ-SD01)
 - [CNSKOU / CNSANKOU wall switches](CNSKOU---CNSANKOU-wall-switches) - Chinese Sonoff T1 clones
 - [KingArt N1](KingArt) - Other Sonoff T1 clone, flash works also on KingArt N2 (2 gangs)
+- [KingArt Dimmer](KingArts-touch-Dimmer-(1-gang)) Same as above, but a dimmer
 
 ### Lights/LED Controllers
 - [SP108E LED strip controller](SP108E-LED-strip-controller)
