@@ -255,7 +255,7 @@ BASE	|	Module	|	Description
 <a id="AriluxLC11">	</a>	38	|	Arilux LC11	|	
 <a id="SonoffDualR2">	</a>	39	|	Sonoff Dual R2	|	Process buttons as single press only
 <a id="AriluxLC06">	</a>	40	|	Arilux LC06	|	
-<a id="SonoffS31">	</a>	41	|	Sonoff S31	|	Sets serial interface to 4800 baud and disable serial logging
+<a id="SonoffS31">	</a>	41	|	Sonoff S31	|	Selects GPIO types for the CSE7766 (serial connected energy monitoring chip) with Rx and Tx hardware serial (even parity) on GPIO01 and GPIO03 respectively. Sets serial interface to 4800 baud and disables serial logging
 <a id="ZenggeWF017">	</a>	42	|	Zengge WF017	|	
 <a id="SonoffPowR2">	</a>	43	|	Sonoff Pow R2	|	
 <a id="SonoffIFan02">	</a>	44	|	Sonoff IFan02	|	Enable command Fanspeed. Disable Interlock and PulseTime. Tune status information, MQTT data and GUI. Sync with microcontroller. Process Domoticz Fan state
