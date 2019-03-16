@@ -14,7 +14,7 @@ The RF upgrade requires wiring the bridge and then flashing the firmware via Son
 The preparation process outline is as follows:
 
 1. Make sure you read the [Prerequisite](https://github.com/arendst/Sonoff-Tasmota/wiki/Prerequisite) wiki.
-2. Connect to the bridge via the four flashing pins. Do not plug anything in the micro USB port.
+2. Connect to the bridge via the four flashing pins. Do not plug anything in the micro USB port. Hold pairing button while connecting to power to put ESP into programming mode.
 3. Flash the ESP with Sonoff-Tasmota software
 4. Make sure the bridge connects to your wifi.
 5. (Optional) Flash the RF firmware with Portisch via the Web UI.
