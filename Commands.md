@@ -335,7 +335,7 @@ See Also			|	[`SetOption21`](#SetOption21) - Energy monitoring when power is off
 <a id="Speed">	</a>	Speed	|	`1..20` = set fade speed from fast `1` to very slow `20`<BR>`+` = increase speed<BR>`+` = decrease speed
 <a id="Wakeup">	</a>	Wakeup	|	Start wake up sequence from OFF to stored `Dimmer` value<BR>`0..100` = Start wake up sequence from OFF to provided `Dimmer` value
 <a id="WakeupDuration">	</a>	WakeupDuration	|	`1..3600` = set wake up duration in seconds
-<a id="White">	</a>	white	|	`1..100` = set white color brightness for RGBW lights
+<a id="White">	</a>	White	|	`1..100` = set white channel brightness in RGBW lights
 <a id="Width1">	</a>	Width1	|	`0..4` = set LED group width *(only in `Scheme 6 - 12`)*
 <a id="Width2">	</a>	Width2	|	`0..30` = set width of the seconds clock hand *(only in `Scheme 5`)*
 <a id="Width3">	</a>	Width3	|	`0..30` = set width of the minutes clock hand *(only in `Scheme 5`)*
