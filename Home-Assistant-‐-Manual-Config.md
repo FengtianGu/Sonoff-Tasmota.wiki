@@ -331,6 +331,7 @@ sensor:
 ```
 Complete tutorial on a power monitoring plug setup:
 
+
 [![Laundry sensor](https://img.youtube.com/vi/ktHQrhAF8VQ/0.jpg)](https://www.youtube.com/watch?v=ktHQrhAF8VQ)
 
 ## Configure Lights
@@ -502,7 +503,7 @@ light:
     retain: false
 ```
 
-### RGBCCT Lights
+### RGBWW Lights
 
 #### Sonoff B1, or any 5-channel LED dimmer
 Configure the module, and on the Console run:\
@@ -551,36 +552,6 @@ light:
     qos: 1
     retain: false
 ```
-Most RGBCCT LED strips have separate RGB and CT LEDs which cannot be turned on at the same time in HA. There is a way using template lights. This way you get a new light entity in HA that has the entire strip turned on to white with controllable brightness and all the states are inherited from the original light. 
-```yaml
-- platform: template
-  lights:
-    full_white:
-      friendly_name: "Full White"
-      level_template: "{{ state_attr('light.light_1' ,'brightness') }}"
-      value_template: >
-          {% if is_state('light.light_1', 'on') %}
-              on
-          {% else %}
-            off
-          {% endif %}
-      turn_on:
-        service: mqtt.publish
-        data:
-          topic: cmnd/light1/Backlog
-          payload: 'Color2 255,255,255,255,255'
-      turn_off:
-        service: mqtt.publish
-        data:
-          topic: cmnd/light1/Power
-          payload: 'OFF'
-      set_level:
-        service: mqtt.publish
-        data_template:
-          topic: cmnd/light1/Dimmer
-          payload: "{{brightness * 100/255 | int }}"
-```
-
 
 ## Configure RF Codes from Sonoff-Bridge
 Use the [`binary_sensor.mqtt`](https://www.home-assistant.io/components/binary_sensor.mqtt/) component.
