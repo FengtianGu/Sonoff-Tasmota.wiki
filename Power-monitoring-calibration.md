@@ -34,3 +34,7 @@ watts/volts *1000=CurrentSet value
 ```   
 ### End
 Congratulations!!! Your device can now reliably monitor power consumption!
+
+## Script for automatic calibration
+
+[Tampermonkey script](https://gist.githubusercontent.com/blakadder/beb92969e5af570dfb34d0001dee4754/raw/44c048dfc925d591f7f1b677c1de738d6489d970/powcalscript) submitted by [@yuuya45](https://github.com/yuuya45)
