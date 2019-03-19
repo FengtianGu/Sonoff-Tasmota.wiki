@@ -8,7 +8,7 @@ Features **web UI, rules and timers, OTA updates, custom device templates and se
 ## New Devices and Features
 *After some time of recognition (i.e. 3 month) lines can be deleted.*
 
-- 2019-03-19 [v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) of Tasmota released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
+- 2019-03-19 [Tasmota v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) is released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
 - 2019-02-13 [Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Sonoff-Tasmota
 - 2019-02-08 [Shelly 2.5 - a reengineered Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 
