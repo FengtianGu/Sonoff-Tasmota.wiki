@@ -305,4 +305,8 @@ That's not covered in this how-to.
      4: MQTT_CONNECT_BAD_CREDENTIALS - the username/password were rejected
      5: MQTT_CONNECT_UNAUTHORIZED - the client was not authorized to connect
 
-## https://play.google.com/store/apps/details?id=mqttsnooper.mqttsnooper[Sniffer App on Android]
+
+## Debug Tools
+- https://play.google.com/store/apps/details?id=mqttsnooper.mqttsnooper[	
+MQTT Snooper - Sniffer App on Android]
+- https://thomasnordquist.github.io/MQTT-Explorer/?c=tasmota-wiki[MQTT Explorer - Desktop Application]
