@@ -11,7 +11,7 @@ Here is a diagram showing the connection phase and the network transactions requ
 
 image::http://alt2.pbeirne.com/images/sonoff_cmnd_flow3.png[flow diagram]
 
-In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side.  
+In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left-hand side.  
 
 image::http://alt2.pbeirne.com/images/sonoff_cmnd_flow2.png[multiple devices diagram]
 
@@ -21,8 +21,8 @@ There are lots of ways to control your devices. One typically uses a laptop/desk
 [options="header"]
 |===
 |Message|Issued by|Intent
-|`cmnd`|devices shown on the right hand side|control the Sonoff; set configuration; ask for status
-|`stat`|the Sonoffs on the left hand side|report back status or configuration message
+|`cmnd`|devices shown on the right-hand side|control the Sonoff; set configuration; ask for status
+|`stat`|the Sonoffs on the left-hand side|report back status or configuration message
 |`tele`|some Sonoffs (like temperature measuring devices)|report unsolicited telemetry info at periodic intervals
 |===
 
@@ -142,7 +142,7 @@ You can also use wildcards in your subscription. To pick up _every_ message from
 
     mosquitto_sub -h control_central -t stat/my_house_living_room/+
 
-and then some some other code to just pick out the messages you want. If you have a collection of sonoffs, you can listen to them all by either using the group topic
+and then some other code to just pick out the messages you want. If you have a collection of sonoffs, you can listen to them all by either using the group topic
 
     mosquitto_sub -h control_central -t stat/my_house_collection/POWER
 
@@ -218,7 +218,7 @@ client.disconnect()
 Ref: https://pypi.python.org/pypi/paho-mqtt/1.1[Python MQTT]
 
 ### JavaScript
-Using the node module MQTT.js you can connect to the MQTT broker, send messages and listen to topics. Example uses code compatible with Node v4 or later.
+Using the node module MQTT.js you can connect to the MQTT broker, send messages and listen to topics. The example uses code compatible with Node v4 or later.
 
 ```javascript
 'use strict';
@@ -279,7 +279,7 @@ can create widgets which listen for publications from the Sonoff. A typical subs
 You could also pick up _all_ your devices with
 `stat/+/POWER`
 
-On the PUBLISH page you can create widgets to toggle or on/off your Sonoff. Typically you'd send a
+On the PUBLISH page, you can create widgets to toggle or on/off your Sonoff. Typically you'd send a
 `cmnd/my_device/power` as the topic, and `on` or `off` as the _publish value_. Note that you can also have separate words
 on the app's user interface, such as `illuminated` and `extinguished`; these are _not_ sent out via MQTT, they're just
 user interface.
@@ -298,7 +298,7 @@ That's not covered in this how-to.
     -3: MQTT_CONNECTION_LOST - the network connection was broken
     -2: MQTT_CONNECT_FAILED - the network connection failed
     -1: MQTT_DISCONNECTED - the client is disconnected cleanly
-     0: MQTT_CONNECTED - the cient is connected
+     0: MQTT_CONNECTED - the client is connected
      1: MQTT_CONNECT_BAD_PROTOCOL - the server doesn't support the requested version of MQTT
      2: MQTT_CONNECT_BAD_CLIENT_ID - the server rejected the client identifier
      3: MQTT_CONNECT_UNAVAILABLE - the server was unable to accept the connection
