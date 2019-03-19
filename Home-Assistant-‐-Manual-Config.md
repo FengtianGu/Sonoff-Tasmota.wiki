@@ -65,7 +65,7 @@ Default username for the embedded broker is `homeassistant` while port defaults 
 
 ### Tip: Sync power state
 
-If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.\
+If the MQTT broker or Hass is restarted, or there is a WiFi outage, Tasmota device state may not be synced with Home Assistant.
 
 Use this automation to get all your devices in sync, including power state, **immediately** after Home Assistant is (re)started.
 
