@@ -8,9 +8,9 @@ Features **web UI, rules and timers, OTA updates, custom device templates and se
 ## New Devices and Features
 *After some time of recognition (i.e. 3 month) lines can be deleted.*
 
+- 2019-03-19 [v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) of Tasmota released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
 - 2019-02-13 [Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Sonoff-Tasmota
 - 2019-02-08 [Shelly 2.5 - a reengineered Shelly 2](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
-- 2019-02-05 [Canwing CW-001](https://github.com/arendst/Sonoff-Tasmota/wiki/Canwing-CW001-WiFi-Smart-Switch)
 
 ## Supported Devices
 - [iTead Sonoff Basic (R2)](https://www.itead.cc/smart-home/sonoff-wifi-wireless-switch.html)/[RF](https://www.itead.cc/smart-home/sonoff-rf.html)<img src="https://user-images.githubusercontent.com/5904370/53076714-a5cd4780-34f0-11e9-91f6-7ca38cf9e8d2.png" align="right" /> 
