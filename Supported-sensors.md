@@ -20,7 +20,7 @@
 - [**IR Remote Control**](https://github.com/altelch/SonoffIR) DIY 
 - [**LM75AD**](LM75AD)  I<sup>2</sup>C Temperature Sensor
 - [**MGC3130**](MGC3130) 3D Tracking and Gesture Controller
-- [**MH-Z19B**](Wemos-D1-Mini-and-MH-Z19B-CO2-Sensor#mh-z19b-co2-sensor-serial) CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="250" align="right" />
+- [**MH-Z19B**](MH-Z19B) CO<sub>2</sub> Sensor<img src="https://user-images.githubusercontent.com/5904370/53279635-54040780-3712-11e9-8c83-970280003b6d.png" width="250" align="right" />
 - [**Microchip MCP23008 / MCP23017**](MCP23008-MCP23017)  I<sup>2</sup>C I/O Expander
 - [**MPR121**](MPR121) I<sup>2</sup>C Proximity Capacitive Touch Sensor Controller
 - [**Nova Fitness SDS011**](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor) Laser Dust Sensor
