@@ -3,9 +3,6 @@ When adding a device please use [New device page](New-device-page) as a template
 *** 
 ## Other devices with ESP/Tuya Chip that work with Sonoff-Tasmota
 ### Relays/Sonoff Basic Clones
-- [PowStro](PowStro) - Sonoff Basic clone
-- [SmartHome](SmartHome) - Sonoff Basic clone
-- [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
 - [WL-SW01_10 WiFi Smart Switch](WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
 - [Canwing CW001 5A](Canwing-CW001-WiFi-Smart-Switch)
 - [LC Technology WiFi Relay](LC-Technology-WiFi-Relay)
@@ -13,13 +10,8 @@ When adding a device please use [New device page](New-device-page) as a template
 - [Ledunia](http://ledunia.de/) and [NodeMcu](https://de.wikipedia.org/wiki/NodeMCU)
 
 ### Plugs/Sockets
-- [CSL (aplic WDP 303075)](CSL-(aplic-WDP-303075))
 - [Lingan SWA1](Lingan-SWA1)
-- [SM-PW701E Socket Board: (Tuya TYWE3S)](TYWE3S)
-- [WK30 (Tuya TYWE3S)](wk30)
-- [Hompie-SWS1 (Tuya TYWE3S)](Hompie-SWS1-(Tuya-TYWE3S))
 - [Hyleton 313 Smart Plug](Hyleton-313-Smart-Plug)
-- [Burnett BN K01 Smart Socket](Burnett-BN-K01)
 - [Teckin SP23](Teckin-SP23)
 - [LA-WF3 Wifi Plug (Tuya TYWE2S) - Costco ](CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S))
 - [No-Brand Smart Plug with Tuya-based ESP8266MOD and ESP-12F modules](Tuya-Smart-Plug-Models-ESP8266MOD-by-AI-THINKER-and-ESP-12F-by-TUYA-LN-0026)
@@ -49,7 +41,6 @@ When adding a device please use [New device page](New-device-page) as a template
 - [KS-602S Smart Wifi Light Switch](KS-602S-Switch)
 - [Xenon SM-SW102-2 two-relay light switch](Xenon-SM-SW102-2-two-relay-light-switch)
 - [Martin Jerry MJ-SD01 Smart Dimmer](Martin-Jerry-MJ-SD01)
-- [CNSKOU / CNSANKOU wall switches](CNSKOU---CNSANKOU-wall-switches) - Chinese Sonoff T1 clones
 - [KingArt N1](KingArt) - Other Sonoff T1 clone, flash works also on KingArt N2 (2 gangs)
 - [KingArt Dimmer](KingArts-touch-Dimmer-(1-gang)) Same as above, but a dimmer
 
@@ -64,3 +55,12 @@ When adding a device please use [New device page](New-device-page) as a template
 
 ### Out of production devices
 - [ITead Motor Clockwise/ Anticlockwise Running WiFi Wireless Switch](others)
+- [PowStro](PowStro) - Sonoff Basic clone
+- [SmartHome](SmartHome) - Sonoff Basic clone
+- [YUNTONG Smart](YUNTONG-Smart) - Sonoff Basic clone
+- [CSL (aplic WDP 303075)](CSL-(aplic-WDP-303075))
+- [SM-PW701E Socket Board: (Tuya TYWE3S)](TYWE3S)
+- [WK30 (Tuya TYWE3S)](wk30)
+- [Hompie-SWS1 (Tuya TYWE3S)](Hompie-SWS1-(Tuya-TYWE3S))
+- [Burnett BN K01 Smart Socket](Burnett-BN-K01)
+- [CNSKOU / CNSANKOU wall switches](CNSKOU---CNSANKOU-wall-switches) - Chinese Sonoff T1 clones
