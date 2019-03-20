@@ -130,6 +130,7 @@ This can also be done manually in Home Assistant UI through Developer tools - ![
 ### Tip: Make all Tasmota devices report their firmware version
 
 ```
+# Example automations.yaml entry
 - id: 'sonoff_firmware_installed'
   alias: Sonoff Firmware Installed
   trigger:
