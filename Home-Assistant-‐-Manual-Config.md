@@ -815,7 +815,7 @@ see [full example](https://github.com/hhaim/hass/blob/master/configuration.yaml)
 
 ### A simpler way to define a Switch 
 
-[tasmota switch](https://github.com/hhaim/hass/blob/master/custom_components/switch/mqtt_tasmota.py) (Broken link)
+[tasmota switch](https://github.com/hhaim/hass)
 
 * No need Option59,
 * No need startup script command 
