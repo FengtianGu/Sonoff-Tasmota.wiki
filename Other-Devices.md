@@ -1,7 +1,6 @@
-When adding a device please use [New device page](New-device-page) as a template.
+# :warning::warning::warning: **For new devices use [Templates](https://blakadder.github.io/templates)!** :warning::warning::warning:
 
-*** 
-## Other devices with ESP/Tuya Chip that work with Sonoff-Tasmota
+
 ### Relays/Sonoff Basic Clones
 - [WL-SW01_10 WiFi Smart Switch](WL-SW01_10-WiFi-Smart-Switch) - Sonoff Basic in a different form factor
 - [Canwing CW001 5A](Canwing-CW001-WiFi-Smart-Switch)
