@@ -309,4 +309,4 @@ That's not covered in this how-to.
 ## Debug Tools
 - https://play.google.com/store/apps/details?id=mqttsnooper.mqttsnooper[	
 MQTT Snooper - Sniffer App on Android]
-- https://thomasnordquist.github.io/MQTT-Explorer/?c=tasmota-wiki[MQTT Explorer - Desktop Application]
+- https://mqtt-explorer.com/?c=tasmota-wiki[MQTT Explorer - Desktop Application]
