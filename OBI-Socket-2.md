@@ -19,9 +19,10 @@ If you want the green wifi led to work, please use version 6.4.1.8+. You can eit
 
 ## PCB serial pinouts
 ![PCB](https://user-images.githubusercontent.com/43306023/49151886-7e137c80-f311-11e8-99d6-c51c55699d9d.JPG)
-
+## PCB serial pinouts (back)
+![image37071](https://user-images.githubusercontent.com/947665/54786666-bd037000-4c29-11e9-9ff4-9d6fd0b78a98.png)
 ( Note: Same PCB as OBI Socket IP44 (Black) )
 
-## WebIf configuration
+## WebIf configuration (with Release v6.5.0 "OBI Socket 2 (61)" is available
 ![WebIf](https://user-images.githubusercontent.com/43306023/49152510-5a513600-f313-11e8-940f-efb1b0dac1c2.PNG)
  
