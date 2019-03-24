@@ -9,7 +9,6 @@ The [TSL2561 luminosity sensor](https://learn.adafruit.com/tsl2561/overview) is 
 Note: To use the TSL2561 with Tasmota you have to enable sensors (e.g., use [sonoff-sensors.bin](http://thehackbox.org/tasmota/sonoff-sensors.bin)).
 
 ### Connecting the TSL2561 to a Wemos Mini D1
-
 | Wemos   | TSL2561 |
 |---|---|
 |GND   |GND   |
