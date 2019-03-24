@@ -28,5 +28,6 @@ In the Configuration -> Configure Module page, select the following:
 
 ### Tasmota Main
 After reboot of the device the displays the TSL2561 Illuminance.
+Note: Main menu will not only show entry for illuminace, but also "Analog0". This is by design, not a bug.
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/wemos/wemos_tsl2561_main_marked.jpg" width=300>
