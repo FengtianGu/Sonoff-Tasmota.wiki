@@ -9,6 +9,8 @@ To solve this you can try creating a new Wi-Fi AP with the same SSID and no (non
 
 Now simply connect to the same AP and open the web UI, triple check your ssid and password, enter some simple info for `ssid2` which you can create as a hotspot on your phone and save.
 
+If you are unsure what SSID you have entered, you can try to find that with special wifi sniffing tools. For example [Nirsoft WifiChannelMonitor](https://www.nirsoft.net/utils/wifi_channel_monitor.html) can show your wrongly configured SSID name.
+
 ## Tasmota is sending a lengthy status update (`STATUS` - `STATUS11`) every 5 seconds. What's going on?
 Turn off [TasmoAdmin](TasmoAdmin)! It is polling your device with `STATUS 0` command every 5 seconds which causes the status updates.
 
