@@ -164,6 +164,7 @@ Command			|	Parameters
 <a id="IPAddress3">	</a>	IPAddress3	|	`XXX.XXX.XXX.XXX` = set subnet mask
 <a id="IPAddress4">	</a>	IPAddress4	|	`XXX.XXX.XXX.XXX` = set DNS server IP address<BR>*follow IPAddress commands with `restart 1` to apply changes*
 <a id="NtpServer">	</a>	NtpServer\<x\>	|	NTP server setup (x= `1..3`)<BR>`0` = clear NtpServer\<x\> settings<BR>`1` = reset NtpServer\<x\> settings to firmware defaults<BR>`<value>` = set NtpServer\<x\> host or IP address (32 char limit)
+<a id="Password">	</a>	Password	|	`1` = reset AP1 Wi-Fi password to firmware default (`STA_PASS1`) and restart<BR>`<value>`= set AP1 Wi-Fi password (64 char limit, **no special characters**) and restart
 <a id="Password">	</a>	Password\<x\>	|	`1` = reset AP\<x\> Wi-Fi password to firmware default (`STA_PASS1`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi password (64 char limit, **do not use special characters or white spaces in the password**) and restart
 <a id="Ssid">	</a>	Ssid\<x\>	|	`1` = reset AP\<x\> Wi-Fi SSID to firmware default (`STA_SSID1` or `STA_SSID2`) and restart<BR>`<value>`= set AP\<x\> Wi-Fi SSID (32 char limit, **do not use special characters or white spaces in the SSID**) and restart
 <a id="WebPassword">	</a>	WebPassword	|	Show current web server password<BR>`0` = disable use of password for WebUI<BR>`1` = reset password to firmware default (`WEB_PASSWORD`)<BR>`<value>` = set WebUI password for user `WEB_USERNAME` (32 char limit)
