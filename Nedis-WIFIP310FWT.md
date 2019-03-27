@@ -1,5 +1,8 @@
 ## Part no. WIFIP310FWT
 
+`{"NAME":"Nedis - WIFIP3","GPIO":[0,57,0,56,22,21,0,0,17,23,24,0,0],"FLAG":0,"BASE":18}`
+
+
 https://webshop.nedis.se/sv-se/550672299/wifip310fwt
 
 https://www.reichelt.com/de/en/smart-switchable-socket-outlet-16-a-usb-n-wifip310fwt-p249291.html?ARTICLE=249291&&r=1
@@ -8,4 +11,3 @@ https://www.reichelt.com/de/en/smart-switchable-socket-outlet-16-a-usb-n-wifip31
 
 ![WIFIP310FWT](https://webshop.nedis.se/images/products_high_res/WIFIP310FWT_P40.JPG)
 
-Setup very similar to [ZEOOTA 3x plus] and [Viflykoo 3xStr]
