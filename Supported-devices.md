@@ -33,7 +33,6 @@
 - [**Luminea LED Controller**](Luminea-ZX-2844-675-(RGBW-LED-Controller))
 - [**MagicHome LED Controller**](MagicHome-LED-strip-controller)
 - [**Mi Desk Lamp**](Xiaomi-Mi-Desk-Lamp)
-- [**Nedis WIFIP310FWT**](3 x Schuko type F 4 x USB)
 - [**PS-16-DZ Dimmer**](PS-16-DZ-Dimmer)
 - [**Tuya Dimmer**](Tuya-Dimmer)
 - [**OBI Socket**](OBI-Wifi-Socket)
