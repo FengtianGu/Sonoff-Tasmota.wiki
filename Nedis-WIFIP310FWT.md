@@ -1,6 +1,6 @@
-**Template**
-
 **ATTENTION!** Verifying/updating this currently. This setup is not 100% accurate. 20190327
+
+**Template**
 
 `{"NAME":"Nedis WIFIP310","GPIO":[0,56,0,17,22,21,0,0,0,23,24,0,0],"FLAG":1,"BASE":18}`
 
