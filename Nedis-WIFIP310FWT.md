@@ -1,5 +1,6 @@
 ## Part no. WIFIP310FWT
 
+**Template**
 `{"NAME":"Nedis - WIFIP3","GPIO":[0,57,0,56,22,21,0,0,17,23,24,0,0],"FLAG":0,"BASE":18}`
 
 
