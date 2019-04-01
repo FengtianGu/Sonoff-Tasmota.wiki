@@ -1,5 +1,6 @@
 # Description
 Very nice and cheap plug :)
+
 https://www.amazon.de/gp/product/B07FD971T9/
 
 # Features:
@@ -13,13 +14,15 @@ https://www.amazon.de/gp/product/B07FD971T9/
 
 # Configuration
 Tasmota template based on BlitzWolf (45)
-{"NAME":"Plug","GPIO":[57,0,56,0,0,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}
+
+> {"NAME":"Plug","GPIO":[57,0,56,0,0,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}
 
 # Flashing
 Recommended to flash over OTA (it works well).
 Unfortunately I bricked one of my plugs (probably by typing wrong Wifi name), so I needed to flash manually.
 
 Manual flash should be done exactly as shown here:
+
 https://github.com/arendst/Sonoff-Tasmota/issues/3950#issuecomment-436074625
 
 # Chip info
