@@ -22,8 +22,9 @@ Recommended to flash over OTA (it works well).
 Unfortunately I bricked one of my plugs (probably by typing wrong Wifi name), so I needed to flash manually.
 
 Manual flash should be done exactly as shown here:
+* https://github.com/arendst/Sonoff-Tasmota/issues/3950#issuecomment-436074625
 
-https://github.com/arendst/Sonoff-Tasmota/issues/3950#issuecomment-436074625
+Access to the internals is easy. Casing is held by 3 torx screws (no glue anywhere).
 
 # Chip info
 > Detecting chip type... ESP8266
