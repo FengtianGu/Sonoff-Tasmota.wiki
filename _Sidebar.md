@@ -23,9 +23,8 @@
   - [**Button Functionality**](Button-usage)
 
 **Device Configuration**
-- [**Supported Devices**](Supported-devices)
-- [**Other Devices**](Other-Devices)
 - [**Device Templates**](https://blakadder.github.io/templates/)
+- [**Supported Modules**](Supported-devices)
 - [**Adding Sensors**](Supported-Sensors)
   - [**Sensor Configuration**](Sensor-Configuration)
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
