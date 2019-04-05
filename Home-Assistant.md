@@ -4,6 +4,8 @@
  - Sonoff-Tasmota release 6.4.1
  - Home Assistant 0.84.2 or later
 
+Binary sonoff-basic.bin (which comes packaged with Tuya Convert) does not support autodiscovery. Please upgrade to sonoff.bin or similar release that supports this feature.
+
 ## Hass configuration - General
 This page describes configuring Hass and Tasmota for MQTT device discovery.
 
