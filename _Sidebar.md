@@ -24,7 +24,7 @@
 
 **Device Configuration**
 - [**Device Templates**](https://blakadder.github.io/templates/)
-- [**Supported Modules**](Supported-devices)
+- [**Supported Modules**](Supported-Modules)
 - [**Adding Sensors**](Supported-Sensors)
   - [**Sensor Configuration**](Sensor-Configuration)
   - [**Power Monitoring Calibration**](Power-Monitoring-Calibration)
