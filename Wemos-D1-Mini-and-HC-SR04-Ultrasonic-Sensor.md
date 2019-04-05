@@ -19,6 +19,7 @@ Buy example:
 |D7 (gpio13)   |Trigger |
 
 The HC-SR04 operates best at 5V, therefore the echo signal will be 5V as well. Connecting the echo pin via a voltage divider (see schematic) will divide the 5V to 3.3V, which is the operation voltage of the Wemos D1 Mini.
+Please note there is a variant of the HC-SR04, called HC-SR04P. It mainly operates at 3.3V and then it doesn't need the voltage divider but you will notice a range drop of about 1 meter.
 
 ### Tasmota Configuration
 In the Configuration -> Configure Module page, select the following:
