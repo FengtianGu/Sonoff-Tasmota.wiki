@@ -517,7 +517,7 @@ OPTION	|	OPTION Value	|	OPTION	|	OPTION Value
 <a id="DisplayRows">	</a>	DisplayRows	|	`1..32` = set number of display rows		
 <a id="DisplayFont">	</a>	DisplayFont	|	(reserved command, currently unsupported)		
 						
-## DisplayMode Parameters						
+#### DisplayMode Parameters						
 The display driver is able to display predefined setups of text or user defined text. To display text using `DisplayText` set `DisplayMode` to `0` (also `1` for `DisplayModel 3` (Dot-Matrix)).						
 						
 Parameter	|	LCD Display	|	OLED Display	|	TFT Display
