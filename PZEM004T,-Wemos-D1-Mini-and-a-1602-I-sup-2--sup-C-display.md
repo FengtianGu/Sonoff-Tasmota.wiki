@@ -1,4 +1,4 @@
-# Connected Power Meter using PZEM-004T, Wemos D1 Mini and a 1602 I2C display
+# Connected Power Meter using PZEM-004T, Wemos D1 Mini and a 1602 I<sup>2</sup>C display
 
 ## Parts needed
 - Wemos D1 Mini
@@ -6,7 +6,7 @@
 - 1kOhm Resistor (optional - see alternate wiring)
 - [Enclosure](https://www.itead.cc/smart-home/sonoff-ip66.html)
 - 5V buck converter power supply (search for "700ma 3.5w 5v" on usual stores...)
-- I2C 1602 LCD Display (I had issues with green one, i2c address 0x3F, while no problems with blue ones, address 0x27)
+- I<sup>2</sup>C 1602 LCD Display (I had issues with green one, I<sup>2</sup>C address 0x3F, while no problems with blue ones, address 0x27)
 - Mains Power cable
 - Mammuth Clamps
 
@@ -33,7 +33,7 @@ To compile (I used Core 2.3.0), edit these files:
 <img src="https://user-images.githubusercontent.com/34340210/52659176-bcf5af00-2eca-11e9-9575-99e2c95fef74.png" height="400" />
 
 - use **`I2CScan`** to detect your device address
-- use **`DeviceAddress XXX`** (where XXX is the decimal converted address found) to set the I2C address
+- use **`DeviceAddress XXX`** (where XXX is the decimal converted address found) to set the I<sup>2</sup>C address
 - set **`TelePeriod 10`** to have the display refresh every 10 seconds (you can't go under this value)
 - set **`DisplayModel 1`**, and **`DisplayMode 0`**
 - finally, add a Rule to display values (I choose these):
