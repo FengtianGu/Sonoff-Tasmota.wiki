@@ -33,11 +33,11 @@ on IrReceived#Data=0xFFD827 do color2 #00FF00 endon
 on IrReceived#Data=0xFF48B7 do color2 #00330A endon
 on IrReceived#Data=0xFF32CD do color2 #003314 endon
 on IrReceived#Data=0xFF7887 do color2 #00331E endon
-on IrReceived#Data=0xFF28D7 do color2 #003328 endon
 `
 
 `
 rule3
+on IrReceived#Data=0xFF28D7 do color2 #003328 endon
 on IrReceived#Data=0xFF8877 do color2 #0000FF endon
 on IrReceived#Data=0xFF6897 do color2 #0A0033 endon
 on IrReceived#Data=0xFF20DF do color2 #140033 endon
