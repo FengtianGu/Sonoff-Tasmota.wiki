@@ -1,36 +1,59 @@
+# Prerequisites for flashing Tasmota
 ## Needed Hardware
 
-* One of the [supported ESP8266 modules](https://github.com/arendst/Sonoff-Tasmota/blob/master/README.md)
-* A really good quality USB-to-Serial Converter that can supply sufficient 3.3V to power the device (or a separate 3.3V power supply) **or** a device that is flashable OTA out of the box (for example, [[Tuya-OTA]])
-  * Beefy FTDI ([example](https://www.sparkfun.com/products/13746)) - this one should provide enough power to work correctly.
-  * CH340G based USB-Serial board ([example](https://www.sparkfun.com/products/14050) - many people have had good luck with these types of boards and the generic ones seem to work just fine.
-  * Basic FTDI USB-to-Serial Converter/Programmer ([example](https://www.sparkfun.com/products/9873)) - this works for some people but some people have trouble using this to power the device and flashing does not always work.  Using an external 3V3 supply might be necessary, since the FTDI part is only rated to supply 50mA and that is much less than the esp8266 requires.
-  * [RaspberryPi](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi) - this can work, but it is trickier to get to work and some people struggle with it.
-  * Or, start with a NodeMCU or Wemos D1, which have a built-in USB connector and can make learning how to flash much easier
-* Please note that there are some programmers that can be switched between 3.3 V and 5 V for the data pins, but still provide 5V on the power pin. This might fry your devices.  You **MUST** make sure both the **data** and **power** pins are set for 3.3V. 
-* Soldering iron and header pins
+<img src="https://user-images.githubusercontent.com/5904370/55688732-43cf8100-597c-11e9-9171-e8f7d975aff4.jpg" width=150 align=right></img>
+### Device with an ESP8266/ESP8285 or Tuya chip.
+Any [variation](https://en.wikipedia.org/wiki/ESP8266#Espressif_modules) of the [ESP8266 chip](https://www.espressif.com/en/products/hardware/esp8266ex/overview) can be flashed with Tasmota.
+
+*If your device has a [Tuya](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e3s-module.html) chip or supports Tuya Life or Smart Life app it may be possible to flash it with [Tuya Convert](https://github.com/ct-Open-Source/tuya-convert) without disassembly or soldering.*
+
+### Serial-to-USB adapter with 3.3V power
+<img src="https://user-images.githubusercontent.com/5904370/55688731-3f0acd00-597c-11e9-866c-d6ed7658ec4b.png" align=right></img>
+* [CH340G](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Other/CH340DS1.PDF) is a reliable and very cheap adapter (example [1](https://www.sparkfun.com/products/14050), [2](https://www.aliexpress.com/item/Smart-Electronics-CH340-Module-Instead-of-PL2303-CH340G-RS232-to-TTL-Module-Upgrade-USB-to-Serial/32827321415.html), [3](https://www.aliexpress.com/item/USB-to-TTL-Converter-UART-Module-CH340G-CH340-Converter-Module-3-3V-5V-Switch-Replace-Pl2303/32866657682.html)).
+* [FTDI FT232](https://www.ftdichip.com/Products/ICs/FT232R.htm) - these adapters have a lot of fakes in the market so buy only from reliable sources ([example](https://www.sparkfun.com/products/13746)). 
+* [CP2102](https://www.silabs.com/documents/public/data-sheets/cp2102-9.pdf) or [PL2303](http://www.prolific.com.tw/UserFiles/files/ds_pl2303HXD_v1_4_4.pdf) - can also work but using an external 3.3V supply might be necessary and thus not recommended for beginners.
+* [RaspberryPi](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi) - only for advanced users.
+* [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) and [D1 mini](https://wiki.wemos.cc/products:d1:d1_mini) (Pro/Lite) boards have a micro USB upload port and don't require an adapter.
+
+***Some adapters can be switched between 3.3V and 5V for the data pins, but still provide 5V on the power pin which will fry your device.  You **MUST** make sure both the **data** and **VCC** pins are set for 3.3V.***
+### Soldering equipment
+To solder you'll ofcourse need a soldering iron, soldering tin and some flux. If you're new to soldering check out some soldering tutorial videos while you're at it.
+
+If you're intimidated by soldering you could get away with holding the headers with with jumper wires in the pin holes during flashing but it is not a fool proof process and flashing might fail.
+### Jumper wires
+
+You could use any kind of wire but [jumper wires](http://blog.sparkfuneducation.com/what-is-jumper-wire) (also called DuPont wires) are more practical than soldering and desoldering.
+
+### Pin headers<img src="https://user-images.githubusercontent.com/5904370/55688997-a6764c00-597f-11e9-9f5f-cb5c38c21479.png" height=100 align=right></img>
+[Pin headers](https://learn.sparkfun.com/tutorials/connector-basics/pin-header-connectors) come in male or female version. Choose according to your jumper wire connectors.
+### Computer with Linux, Windows or MacOS
+You need a computer with a USB port to upload the firmware to your device and configure it.
+### Smartphone
+Tasmota installed from a precompiled binary needs to be configured to work with your Wi-Fi network before you can access the Tasmota Web UI. This is usually done by connecting to a Wi-Fi Access Point with your smartphone (or tablet or computer with Wi-Fi). 
 
 ## Needed Software
-**There are binaries available to download and install.**  Installing a binary is much easier than configuring PlatformIO or Arduino to build this project. Just follow the link [Esptool](https://github.com/arendst/Sonoff-Tasmota/wiki/Esptool) for instructions how to use it to flash a pre-built binary to your device. The binaries are in [release section](https://github.com/arendst/Sonoff-Tasmota/releases) or can be downloaded from [thehackbox](http://thehackbox.org/tasmota/release/)
+### Tasmota firmware
+Download the Tasmota binary from [GitHub](https://github.com/arendst/Sonoff-Tasmota/releases) releases. If you're not sure which release is the right one for you use [sonoff.bin](https://github.com/arendst/Sonoff-Tasmota/releases/download/v6.5.0/sonoff.bin).
 
-**For most use cases, it is not necessary to create your own version!**
+***sonoff-minimal.bin is a specialised version of the firmware and SHOULD NOT be used for initial installation***
+### Flashing tool
+- [**NodeMCU PyFlasher**](https://github.com/marcelstoer/nodemcu-pyflasher) - easy to use GUI flasher based on esptool.py
+- [**Esptool.py**](Esptool) - the official flashing tool from [Espressif](https://github.com/espressif/esptool)
+- [**EspEasyFlasher**](https://github.com/BattloXX/ESPEasyFlasher) - simple GUI flasher but we had reports of occasional failed flashes and therefore not the best choice
 
-If you need/want to modify the code or default settings, you can use either of the following:
+If you want to modify the code or default settings you can use:
+- [**Arduino IDE**](Arduino-IDE) - guide to setup and configure Arduino IDE for Tasmota compilation and upload
+- [**PlatformIO**](PlatformIO) - guide to setup and configure [PlatformIO](https://platformio.org) for Tasmota compilation and upload
+- [**Visual Studio Code**](Visual-Studio-Code) -  guide to setup and configure [Visual Studio Code](https://code.visualstudio.com) with PlatformIO for Tasmota
+### Serial terminal
+[Termite](https://www.compuphase.com/software_termite.htm) or [Putty](https://www.putty.org/) can connect to your Tasmota device directly over the serial connection you used to flash it.
 
-1. [PlatformIO](http://platformio.org) (all needed libraries and settings are pre-configured in [platformio.ini](https://github.com/arendst/Sonoff-Tasmota/blob/master/platformio.ini))
-
-See the [PlatformIO](https://github.com/arendst/Sonoff-Tasmota/wiki/PlatformIO) or [Visual Studio Code](https://github.com/arendst/Sonoff-Tasmota/wiki/Visual-Studio-Code) links in the right hand menu. 
-
-2. [Arduino IDE](https://www.arduino.cc/en/Main/Software)
-
-See the [Arduino IDE](https://github.com/arendst/Sonoff-Tasmota/wiki/Arduino-IDE) link in the right hand menu.
-
-For more visit our [upload tools](Upload-tools)
+This is an optional way to configure your device using [Backlog](Commands#using-backlog) commands.
 
 ## Other Requirements
+### The willingness to tinker and learn
+Tasmota is not a commercial product and support is limited. You have to be willing to research and debug problems that might arise.
+### MQTT
+Tasmota is designed to be controlled and communicate via [MQTT](http://mqtt.org/). To use it to its fullest potential you need an [MQTT broker and client](https://www.hivemq.com/blog/mqtt-essentials-part-3-client-broker-connection-establishment/). 
 
-* The willingness to solder and tinker
-* The firmware source code found here
-* An MQTT broker
-* An MQTT client to interact with the Sonoff module (Desktop Client, Android App, Home Automation Software, ...)
-
+Read our [wiki article on MQTT](MQTT) for a quick introduction.
