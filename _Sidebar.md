@@ -5,8 +5,8 @@
 **Getting Started**
 - [**Prerequisite**](Prerequisite)
 - [**Hardware Preparation**](Hardware-Preparation)
-- [**Upload**](Upload)
-   * [**Upload Tools**](Upload-tools)
+- [**Flashing**](Flashing)
+   * [**Tools**](Upload-tools)
    * [**Upgrade**](Upgrade)
 - [**First Steps**](Initial-Configuration)
 - [**Tutorials**](Tutorials)
