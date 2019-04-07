@@ -26,6 +26,8 @@ It appears that there are different versions of the KS-604S. The device that @Da
 ### Alibaba Device
 ![](https://user-images.githubusercontent.com/34340210/55679367-8ccdf980-58d8-11e9-8da7-b2fb6ae637cd.jpg)
 
+_**Note: Use the module configuration to define the Generic Module GPIO settings.**_ At this time (April 7, 2019), using a template to configure this Alibaba version of the device causes the device to bootloop and reset to defaults.
+
 | GPIO | Function | Configuration |
 |:---|:---|:---|
 |  0 | Device Status (Green) | LED1i
