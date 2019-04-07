@@ -1,4 +1,3 @@
-# Prerequisites for flashing Tasmota
 ## Needed Hardware
 
 <img src="https://user-images.githubusercontent.com/5904370/55688732-43cf8100-597c-11e9-9171-e8f7d975aff4.jpg" width=150 align=right></img>
