@@ -18,7 +18,7 @@ Any [variation](https://en.wikipedia.org/wiki/ESP8266#Espressif_modules) of the 
 ### Soldering equipment
 To solder you'll ofcourse need a soldering iron, soldering tin and some flux. If you're new to soldering check out some soldering tutorial videos while you're at it.
 
-If you're intimidated by soldering you could get away with holding the headers with with jumper wires in the pin holes during flashing but it is not a fool proof process and flashing might fail.
+If you're intimidated by soldering you could get away with holding the headers with jumper wires in the pin holes during flashing but it is not a fool proof process and flashing might fail.
 ### Jumper wires
 
 You could use any kind of wire but [jumper wires](http://blog.sparkfuneducation.com/what-is-jumper-wire) (also called DuPont wires) are more practical than soldering and desoldering.
