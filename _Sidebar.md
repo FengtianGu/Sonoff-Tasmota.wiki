@@ -2,7 +2,7 @@
 [**What's New**](What's-New)   
 [**Contributing**](Contributing)
 
-**Getting Started**
+**Installation**
 - [**Prerequisite**](Prerequisite)
 - [**Hardware Preparation**](Hardware-Preparation)
 - [**Flashing**](Flashing)
