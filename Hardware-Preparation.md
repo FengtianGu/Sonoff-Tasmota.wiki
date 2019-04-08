@@ -45,7 +45,7 @@ To bring ESP8266 into Flash Mode:
 3. Connect the serial-to-USB adapter to your computer
 4. After a few seconds disconnect GPIO0 from GND (release button or break wire connection)
 
-If everything went well, you are now in Flash Mode and ready to continue with the [upload](https://github.com/arendst/Sonoff-Tasmota/wiki/Upload). If the upload is unable to start, disconnect the module and retry the steps.
+If everything went well, you are now in Flash Mode and ready to continue with [flashing](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing). If the flashing process is unable to start, disconnect the module and retry the steps.
 
 ## Common Mistakes
 - Double check the wire connections and soldering job for overflow
