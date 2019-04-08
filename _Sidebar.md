@@ -9,9 +9,9 @@
 &nbsp;&nbsp;&nbsp;- [**Tools**](Upload-tools)<br>
 &nbsp;&nbsp;&nbsp;- [**Upgrade**](Upgrade)<br>
 [**Initial Configuration**](Initial-Configuration)<br>
-[**Tutorials**](Tutorials)<br>
 [**FAQ**](FAQ)<br>
 [**Troubleshooting**](Troubleshooting)<br>
+[**Tutorials**](Tutorials)<br>
 <br>
 **Usage**<br>
 [**Commands**](Commands)<br>
