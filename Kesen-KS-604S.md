@@ -1,4 +1,4 @@
-This Tuya Wi-Fi module ESP8266 based device has a really attractive form factor and functionality (in-wall, single gang, dual outlet, USB port, each individually controlled).
+This Tuya Wi-Fi module ESP8266 based device has a really attractive form factor and functionality (in-wall, single gang, dual outlet, USB port, each individually controllable).
 
 <img src="https://raw.githubusercontent.com/DavinKD/SmartThings/master/DeviceImages/ks-604s.jpg" width="250" align="right" />
 
