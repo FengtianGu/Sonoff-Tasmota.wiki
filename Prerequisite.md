@@ -52,10 +52,12 @@ If you want to modify the code or default settings you can use:
 - [**Visual Studio Code**](Visual-Studio-Code) -  guide to setup and configure [Visual Studio Code](https://code.visualstudio.com) with PlatformIO for Tasmota
  
 ### Serial terminal
-[Termite](https://www.compuphase.com/software_termite.htm) or [Putty](https://www.putty.org/) can connect to your Tasmota device directly over the serial connection you used to flash it.
+Program that connects to your Tasmota device directly over the serial connection you used to flash it.
 
-This is an optional way to configure your device using [Backlog](Commands#using-backlog) commands.
-
+This is an optional way to configure your device using [Commands](Commands) and [Backlog](Commands#using-backlog).
+* **[Termite](https://www.compuphase.com/software_termite.htm)** - simple terminal for windows
+* **[Termie](http://termie.sourceforge.net/)** - open source clone of Termite
+* **[Putty](https://www.putty.org/)** - popular SSH client but also capable of serial connection
 ## Other Requirements
 ### The willingness to tinker and learn
 Tasmota is not a commercial product and support is limited. You have to be willing to research and debug problems that might arise.
