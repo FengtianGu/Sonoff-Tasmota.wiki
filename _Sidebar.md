@@ -2,8 +2,8 @@
 [**What's New**](What's-New)<br>
 [**Contributing**](Contributing)<br>
 <br>
-**__Installation__**<br>
-[**Prerequisite**](Prerequisite)<br>
+**Installation**<br>
+[**Prerequisites**](Prerequisites)<br>
 [**Hardware Preparation**](Hardware-Preparation)<br>
 [**Flashing**](Flashing)<br>
 &nbsp;&nbsp;&nbsp;- [**Tools**](Upload-tools)<br>
