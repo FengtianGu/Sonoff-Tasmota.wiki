@@ -32,9 +32,12 @@ Tasmota installed from a precompiled binary needs to be configured to work with 
 
 ## Needed Software
 ### Tasmota firmware
-Download the Tasmota binary from [GitHub](https://github.com/arendst/Sonoff-Tasmota/releases) releases. If you're not sure which release is the right one for you use [sonoff.bin](https://github.com/arendst/Sonoff-Tasmota/releases/download/v6.5.0/sonoff.bin).
+Download the Tasmota binary from [GitHub](https://github.com/arendst/Sonoff-Tasmota/releases) releases or the [OTA server](http://thehackbox.org/tasmota/release/). If you're not sure which release is the right one for you use [sonoff.bin](https://github.com/arendst/Sonoff-Tasmota/releases/download/v6.5.0/sonoff.bin).
+
+If you're adventurous you can download latest development binary compiled hourly in various flavours at http://thehackbox.org/tasmota.
 
 ***sonoff-minimal.bin is a specialised version of the firmware and SHOULD NOT be used for initial installation***
+
 ### Flashing tool
 - [**NodeMCU PyFlasher**](https://github.com/marcelstoer/nodemcu-pyflasher) - easy to use GUI flasher based on esptool.py. (Windows or Mac)
 - [**Esptool.py**](https://github.com/espressif/esptool) - the official flashing tool from Espressif. (Requires Python)
