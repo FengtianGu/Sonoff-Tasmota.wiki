@@ -7,6 +7,8 @@ If you flashed a precompiled .bin or didn't enter MQTT info in `user_config_over
 Go to **Configuration -> Configure Other** and make sure **"MQTT Enable"** box is checked.<BR> 
 Once MQTT is enabled you need to set it up using **Configuration -> Configure MQTT**. 
 
+*While here you might as well change the Friendly Name into something more unique than the generic Sonoff*
+
 ![Enable MQTT](https://user-images.githubusercontent.com/5904370/53055478-24ea5d80-34a8-11e9-8f5e-17f4ef4c4fd3.png)
 ![Configure MQTT ](https://user-images.githubusercontent.com/5904370/53048775-d3d16e00-3495-11e9-8917-70b56451ebeb.png)
 
