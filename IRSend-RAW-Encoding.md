@@ -71,7 +71,7 @@ Arrange the data into pairs:
 | 588  | 1708  | 1
 | 590  | 612   | 0
 | 590  | 1708  | 1
-| 590  |     (ignore)
+| 590  |       | (ignore)
 
 The header is always the first pair, the zeroes have the shortest space duration and the ones have the longest space duration.
 
