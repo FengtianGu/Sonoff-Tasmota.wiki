@@ -55,7 +55,7 @@ Arrange the data into pairs:
 
 | MARK | SPACE | BIT |
 |------|-------|-----|
-| 8956 | 4560  | header
+| 8956 | 4560  | (header)
 | 546  | 1710  | 1
 | 588  | 616   | 0
 | 584  | 618   | 0
