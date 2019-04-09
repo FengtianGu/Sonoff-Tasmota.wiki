@@ -39,8 +39,8 @@
 [**Various Tips**](Tips)<br>
 <br>
 **3D Printed Cases**<br>
-&nbsp;&nbsp;&nbsp;- [**Thingiverse**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)<br>
-&nbsp;&nbsp;&nbsp;- [**Yeggi**](https://www.yeggi.com/q/sonoff/)<br>
+[**Thingiverse**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)<br>
+[**Yeggi**](https://www.yeggi.com/q/sonoff/)<br>
 <br>
 **For Developers**<br>
 [**JSON Status Responses**](JSON-Status-Responses)<br>
