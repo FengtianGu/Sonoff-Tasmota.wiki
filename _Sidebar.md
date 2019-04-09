@@ -6,9 +6,8 @@
 [**Prerequisites**](Prerequisites)<br>
 [**Hardware Preparation**](Hardware-Preparation)<br>
 [**Flashing**](Flashing)<br>
-&nbsp;&nbsp;&nbsp;- [**Tools**](Upload-tools)<br>
-&nbsp;&nbsp;&nbsp;- [**Upgrade**](Upgrade)<br>
 [**Initial Configuration**](Initial-Configuration)<br>
+[**Upgrading**](Upgrading)<br>
 [**FAQ**](FAQ)<br>
 [**Troubleshooting**](Troubleshooting)<br>
 [**Tutorials**](Tutorials)<br>
