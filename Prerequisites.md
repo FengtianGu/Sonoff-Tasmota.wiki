@@ -4,7 +4,7 @@
 ### Device with an ESP8266/ESP8285 or Tuya ESP-based Wi-Fi module.
 Any [variation](https://en.wikipedia.org/wiki/ESP8266#Espressif_modules) of the [ESP8266 chip](https://www.espressif.com/en/products/hardware/esp8266ex/overview) can be flashed with Tasmota.
 
-*If your device has a [Tuya](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e3s-module.html) chip or works with Tuya Smart or Smart Life app it may be possible to flash it with [Tuya Convert](https://github.com/ct-Open-Source/tuya-convert) without disassembly or soldering.*
+*If your device has a [Tuya](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e3s-module.html) module or works with Tuya Smart or Smart Life app it may be possible to flash it with [Tuya-Convert](https://github.com/ct-Open-Source/tuya-convert) without disassembly or soldering.*
 
 ### Serial-to-USB adapter with 3.3V power
 <img src="https://user-images.githubusercontent.com/5904370/55688731-3f0acd00-597c-11e9-866c-d6ed7658ec4b.png" align=right></img>
