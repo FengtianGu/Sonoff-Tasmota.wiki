@@ -36,6 +36,7 @@
 - [**WS2812B/WS2813B**](Wemos-D1-Mini-and-WS2812B---WS2813B-Ledstrip) LED Strip
 
 ## Expanding your devices
+- [Sensor Configuration](https://github.com/arendst/Sonoff-Tasmota/wiki/Sensor-Configuration)
 - [Wiring additional things to a module](Expanding-Sonoffs)<img src="https://user-images.githubusercontent.com/5904370/53279684-f8864980-3712-11e9-9451-da6259bae2ea.png" width="250" align="right" />
   - [Connecting a Switch](Expanding-Sonoffs#connect-switch)
 - [Push Button Wiring and Control](Control-a-Sonoff-using-a-remote-button)
