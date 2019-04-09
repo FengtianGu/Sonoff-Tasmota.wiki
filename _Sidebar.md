@@ -33,7 +33,6 @@
 [**MQTT Overview**](MQTT-Overview)<br>
 [**MQTT Retained Messages**](PowerOnState-Configuration)<br>
 [**Energy Saving**](Energy-Saving)<br>
-[**Expand Sonoff Basic to 4MB**](How-to-Expand-Sonoff-Basic-to-4MB-Flash)<br>
 [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)<br>
 [**Theo's Tips**](Theo's-Tasmota-Tips)<br>
 [**Various Tips**](Tips)<br>
