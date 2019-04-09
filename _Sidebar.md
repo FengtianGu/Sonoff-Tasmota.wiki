@@ -17,6 +17,7 @@
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
 [**MQTT Features**](MQTT)<br>
+[**Smart Home Integrations**](Integrations) <br>
 [**KNX Features**](KNX-Features)<br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 &nbsp;&nbsp;&nbsp;- [**Button Functionality**](Button-usage)<br>
@@ -29,14 +30,8 @@
 &nbsp;&nbsp;&nbsp;- [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 [**Displays**](Displays)<br>
 <br>
-**Integrations** <br>
-[**Home Automation Software**](Home-Automation-Integrations)<br>
-[**OctoPrint**](Octoprint)<br>
-[**TasmoAdmin**](TasmoAdmin)<br>
-[**Tasmota Device Manager**](Tasmota-Device-Manager)<br>
-[**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
-<br>
 **Featured Topics**<br>
+[**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
 [**MQTT Overview**](MQTT-Overview)<br>
 [**MQTT Retained Messages**](PowerOnState-Configuration)<br>
 [**Energy Saving**](Energy-Saving)<br>
