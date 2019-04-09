@@ -47,7 +47,7 @@ Now is the time to set up [MQTT](MQTT) and the last remaining, but equally impor
 
 Configure your device using [Templates](Templates) in **Configuration - Configure Template** or [Modules](Supported-Modules) in **Configuration - Configure Module**.
 
-Your device running Tasmota is now ready to be [controlled](Commands), [automated](Rules) or [integrated](Home-Automation-Integrations) in your smart home solution.
+Your device running Tasmota is now ready to be [controlled](Commands), [automated](Rules) or [integrated](Integrations) in your smart home solution.
 
 # Using Serial Terminal
 If you flashed the device using serial-to-USB adapter (or it is a NodeMCU/D1 mini) you can take advantage of the existing connection and configure your device over the serial connection using [Commands](commands).
