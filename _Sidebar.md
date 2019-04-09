@@ -37,10 +37,6 @@
 [**Theo's Tips**](Theo's-Tasmota-Tips)<br>
 [**Various Tips**](Tips)<br>
 <br>
-**3D Printed Cases**<br>
-[**Thingiverse**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)<br>
-[**Yeggi**](https://www.yeggi.com/q/sonoff/)<br>
-<br>
 **For Developers**<br>
 [**JSON Status Responses**](JSON-Status-Responses)<br>
 [**Sensor API**](Sensor-API)<br>
