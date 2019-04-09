@@ -247,7 +247,7 @@ All the flashing pins are in the front top right corner (sorry about covering th
 - TXD
 - RXD
 - VCC
-* To flash simply connect GND, TXD, RXD, and VCC, as a regular ESP. Hold the touch button, press reset at once, then it boots into flash mode.
+* To flash simply connect GND, TXD, RXD, and VCC, as a regular ESP. Hold the touch button, press reset at once, then it boots into flash mode (no blinking WiFi LED, dimmed touch button). If this does not work, try shorting R19 to GND as shown in "Touch Board VER:1.1"
 * Stock baud rate: 74880
 * Relay pin: 0
 
