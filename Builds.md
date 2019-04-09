@@ -1,30 +1,30 @@
 Features that are not available in any release build have to be enabled in source code and compiled yourself.
 
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display | Remarks
-|-----------------------|---------|-------|---------|--------|------|---------|---------|--------
+| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
+|-------------------|---------|-------|---------|--------|------|---------|---------
 | LANGUAGE en-GB     | x | x | x | x | x | x | x |
 | WPS               | - | - | x | - | - | - | - | 
 | SMARTCONFIG       | - | - | x | - | - | - | - | 
 | ARDUINO_OTA       | - | - | - | - | - | - | - |
 | DOMOTICZ          | - | - | x | x | x | x | - | 
-| HOME_ASSISTANT    | - | - | - | x | x | x | - | Home Assistant support
+| HOME_ASSISTANT    | - | - | - | x | x | x | - | 
 | MQTT_TLS          | - | - | - | - | - | - | - |
 | KNX               | - | - | - | - | x | - | - |
-| WEBSERVER         | x | x | x | x | x | x | x | Wi-Fi Manager
+| WEBSERVER         | x | x | x | x | x | x | x | 
 | EMULATION         | - | x | x | x | - | x | - | 
 | DISCOVERY         | - | - | x | x | x | x | x | 
-| WEBSERVER_ADVERTISE   | - | - | x | x | x | x | x |
-| MQTT_HOST_DISCOVERY   | - | - | x | x | x | x | x |
+| WEBSERVER_ADVERTISE| - | - | x | x | x | x | x |
+| MQTT_HOST_DISCOVERY| - | - | x | x | x | x | x |
 | TIMERS            | - | x | - | x | x | x | x |
 | TIMERS_WEB        | - | x | - | x | x | x | x |
 | SUNRISE           | - | x | - | x | x | x | x |
 | RULES             | - | x | - | x | x | x | x |
 | EXPRESSION        | - | - | - | - | - | - | - |
-|Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display | Remarks
+|Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
 | ADC_VCC           | x | x | x | x | x | - | x |
-| DS18B20           | - | - | - | - | - | - | - | Single sensor
-| DS18x20           | - | - | x | x | x | x | x | Multiple sensors
-| DS18x20_LEGACY    | - | - | - | - | - | - | - | Multiple sensors
+| DS18B20           | - | - | - | - | - | - | - | 
+| DS18x20           | - | - | x | x | x | x | x | 
+| DS18x20_LEGACY    | - | - | - | - | - | - | - | 
 | I2C               | - | - | - | x | x | x | x |
 | SHT               | - | - | - | x | x | x | x |
 | HTU               | - | - | - | x | x | x | x |
@@ -40,7 +40,7 @@ Features that are not available in any release build have to be enabled in sourc
 | MGS               | - | - | - | - | - | x | - |
 | SGP30             | - | - | - | x | x | x | x |
 | SI1145            | - | - | - | - | - | - | - |
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display | Remarks
+| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
 | LM75AD            | - | - | - | x | x | x | x |
 | APDS9960          | - | - | - | - | - | - | - |
 | MCP230xx          | - | - | - | - | - | - | - |
@@ -57,10 +57,10 @@ Features that are not available in any release build have to be enabled in sourc
 | SENSEAIR          | - | - | - | x | x | x | x |
 | PMS5003           | - | - | - | x | x | x | x |
 | NOVA_SDS          | - | - | - | x | x | x | x |
-| ENERGY_SENSOR     | - | x | x | x | x | x | - | Power monitoring
+| ENERGY_SENSOR     | - | x | x | x | x | x | - | 
 | PZEM004T          | - | - | - | x | x | x | - |
 | PZEM_AC           | - | - | - | x | x | x | - |
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display | Remarks
+| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display
 | PZEM_DC           | - | - | - | x | x | x | - |
 | MCP39F501         | - | x | - | x | x | x | - |
 | SERIAL_BRIDGE     | - | - | - | x | x | x | x | 
@@ -80,16 +80,16 @@ Features that are not available in any release build have to be enabled in sourc
 | ARILUX_RF         | - | - | - | x | x | x | - |
 | SR04              | - | - | - | x | x | x | x |
 | TM1638            | - | - | - | - | - | x | - |
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display | Remarks
+| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
 | HX711             | - | - | - | x | x | x | x |
 | RF_FLASH          | - | - | - | x | x | x | - |
 | TX20_WIND_SENSOR  | - | - | - | x | x | x | x |
 | RC_SWITCH         | - | - | - | x | x | x | x |
-| RF_SENSOR         | - | - | - | - | - | x | - | AlectoV2 only
+| RF_SENSOR         | - | - | - | - | - | x | - |
 | SM16716           | - | x | x | x | x | x | x |
 | DISPLAY           | - | - | - | - | - | - | x |
 | DISPLAY_LCD       | - | - | - | - | - | - | x |
 | DISPLAY_SSD1306   | - | - | - | - | - | - | x |
 | DISPLAY_MATRIX    | - | - | - | - | - | - | x |
 | DISPLAY_ILI9341   | - | - | - | - | - | - | x |
-| DISPLAY_EPAPER_29 | - | - | - | - | - | - | x | Disabled for core 2.3.0
+| DISPLAY_EPAPER_29 | - | - | - | - | - | - | x | 
