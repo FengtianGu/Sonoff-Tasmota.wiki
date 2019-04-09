@@ -1,7 +1,7 @@
 ## Needed Hardware
 
 <img src="https://user-images.githubusercontent.com/5904370/55688732-43cf8100-597c-11e9-9171-e8f7d975aff4.jpg" width=150 align=right></img>
-### Device with an ESP8266/ESP8285 or Tuya chip.
+### Device with an ESP8266/ESP8285 or Tuya ESP-based Wi-Fi module.
 Any [variation](https://en.wikipedia.org/wiki/ESP8266#Espressif_modules) of the [ESP8266 chip](https://www.espressif.com/en/products/hardware/esp8266ex/overview) can be flashed with Tasmota.
 
 *If your device has a [Tuya](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e3s-module.html) chip or works with Tuya Smart or Smart Life app it may be possible to flash it with [Tuya Convert](https://github.com/ct-Open-Source/tuya-convert) without disassembly or soldering.*
