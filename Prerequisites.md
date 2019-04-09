@@ -32,18 +32,19 @@ Tasmota installed from a precompiled binary needs to be configured to work with 
 
 ## Needed Software
 ### Tasmota firmware
-Download the Tasmota binary from [GitHub](https://github.com/arendst/Sonoff-Tasmota/releases) releases or the [OTA server](http://thehackbox.org/tasmota/release/). 
+Download a Tasmota binary (.bin) file from [GitHub](https://github.com/arendst/Sonoff-Tasmota/releases) releases or the [OTA server](http://thehackbox.org/tasmota/release/). 
 
-- **sonoff.bin** - Supports most features. **RECOMMENDED RELEASE BINARY** 
-- **sonoff-BG.bin** to **sonoff-TW.bin** - sonoff.bin in different languages
-- **sonoff-sensors.bin** - sonoff.bin with additional sensors support
-- **sonoff-basic.bin** = stripped down version of firmware for smaller size
-- **sonoff-classic.bin** = allows initial installation using either [Wi-Fi Manager](Initial-Configuration#configure-wi-fi), [WPS](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Setup) or [ESP8266 SmartConfig](http://techiesms.com/iot-projects/now-no-need-enter-ssid-name-password-inside-code-esp8266-smart-config/).
-- **sonoff-knx.bin** = adds [KNX](KNX) support but missing some additional features
-- **sonoff-display.bin** = binary for connected displays but omits energy monitoring features
-- **sonoff-minimal.bin** = allows intermediate OTA uploads to support larger versions of firmware. ***This version should NOT be used for initial installation!***
+- **sonoff.bin** supports most features. **THIS IS THE RECOMMENDED RELEASE BINARY** 
+- **sonoff-BG.bin** to **sonoff-TW.bin** is sonoff.bin in different languages. *sonoff-UK.bin is Ukrainian language*
+- **sonoff-sensors.bin** is sonoff.bin with additional sensors support
+- **sonoff-basic.bin** is a stripped down version of the firmware. Built for smaller size.
+>This version comes packaged with Tuya Convert. If you used it to flash it is strongly recommended to update to sonoff.bin otherwise some crucial features (energy monitoring, autodiscovery, etc) will not work
+- **sonoff-classic.bin** stripped down version but it allows initial installation using either [Wi-Fi Manager](Initial-Configuration#configure-wi-fi), [WPS](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Setup) or [ESP8266 SmartConfig](http://techiesms.com/iot-projects/now-no-need-enter-ssid-name-password-inside-code-esp8266-smart-config/).
+- **sonoff-display.bin** built for connecting displays but omits energy monitoring features
+- **sonoff-knx.bin** adds [KNX](KNX) support but missing some additional features
+- **sonoff-minimal.bin** is a specialised build to allow OTA uploads. ***This version should NOT be used for initial installation!***
 
-If you're not sure which release is the right one for you see use [sonoff.bin](http://thehackbox.org/tasmota/release/sonoff.bin).
+If you're not sure which release is the right one for you consult the [builds table](Builds) or just start with [sonoff.bin](http://thehackbox.org/tasmota/release/sonoff.bin).
 
 If you're experienced or adventurous you can download latest development binary compiled hourly in various flavours at http://thehackbox.org/tasmota.
 
