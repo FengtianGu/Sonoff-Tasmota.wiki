@@ -1,4 +1,4 @@
-[`IRSend`](#irsend) `raw,<freq>,<hdr_mrk>,<hdr_spc>,<bit_mrk>,<zer_spc>,<one_spc>,<bit_str>`
+[`IRSend`](Commands#irsend) `raw,<freq>,<hdr_mrk>,<hdr_spc>,<bit_mrk>,<zer_spc>,<one_spc>,<bit_str>`
 
 Where
 
