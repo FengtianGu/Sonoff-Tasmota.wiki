@@ -11,6 +11,7 @@ Tasmota integrates with many home automation systems by allowing control and rep
 - [**HomeSeer**](HomeSeer)
 - [**IOBroker**](https://github.com/arendst/Sonoff-Tasmota/issues/3769)
 - [**IP-Symcon**](IP-Symcon)
+- [**KNXnet/IP**](https://github.com/arendst/Sonoff-Tasmota/wiki/KNX-Features)
 - [**NodeRed Examples**](NodeRed)
 - [**nymea**](nymea)
 - [**OpenHAB**](openHAB)
