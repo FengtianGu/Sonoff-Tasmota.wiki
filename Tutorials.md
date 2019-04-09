@@ -1,7 +1,6 @@
 ### Installation Tutorial
 
 * A very nice [installation tutorial](https://youtu.be/n4MDRm2yAJg) of Sonoff-Tasmota using PlatformIO made by QuickPi.
-* [Beginner Guide](https://github.com/arendst/Sonoff-Tasmota/wiki/Beginner-Guide---Create-your-own-Firmware-Build) to build your own firmware.
 * [Building Firmware without IDE](https://github.com/arendst/Sonoff-Tasmota/wiki/Create-your-own-Firmware-Build-without-IDE)
 * [How to Flash the RF Bridge](https://github.com/arendst/Sonoff-Tasmota/wiki/How-to-Flash-the-RF-Bridge)  
 * [Flash your Sonoff switch using a RaspberryPi instead of USB-to-TTL serial connector](https://github.com/arendst/Sonoff-Tasmota/wiki/Flash-Sonoff-using-Raspberry-Pi)
