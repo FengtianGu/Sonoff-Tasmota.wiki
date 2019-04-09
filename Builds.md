@@ -14,7 +14,7 @@ Features that are not available in any release build have to be enabled in sourc
 | EMULATION         | - | x | x | x | - | x | - | 
 | DISCOVERY         | - | - | x | x | x | x | x | 
 | WEBSERVER_ADVERTISE| - | - | x | x | x | x | x |
-| MQTT_HOST_DISCOVERY| - | - | x | x | x | x | x |
+| MQTT_DISCOVERY| - | - | x | x | x | x | x |
 | TIMERS            | - | x | - | x | x | x | x |
 | TIMERS_WEB        | - | x | - | x | x | x | x |
 | SUNRISE           | - | x | - | x | x | x | x |
