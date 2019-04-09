@@ -18,7 +18,6 @@
 [**Templates**](Templates)<br>
 [**MQTT Features**](MQTT)<br>
 [**Smart Home Integrations**](Integrations) <br>
-[**KNX Features**](KNX-Features)<br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 &nbsp;&nbsp;&nbsp;- [**Button Functionality**](Button-usage)<br>
 <br>
