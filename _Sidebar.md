@@ -19,14 +19,13 @@
 [**MQTT Features**](MQTT)<br>
 [**Smart Home Integrations**](Integrations) <br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
-&nbsp;&nbsp;&nbsp;- [**Button Functionality**](Button-usage)<br>
+[**Button Functionality**](Button-usage)<br>
 <br>
 **Device Configuration**<br>
 [**Device Templates**](https://blakadder.github.io/templates/)<br>
 [**Supported Modules**](Supported-Modules)<br>
 [**Adding Sensors**](Supported-Sensors)<br>
-&nbsp;&nbsp;&nbsp;- [**Sensor Configuration**](Sensor-Configuration)<br>
-&nbsp;&nbsp;&nbsp;- [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 [**Displays**](Displays)<br>
 <br>
 **Featured Topics**<br>
