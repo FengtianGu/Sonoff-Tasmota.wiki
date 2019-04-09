@@ -10,7 +10,7 @@
 [**Upgrading**](Upgrading)<br>
 [**FAQ**](FAQ)<br>
 [**Troubleshooting**](Troubleshooting)<br>
-[**Tutorials**](Tutorials)<br>
+[**Video Tutorials**](Tutorials)<br>
 <br>
 **Usage**<br>
 [**Commands**](Commands)<br>
