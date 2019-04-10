@@ -15,7 +15,7 @@
 <br>
 **Device Configuration**<br>
 [**Device Templates**](https://blakadder.github.io/templates/)<br>
-[**Supported Modules**](Supported-Modules)<br>
+[**Supported Modules**](Supported-Devices)<br>
 [**Adding Sensors**](Supported-Sensors)<br>
 [**Displays**](Displays)<br>
 <br>
