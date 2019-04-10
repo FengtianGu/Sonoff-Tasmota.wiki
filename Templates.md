@@ -17,7 +17,7 @@ Go to **Configuration - Configure Template** ...
 
 ... and you'll end up looking at this screen.
 
-![Configure Template](https://i.postimg.cc/PrTnZXhh/templat-step1.png)
+![Configure Template](https://i.postimg.cc/J03FJbwH/templat-step1.png)
 
 Time to create your template.
 
