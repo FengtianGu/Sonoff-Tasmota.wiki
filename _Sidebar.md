@@ -12,6 +12,13 @@
 [**Troubleshooting**](Troubleshooting)<br>
 [**Tutorials**](Tutorials)<br>
 <br>
+**Device Configuration**<br>
+[**Device Templates**](https://blakadder.github.io/templates/)<br>
+[**Supported Modules**](Supported-Modules)<br>
+[**Adding Sensors**](Supported-Sensors)<br>
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
+[**Displays**](Displays)<br>
+<br>
 **Usage**<br>
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
@@ -20,13 +27,6 @@
 [**Smart Home Integrations**](Integrations) <br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 [**Button Functionality**](Button-usage)<br>
-<br>
-**Device Configuration**<br>
-[**Device Templates**](https://blakadder.github.io/templates/)<br>
-[**Supported Modules**](Supported-Modules)<br>
-[**Adding Sensors**](Supported-Sensors)<br>
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
-[**Displays**](Displays)<br>
 <br>
 **Featured Topics**<br>
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
