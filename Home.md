@@ -19,7 +19,7 @@ Get local control, new features and integration with home automation systems.
 - Easy [initial setup](initial-configuration)
 
 ## How to start
-You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota firmware and [connecting](initial-configuration) it to your Wi-Fi network.
+You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) to your Wi-Fi network.
 
 ## News
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/s31a.jpg" width="250" align="right"> </img>
