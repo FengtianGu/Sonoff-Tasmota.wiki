@@ -25,9 +25,17 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/s31a.jpg" width="250" align="right"> </img>
 <!-- <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right"></img> 
 -->
-- 2019-03-19 [Tasmota v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) is released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
-- 2019-02-13 [Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Tasmota
-- 2019-02-08 [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/) - a reengineered Shelly 2
+**2019-03-19**
+
+[Tasmota v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) is released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
+
+**2019-02-13**
+
+[Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Tasmota
+
+**2019-02-08**
+
+[Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/) - a reengineered Shelly 2
 
 ## Community
 See [Discord Chat](https://discord.gg/Ks2Kzd4) and [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
