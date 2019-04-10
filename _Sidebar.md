@@ -7,6 +7,7 @@
 [**Hardware Preparation**](Hardware-Preparation)<br>
 [**Flashing**](Flashing)<br>
 [**Initial Configuration**](Initial-Configuration)<br>
+[**MQTT**](MQTT)<br>
 [**Upgrading**](Upgrading)<br>
 [**FAQ**](FAQ)<br>
 [**Troubleshooting**](Troubleshooting)<br>
@@ -23,7 +24,6 @@
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
-[**MQTT Features**](MQTT)<br>
 [**Smart Home Integrations**](Integrations) <br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 [**Button Functionality**](Button-usage)<br>
