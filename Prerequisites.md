@@ -1,6 +1,6 @@
 To install Tasmota on your device you have to prepare some tools and software.
 
-If your device works with the Tuya Smart or Smart Life app it may be possible to flash it with [Tuya Convert](https://github.com/ct-Open-Source/tuya-convert) without disassembly or soldering and skip directly to [Initial configuration](initial-configuration).
+If your device works with the Tuya Smart or Smart Life app it may be possible to flash it with [Tuya Convert](https://github.com/ct-Open-Source/tuya-convert) without disassembly or soldering and skip directly to [initial configuration](initial-configuration).
 
 ## Needed Hardware
 
