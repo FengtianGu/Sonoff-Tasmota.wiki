@@ -17,7 +17,6 @@
 [**Device Templates**](https://blakadder.github.io/templates/)<br>
 [**Supported Modules**](Supported-Modules)<br>
 [**Adding Sensors**](Supported-Sensors)<br>
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 [**Displays**](Displays)<br>
 <br>
 **Usage**<br>
@@ -27,6 +26,7 @@
 [**Smart Home Integrations**](Integrations) <br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 [**Button Functionality**](Button-usage)<br>
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 <br>
 **Featured Topics**<br>
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
