@@ -48,5 +48,5 @@
     - [**Configuration**](Wemos-D1-Mini#generic-module)
     - [**Usable Pins**](Expanding-Sonoffs#usable-pins)
 
-### [**User Community Contributed Module Configurations**](Other-Modules) 
-Devices known to work with existing modules
+### [**Community Contributed Module Configurations**](Other-Devices) 
+Devices known to work with existing modules before Template feature was introduced
