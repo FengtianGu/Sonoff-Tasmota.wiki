@@ -16,7 +16,7 @@ Get local control, new features and integration with home automation systems.
 - Easy integration in home automation solutions such as [openHAB](https://www.openhab.org/), [Home Assistant](https://www.home-assistant.io/), [Domoticz](http://www.domoticz.com/) and [more](Integrations)
 - Wemo and Hue emulation for [Amazon Echo](Alexa) (Alexa) support
 - [KNX](KNX-features) IP Protocol support for communication with KNX Networks and also device to device
-- Easy Wi-fi setup config.h, serial commands, Smartconfig, Wi-Fi manager or WPS config
+- Easy [initial setup](initial-configuration)
 
 ## How to start
 You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota firmware and [connecting](initial-configuration) it to your Wi-Fi network.
