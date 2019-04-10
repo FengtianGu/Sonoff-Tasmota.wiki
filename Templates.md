@@ -1,8 +1,8 @@
-Starting with version **[6.4.1.16](https://github.com/arendst/Sonoff-Tasmota/commit/98ae3eaf547d69f3042cbf6ad6850de3965b7c6e)** Sonoff-Tasmota Modules can be extended by users using a **Template**. Version **[6.4.1.17](https://github.com/arendst/Sonoff-Tasmota/commit/577791440e2018308f27e4a01d698bab4661b44b)** introduced a menu to configure templates.
+Starting with Tasmota version **6.5** devices can be configured by users using a **Template**.
 
-These are intended to be an easy way for users to create and share configurations for devices that are unsupported in Sonoff-Tasmota but have common characteristics with existing modules. We encourage everyone who creates a template for a new unknown device to [add it to the database](https://blakadder.github.io/templates/) with an image of the device, links to the manufaturer or where it can be found and, of course, the template for it.
+These are intended to be an easy way for users to create and share configurations for devices that are unsupported in Tasmota but have common characteristics with existing modules. We encourage everyone who creates a template for a new unknown device to [add it to the database](https://blakadder.github.io/templates/) with an image of the device, links to the manufacturer or where it can be found and, of course, the template for it.
 
-To provide easy processing by Sonoff-Tasmota, a user template is written as a JSON text and could look like this:
+To provide easy processing by Tasmota, a user template is written as a JSON text and could look like this:
 ```
 {"NAME":"UserModule1","GPIO":[17,148,29,149,7,255,255,255,138,255,139,255,255],"FLAG":0,"BASE":18}
 ```
@@ -24,11 +24,10 @@ Time to create your template.
 ### Creating your template <img src="https://i.postimg.cc/3xwMStdc/templat-step2.png" align="right">
 1. Change the template name (also defines the name for `Module 0`).
 2. Select a module to [**BASE** your template on](Templates#base). If you're not sure, `Module 18` is the best choice. In this example the device is based on Blitzwolf SHP (45) module.
-3. Configure the [**GPIOs**](Templates#gpio) to match your device. Use the [GPIO Configuration Procedure for New Devices](Configuration-Procedure-for-New-Devices) to determine your device's GPIO configuration.
-4. Configure the [**FLAGs**](Templates#flag) to match your device.
+3. Configure the [**GPIOs**](Templates#gpio) to match your device. 
+>[Guide](Configuration-Procedure-for-New-Devices) to determine your device's GPIO configuration.
 
-
-![GPIO configuration](https://i.postimg.cc/8CSrhfyw/templat-step3.png)
+![GPIO configuration](https://i.postimg.cc/44r41GDJ/templat-step3.png)
 
 [Explanation of ADC0](#ADC0)
 
@@ -60,7 +59,6 @@ MQT: stat/sonoff/RESULT = {"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,
 Copy the string `{"NAME":"RGB Smart Plug","GPIO":[37,0,39,0,38,134,0,0,131,17,132,21,0],"FLAG":0,"BASE":45}` and share it on our [device repository](https://blakadder.github.io/templates/) page.
 
 ### Merge Template and module settings
-***Introduced in version 6.4.1.20***
 
 You can set up your device in module **Configuration - Configure Module** and use command `Template 255` to merge the settings from Configure Module with current template into a new Template named "Merged".
 
@@ -219,9 +217,9 @@ BASE	|	Module	|	Description
 <a id="SonoffBasic">	</a>	1	|	Sonoff Basic	|	
 <a id="SonoffRF">	</a>	2	|	Sonoff RF	|	
 <a id="SonoffSV">	</a>	3	|	Sonoff SV	|	
-<a id="SonoffTh">	</a>	4	|	Sonoff Th	|	
+<a id="SonoffTh">	</a>	4	|	Sonoff TH	|	
 <a id="SonoffDual">	</a>	5	|	Sonoff Dual	|	Process relay and button via hardware serial interface using GPIO01 and GPIO03. Change baudrate to 19200 bps. Process buttons as single press only
-<a id="SonoffPow">	</a>	6	|	Sonoff Pow	|	
+<a id="SonoffPow">	</a>	6	|	Sonoff POW	|	
 <a id="Sonoff4Ch">	</a>	7	|	Sonoff 4Ch	|	
 <a id="SonoffS2X">	</a>	8	|	Sonoff S2X	|	
 <a id="Slampher">	</a>	9	|	Slampher	|	
