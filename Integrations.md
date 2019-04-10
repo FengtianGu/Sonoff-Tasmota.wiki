@@ -23,3 +23,6 @@ Independently developed programs to manage Tasmota devices.
 - [**Tasmota Device Manager**](https://github.com/arendst/Sonoff-Tasmota/wiki/Tasmota-Device-Manager)
 - [**TasmoAdmin**](https://github.com/arendst/Sonoff-Tasmota/wiki/TasmoAdmin)
 
+## 3D Printed Cases
+- [**Thingiverse**](https://www.thingiverse.com/search?q=tasmota&dwh=375b8ac9ddc286e)
+- [**Yeggi**](https://www.yeggi.com/q/sonoff/)
