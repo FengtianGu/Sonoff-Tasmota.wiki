@@ -11,7 +11,7 @@ Get local control, new features and integration with home automation systems.
 - Firmware [updates](Upgrading) via OTA or web UI
 - [Rules](Rules) and [Timers](commands#Timers) for on device automation
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [web requests](commands#web) or [serial terminal](commands#serial)
-- Easy configuration of devices with [Templates](Templates)
+- Easy configuration of devices using [Templates](Templates) or [Modules](supported-modules)
 - Connect switches, [sensors](supported-sensors), [displays](displays) and more
 - Easy integration in home automation solutions such as [openHAB](https://www.openhab.org/), [Home Assistant](https://www.home-assistant.io/), [Domoticz](http://www.domoticz.com/) and [more](Integrations)
 - Wemo and Hue emulation for [Amazon Echo](Alexa) (Alexa) support
