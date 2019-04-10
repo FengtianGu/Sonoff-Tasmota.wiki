@@ -53,6 +53,11 @@ An alternative template without switch pull-up is:<br>
 {"NAME":"Shelly 2n","GPIO":[0,135,0,136,21,22,0,0,82,0,83,137,0],"FLAG":0,"BASE":47}
 
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
+**Warning (April 10, 2019):** https://www.facebook.com/groups/ShellyIoTCommunitySupport/permalink/2029876037111750/
+
+_This appears to affect a small amount (~5 out of 10,000) of production items. **Check your device before powering it on.**_
+
+
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly smaller than the original Shelly 2.
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/s25_size2.jpg" height="250" />
