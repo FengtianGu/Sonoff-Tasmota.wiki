@@ -18,7 +18,7 @@ Shorting your serial interface with AC will fry your module and programmer and w
 It is important to always have all mains power cables disconnected from the device while being connected via serial or even while the case of the module is opened.
 
 ## Serial Connection
-Each device has its pins labelled differently. If the labelling isn't visible on the PCB please refer to the devices wiki entry or search the internet for correct pin locations. Device specific instructions and restrictions are documented in [Supported Modules](Supported-Modules)
+Each device has its pins labelled differently. If the labelling isn't visible on the PCB please refer to the devices wiki entry or search the internet for correct pin locations. Device specific instructions and restrictions are documented in [Supported Modules](Supported-devices)
 
 When you have identified pins on your device, connect wires according to the table:
 
