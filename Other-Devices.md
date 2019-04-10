@@ -1,4 +1,4 @@
-# :warning::warning::warning: **For new devices use [Templates](https://blakadder.github.io/templates)!** :warning::warning::warning:
+# :warning::warning::warning: **For new devices use [Templates](https://blakadder.github.io/templates)! This page is here for archival purposes** :warning::warning::warning:
 
 
 ### Relays/Sonoff Basic Clones
