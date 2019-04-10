@@ -3,7 +3,7 @@ Tasmota integrates with many home automation systems by allowing control and rep
 - [**Alexa**](Alexa)
 - [**Domoticz**](Domoticz)
   - [**Automatic discovery**](Domoticz---Automatic-discovery)
-- [**Google Home**](https://doc.gbridge.io/integration/tasmota.html)
+- [**Google Assistant**](https://doc.gbridge.io/integration/tasmota.html)
 - [**Home Assistant**](Home-Assistant)
   - [**Manual configuration**](Home-Assistant-‐-Manual-Config)
   - [**Manual configuration (Legacy)**](Home-Assistant-‐-Manual-Config-(Legacy))
