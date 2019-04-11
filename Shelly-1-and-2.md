@@ -74,7 +74,7 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 
 ## Template
 Tasmota supports power control using the following template:<br>
-``{"NAME":"Shelly 2.5","GPIO":[52,255,17,255,21,83,0,0,6,82,5,22,0],"FLAG":1,"BASE":18}``
+``{"NAME":"Shelly 2.5","GPIO":[52,255,17,255,21,83,0,0,6,82,5,22,0],"FLAG":2,"BASE":18}``
 
 Energy and Temperature Monitoring is currently not supported.
 
