@@ -49,9 +49,9 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of r
 
 ## Templates as of v6.4.1.17
 The inbuilt template equals the following:<br>
-{"NAME":"Shelly 2","GPIO":[0,135,0,136,21,22,0,0,9,0,10,137,0],"FLAG":0,"BASE":47}<br>
+``{"NAME":"Shelly 2","GPIO":[0,135,0,136,21,22,0,0,9,0,10,137,0],"FLAG":0,"BASE":47}``<br>
 An alternative template without switch pull-up is:<br>
-{"NAME":"Shelly 2n","GPIO":[0,135,0,136,21,22,0,0,82,0,83,137,0],"FLAG":0,"BASE":47}
+``{"NAME":"Shelly 2n","GPIO":[0,135,0,136,21,22,0,0,82,0,83,137,0],"FLAG":0,"BASE":47}``
 
 # [Shelly 2.5](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
 **Warning (April 10, 2019):** https://www.facebook.com/groups/ShellyIoTCommunitySupport/permalink/2029876037111750/
@@ -74,7 +74,7 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 
 ## Template
 Tasmota supports power control using the following template:<br>
-{"NAME":"Shelly 2.5","GPIO":[52,255,17,255,21,9,0,0,6,10,5,22,0],"FLAG":1,"BASE":18}
+``{"NAME":"Shelly 2.5","GPIO":[52,255,17,255,21,83,0,0,6,82,5,22,0],"FLAG":1,"BASE":18}``
 
 Energy and Temperature Monitoring is currently not supported.
 
