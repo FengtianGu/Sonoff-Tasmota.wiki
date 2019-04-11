@@ -6,10 +6,9 @@ Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki
 Get local control, new features and integration with home automation systems.
 
 ## Features
-- Browser based GUI for configuration and control of your device
+<img src="https://user-images.githubusercontent.com/5904370/55940914-680fb400-5c41-11e9-9065-77e7e56f2bcc.png" align="right" width=200></img>- Browser based GUI for configuration and control of your device
 - Firmware [updates](Upgrading) via OTA or web UI
 - [Rules](Rules) and [Timers](commands#Timers) for on device automation
-<img src="https://user-images.githubusercontent.com/5904370/55940296-1e729980-5c40-11e9-8923-c117662dd1ab.png" align="right" width=250></img>
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [web requests](commands#web) or [serial terminal](commands#serial)
 - Easy configuration of devices using [Templates](Templates) or [Modules](supported-modules)
 - Connect switches, [sensors](supported-sensors), [displays](displays) and more
