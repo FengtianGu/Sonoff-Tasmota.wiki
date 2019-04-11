@@ -358,19 +358,11 @@ See also		 | [`SetOption28`](#SetOption28) - Set RF received data format
 
 ### IRremote
 
-Using IRsend it is possible to send the same IR code in decimal, hexadecimal and two RAW formats:
-```
-IRsend {"Protocol":"NEC","Bits":32,"Data":2170978686}
-IRsend {"Protocol":"NEC","Bits":32,"Data":0x8166817E}
-IRsend 0,926,844,958,832,1798,868,902,848,900,870,900,852,908,918,958,794,934,874,928,1738,934,856,1764
-IRSend raw,0,8620,4260,544,411,1496,010101101000111011001110000000001100110000000001100000000000000010001100
-```
-See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information.
+Using IRsend it is possible to send the same IR code in decimal, hexadecimal and several RAW formats. See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more information.
 
 |Command		 | Parameters
 |:---		 | :---
-|<a id="IRsend"></a>IRsend | Send IR remote control code as JSON payload. Data can be either a decimal or hexadecimal string<BR>`{"Protocol":"<value>","Bits":<value>,"Data":<value>}`<BR>`"Protocol":"NEC"\|"SONY"\|"RC5"\|"RC6"\|"DISH"\|"JVC"\|"PANASONIC"\|"SAMSUNG"`<BR>`"Bits":1..32` = required number of data bits (for PANASONIC the address))<BR><BR>`"Data":1..(2^32)-1` = data frame as 32 bit decimal.<BR>**or**<BR>`"Data":0x1..0xFFFFFFFF` = data frame as 32 bit hexadecimal.<BR>
-|		 | Send IR remote control code as a RAW command<BR>`<frequency>,<rawdata1>,<rawdata\>,..`<BR>**or**<BR>	`raw,<frequency>,<hdr_mrk>,<hdr_spc>,<bit_mrk>,<zer_spc>,<one_spc>,<bit_str>`<BR>Where<BR>    `<frequency>` = carrier frequency (default 0 = 38kHz)<BR>    `<hdr_mrk>` = header mark (ms)<BR>    `<hdr_spc>` = header space (ms)<BR>    `<bit_mrk>` = bit mark (ms)<BR>    `<zer_spc>` = zero space (ms)<BR>    `<one_spc>` = one space (ms)<BR>    `<bit_str>` = bit stream data (stream of ones and zeroes)<BR><BR>This command makes use of the output of the raw IR decoder from [ToniA/Raw-IR-decoder-for-Arduino](https://github.com/ToniA/Raw-IR-decoder-for-Arduino)<BR><BR>[IRSend RAW encoding examples](IRSend-RAW-Encoding#examples)
+|<a id="IRsend"></a>IRsend | Send IR remote control code as JSON payload. Data can be either a decimal or hexadecimal string<BR>`{"Protocol":"<value>","Bits":<value>,"Data":<value>}`<BR><BR>`"Protocol":"NEC"\|"SONY"\|"RC5"\|"RC6"\|"DISH"\|"JVC"\|"PANASONIC"\|"SAMSUNG"`<BR>`"Bits":1..32` = required number of data bits (for PANASONIC the address))<BR><BR>`"Data":1..(2^32)-1` = data frame as 32 bit decimal.<BR>&nbsp;&nbsp;&nbsp;&nbsp;e.g., `IRsend {"Protocol":"NEC","Bits":32,"Data":2170978686}`<BR>**or**<BR>`"Data":0x1..0xFFFFFFFF` = data frame as 32 bit hexadecimal.<BR>&nbsp;&nbsp;&nbsp;&nbsp;e.g., `IRsend {"Protocol":"NEC","Bits":32,"Data":0x8166817E}`<BR><BR>Alternatively, you can send IR remote control codes using as a [RAW command encoding](IRSend-RAW-Encoding).
 |<a id="IRhvac"></a>IRhvac | Send HVAC IR remote control code as JSON string<Br>`{"Vendor":"<value>","Power":<value>,"Mode":”<value>”, "FanSpeed":”<value>”,"Temp":<value>}`<BR>`"Vendor":"Toshiba"\|"Mitsubishi"\|"LG"\|"Fujitsu"`<BR>`"Power":0\|1`<BR>`"Mode":"Hot"\|"Cold"\|"Dry"\|"Auto"`<BR>`"FanSpeed":"1"\|"2"\|"3"\|"4"\|"5"\|"Auto"\|"Silence"` <BR>`"Temp":17..30`
 |		See also | [`SetOption29`](#SetOption29)  - Set IR received data format<BR>[`SetOption58`](#SetOption58) - [IR Raw data in JSON message](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)
 
