@@ -1,7 +1,7 @@
 <img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7<br>
-***The Shelly 2.5 is not yet supported***
+The Shelly 2.5 is supported using below template but currently without Energy and Temperature Monitoring.
 
 * [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
 * [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
