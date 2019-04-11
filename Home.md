@@ -3,7 +3,7 @@
 
 Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki/ESP8266) based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/), [Allterco Shelly](https://shelly.cloud) and [many, many more](https://blakadder.github.io/templates).
 
-Get local control, new features and integration with home automation systems.
+Provides local control, new features and easy integration with home automation systems.
 
 ## Features
 <img src="https://user-images.githubusercontent.com/5904370/55940914-680fb400-5c41-11e9-9065-77e7e56f2bcc.png" align="right" width=200></img>
