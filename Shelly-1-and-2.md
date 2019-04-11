@@ -1,7 +1,7 @@
-<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
-
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7<br>
 The Shelly 2.5 is supported using below template but currently without Energy Monitoring.
+
+<img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
 * [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
 * [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
@@ -76,7 +76,7 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 Tasmota supports power control using the following template:<br>
 ``{"NAME":"Shelly 2.5","GPIO":[52,255,17,255,21,83,0,0,6,82,5,22,0],"FLAG":2,"BASE":18}``
 
-As Temperature sensor uses Analog input the firmware needs to be compiled with ``//#define USE_ADC_VCC``.
+As the Temperature sensor uses the Analog input the firmware needs to be compiled with ``//#define USE_ADC_VCC``.
 
 Energy Monitoring is currently not supported. 
 
