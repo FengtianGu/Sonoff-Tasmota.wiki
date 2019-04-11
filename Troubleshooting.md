@@ -116,7 +116,8 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
   - Some Routers of brands Ubiquity and Fritzbox produces conflicts and disconnections
   - If the Wi-Fi router has auto channel, it is not very reliable how it is managed the channel's jump by this core. Use Fixed Channels in the router instead.
 
-* 2.5.0: core has unsolved issues (do not use if no need for) better try latest core/stage
+* 2.5.0: 
+  - This core has some unsolved issues (do not use if no need for) better try latest core/stage
   - All Tasmota features
   - Modem Sleep works to save energy (see [Wiki Energy Saving](https://github.com/arendst/Sonoff-Tasmota/wiki/Energy-Saving))
   - Alexa works
