@@ -103,9 +103,8 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
 * 2.4.1:
   - This core has several bugs and produces Wi-Fi disconnections. Do not use.
 
-* 2.4.2: (By releasing the firmware 6.4.0, the Arduino Core used is v2.4.2 by default)
-  - All Tasmota features works except Alexa that needs a [patch](https://github.com/arendst/Sonoff-Tasmota/issues/1639#issuecomment-360218536) in the core (in the precompiled bins this patch is included)
-Since dev v.6.4.1.11 the core patch isnt needed anymore
+* 2.4.2:
+  - All Tasmota features works
   - Modem Sleep don't works but Tasmota has a CPU dynamic sleep to save energy, so it is not a big issue for this core
   - WEB UI is faster
   - Serial Software exceptions of 2.3.0 are solved
@@ -117,14 +116,14 @@ Since dev v.6.4.1.11 the core patch isnt needed anymore
   - Some Routers of brands Ubiquity and Fritzbox produces conflicts and disconnections
   - If the Wi-Fi router has auto channel, it is not very reliable how it is managed the channel's jump by this core. Use Fixed Channels in the router instead.
 
-* 2.5.0:
+* 2.5.0: core has unsolved issues (do not use if no need for)
   - All Tasmota features
   - Modem Sleep works to save energy (see [Wiki Energy Saving](https://github.com/arendst/Sonoff-Tasmota/wiki/Energy-Saving))
   - Alexa works
-  - WEB UI is faster
+  - WEB UI is fast
   - Serial Software exceptions of 2.3.0 are solved
   - Krack Vulnerability is solved.
-  - Much More RAM is available compared to 2.4.2
+  - More RAM is available compared to 2.4.2
   - Firmware is a little bigger in size compared to 2.4.2
   - Most Wi-Fi Repeaters don't produces conflicts or disconnections
   - Mesh Networks are supported
