@@ -71,6 +71,12 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png" height="250" />
 
+## Template
+Tasmota supports power control using the following template:<br>
+{"NAME":"Shelly 2.5","GPIO":[52,255,17,255,21,9,0,0,6,10,5,22,0],"FLAG":1,"BASE":18}
+
+Energy and Temperature Monitoring is currently not supported.
+
 ## Flash mode
 To be able to flash the Tasmota firmware you need to get into flash mode. Therefore connect a wire from GPIO0 to ground. For further information have a look at [bringing-the-module-in-flash-mode](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation#bringing-the-module-in-flash-mode).
 
