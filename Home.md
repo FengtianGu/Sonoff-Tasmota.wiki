@@ -22,7 +22,7 @@ Get local control, new features and integration with home automation systems.
 You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) to your Wi-Fi network.
 
 ## News
-<img src="https://user-images.githubusercontent.com/5904370/55940498-8aed9880-5c40-11e9-80e2-e457e197bbbc.png" width="200" align="right"> </img>
+<!-- <img src="https://user-images.githubusercontent.com/5904370/55940498-8aed9880-5c40-11e9-80e2-e457e197bbbc.png" width="200" align="right"> </img> -->
 **2019-03-19**
 
 [Tasmota v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) is released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
