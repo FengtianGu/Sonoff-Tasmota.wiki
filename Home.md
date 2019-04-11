@@ -6,7 +6,7 @@ Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki
 Provides local control, new features and easy integration with home automation systems.
 
 ## Features
-<img src="https://user-images.githubusercontent.com/5904370/55940914-680fb400-5c41-11e9-9065-77e7e56f2bcc.png" align="right" width=200></img>
+<img src="https://user-images.githubusercontent.com/5904370/55973675-661c1400-5c86-11e9-8453-0082bfcd61b6.png" width="200" align="right"> </img>
 - Browser based GUI for configuration and control of your device
 - Firmware [updates](Upgrading) via OTA or web UI
 - [Rules](Rules) and [Timers](commands#Timers) for on device automation
@@ -21,7 +21,7 @@ Provides local control, new features and easy integration with home automation s
 ## How to start
 You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) to your Wi-Fi network and [MQTT](MQTT) broker.
 
-## News<img src="https://user-images.githubusercontent.com/5904370/55973675-661c1400-5c86-11e9-8453-0082bfcd61b6.png" width="200" align="right"> </img>
+## News<img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
 
 **2019-03-19**
 
