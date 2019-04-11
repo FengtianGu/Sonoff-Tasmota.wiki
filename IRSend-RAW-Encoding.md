@@ -1,8 +1,8 @@
-[`IRSend`](Commands#irsend) `raw,<freq>,<hdr_mrk>,<hdr_spc>,<bit_mrk>,<zer_spc>,<one_spc>,<bit_str>`
+[`IRSend`](Commands#irsend) `raw,<frequency>,<hdr_mrk>,<hdr_spc>,<bit_mrk>,<zer_spc>,<one_spc>,<bit_str>`
 
 Where
 
-`<freq>`    = carrier freq (default 0, 38kHz)<BR>
+`<frequency>`    = carrier frequency (default 0 = 38kHz)<BR>
 `<hdr_mrk>` = header mark (ms)<BR>
 `<hdr_spc>` = header space (ms)<BR>
 `<bit_mrk>` = bit mark (ms)<BR>
