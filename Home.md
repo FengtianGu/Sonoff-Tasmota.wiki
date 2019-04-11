@@ -1,15 +1,15 @@
 ## What is Tasmota?
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffbasic.jpg" width="250" align="right" />
+<img src="https://user-images.githubusercontent.com/5904370/55939882-34338f00-5c3f-11e9-8c33-78b5590ea352.png" height=150 align="right"></img>
 
 Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki/ESP8266) based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/), [Allterco Shelly](https://shelly.cloud) and [many, many more](https://blakadder.github.io/templates).
 
 Get local control, new features and integration with home automation systems.
 
 ## Features
-<img src="https://user-images.githubusercontent.com/5904370/53076714-a5cd4780-34f0-11e9-91f6-7ca38cf9e8d2.png" align="right"></img>
 - Browser based GUI for configuration and control of your device
 - Firmware [updates](Upgrading) via OTA or web UI
 - [Rules](Rules) and [Timers](commands#Timers) for on device automation
+<img src="https://user-images.githubusercontent.com/5904370/55940296-1e729980-5c40-11e9-8923-c117662dd1ab.png" align="right" width=250></img>
 - Control with [web UI](commands#console-in-web-ui), [MQTT](MQTT), [web requests](commands#web) or [serial terminal](commands#serial)
 - Easy configuration of devices using [Templates](Templates) or [Modules](supported-modules)
 - Connect switches, [sensors](supported-sensors), [displays](displays) and more
@@ -22,9 +22,7 @@ Get local control, new features and integration with home automation systems.
 You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) to your Wi-Fi network.
 
 ## News
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/s31a.jpg" width="250" align="right"> </img>
-<!-- <img src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4chpror2.jpg" width="250" align="right"></img> 
--->
+<img src="https://user-images.githubusercontent.com/5904370/55940498-8aed9880-5c40-11e9-80e2-e457e197bbbc.png" width="200" align="right"> </img>
 **2019-03-19**
 
 [Tasmota v6.5](https://github.com/arendst/Sonoff-Tasmota/releases/tag/v6.5.0) is released. Finalized Template support, new devices, improvements in stability and bugfixes, [Interlock](commands#interlock) feature
