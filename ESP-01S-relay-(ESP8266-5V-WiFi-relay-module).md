@@ -1,11 +1,20 @@
 !!! WARNING !!! THERE ARE MANY VISUALLY SIMILAR BOARDS TO THIS RELAY BOARD but different schematics
-![ESP-01S relay v1 top](https://www.maxbox.cz/nextcloud/index.php/s/3LJCbSEgQ3L3n5Y)
-![](https://www.maxbox.cz/nextcloud/index.php/s/3LJCbSEgQ3L3n5Y)
 
 When I have received it from Aliexpress (US $2.09 including ESP-01S), module was not working (I have found other people had the same issue)
 There are two culprits of this:
 * "CH_PD" is not set to HI (3.3V) as actually required. Usually this is done with a 10K resistor or directly to 3.3V, I have connected directly to the 3.3V
-* The resistor R2 (10k) which is connected between the terminal GPIO0 to ground. This ensures that the GPIO0 is always pulled to ground, which actually places the ESP-01 in program mode (flashing). After soldering out (removing) R2, the module ran smoothly.
+* The resistor R2 (10k) which is connected between the terminal GPIO0 to ground. This ensures that the GPIO0 is always pulled to ground, which actually places the ESP-01 in program mode (flashing).**To make the module working it is necessary to remove (solder out) the R2.**
 
+After soldering out (removing) R2, the module ran smoothly and flashing Tasmota firmware was easy:
+
+` esptool.py --port /dev/ttyUSB0 write_flash -fs 1MB -fm dout 0x0 sonoff.bin
+`
 Connect DS18B20 to the GPIO2
-![](https://www.maxbox.cz/nextcloud/index.php/s/g7sabGebyKoE98k)
+
+![ESP 01S top](https://lh5.googleusercontent.com/kSDkBFfpdNcLwom779OjfglL2mC9J7knu0cCNJSYdxuNfqTdNpPBmZObb0-545w4vffLdsCm1UF6aCjYA28MxPcoCXH_wnt01mCyL5QJ)
+![](https://lh6.googleusercontent.com/Bandy8pLHqZ3uad9rNleJ4LlEuNI7S2uycsVtV6xd6O0Zws2_hmcKfJ8WI0_-J4QUI10Fc5ORnfW5TNZdvKA1Jzh-5G8mfNOj2gJVtVx)
+![](https://lh5.googleusercontent.com/6BwINP-ki2jy0RagQ0ZiGOGERAHIFst8XOy0-C2WYC87O7yNDO2YrkXXKqort5GnDE-Ch2cUOBKEI8frYhrdoM5TQTaZDkqgUDndpZhY)
+![](https://lh6.googleusercontent.com/3O1goVGD49mJnNyJXTVHirSN17dCTRPUmoQ4mr5UAiN3w6WV-DtlviwNK6aUAcEIVpwYyD0wV65z8yrAB26C37rE6IfvFEyjgU0RnH_i)
+
+
+
