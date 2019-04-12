@@ -17,6 +17,18 @@ After flashing, set up Tasmota (see images below):
 * GPIO0 as Relay1 (21)
 * GPIO2 as DS18x20(4) 
 
+Retrieving the temperature via HTTP 
+
+The temperature information will put published by MQTT to the
+tele/<SONOFFDEVICE>/SENSOR in the format of:
+"Time":"2018-06-14T07:56:34","DS18B20":{"Temperature":21.9},"TempUnit":"C"}
+
+Setting interval at which the sonoff will report it's status: 
+Display current interval: TelePeriod
+Set interval: TelePeriod <seconds>
+You can change PulseTime by typing "PulseTime 30" in the Console at the Webinterface.
+
+
 ![ESP 01S top](https://lh5.googleusercontent.com/kSDkBFfpdNcLwom779OjfglL2mC9J7knu0cCNJSYdxuNfqTdNpPBmZObb0-545w4vffLdsCm1UF6aCjYA28MxPcoCXH_wnt01mCyL5QJ)
 ![](https://lh5.googleusercontent.com/I9m2z-Gv8KAu97Vt6VHS3rhXoisia_dfUOvnJiHtPMEgODr_fhBRB9r11AcmVjdfD5MktheObivTyU853afK3sDQbcu3JOQqofmJezHM)
 ![](https://lh6.googleusercontent.com/Bandy8pLHqZ3uad9rNleJ4LlEuNI7S2uycsVtV6xd6O0Zws2_hmcKfJ8WI0_-J4QUI10Fc5ORnfW5TNZdvKA1Jzh-5G8mfNOj2gJVtVx)
