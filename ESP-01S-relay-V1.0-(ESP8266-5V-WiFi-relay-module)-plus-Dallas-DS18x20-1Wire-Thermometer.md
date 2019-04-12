@@ -1,4 +1,5 @@
-!!! WARNING !!! THERE ARE MANY VISUALLY SIMILAR BOARDS TO THIS RELAY BOARD but different schematics
+!!! WARNING !!! 
+BEWARE OF MANY VISUALLY SIMILAR BOARDS TO THIS RELAY BOARD but different schematics
 
 When I have received it from Aliexpress (US $2.09 including ESP-01S), module was not working (I have found other people had the same issue)
 There are two culprits of this:
