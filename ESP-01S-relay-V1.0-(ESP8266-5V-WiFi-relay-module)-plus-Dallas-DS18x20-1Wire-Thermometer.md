@@ -12,7 +12,7 @@ After soldering out (removing) R2, the module ran smoothly and flashing Tasmota 
 
 Connect DS18B20 to the GPIO2 (see diagram below)
 
-After flashing, set up Tasmota:
+After flashing, set up Tasmota (see images below):
 * "Generic module"
 * GPIO0 as Relay1 (21)
 * GPIO2 as DS18x20(4) 
