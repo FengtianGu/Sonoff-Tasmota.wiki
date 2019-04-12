@@ -19,15 +19,17 @@ After flashing, set up Tasmota (see images below):
 
 Retrieving the temperature via HTTP 
 
+`http://sonoff/cm?user=<USER>&password=<PASS>&cmnd=status%2010`
+
 The temperature information will put published by MQTT to the
 tele/<SONOFFDEVICE>/SENSOR in the format of:
-"Time":"2018-06-14T07:56:34","DS18B20":{"Temperature":21.9},"TempUnit":"C"}
+
+`"Time":"2018-06-14T07:56:34","DS18B20":{"Temperature":21.9},"TempUnit":"C"}`
 
 Setting interval at which the sonoff will report it's status: 
 Display current interval: TelePeriod
 Set interval: TelePeriod <seconds>
-You can change PulseTime by typing "PulseTime 30" in the Console at the Webinterface.
-
+You can change PulseTime by typing `PulseTime 30` in the Console at the Tasmota Webinterface.
 
 ![ESP 01S top](https://lh5.googleusercontent.com/kSDkBFfpdNcLwom779OjfglL2mC9J7knu0cCNJSYdxuNfqTdNpPBmZObb0-545w4vffLdsCm1UF6aCjYA28MxPcoCXH_wnt01mCyL5QJ)
 ![](https://lh5.googleusercontent.com/I9m2z-Gv8KAu97Vt6VHS3rhXoisia_dfUOvnJiHtPMEgODr_fhBRB9r11AcmVjdfD5MktheObivTyU853afK3sDQbcu3JOQqofmJezHM)
@@ -37,5 +39,6 @@ You can change PulseTime by typing "PulseTime 30" in the Console at the Webinter
 ![](https://lh4.googleusercontent.com/vBrPr5BcRLGFit5QSVlVeZThjdbUFzUV1epLHtbarLjruP00HOEp7xYIM8EoyDya4xdFRPzatWL1LSr4IGnGSxJsurZnpJIzlvl1BL-Y)
 ![](https://lh5.googleusercontent.com/JFSkBO2eHuQFit-uVlvuY5Taxj_eXb3o-Kr-BoeWzbxhWak6PzvlPsXnRaspNjrBqwxxfU8mKUuWcadvGWkBJhgNIJL8Y-RtR9iMidk8)
 
+[Original manual](http://himalayansolution.com/storage/downloads/NomDs7GLRitLwuwktZp273kYf8N33o9gTRKntDAX.pdf)
 
 
