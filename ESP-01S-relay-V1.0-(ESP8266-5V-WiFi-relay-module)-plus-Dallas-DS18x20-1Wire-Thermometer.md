@@ -16,7 +16,7 @@ After soldering out (removing) R2, the module ran smoothly and flashing Tasmota 
 ` esptool.py --port /dev/ttyUSB0 write_flash -fs 1MB -fm dout 0x0 sonoff.bin
 `
 
-Connect DS18B20 to the GPIO2 (see diagram below - soldering not necessary, it is possible to put the wires and the resistor directly in to the female part of the connector together with ESP 01S module pins)
+Connect DS18B20 to the GPIO2 (see diagram below - **soldering not necessary**, it is possible to put the wires and the resistor directly in to the female part of the connector together with ESP 01S module pins)
 
 After flashing, set up Tasmota (see images below):
 * "Generic module"
