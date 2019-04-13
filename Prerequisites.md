@@ -73,7 +73,7 @@ This is an optional way to configure your device using [Commands](Commands) and 
 * **[Termite](https://www.compuphase.com/software_termite.htm)** - simple terminal for windows
 * **[Termie](http://termie.sourceforge.net/)** - open source clone of Termite
 * **[Putty](https://www.putty.org/)** - popular client available on every platform
-* **[Minicom](https://www.acmesystems.it/minicom) - one of many Linux terminals
+* **[Minicom](https://www.acmesystems.it/minicom)** - one of many Linux terminals
 
 ## Other Requirements
 ### The willingness to tinker and learn
