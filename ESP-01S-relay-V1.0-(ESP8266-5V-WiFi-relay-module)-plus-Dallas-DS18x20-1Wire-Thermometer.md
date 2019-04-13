@@ -25,7 +25,7 @@ After flashing, set up Tasmota (see images below):
 
 Retrieving the temperature via HTTP 
 
-`http://sonoff/cm?user=<USER>&password=<PASS>&cmnd=status%2010`
+`http://sonoff-ip/cm?user=<USER>&password=<PASS>&cmnd=status%2010`
 
 The temperature information will put published by MQTT to the
 tele/<SONOFFDEVICE>/SENSOR in the format of:
