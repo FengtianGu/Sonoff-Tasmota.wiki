@@ -44,9 +44,6 @@ Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user gu
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.<br>
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly2_serial_connection2.jpg" height="250" />
 
-## [Note](https://www.facebook.com/groups/1686781668087857/permalink/1833508573415165/?comment_id=1835925196506836&reply_comment_id=1836026566496699&comment_tracking=%7B%22tn%22%3A%22R1%22%7D)
-  per Dimitar Dimitrov (Shelly's Facebook board moderator) - "You could order Shelly2 without glued shells. You can glue later."
-
 ## Templates as of v6.4.1.17
 The inbuilt template equals the following:<br>
 ``{"NAME":"Shelly 2","GPIO":[0,135,0,136,21,22,0,0,9,0,10,137,0],"FLAG":0,"BASE":47}``<br>
