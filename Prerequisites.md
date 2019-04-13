@@ -72,7 +72,9 @@ Program that connects to your Tasmota device directly over the serial connection
 This is an optional way to configure your device using [Commands](Commands) and [Backlog](Commands#using-backlog).
 * **[Termite](https://www.compuphase.com/software_termite.htm)** - simple terminal for windows
 * **[Termie](http://termie.sourceforge.net/)** - open source clone of Termite
-* **[Putty](https://www.putty.org/)** - popular SSH client but also capable of serial connection
+* **[Putty](https://www.putty.org/)** - popular client available on every platform
+* **[Minicom](https://www.acmesystems.it/minicom) - one of many Linux terminals
+
 ## Other Requirements
 ### The willingness to tinker and learn
 Tasmota is not a commercial product and support is limited. You have to be willing to research and debug problems that might arise.
