@@ -2,6 +2,10 @@
 
 BEWARE OF MANY VISUALLY SIMILAR BOARDS TO THIS RELAY BOARD but different schematics (see photos below).
 
+![ESP 01S top](https://lh5.googleusercontent.com/kSDkBFfpdNcLwom779OjfglL2mC9J7knu0cCNJSYdxuNfqTdNpPBmZObb0-545w4vffLdsCm1UF6aCjYA28MxPcoCXH_wnt01mCyL5QJ)
+![](https://lh5.googleusercontent.com/I9m2z-Gv8KAu97Vt6VHS3rhXoisia_dfUOvnJiHtPMEgODr_fhBRB9r11AcmVjdfD5MktheObivTyU853afK3sDQbcu3JOQqofmJezHM)
+![](https://lh6.googleusercontent.com/3O1goVGD49mJnNyJXTVHirSN17dCTRPUmoQ4mr5UAiN3w6WV-DtlviwNK6aUAcEIVpwYyD0wV65z8yrAB26C37rE6IfvFEyjgU0RnH_i)
+
 When I have received this module from Aliexpress (US $2.09 including ESP-01S), it was not working (I have found other people had the same issue)
 There are two culprits of this:
 * "CH_PD" is not set to HI (3.3V) as actually required. Usually this is done with a 10K resistor or directly to 3.3V, I have connected directly to the 3.3V
@@ -35,9 +39,6 @@ You can change PulseTime by typing `PulseTime 30` in the Console at the Tasmota 
 
 [Original manual](http://himalayansolution.com/storage/downloads/NomDs7GLRitLwuwktZp273kYf8N33o9gTRKntDAX.pdf)
 
-![ESP 01S top](https://lh5.googleusercontent.com/kSDkBFfpdNcLwom779OjfglL2mC9J7knu0cCNJSYdxuNfqTdNpPBmZObb0-545w4vffLdsCm1UF6aCjYA28MxPcoCXH_wnt01mCyL5QJ)
-![](https://lh5.googleusercontent.com/I9m2z-Gv8KAu97Vt6VHS3rhXoisia_dfUOvnJiHtPMEgODr_fhBRB9r11AcmVjdfD5MktheObivTyU853afK3sDQbcu3JOQqofmJezHM)
-![](https://lh6.googleusercontent.com/3O1goVGD49mJnNyJXTVHirSN17dCTRPUmoQ4mr5UAiN3w6WV-DtlviwNK6aUAcEIVpwYyD0wV65z8yrAB26C37rE6IfvFEyjgU0RnH_i)
 ![](https://lh6.googleusercontent.com/Bandy8pLHqZ3uad9rNleJ4LlEuNI7S2uycsVtV6xd6O0Zws2_hmcKfJ8WI0_-J4QUI10Fc5ORnfW5TNZdvKA1Jzh-5G8mfNOj2gJVtVx)
 ![](https://lh5.googleusercontent.com/6BwINP-ki2jy0RagQ0ZiGOGERAHIFst8XOy0-C2WYC87O7yNDO2YrkXXKqort5GnDE-Ch2cUOBKEI8frYhrdoM5TQTaZDkqgUDndpZhY)
 ![](https://lh4.googleusercontent.com/vBrPr5BcRLGFit5QSVlVeZThjdbUFzUV1epLHtbarLjruP00HOEp7xYIM8EoyDya4xdFRPzatWL1LSr4IGnGSxJsurZnpJIzlvl1BL-Y)
