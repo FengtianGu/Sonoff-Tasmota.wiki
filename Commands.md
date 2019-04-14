@@ -70,7 +70,7 @@ When using [web](#web) requests *(You have to encode "space" as '%20' and ";" as
 ```
 http://sonoff/cm?user=admin&password=joker&cmnd=Backlog%20Power%20Toggle%3BPower1%20ff
 ```
-### Clear Backlog queue
+#### Clear Backlog queue
 A `Backlog` command without an argument clears an possible existing `Backlog` queue.
 
 E.g. in case of command _`Backlog Power1 OFF; Delay 600; Power1 ON`_ the usage of an additional `Backlog` command without any argument within the delay time of 1 minute will delete the whole queue _`Power1 OFF; Delay 600; Power1 ON`_. Therefore `Power1 ON` command will not be executed and the relay would remain off.
