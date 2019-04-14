@@ -70,7 +70,7 @@ An ESP8266 with 2MB flash dual relay device with Energy Monitoring. Slightly sma
 <img src="https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png" height="250" />
 
 ## Template
-Tasmota supports power control using the following template:<br>
+Tasmota 6.5.0.8 and up supports Shelly 2.5 using the following template:<br>
 ``{"NAME":"Shelly 2.5","GPIO":[56,255,17,255,21,83,0,0,6,82,5,22,0],"FLAG":2,"BASE":18}``
 
 As the Temperature sensor uses the Analog input the firmware needs to be compiled with ``//#define USE_ADC_VCC``.
