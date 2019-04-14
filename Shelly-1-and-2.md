@@ -1,5 +1,5 @@
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7<br>
-The Shelly 2.5 is supported using below template.
+The Shelly 2.5 is supported in Tasmota 6.5.0.8 using below template.
 
 <img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
