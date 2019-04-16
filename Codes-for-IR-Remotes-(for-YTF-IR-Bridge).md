@@ -10,4 +10,5 @@ The IR Codes can be used with [YTF IR Bridge](https://github.com/arendst/Sonoff-
 ### Soundbars
 [IR Remote Codes Panasonic SCALL70T](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-for-Soundbar-Panasonic-SCALL70T)
 
-
+### Vacuum Cleaners
+[IR Remote Codes Ecovacs Deebot Slim 2](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-Vaccuum-Cleaner-Ecovacs-Deebot-Slim2)
