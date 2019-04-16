@@ -1,4 +1,4 @@
-# IR Codes Vaccuum Cleaner Ecovacs Deebot Slim2
+# IR Codes Vacuum Cleaner Ecovacs Deebot Slim2
 
 **Example received Code:**
 **tele/sonoffIRBridge_1/RESULT = {"IrReceived":{"Protocol":"NEC","Bits":32,"Data":"0x00FFD02F"}}**
