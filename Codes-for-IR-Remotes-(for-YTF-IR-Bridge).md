@@ -7,3 +7,7 @@ The IR Codes can be used with [YTF IR Bridge](https://github.com/arendst/Sonoff-
 ### Setop Boxes
 [IR Remote Codes VU+ Duo 2](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Remote-Codes-VU--Duo-2)
 
+### Soundbars
+[IR Remote Codes Panasonic SCALL70T](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-for-Soundbar-Panasonic-SCALL70T)
+
+
