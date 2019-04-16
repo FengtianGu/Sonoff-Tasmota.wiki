@@ -52,7 +52,7 @@ If you don't remember that password, There are a few options you can try to gain
 
 4. If your device has a physical pushbutton, reset the firmware to the default settings as detailed [here](Button-usage#pressing-the-button-for-over-40-seconds).
 
-5. If nothing helps, then you have to [upload the firmware](Flashing) again with a utility such as [ESPtool](flashing#esptool.py) using the serial interface. Be sure to erase the flash memory before uploading the binary.
+5. If nothing helps, then you have to [upload the firmware](Flashing) again with a utility such as [ESPtool](flashing#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
 ## I need help
 Check the [Troubleshooting](Troubleshooting) Section.
