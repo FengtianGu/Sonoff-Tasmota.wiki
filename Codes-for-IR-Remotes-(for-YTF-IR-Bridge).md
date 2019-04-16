@@ -1,5 +1,9 @@
 On this page IR Codes for different IR Remote  are collected.
+
 The IR Codes can be used with [YTF IR Bridge](https://github.com/arendst/Sonoff-Tasmota/wiki/YTF-IR-Bridge) (or maybe with other devices, that have a IR sender connected)
+
+The codes will also fit other devices from same manufacturer or series.
+Feel free to contribute this list
 
 ### TV's
 [IR Remote Codes Panasonic TX65FXW782](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-for-TV-Panasonic-TX65FXW784)
