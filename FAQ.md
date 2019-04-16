@@ -44,7 +44,7 @@ If you don't remember that password, There are a few options you can try to gain
 
    ```http://[device-ip]/co?t1={"NAME":"Generic"'"GPIO":[23'22'24'17'134'132'0'0'131'52'21'0'0]'"FLAG":0'"BASE":67}&p1=SecretPassword&b1=on&a1=Sonoff&a2=Sonoff2&a3=Sonoff3&a4=Sonoff4&b2=0&save=```
 
-   the `p1` parameter contains the password for web interface (`SecretPassword` in this case).
+   the `p1` parameter contains the password for the web interface (`SecretPassword` in this case).
 
    _Note: special characters may be appear as the characters' corresponding ASCII hexadecimal codes (e.g., "\{" = '\%7B', etc.)_
 
@@ -52,7 +52,7 @@ If you don't remember that password, There are a few options you can try to gain
 
 4. If your device has a physical pushbutton, reset the firmware to the default settings as detailed [here](Button-usage#pressing-the-button-for-over-40-seconds).
 
-5. If nothing helps, then you have to [upload the firmware](Flashin) again with a utility such as [ESPtool](flashing#esptool.py) using the serial interface. Be sure to erase the flash memory before uploading the binary.
+5. If nothing helps, then you have to [upload the firmware](Flashing) again with a utility such as [ESPtool](flashing#esptool.py) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
 ## I need help
 Check the [Troubleshooting](Troubleshooting) Section.
