@@ -18,7 +18,7 @@ Provides local control, new features and easy integration with home automation s
 - [KNX](KNX-features) IP protocol support
 - Easy [initial setup](initial-configuration)
 
-## How to start
+### How to start
 You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) it to your Wi-Fi network and [MQTT](MQTT) broker.
 
 ## News
