@@ -19,7 +19,7 @@ Provides local control, new features and easy integration with home automation s
 - Easy [initial setup](initial-configuration)
 
 ## How to start
-You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) to your Wi-Fi network and [MQTT](MQTT) broker.
+You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) your device for [flashing](Flashing) Tasmota and [connect](initial-configuration) it to your Wi-Fi network and [MQTT](MQTT) broker.
 
 ## News
 <img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
