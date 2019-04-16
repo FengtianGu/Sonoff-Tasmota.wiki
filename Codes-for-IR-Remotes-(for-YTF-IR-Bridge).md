@@ -10,7 +10,7 @@ Feel free to contribute this list
 ### TV's
 [IR Remote Codes Panasonic TX65FXW782](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Codes-for-TV-Panasonic-TX65FXW784)
 
-### Setop Boxes
+### Set-top Boxes
 [IR Remote Codes VU+ Duo 2](https://github.com/arendst/Sonoff-Tasmota/wiki/IR-Remote-Codes-VU--Duo-2)
 
 ### Soundbars
