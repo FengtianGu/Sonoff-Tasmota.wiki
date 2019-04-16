@@ -1,6 +1,6 @@
 # IR Codes TV Panasonic TX65FXW784
 
-**Example receveied Code:**
+**Example received Code:**
 **tele/sonoffIRBridge_1/RESULT = {"IrReceived":{"Protocol":"PANASONIC","Bits":48,"Data":"0x100BCBD"}}**
 
 **Example IRsend Command:**
