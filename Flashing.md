@@ -111,4 +111,4 @@ Tutorials for setting up development environments if you want to modify the code
 ## Need more help?
 If you have encountered problems during flash see [Troubleshooting](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting#flashing-issues). Ask for help in [Discord](https://discord.gg/Ks2Kzd4) or [Community Forum](https://groups.google.com/d/forum/sonoffusers)
 
-Tasmota is flashed and your device and ready for Initial Configuration.
+Tasmota is flashed and your device and ready for [Initial Configuration](Initial-Configuration).
