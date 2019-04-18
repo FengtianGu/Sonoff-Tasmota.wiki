@@ -1,5 +1,3 @@
-[**Digiblur DIY Tutorial**](https://youtu.be/5Oa27pCHtYo)
-
 If your device is not a built-in module listed in the module configuration menu, a [user contributed device template](https://blakadder.github.io/templates/) ([explanation](Templates)) may be available. Otherwise, follow this procedure for configuring your device.
 
 If your device is similar to the existing module it is best to use that as a starting point. When you're not sure which module is suitable for your device, use Generic module (18). Once you have selected the module type and saved the configuration, return to the module type configuration dialog.
@@ -31,3 +29,5 @@ If your device is similar to the existing module it is best to use that as a sta
 4. Once the device reboots, your device hardware is configured for use.
 
 5. Since you have now configured a device not previously known to the TASMOTA user base, you may want to [export the template](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates#exporting-your-template) and contribute it to the [templates database](https://blakadder.github.io/templates/).
+
+View this [Digiblur DIY video](https://youtu.be/5Oa27pCHtYo) for a tutorial on this procedure. 
