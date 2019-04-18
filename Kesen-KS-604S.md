@@ -43,7 +43,7 @@ It appears that there are different versions of the KS-604S. The device that @Da
 | 14 | Bottom LED (Orange) | Relay4i (32)
 | 15 | USB Port | Relay3 (23)
 
-This configuration requires [LedMask](Commands#ledmask) which was introduced in [6.5.0.7](../commit/df6645481e08b36fe61aaebeeeed249d60730386).
+This configuration requires [LedMask](Commands#ledmask) (introduced in 6.5.0.7) and [SetOption63](Commands#setoption63) (introduced in 6.5.0.9).
 
 Currently, Tasmota only supports up two LEDs to indicate relay state and connectivity status. With two LEDs defined, LED1 will act as the Wi-Fi/MQTT status LED and LED2 will act as the LED that indicates relay power.
 
