@@ -412,7 +412,7 @@ See [Linux Infrared Remote Control (LIRC)](http://www.lirc.org/) for more inform
 <a id="SetOption60">SetOption60</a>|Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> `0` = dynamic sleep *(default)*<BR> `1` = sleep
 <a id="SetOption61">SetOption61</a>|Force [local operation](https://github.com/arendst/Sonoff-Tasmota/pull/4562#issuecomment-446230001) when [`ButtonTopic`](#ButtonTopic) or [`SwitchTopic`](#SwitchTopic) is set.<BR>`0` = disable *(default)*<BR> `1` = enable
 <a id="SetOption62">SetOption62</a>|`0` = disable *(default)*<BR> `1` = don't use retain flag on `HOLD` messages
-<a id="SetOption63">SetOption63</a>|Introduced in [6.5.0.9](https://github.com/arendst/Sonoff-Tasmota/commit/e8e7b25b80f483c612ee082dd673a55d52bcd2cb)<BR>`0` = Don't scan relay power state at restart<BR> `1` = Scan relay power state at restart *(default)*
+<a id="SetOption63">SetOption63</a>|Introduced in [6.5.0.9](https://github.com/arendst/Sonoff-Tasmota/commit/e8e7b25b80f483c612ee082dd673a55d52bcd2cb)<BR>`0` = Scan relay power feedback state at restart *(default)*<BR> `1` = Disable relay power feedback state scanning at restart
 
 ### Serial Bridge
 Both Hardware and Software Serial Bridge are supported.
