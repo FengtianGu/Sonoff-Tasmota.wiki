@@ -1,3 +1,6 @@
+YETI Has announced they are shutting down.
+
+
 [Yeti](https://getyeti.co) is a smart home mobile app (available for [Android](https://play.google.com/store/apps/details?id=com.netbeast.yeti) & [iOS](https://itunes.apple.com/us/app/yeti-smart-home-automation/id1190638808)) that allows you to control your different brands from a single interface. 
 
 It supports a wide range of devices and brands. From Smart Plugs and Lights to Thermostats and Speakers. Currently, it supports the following brands: 
