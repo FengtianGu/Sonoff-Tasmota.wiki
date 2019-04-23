@@ -34,4 +34,4 @@ If your device is similar to the existing built-in module (e.g., a particular MC
 
 5. Since you have now configured a device not previously known to the TASMOTA user base, you may want to [export the template](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates#exporting-your-template) and contribute it to the [templates database](https://blakadder.github.io/templates/).
 
-View this [Digiblur DIY video](https://youtu.be/5Oa27pCHtYo) for a tutorial on this procedure. 
+View this [Digiblur DIY video](https://youtu.be/5Oa27pCHtYo?t=518) for a tutorial on this procedure. 
