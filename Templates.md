@@ -24,8 +24,7 @@ Time to create your template.
 ### Creating your template <img src="https://i.postimg.cc/3xwMStdc/templat-step2.png" align="right">
 1. Change the template name (also defines the name for `Module 0`).
 2. Select a module to [**BASE** your template on](Templates#base). If you're not sure, `Module 18` is the best choice. In this example the device is based on Blitzwolf SHP (45) module.
-3. Configure the [**GPIOs**](Templates#gpio) to match your device. 
->[Guide](Configuration-Procedure-for-New-Devices) to determine your device's GPIO configuration.
+3. Configure the [**GPIOs**](Templates#gpio) to match your device. If you do not know what pins your device uses, employ the [new device configuration procedure](Configuration-Procedure-for-New-Devices) to determine the correct pin assignments.
 
 ![GPIO configuration](https://i.postimg.cc/44r41GDJ/templat-step3.png)
 
