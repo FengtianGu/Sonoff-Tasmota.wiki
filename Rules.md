@@ -223,7 +223,7 @@ The ``[value]`` can also be the value of a trigger. You can do this with ``%valu
 
 Examples:
 
-- `on AM2301#Temperature do var2 %value% endon` sets var2 to the temperature of the sensor AM230
+- `on AM2301#Temperature do var2 %value% endon` sets var2 to the temperature of the sensor AM2301
 - `on Event#temp do var4 %var2% endon` sets var4 to var2's value
 - `on Rules#Timer=1 do Mem2 %time% endon` sets Mem2 to the current time (minutes elapsed since midnight)
 - `on wifi#disconnected do var1 %timestamp% endon on wifi#connected do var2 %timestamp% endon on mqtt#connected do publish stat/[topic]/BLACKOUT {"From":"%var1%","To":"%var2%"} endon` 
