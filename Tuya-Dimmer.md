@@ -70,3 +70,8 @@ https://www.costco.ca/CE-Smart-Home-Wi-Fi-Smart-Dimmer-Light-Switch%2c-2-pack.pr
 
 #### Additional configuration
 ![Settings](https://user-images.githubusercontent.com/34905120/47967431-4a537880-e02b-11e8-955b-ee9843bd222d.jpg)
+
+### Konesky
+
+The CE dimmer uses standard Tuya gpio
+
