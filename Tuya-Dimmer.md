@@ -14,6 +14,8 @@ Oittm - https://www.amazon.com/gp/product/B07D127YL5
 
 Moes - https://www.amazon.com/gp/product/B07DRG19S6
 
+Konesky - https://www.amazon.fr/gp/product/B07L3LNVG1/
+
 ### Pics
 
 ![](https://github.com/digiblur/TuyaDimmer-Tasmota/raw/master/IMG_0788.JPG)
