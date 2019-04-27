@@ -162,7 +162,7 @@ Time#Minute\|5    | every five minutes
 Clock#Timer=3     | when global ``Timer3`` is activated
 Rules#Timer=1     | when countdown ``RuleTimer1`` expires
 Event#Anyname     | when command Event ``Anyname`` is executed
-Power1#State      | when a power output is changed
+Power1#State      | when a power output is changed (note: use =0 and =1 for comparison, not =on or =off)
 Power1#Boot       | occurs after Tasmota starts.
 Button2#State     | when a button input is changed
 Switch1#State     | when a switch input is changed (note SwitchTopic=0 must be set for this to trigger)
