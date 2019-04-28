@@ -42,7 +42,7 @@ Download a Tasmota binary (.bin) file from [GitHub](https://github.com/arendst/S
 - **sonoff-BG.bin** to **sonoff-TW.bin** is sonoff.bin in different languages. *sonoff-UK.bin is Ukrainian language*
 - **sonoff-sensors.bin** is sonoff.bin with additional sensors support
 - **sonoff-basic.bin** is a stripped down version of the firmware. Built for smaller size.
-  >This is the firmware pre-compiled binary that comes packaged with Tuya-Convert. If you used Tuya-Convert to flash your device, it is strongly recommended to update to sonoff.bin. Otherwise some crucial features (energy monitoring, autodiscovery, etc) will not work.
+  >This is the firmware pre-compiled binary that comes bundled within the Tuya-Convert package when you install their OTA flashing tool. If you used Tuya-Convert to flash your device, it is strongly recommended to update to sonoff.bin. Otherwise some crucial features (energy monitoring, autodiscovery, etc.) will not work.
 - **sonoff-classic.bin** stripped down version but it allows initial installation using either [Wi-Fi Manager](Initial-Configuration#configure-wi-fi), [WPS](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Setup) or [ESP8266 SmartConfig](http://techiesms.com/iot-projects/now-no-need-enter-ssid-name-password-inside-code-esp8266-smart-config/).
 - **sonoff-display.bin** built for connecting displays but omits energy monitoring features
 - **sonoff-knx.bin** adds [KNX](KNX) support but missing some additional features
