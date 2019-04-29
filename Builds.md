@@ -26,7 +26,7 @@ Features that are not available in any release build have to be enabled in sourc
 | SUNRISE           | - | x | - | x | x | x | x |
 | RULES             | - | x | - | x | x | x | x |
 | EXPRESSION        | - | - | - | - | - | - | - |
-|Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
+|**Feature or Sensor**     | **minimal** | **basic** | **classic** | **sonoff** | **knx**  | **sensors** | **display**
 | ADC_VCC           | x | x | x | x | x | - | x |
 | DS18B20           | - | - | - | - | - | - | - | 
 | DS18x20           | - | - | x | x | x | x | x | 
@@ -46,7 +46,7 @@ Features that are not available in any release build have to be enabled in sourc
 | MGS               | - | - | - | - | - | x | - |
 | SGP30             | - | - | - | x | x | x | x |
 | SI1145            | - | - | - | - | - | - | - |
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
+|**Feature or Sensor**     | **minimal** | **basic** | **classic** | **sonoff** | **knx**  | **sensors** | **display**
 | LM75AD            | - | - | - | x | x | x | x |
 | APDS9960          | - | - | - | - | - | - | - |
 | MCP230xx          | - | - | - | - | - | - | - |
@@ -66,7 +66,7 @@ Features that are not available in any release build have to be enabled in sourc
 | ENERGY_SENSOR     | - | x | x | x | x | x | - | 
 | PZEM004T          | - | - | - | x | x | x | - |
 | PZEM_AC           | - | - | - | x | x | x | - |
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display
+|**Feature or Sensor**     | **minimal** | **basic** | **classic** | **sonoff** | **knx**  | **sensors** | **display**
 | PZEM_DC           | - | - | - | x | x | x | - |
 | MCP39F501         | - | x | - | x | x | x | - |
 | SERIAL_BRIDGE     | - | - | - | x | x | x | x | 
@@ -86,7 +86,7 @@ Features that are not available in any release build have to be enabled in sourc
 | ARILUX_RF         | - | - | - | x | x | x | - |
 | SR04              | - | - | - | x | x | x | x |
 | TM1638            | - | - | - | - | - | x | - |
-| Feature or Sensor     | minimal | basic | classic | sonoff | knx  | sensors | display 
+|**Feature or Sensor**     | **minimal** | **basic** | **classic** | **sonoff** | **knx**  | **sensors** | **display**
 | HX711             | - | - | - | x | x | x | x |
 | RF_FLASH          | - | - | - | x | x | x | - |
 | TX20_WIND_SENSOR  | - | - | - | x | x | x | x |
