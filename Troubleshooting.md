@@ -2,7 +2,7 @@
 
 - [Wi-Fi Stops Working](#Wi-Fi-stops-working)
 - [Wi-Fi Does Not Connect](#Wi-Fi-does-not-connect) - mainly on a freshly flashed device 
-- [Wi-Fi Issues, Arduino Core and SDK](#Wi-Fi-issues-arduino-core-versions-and-expressif-sdk)
+- [Wi-Fi Issues, Arduino Core and SDK](#Wi-Fi-issues-arduino-core-versions-and-espressif-sdk)
 - [Random (ghost) switching](https://www.youtube.com/watch?v=31IyfM1gygo&t=15s)
 - [Relay clicks/LED flashes at 1 sec interval](#relay-clicksled-flashes-at-1-sec-interval)
 - [Running out of memory](#running-out-of-memory)
