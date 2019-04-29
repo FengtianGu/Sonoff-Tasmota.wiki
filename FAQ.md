@@ -1,6 +1,6 @@
 ## Device not in the Module Type list on the Device Configuration page of Tasmota WebUI
 
-If you flashed a device which is not listed in the module type list, use [Templates](../Templates) to configure GPIOs.
+If you flashed a device which is not listed in the module type list, use [Templates](Templates) to configure GPIOs.
 
 ## I entered the wrong Wi-Fi password and I have no button to reset config
 If you flashed a light bulb with [Tuya OTA](../Tuya-OTA) flash and entered wrong Wi-Fi password you now have a device that won't connect to your AP and you have no button to force [Wi-Fi Manager](../Button-usage).
