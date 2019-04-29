@@ -33,7 +33,7 @@ To connect Hass to an external MQTT server, use Hass web UI:\
 Configuration -> Integrations -> Set up a new Integration -> MQTT\
 Note: Make sure to tick the "Enable discovery" option to enable MQTT device discovery.
 
-### Configure the embedded broker
+### Configure the embedded broker (deprecated since 0.92 but still working)
 
 ```yaml
 # Example configuration.yaml entry
