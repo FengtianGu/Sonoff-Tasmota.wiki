@@ -36,17 +36,17 @@ See the [commands description](Commands#Rule) for the correct syntax and options
 
 A rule is using the following syntax:
 
-``on [trigger] do [command] endon``
+``on <trigger> do <command> {endon | break}``
 
 Rules can be concatenated and have to be on one line:
 
-``on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
+``on <trigger1> do <command> {endon | break} on <trigger2> do <command> {endon | break} ...``
 
-Spaces after **on**, around **do** and before **endon** are mandatory. A rule is **not** case sensitive.
+Spaces after **on**, around **do** and before **{endon | break}** are mandatory. A rule is **not** case sensitive.
 
 There are three buffers for rule commands. Each of those buffers can be switched on and off individually. Instead of ``Rule`` use  ``Rule[123]``:
 
-``Rule1 on [trigger1] do [command] endon on [trigger2] do [command] endon ...``
+``Rule1 on <trigger1> do <command> {endon | break} on <trigger2> do <command> {endon | break} ...``
 
 ``BREAK`` is an alternative to ``ENDON``. ``BREAK`` will stop the execution for the triggers that follow. If a trigger that ends with ``BREAK`` fires, then the following triggers of that rule will not be executed. This allows to simulate ``IF..ELSEIF..ELSE..ENDIF``
 
