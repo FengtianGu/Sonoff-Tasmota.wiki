@@ -2,7 +2,7 @@
 
 | | |
 |-|-|
-|[`PowerOnState`](Commands#poweronstate) | Show current relay power on state.<BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) on from last saved <BR> `3` = turn relay(s) on as last saved *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a pulsetime period turn relay(s) on (acts as inverted [`PulseTime`](Commands#pulsetime) mode)|
+|[`PowerOnState`](Commands#poweronstate) | Show current relay power on state.<BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) from last saved state <BR> `3` = switch relay(s) to their last saved state *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a `PulseTime` period turn relay(s) on (acts as inverted [`PulseTime`](Commands#pulsetime) mode)|
 
 By DEFAULT the relay(s) will power on with the last saved state on a reboot/restart.
 
