@@ -51,8 +51,5 @@ If you don't remember that password, There are a few options you can try to gain
 
 5. If nothing helps, then you have to [upload the firmware](Flashing) again with a utility such as [ESPtool](Flashing#esptool) using the serial interface. Be sure to erase the flash memory before uploading the binary.
 
-## Alexa says "Device does not respond" after Update to FW > 5.12.0
-Use this [Workaround](../issues/1639#issuecomment-360218536) or go back to [Espressif library 2.3.0](Troubleshooting#Wi-Fi-issues-arduino-core-versions-and-espressif-sdk)
-
 ## I need help
 Check the [Troubleshooting](Troubleshooting) Section.
