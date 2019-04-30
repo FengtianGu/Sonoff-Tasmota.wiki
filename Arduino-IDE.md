@@ -46,14 +46,6 @@ Remove default compile options for floating point ``printf`` and ``scanf`` which
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide230b.png" width="300" />
 
-#### ESP8266 Board version 2.4.0:
-
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide2b.png" width="300" />
-
-#### ESP8266 Board version 2.4.1:
-
-<img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide241b.png" width="300" />
-
 #### ESP8266 Board version 2.4.2:
 
 <img src="https://github.com/arendst/arendst.github.io/blob/master/media/arduinoide242b.png" width="300" />
