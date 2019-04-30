@@ -2,9 +2,7 @@
 
 | | |
 |-|-|
-|[`PowerOnState`](Commands#poweronstate) | Show current relay power on state.<BR> `0` / `off` = keep relay(s) OFF after power on <BR> `1` / `on` = turn relay(s) ON after power on <BR> `2` / `toggle` = toggle relay(s) from last saved state <BR> `3` = switch relay(s) to their last saved state *(default)* <BR> `4` = turn relay(s) on and disable further relay control <BR> `5` = after a `PulseTime` period turn relay(s) on (acts as inverted [`PulseTime`](Commands#pulsetime) mode)|
-
-By DEFAULT the relay(s) will power on with the last saved state on a reboot/restart.
+|[`PowerOnState`](Commands#poweronstate) | Control relay state after powering up the device.<BR> `0` / `OFF` = keep relay(s) OFF after power up <BR> `1` / `ON` = turn relay(s) ON after power up <BR> `2` / `TOGGLE` = toggle relay(s) from last saved state <BR> `3` = switch relay(s) to their last saved state *(default)* <BR> `4` = turn relay(s) ON and disable further relay control <BR> `5` = after a `PulseTime` period turn relay(s) ON (acts as inverted [`PulseTime`](Commands#pulsetime) mode)|
 
 ## Side effects with using MQTT messages
 
