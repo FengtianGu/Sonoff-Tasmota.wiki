@@ -151,7 +151,7 @@ DO NOT attempt to power the device from your programmer when connected to the re
 
 For most devices, the UK version flashing guide may be working. However, for at least the 2 Channel board version 1.0, you need to solder (or otherwise permanently connect) GPIO0 (R19) permanently to GND before powering the board and only disconnect them once the flashing is complete.
 
-![Sonoff T1 R2 EU board V1.0](https://imgur.com/a/KDomml4)
+![Sonoff T1 R2 EU board V1.0](https://i.imgur.com/bI9f5sa.jpg)
 
 After having connected GPIO0 and GND, power the board - it will boot directly to flashing mode. Flash your firmware and disconnect the board.
 
