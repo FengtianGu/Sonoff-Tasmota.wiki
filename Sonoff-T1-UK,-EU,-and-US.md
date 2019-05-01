@@ -120,30 +120,42 @@ rf[112]▒ector: 251@ 10008Mbit(512KB+512KB) mode:(3,7)
 The board is normally powered by the relay board with 5V. When 3.3 volts get applied to the board over J1 or J3 the AMS1117 "leaks" ~2.7V reverse to the LEDs of the touch buttons. This causes them to dimm.
 
 ## Flashing
+### Preparation
+
+The front circuit board should be disconnected from the rear relay board to prevent power draw upsetting the flashing process. The unit must be powered up before attempting to enter programming mode. If touch button 1 is held while power is connected, the ESP will not go into programming mode. The touch IC does not have time to recognise the key-press before the ESP boots.
+
+### Flashing the board
+
+There are different ways to enter flashing mode, depending on the device.
+
+#### UK Version
 
 The following board layouts are from the 3 variants of the Sonoff T1 UK variant and are marked Sonoff T1 R2 UK Touch Board, Ver 1.0. These are the currently supplied versions shipping with firmware version 1.6.2.  
 This version of the stock firmware makes them unsuitable for flashing with SonOTA which only works on versions up to 1.6. Version 1.6 onwards removed the broadcast WiFi network for configuration. _Seems that [SonOTA works again with Sonoff firmware v2.0.1](https://github.com/mirko/SonOTA/wiki#known-working-configurations) but this need to be checked._
 
-For the Sonoff T1 R2 EU version when pointing the arrow up and the reset button above the touch buttons, the most left touch button is 1, and the needed pins are at the right.
-
 ![img_20180113_094236](https://user-images.githubusercontent.com/10469147/34905168-6128981a-f84b-11e7-9cf0-e0e4c3b0bd55.jpg)
 
-Preparation  
-The front circuit board should be disconnected from the rear relay board to prevent power draw upsetting the flashing process. The unit must be powered up before attempting to enter programming mode. If touch button 1 is held while power is connected, the ESP will not go into programming mode. The touch IC does not have time to recognise the key-press before the ESP boots.
-
-There are different ways to enter flashing mode, depending on the device.
 1. Entering Flashing mode varies between the 1 2 and 3 channel versions. See the above picture for button nomenclature used. (The variations between the 3 versions appear to be managed by the touch IC rather than in the ESP).  
 To enter flashing mode the unit should be powered and connected to the programmer of choice. Touch Button 1 should then be held while the reset button (4) is pressed. The devices reboots, Button 1 can then be released.
 OR
 2. Double-press the reset-button
 
 Try option 1 OR option 2. This will cause the unit to reboot into flash mode. This is confirmed on a serial console (74880 baud) by the boot mode displaying (1,x) indicating that we are booted to the bootloader and not the flash.  You can also confirm booted to flash without a serial console, the main led should be off and the backlight LEDs lit dimly.
-There is no longer a need to solder anything to GPIO0 or to ground it while powering up for Ver1.0; this step is replaced by the above button sequence.
-However, GPIO0 to Gnd is the only way for Ver1.1 boards, see above.
+There is no longer a need to solder anything to GPIO0 or to ground it while powering up for Ver1.0; this step is replaced by the above button sequence. However, GPIO0 to Gnd is the only way for Ver1.1 boards, see above.
 
 The board contains a ESP8285 - which is an ESP8266 with built-in 1M bytes of SPI Flash. Tasmota can be flashed and configured as usual. Both firmware based on ESP8285 or ESP8266 seems to function. The module type will need to be configured to a T1 1/2/3CH.
 
 DO NOT attempt to power the device from your programmer when connected to the relay board. This draws too much power and will cause the ESP to reboot frequently and will reset all the configured settings.
+
+#### EU Version
+
+For most devices, the UK version flashing guide may be working. However, for at least the 2 Channel board version 1.0, you need to solder (or otherwise permanently connect) GPIO0 (R19) permanently to GND before powering the board and only disconnect them once the flashing is complete.
+
+![Sonoff T1 R2 EU board V1.0](https://imgur.com/a/KDomml4)
+
+After having connected GPIO0 and GND, power the board - it will boot directly to flashing mode. Flash your firmware and disconnect the board.
+
+#### US Version
 
 The version of T1 1/2/3CH US which is currently being shipped by Sonoff China works with SonOTA. To get it working you can simply plug it to mains, once it's powered up, press and hold the button that's closer to the wi-fi logo (you'll hear a beep sound). Keep holding it until you hear that beep for the second time. Now let go. The wi-fi light should blink in pairs of 3. Now repeat the procedure (Press and hold until you hear the beep 2 times). Now you should be seing the wi-fi logo flashing rapidly. You can proceed to flash with SonOTA now.
 
