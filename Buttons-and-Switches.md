@@ -126,7 +126,7 @@ While `SwitchTopic=2` sends a command with a custom topic via MQTT. This will no
 
 [Examples with Rules](Rules#16-using-an-external-button-with-single-press---double-press-and-hold)
 
-### MQTT broker not available
+### ⚠️ MQTT broker not available ⚠️ 
 
 When using `SwitchTopic=2` and the MQTT broker is not available, Tasmota falls back using `SwitchTopic=0`.
 To prevent this, a rule like the following can be set:
