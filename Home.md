@@ -40,4 +40,4 @@ Complete update of the flashing guides, now with pictures.
 [Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Tasmota
 
 ## Community
-See [Discord Chat](https://discord.gg/Ks2Kzd4) and [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
+See [Discord Chat](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota) and [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
