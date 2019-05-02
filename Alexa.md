@@ -9,4 +9,5 @@ Just enable a Emulation. The device will be found in Alexa App
 ![](https://user-images.githubusercontent.com/24528715/51428829-9369a080-1c08-11e9-8523-81f729aa2ea7.png)
 
 Since Version 6.5.0.9 (development) light control is not on/off and dimming only. You can control color via Alexa now.
-Enable HueEmulation in Tasmota and do a device discovery in Alexa App. No skill needed. Select Hue Bridge V1 as device. 
+Enable HueEmulation in Tasmota and do a device discovery in Alexa App. No skill needed. Select Hue Bridge V1 as device.
+HueEmulation does not support sensors 
