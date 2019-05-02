@@ -12,9 +12,6 @@ The Tasmota software distinguishes between "Button" and "Switch" in the followin
  - Switch
    - Suitable for [mechanical push-button](https://en.wikipedia.org/wiki/Push-button), [touch button](https://en.wikipedia.org/wiki/Touch_switch) and [mechanical toggle switch](https://en.wikipedia.org/wiki/Switch#Toggle_switch)
 
-# Button configuration
-< under construction >
-
 # Switch configuration
 Video tutorial: [Tasmota SwitchMode Explained](https://www.youtube.com/watch?v=kiXAGkyqFeU) by Dr Zzs
 
