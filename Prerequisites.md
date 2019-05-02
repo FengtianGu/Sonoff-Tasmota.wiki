@@ -39,7 +39,7 @@ Tasmota installed from a precompiled binary needs to be configured to work with 
 Download a Tasmota binary (.bin) file from [GitHub](https://github.com/arendst/Sonoff-Tasmota/releases) or from the [OTA server](http://thehackbox.org/tasmota/release/). 
 
 - **sonoff.bin** supports most features. **THIS IS THE RECOMMENDED BINARY** 
-- **sonoff-BG.bin** to **sonoff-TW.bin** is sonoff.bin in different languages. *sonoff-UK.bin is Ukrainian language*
+- **sonoff-BG.bin** to **sonoff-TW.bin** is sonoff.bin in different languages. *(Note: sonoff-UK.bin is Ukrainian language)*
 - **sonoff-sensors.bin** is sonoff.bin with additional sensors support
 - **sonoff-basic.bin** is a stripped down version of the firmware. Built for smaller size.
   >This is the pre-compiled Tasmota binary that comes bundled within the Tuya-Convert package when you install their OTA flashing tool. If you used Tuya-Convert to flash your device, it is strongly recommended to update to sonoff.bin. Otherwise some crucial features (energy monitoring, autodiscovery, etc.) will not work.
