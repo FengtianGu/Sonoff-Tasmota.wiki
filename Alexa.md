@@ -5,7 +5,7 @@ Alexa is a virtual assistance developed by Amazon. It's capable of recognizing v
 # How can I connect Tasmota devices to Alexa
 
 Just enable a Emulation. The device will be found in Alexa App
-(Use Belkin for one relay or HueEmulation for multiple relays)
+(Use Belkin for one relay or HueEmulation for multiple relays or lights)
 ![](https://user-images.githubusercontent.com/24528715/51428829-9369a080-1c08-11e9-8523-81f729aa2ea7.png)
 
 Since Version 6.5.0.9 (development) light controlling is fully supported.
