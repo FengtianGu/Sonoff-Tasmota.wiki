@@ -260,6 +260,7 @@ Use the correct FTDI driver. You can find them here:
 [D2XX Direct Drivers](http://www.ftdichip.com/Drivers/D2XX.htm)
 Check the number on your FTDI Flasher to get the correct driver.
 
+If the flash completes successfully, but you get a hash mismatch (esptool.py error message `A fatal error occurred: MD5 of file does not match data in flash!` ensure that your 3.3v current is sufficient. Workarounds include using a dedicated _bread board power supply_ or using the 3.3v output of an additional microcontroller. If using an additional power supply (or microcontroller) to power the device to be flashed, be sure to use a common ground for the power supply, the device to be flashed and the programmer.
 
 Hints:
 - If esptool.py stops at "Uploading stub...", use --no-stub 
