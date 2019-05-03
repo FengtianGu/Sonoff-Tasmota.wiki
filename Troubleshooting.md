@@ -167,13 +167,7 @@ If one is loading firmware only via the serial interface (i.e., wired), then the
 
 By default, this firmware tries to preserve the existing config (to support automated updates via OTA upgrades), but various things can happen that cause the existing config to be a problem.
 
-When you change the settings in the code, that doesn't directly change the
-settings on the running machine when you load it. What happens is that when it  
-boots up, the firmware looks to see if it has a valid config (is it an upgrade  
-to an older tasmota version), and if the CFG_HOLDER value is in the right 
-place,it assumes that the existing config is valid. If it doesn't find the right
-value, it assumes that this is not an upgrade and takes the compiled-in config  
-data and writes it out to the config area.
+When you change the settings in the code, that doesn't directly change the settings on the running machine when you load it. What happens is that when it boots up, the firmware looks to see if it has a valid config (is it an upgrade to an older Tasmota version), and if the CFG_HOLDER value is in the right place,it assumes that the existing config is valid. If it doesn't find the right value, it assumes that this is not an upgrade and takes the compiled-in config data and writes it out to the config area.
 
 There are multiple ways to force the config to what's set in my_user_config to recover a system.
 
@@ -234,25 +228,18 @@ Read this:
 ## Flashing Issues
 
 **FIRSTLY: NEVER EVER FLASH WITH 5V!**
-If you did, your device may be damaged and cannot be flashed.
-Best way to figure it if your device is broken now, try another device to be sure your connection and flashing is working.
+If you did, your device may be damaged and cannot be flashed. Best way to figure it if your device is broken now, try another device to be sure your connection and flashing is working.
 
 
 Following are the most known flashing issues:
 
-Double check if you connected the device correct to the FTDI.
-Almost every Sonoff Device need to have RX to TX and TX to RX.
-Check the WIki for your device for the correct connection.
+Double check if you connected the device correct to the FTDI. Almost every Sonoff Device need to have RX to TX and TX to RX. Check the Wiki for your device for the correct connection.
 
-Another often problem are the jumper cables from the FTDI to the Device.
-Try other cable you keep getting connection errors or check the cables for connectivity.
-Most of them are made cheap in China and it happens quite often that those cables does not have good connection because of bad crimping or broken copper lines in them.
+Another common problem are the jumper cables from the FTDI to the Device. Try another cable if you keep getting connection errors or check the cables for connectivity. Most of them are made cheap in China and it happens quite often that those cables does not have good connection because of bad crimping or broken copper lines in them.
 
-Be sure to use a USB DATA Cable and not a cheap loading cable for mobile phones for the connection from the FTDI to your computer. If you are unsure, just try another USB Cable.
-The Data Cables are often thicker than the normal loading cables.
+Be sure to use a USB DATA Cable and not a cheap loading cable for mobile phones for the connection from the FTDI to your computer. If you are unsure, just try another USB Cable. The Data Cables are often thicker than the normal loading cables.
 
-Another problem can be the connection of GPIO0 and GND. Be sure to press the Button ( not all devices have a button for GPIO0 -> GND ) correctly, you must "feel" a click.
-If your device does not have a button, be sure to get a save GND connection. You can also use a ground Pin on your FTDI Flasher, it doesn't matter where you get the GND from.
+Another problem can be the connection of GPIO0 and GND. Be sure to press the Button ( not all devices have a button for GPIO0 -> GND ) correctly, you must "feel" a click. If your device does not have a button, be sure to get a save GND connection. You can also use a ground Pin on your FTDI Flasher, it doesn't matter where you get the GND from.
 
 If you still fail flashing or the progress interrupts, it could be that your PC (mainly MacBooks, Notebooks, Raspberry/Arduino or USB HUBs) have a too low power output (Ampere). Try another PC or try to use a USB Hub with an external Power Supply.
    
@@ -345,9 +332,6 @@ or your mosquitto log shows messages like this -
 ```
 Then you have more than one device connected with the same client_ID. Its important that each device has a unique client_ID, not just PROJECT
 
-
-
-
 ## Device keeps restarting ( after changing Config over MQTT )
 If you changed the config (device configuration) over MQTT, the command can fail and due a bug in the HA the command is repeatedly sent, causing the device to restart.
 
@@ -362,8 +346,6 @@ Read also:
 - [#2658 (comment)](https://github.com/arendst/Sonoff-Tasmota/issues/2658#issuecomment-387112217)
 - [#2716](https://github.com/arendst/Sonoff-Tasmota/issues/2716)
       
-
-
 # Troubleshooting Tools
 ## Logs
 The logs are available via syslog, the web console, or the serial port.
