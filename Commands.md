@@ -124,7 +124,7 @@ Command		 | Parameters
 :---		 | :---
 <a id="Delay"></a>Delay|`2..3600` = set delay between two backlog commands with 0.1 second increment<a id="Emulation"></a>
 Emulation|`0` = disable emulation<BR>`1` = enable Belkin WeMo emulation for Alexa<BR>`2` = enable Hue Bridge emulation for Alexa<a id="Event"></a>
-Event | Execute an event to trigger a rule as [documented](Rules)<a id="FriendlyName"></a>
+Event | Execute an event to trigger a rule as [documented](Rules#trigger)<a id="FriendlyName"></a>
 FriendlyName\<x\>|`1` = Reset friendly name to firmware default<BR>`<value>` = set friendly name (32 char limit)<a id="Gpios"></a>
 Gpios | Show list of available sensors and devices by name and index <a id="Gpio"></a>
 Gpio | Show current GPIO usage for current module<a id="Gpio"></a>
