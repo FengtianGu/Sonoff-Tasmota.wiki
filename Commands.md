@@ -79,7 +79,7 @@ E.g. in case of command _`Backlog Power1 OFF; Delay 600; Power1 ON`_ the usage o
 
 **Commands listed are available from version 6.5.0.** Later introduced commands have their minimum version noted. If you're using an older Tasmota version some of the commands might not work. Note that availability of some features and their associated commands is dependent on the options selected during the firmware compilation. Please consult the [builds](https://github.com/arendst/Sonoff-Tasmota/wiki/Builds) table for a reference of which features are available for each pre-compiled firmware binary variant.
 
-Every command used without a parameter (payload) returns current setting.
+Every command **used without a parameter (payload) returns the current setting**.
    * `Power` will return the status of Relay1
 
 Instead of `0` you can use `off` and instead of `1` you can use `on`.
@@ -187,7 +187,6 @@ MqttClient|`1` = reset MQTT client to firmware config (`MQTT_CLIENT_ID`) and res
 MqttFingerprint | *TLS needs to be enabled in firmware for this command*<BR>`<value>` =  set current fingerprint as 20 space separated bytes (59 chars max)<a id="MqttHost"></a>
 MqttHost|`0` = clear MQTT host field and allow mDNS to find MQTT host<BR>`1` = reset MQTT host to firmware default (`MQTT_HOST`) and restart<BR>`<value>` = set MQTT host (32 chars max) and restart<a id="MqttPassword"></a>
 MqttPassword|`0` = clear MQTT password<BR>`1` = reset MQTT password to firmware default (`MQTT_PASS`) and restart<BR>`<value>` = set MQTT password (32 chars max) and restart<a id="MqttPort"></a>
-MqttPort | Show current MQTT port<a id="MqttPort"></a>
 MqttPort|`1` = reset MQTT port to firmware default (`MQTT_PORT`) and restart<BR>`<value>` = set MQTT port between 2 and 32766 and restart<a id="MqttRetry"></a>
 MqttRetry|`10..32000` = set MQTT connection retry timer in seconds *(default = `10`)*<a id="MqttUser"></a>
 MqttUser|`0` = clear MQTT user name<BR>`1` = reset MQTT user name to firmware default (`MQTT_USER`) and restart<BR>`<value>` = set MQTT user name (32 chars max) and restart<a id="PowerRetain"></a>
