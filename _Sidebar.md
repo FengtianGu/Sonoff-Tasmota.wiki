@@ -26,7 +26,6 @@
 [**Templates**](Templates)<br>
 [**Smart Home Integrations**](Integrations) <br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
-[**Button Functionality**](Button-usage)<br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 <br>
 **Featured Topics**<br>
