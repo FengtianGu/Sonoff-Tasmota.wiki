@@ -19,13 +19,13 @@
 [**Lights**](Lights)<BR>
 [**Sensors**](Supported-Sensors)<br>
 [**Displays**](Displays)<br>
+[**Buttons and Switches**](Buttons-and-Switches)<br>
 <br>
 **Usage**<br>
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
-[**Smart Home Integrations**](Integrations) <br>
-[**Buttons and Switches**](Buttons-and-Switches)<br>
+[**Buttons and Switches**](Buttons-and-Switches)<br>[**Smart Home Integrations**](Integrations) <br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 <br>
 **Featured Topics**<br>
