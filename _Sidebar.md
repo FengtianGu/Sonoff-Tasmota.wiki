@@ -25,7 +25,7 @@
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
-[**Buttons and Switches**](Buttons-and-Switches)<br>[**Smart Home Integrations**](Integrations) <br>
+[**Smart Home Integrations**](Integrations) <br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 <br>
 **Featured Topics**<br>
