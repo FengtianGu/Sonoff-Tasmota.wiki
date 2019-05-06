@@ -1,6 +1,4 @@
-Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation. If you're compiling your own firmware `define USE_RULES` has to be enabled in `user_config_override.h`.
-
-***Currently no "IF" directive or nested rules are supported***
+Tasmota optionally provides Rules heavily inspired by the ESP Easy implementation.
 
 # Summary
 - [Introduction](Rules#introduction)
@@ -12,17 +10,17 @@ Sonoff-Tasmota optionally provides Rules heavily inspired by the ESP Easy implem
 
 ## Introduction
 
-Rules expand the available functionality in Sonoff-Tasmota with user flexibility. It allows for different actions on different button, switch or power responses. Rules are stored in flash and therefore will survive a reboot. Rules act on triggers initiated by events like a System Boot or a Timer being activated.
+Rules expand the available functionality in Tasmota with user flexibility. Many automation solutions can be implemented by using rules without having to add dedicated code to Tasmota. This allows customized solutions for users while maintaining as small a firmware memory footprint. Custom automation is accomplished by having the rule issue [Tasmota commands](Commands) needed to perform the necessary action(s). Rules perform actions based on triggers such as button, switch or power state changes, and events like SystemBoot, a defined Timer elapsing, or user defined events.
 
-Using rules many issues can be resolved.
+There are 3 separate buffers for rule definitions, each with a 511 character limit. Each of the buffers can be switched on and off individually. Rules are defined by using the [`Rule`](Command#rule) command. Rules are stored in flash and therefore will survive a reboot.
 
-Adding Rules is the same as issuing [commands](Commands).
+With the exception of the Minimal and Classic [builds](Builds), all pre-compiled firmware binaries have the Rules feature enabled. **If you are compiling your own firmware, `define USE_RULES` has to be enabled in `user_config_override.h` in order to use rules.** 
 
 ## Rule Commands
 
-**To use rules the define USE_RULES has to be enabled in file user_config_override.h**
+The following commands are available:
 
-When enabled five new powerful commands are available.
+***Currently no "IF" directive or nested rules are supported***
 
 - ``Rule<x>`` controls the storage of user defined rules. There are 3 separate rules buffers (x = `1..3`), each with a 511 character limit. Each buffer may contain multiple [rules](Rules#rule-syntax).<BR> It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
 - ``RuleTimer`` provides up to eight timers to be used as countdown event.
