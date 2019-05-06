@@ -259,12 +259,13 @@ Output		|`1..16` = select an output to be used if no rule is enabled
 Action		|`0` = turn output OFF<BR> `1` = turn output ON<BR>`2` = TOGGLE output<BR>`3` = BLINK output using [BlinkCount](#BlinkCount) parameters or execute a rule when enabled 
 
 ### [Sensor](Sensor-Configuration)				
-				
+Note: Information on sensors documented below is transmitted in the Tasmota telemetry message
+
 |Command		 | Parameters
 |:---		 | :---
 <a id="Altitude"></a>Altitude|`-30000..30000` - altitude in meters<a id="AmpRes"></a>
 AmpRes | Current sensor resolution<BR>`0..3` = maximum number of decimal points<a id="Counter"></a>
-Counter\<x\>|`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..-64900` = decrease Counter\<x\><BR>`+1..+64900` = increase Counter\<x\><a id="CounterDebounce"></a>
+Counter\<x\>|`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..-64900` = decrease Counter\<x\><BR>`+1..+64900` = increase Counter\<x\><BR>In order to define and use a Counter, you must configure one of the free device GPIO as `Counter<x>`<a id="CounterDebounce"></a>
 CounterDebounce|`0` = turn off counter debounce<BR> `1..3200` = set counter debounce time in msec<a id="CounterType"></a>
 CounterType\<x\>|`0` = set Counter\<x\> as pulse Counter<BR>`1` = set Counter\<x\> as pulse Timer<a id="EnergyRes"></a>
 EnergyRes | Energy sensor resolution<BR>`0..5` = maximum number of decimal points<a id="HumRes"></a>
