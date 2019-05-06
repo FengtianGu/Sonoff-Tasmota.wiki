@@ -23,9 +23,13 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 
 ## News
 <img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
+**2019-05-06**
+
+Big improvements in lights in 6.5.0.9 development branch. Please report any [issues](https://github.com/arendst/Sonoff-Tasmota/issues) or bugs when found.
+
 **2019-04-15**
 
-Preliminary [Shelly 2.5](https://blakadder.github.io/templates/shelly25.html) support is added in 6.5.0.8. development branch. 
+Preliminary [Shelly 2.5](https://blakadder.github.io/templates/shelly25.html) support is added in 6.5.0.8 development branch. 
 
 **2019-04-11**
 
@@ -40,4 +44,4 @@ Complete update of the flashing guides, now with pictures.
 [Templates](https://github.com/arendst/Sonoff-Tasmota/wiki/Templates) added - now **YOU** can add your devices in Tasmota
 
 ## Community
-See [Discord Chat](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota) and [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
+See [Discord](https://discord.gg/Ks2Kzd4), [Telegram](https://t.me/tasmota) or [Community Forum](https://groups.google.com/d/forum/sonoffusers) for feedback, questions and troubleshooting.
