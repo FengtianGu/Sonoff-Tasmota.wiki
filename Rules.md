@@ -18,17 +18,19 @@ With the exception of the Minimal and Classic [builds](Builds), all pre-compiled
 
 ## Rule Commands
 
-The following commands are available:
-
 ***Currently no "IF" directive or nested rules are supported***
-
-- ``Rule<x>`` controls the storage of user defined rules. There are 3 separate rules buffers (x = `1..3`), each with a 511 character limit. Each buffer may contain multiple [rules](Rules#rule-syntax).<BR> It also allows for enabling or disabling rules. In some situations, like slow changing sensors (temperature), it allows for enabling or disabling one-shot rule activation.
-- ``RuleTimer`` provides up to eight timers to be used as countdown event.
-- ``Event`` allows a user to initiate a rule.
-- ``Var`` provides temporary storage for up to five variables
-- ``Mem`` provides persistent storage for up to five variables
-
-See the [commands description](Commands#Rule) for the correct syntax and options.
+				
+|Command		 | Parameters
+|:---		 | :---
+<a id="Rule"></a>Rule\<x\> | There are 3 separate buffers for rule definitions, each with a 511 character limit. Each buffer may contain multiple [rules](#rule-syntax). Each of the buffers can be switched on and off individually (x = `1..3`)<BR>`0` = disable Rule\<x\><BR>`1` = enable Rule\<x\><BR>`2` = toggle Rule\<x\><BR>`4` = disable one-shot detection (perform commands as long as trigger is met)<BR>`5` = enable one-shot (e.g., sometimes used for slow changing sensors like temperature) detection<BR>`6` = toggle one-shot detection<BR>`8` = disable stop-on-error after exception restart<BR>`9` = enable stop-on-error after exception restart<BR>`10` = toggle stop-on-error after exception restart<BR>`<value>` = define [Rule\<x\>](Rules)<BR>`+<value>` = append to [Rule\<x\>](Rules)<BR>`""` = clear Rule\<x\><a id="RuleTimer"></a>
+RuleTimer\<x\> | Up to eight timers to be used as countdown event (x = `1..8`)<BR>`0..32766` = set countdown rule timer in seconds<a id="Mem"></a>
+Mem\<x\> | Manage up to 5 variables stored on flash (x = `1..5`)<BR>`<value>` = store a string value in a variable<BR>`"` = clear stored value in Mem\<x\><a id="Var"></a>
+Var\<x\> | Manage up to 5 variables stored in memory (x = `1..5`)<BR>`<string>` = store a string value in a variable<BR>`"` = clear stored value in Var\<x\><a id="Add"></a>
+Add\<x\>|`<value>` = add value to Var\<x\><a id="Sub"></a>
+Sub\<x\>|`<value>` = subtract value to Var\<x\><a id="Mult"></a>
+Mult\<x\>|`<value>` = multiply value to Var\<x\><a id="Scale"></a>
+Scale\<x\> | Scale value from a low and high limit to another low and high limits and save in Var\<x\><BR>`v` = value: the number to scale<BR>`fl` = fromLow: the lower bound of the value’s current range<BR>`fh` = fromHigh: the upper bound of the value’s current range<BR>`tl` = toLow: the lower bound of the value’s target range<BR>`th` = toHigh: the upper bound of the value’s target range<a id="CalcRes"></a>
+CalcRes|`0..7` = set number of decimals to be used in `Add`, `Sub`, `Mult` and `Scale`
 
 ## Rule Syntax
 
