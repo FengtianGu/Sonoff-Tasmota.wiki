@@ -310,19 +310,20 @@ VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See Also		 | [`SetOption21`](#SetOption21) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
-### Light				
+### [Light](Lights)
 				
 |Command		 | Parameters
 |:---		 | :---
-<a id="Channel>"></a>Channel\<x\>|`0..100` = set PWM channel dimmer value from 0 to 100%<a id="Color"></a>
+<a id="Brightness>"></a>Brightness|`0..255` = set brightness value from 0 to 255<a id="Channel"></a>
+Channel\<x\>|`0..100` = set PWM channel dimmer value from 0 to 100%<a id="Color"></a>
 Color | Show color setting (hex or decimal depending on [`SetOption17`](#SetOption17))<BR> `r,g,b` = set color by decimal value (`0..255`)<BR>`#CWWW` = set hex color value for CT lights <BR>`#RRGGBB` = set hex color value for RGB lights<BR>`#RRGGBBWW` = set hex color value for RGBW lights<BR>`#RRGGBBCCWW` = set hex color value for RGBCCT lights (5 PWM channels)
-|		 | Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white<BR>`+` = next color<BR>`-` = previous color<a id="Color2"></a>
+|		 | Set color to<BR>`1` = red<BR>`2` = green<BR>`3` = blue<BR>`4` = orange<BR>`5` = light green<BR>`6` = light blue<BR>`7` = amber<BR>`8` = cyan<BR>`9` = purple<BR>`10` = yellow<BR>`11` = pink<BR>`12` = white (using RGB channels)<BR>`+` = next color<BR>`-` = previous color<a id="Color2"></a>
 Color2 | Same as `Color` but adjust to current `Dimmer` value<a id="Color3"></a>
 Color3|`#RRGGBB` = set seconds clock hand hex color value *(only in `Scheme 5`)*<a id="Color4"></a>
 Color4|`#RRGGBB` = set minutes clock hand hex color value *(only in `Scheme 5`)*<a id="Color5"></a>
 Color5|`#RRGGBB` = set hour clock hand hex color value *(only in `Scheme 5`)*<a id="Color6"></a>
 Color6|`#RRGGBB` = set clock hour marker hex color value *(only in `Scheme 5`)*<a id="CT"></a>
-CT|`153..500` = set color temperature from warm to cold for CT lights<BR>`+` = increase CT value by 10<BR>`-` = decrease CT value by 10<a id="Dimmer"></a>
+CT|`153..500` = set color temperature from 153 (cold) to 500 (warm) for CT lights<BR>`+` = increase CT value by 10<BR>`-` = decrease CT value by 10<a id="Dimmer"></a>
 Dimmer|`0..100` = set dimmer value from 0 to 100%<BR>`+` = increase by 10<BR>`-` = decrease by 10<a id="Fade"></a>
 Fade|`0` = do not use fade *(default)* <BR>`1` = use fade<a id="HsbColor"></a>
 HsbColor|`<hue>,<sat>,<bri>` = set color by hue, saturation and brightness<a id="HsbColor1"></a>
@@ -338,7 +339,7 @@ Scheme | Light effects<BR>`+` = next scheme<BR>`-` = previous scheme<BR>`0` = si
 Speed|`1..20` = set fade speed from fast `1` to very slow `20`<BR>`+` = increase speed<BR>`+` = decrease speed<a id="Wakeup"></a>
 Wakeup | Start wake up sequence from OFF to stored `Dimmer` value<BR>`0..100` = Start wake up sequence from OFF to provided `Dimmer` value<a id="WakeupDuration"></a>
 WakeupDuration|`1..3600` = set wake up duration in seconds<a id="White"></a>
-White|`1..100` = set white channel brightness in RGBW lights<a id="Width1"></a>
+White|`1..100` = set white channel brightness in single white channel lights<a id="Width1"></a>
 Width1|`0..4` = set LED group width *(only in `Scheme 6 - 12`)*<a id="Width2"></a>
 Width2|`0..30` = set width of the seconds clock hand *(only in `Scheme 5`)*<a id="Width3"></a>
 Width3|`0..30` = set width of the minutes clock hand *(only in `Scheme 5`)*<a id="Width4"></a>
