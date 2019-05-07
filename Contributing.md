@@ -17,7 +17,7 @@ The information available is still needed for devices in the field (like Shelly 
 
 # Adding devices to the wiki
 
-All new devices should be submitted through the [Templates Repository](http://blakadder.github.io/templates). If you're adding a device with a comprehensive flashing or configuration tutorial you can create a link a new page and link to it in your template submission.
+All new devices should be submitted through the [Templates Repository](http://blakadder.github.io/templates). If you're adding a device with a comprehensive flashing or configuration tutorial you can create a new page in the Wiki and link to it in your template submission.
 
 # Editing the wiki
 If you spot an error in an article use the *Edit* function to correct it. Make sure you write a short description on what you've changed in *Edit message* input box before clicking *Save page*.
