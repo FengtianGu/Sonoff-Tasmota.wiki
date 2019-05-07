@@ -58,12 +58,13 @@
 
 Activate long press action with `Switchmode 5` first and shorten long press time to 2 seconds.
 Long pressing on switch1 sends `POWER TOGGLE` command to the `sonoff02` device
-``
+```
 SwitchMode 5
 SetOption32 20
 Rule on switch1#state=3 do cmnd/sonoff02/POWER 2 endon
 Rule 1
-``
+```
+
 ------------------------------------------------------------------------------
 
 #### 2. Execute any MQTT message when a button is pressed
@@ -301,21 +302,21 @@ Result: `VAR1 = 150`
 
 When it is needed that a sensor value is only sent when it changes a delta, can be solved applying the following rule example:
 
-``
+```
 Rule
 on SI7021#temperature>%var1% do backlog var1 %value%; publish stat/sonoff/temp %value%; var2 %value%; add1 2; sub2 2 endon
 on SI7021#temperature<%var2% do backlog var2 %value%; publish stat/sonoff/temp %value%; var1 %value%; add1 2; sub2 2 endon
-``
+```
 
 #### 8.b. Adjust the value of a sensor and send it by MQTT
 
 This example adds 2 degrees to the measured temperature and then sends that value to a MQTT topic.
 
-``
+```
 Rule
 on tele-SI7021#temperature do backlog var1 %value%; add1 2; event sendtemp endon
 on event#sendtemp do publish stat/sonoff/temp %var1% endon
-``
+```
 
 
 [BackToExamples](Rules#examples)
@@ -401,15 +402,15 @@ INITIAL CONFIG: (To note RuleTimer1 must be greater that TelePeriod for expected
 
 RULES:
 
-``
+```
 Rule1 on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on tele-SI7021#temperature do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
-``
+```
 
 EXAMPLE RULES WITHOUT TEMP SENSOR TO TEST THE THERMOSTAT RULES
 
-``
+```
 Rule on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on event#temp do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
-``
+```
 
 TESTS:
 
@@ -519,18 +520,18 @@ Example of a switch controlling a light with a condition of a required amount of
 
 When the switch is on, the light will turn on but only when you have less than 100 lux in that room. While if the switch is off the light will be off.
 
-``
+```
 on switch1#state=1 do var1 100 endon
 on switch1#state=0 do backlog var1 0; power1 off endon
 on APDS9960#Ambient<%var1% do power1 on endon
-``
+```
 
 _All together to work as a rule:_
 
-``
+```
 Rule 1
 Rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; power1 off endon on APDS9960#Ambient<%var1% do power1 on endon
-``
+```
 
 
 [BackToExamples](Rules#examples)
@@ -541,11 +542,11 @@ Rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; 
 
 Assuming that your switch is on `GPIO00` and configured as `Switch1`:
 
-``
+```
 SwitchMode1 1
 Rule 1
 Rule on Switch1#state=1 do Timers 0 endon on Switch1#state=0 do Timers 1 endon
-``
+```
 
 Switchmode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
 
@@ -564,13 +565,13 @@ Behaviour: Disable Button1 Short Press and Toggle Relay1 only when holding the b
 
 Type in the console:
 
-``
+```
 ButtonTopic 0
 SetOption1 1
 SetOption32 20
 Rule on button1#state=3 do power1 2 endon on button1#state=2 do delay endon
 Rule 1
-``
+```
 
 **Commands Explanation**
 
@@ -587,13 +588,13 @@ In the case you do not want the double press feature you can configure your butt
 
 **Another example but using switch instead of button:**
 
-``
+```
 SwitchTopic1 0
 SwitchMode1 5
 SetOption32 20
 Rule on switch1#state=3 do power1 2 endon on switch1#state=2 do delay endon
 Rule 1
-``
+```
 
 
 [BackToExamples](Rules#examples)
@@ -608,11 +609,11 @@ Set Timers to turn on your light at Sunset and Turn off at sunrise.
 Use `poweronstate 0` in order to start with lights off when powering up your Sonoff.
 Set the following rules:
 
-``
+```
 on Time#Initialized do backlog event checksunrise=%time%; event checksunset=%time% endon
 on event#checksunset>%sunset% do power1 1 endon
 on event#checksunrise<%sunrise% do power1 1 endon
-``
+```
 
 The previous rules are conditionals that represent the following logic:
 
@@ -632,7 +633,7 @@ PreInfo:
 - Lat and Lng set in config
 
 Commands:
-``
+```
 SwitchMode1 1
 
 Rule1
@@ -641,7 +642,7 @@ on event#checksunrise<%sunrise% do power1 1 endon
 on event#checksunset>%sunset% do power1 1 endon
 
 Rule1 1
-``
+```
 
 [BackToExamples](Rules#examples)
 
@@ -668,14 +669,14 @@ And that you want:
 **double press**: send a mqtt message
 **hold 2 secs**: send another mqtt message
 
-``
+```
 ButtonTopic 0
 SetOption1 1
 SetOption11 1
 SetOption32 20
 Rule on button1#state=3 do publish cmnd/topicHOLD/power 2 endon on button1#state=2 do publish cmnd/topicDOUBLEPRESS/power 2 endon
 Rule 1
-``
+```
 
 - Another example:
 
@@ -687,14 +688,14 @@ And that you want:
 **double press**: Turn relay 1
 **hold 2 secs**: send another mqtt message
 
-``
+```
 ButtonTopic 0
 SetOption1 1
 SetOption11 0
 SetOption32 20
 Rule on button1#state=3 do publish cmnd/topicHOLD/power 2 endon on button1#state=2 do publish cmnd/topicSINGLEPRESS/power 2 endon
 Rule 1
-``
+```
 
 please note that `SetOption11 0`.
 
@@ -711,13 +712,13 @@ And that you want:
 **single press**: Do nothing
 **hold 2 secs**: Toggle relay 1
 
-``
+```
 SwitchTopic1 0
 SwitchMode1 5
 SetOption32 20
 Rule on Switch1#State=3 do Power1 2 endon on Switch1#State=2 do Delay endon
 Rule 1
-``
+```
 
 [BackToExamples](Rules#examples)
 
@@ -738,7 +739,7 @@ To be sure put a 4.7k resistor between VCC(3.3v) and GPIO14, this prevents ghost
 _Dont forget to change the IDX value_
 
 **Commands:**
-``
+```
 SwitchTopic 0
 SwitchMode4 2
 SetOption0 0
@@ -753,29 +754,29 @@ on switch4#state=0 do publish domoticz/in {"idx":11,"nvalue":0} endon
 on switch4#state=0 do power1 0 endon
 
 Rule1 1
-``
+```
 
 <br>**Usage:**<br>
 
 Now you can call the event using HTTP to turn off the relay ( GPIO12 ).
-``
+```
 http://<tasmotaIP>/cm?cmnd=event%20doorbell=0
-``
+```
 and to turn on the relay ( GPIO12 ) use this one below.
-``
+```
 http://<tasmotaIP>/cm?cmnd=event%20doorbell=1
-``
+```
 
 <br>If your tasmota device is password protected, which is most common then use the following HTTP commands instead.<br>
 Make sure you change tasmotaUsername and tasmotaPassword<br><br>
 Off:
-``
+```
 http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=event%20doorbell=0
-``
+```
 On:
-``
+```
 http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=event%20doorbell=1
-``
+```
 
 
 [BackToExamples](Rules#examples)
@@ -795,16 +796,16 @@ The above is not proper, though, in case you have a redundant MQTT (e.g., two MQ
 In such case, when the active MQTT fails for any reason, the expected behavior is to achieve automatic reconnection to the other MQTT server.
 
 That can be easily configured defining the following rule on the device console:
-``
+```
 Rule1 1
 Rule1 on Mqtt#Disconnected do MqttHost 0 endon
-``
+```
 
 If the MqttHost field already contains an IP, you have to delete it using the web interface or the following MQTT command:
 
-``
+```
 mosquitto_pub -h mqtt_server.local -t "cmnd/sonoff-0657/MqttHost" -m ''
-``
+```
 
 
 [BackToExamples](Rules#examples)
@@ -817,14 +818,14 @@ When measuring distance and you have the need to see it in percentage of distanc
 In the example 100% is everything below 69cm and 0% is everything above 128cm.
 This is used for showing fill percentage of a wood pellets storage.
 
-``
+```
 Rule
 on tele-SR04#distance do backlog var1 %value%; event checklimit=%value%; event senddistance endon
 on event#checklimit>128 do var1 128 endon
 on event#checklimit<69 do var1 68 endon
 on event#senddistance do backlog SCALE1 %var1%, 128, 69, 0, 100; event pubdata endon
 on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
-``
+```
 
 [BackToExamples](Rules#examples)
 
@@ -835,7 +836,7 @@ on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
 When two (or more) switches are defined as input and you want to distinguish these in the RESULT topic without the use of Relais, then consider the following rules. 
 
 
-``
+```
 - SwitchMode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
 SwitchMode1 1
 
@@ -853,11 +854,11 @@ Rule1 1
 
 - Enable Rule2
 Rule2 1
-``
+```
 
 Output:
 
-``
+```
 00:05:03 RUL: SWITCH1#STATE performs "publish stat/wemos-4/RESULT {"POWER1":"1"}"
 00:05:03 MQT: stat/wemos-4/RESULT = {"POWER1":"1"}
 00:05:08 RUL: SWITCH2#STATE performs "publish stat/wemos-4/RESULT {"POWER2":"1"}"
@@ -870,7 +871,7 @@ Output:
 00:05:12 MQT: stat/wemos-4/RESULT = {"POWER1":"1"}
 00:05:16 RUL: SWITCH1#STATE performs "publish stat/wemos-4/RESULT {"POWER1":"0"}"
 00:05:16 MQT: stat/wemos-4/RESULT = {"POWER1":"0"}
-``
+```
 
 [BackToExamples](Rules#examples)
 
@@ -880,16 +881,16 @@ Output:
 
 With analog intercoms you can take out info about ringing from speaker voltage. You can connect GPIO to it via optoisolator and resistor to take out state. 
 But even with those speaker voltage is dropping so it switches Sonoff multiple times.
-``
+```
 14:03:00 MQT: cmnd/doorbell/POWER2 = OFF (retained)
 14:03:01 MQT: cmnd/doorbell/POWER2 = ON (retained)
 14:03:02 MQT: cmnd/doorbell/POWER2 = OFF (retained)
 14:03:03 MQT: cmnd/doorbell/POWER2 = ON (retained)
 14:03:04 MQT: cmnd/doorbell/POWER2 = OFF (retained)
-``
+```
 
 To solve it we can use rules.
-``
+```
 SwitchTopic 0
 Rule1 1
 on System#Boot var1 0 endon
@@ -898,7 +899,7 @@ on event#START do event BELL=%var1% endon
 on event#BELL=1.000 do backlog publish cmnd/bell/power on; RuleTimer1 60 endon
 on event#BELL=0 do publish cmnd/bell/power off endon
 on Rules#Timer=1 do backlog var1 0; event BELL=%var1% endon
-``
+```
 
 description:
 - turn off switchtopic as it is necessary to trigget Switch2#state
@@ -927,39 +928,39 @@ Used a combination of Clock Timers and Rule to do this.
 ##### Timer 1 : Power ON switch at Sunset
 Powers on the switch at sunset with an offset of 20 minutes. Repeats every day. 
 
-``
+```
 Timer1 {"Arm":1,"Mode":2,"Time":"-00:20","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":1}
-``
+```
 
 ##### Timer 2: Power OFF switch at Night.
 Turns power OFF at 23.00hrs. Repeats every day.
 
-``
+```
 Timer2 {"Arm":1,"Mode":0,"Time":"23:00","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":0}
-``
+```
 
 ##### Timer 3: Trigger Luminance Rule at Sunrise
 Start watching the Lux sensor 15 minutes after sunrise. 
 
-``
+```
 Timer3 {"Arm":1,"Mode":1,"Time":"00:15","Window":0,"Days":"1111111","Repeat":1,"Output":1,"Action":3}
-``
+```
 
 ##### Rule 1: Main Rule to check Luminance
 If Luminance is less than 150lx, power ON. If it goes beyond 175lx, power OFF. 
 
-``
+```
 Rule1 on tele-TSL2561#Illuminance<150 do power1 1 endon on tele-TSL2561#Illuminance>175 do power1 0 endon 
 Rule1 1
-``
+```
 
 ##### Rule 2: Trigger Rule1 only in the Mornings 
 This ensures that Rule1 is triggered when Timer3 starts (in the morning) and stops when Timer1 starts (in the evenings). 
 
-``
+```
 Rule2 on Clock#Timer=3 do Rule1 1 endon on Clock#Timer=4 do  Rule1 0  endon
 Rule2 1
-``
+```
 
 ------------------------------------------------------------------------------
 #### 23. Prevent Wemos D1 mini load overcurrent
