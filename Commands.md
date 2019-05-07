@@ -454,7 +454,7 @@ MP3Stop | Stop<a id="MP3Track"></a>
 MP3Track|`x` = play track \<x\><a id="MP3Volume"></a>
 MP3Volume|`0..100` = set Volume
 
-### Domoticz
+### [Domoticz](https://github.com/arendst/Sonoff-Tasmota/wiki/Domoticz)
 
 |Command		 | Parameters
 |:---		 | :---
