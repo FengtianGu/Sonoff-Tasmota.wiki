@@ -10,10 +10,10 @@ By default the PWM channels are mapped accordingly depending on the number of us
 |Channels|PWM1|PWM2|PWM3|PWM4|PWM5|
 |---|---|---|---|---|---|
 |1|Brightness||||
-|2|Warm White|Cold White|
+|2|Cold White|Warm White|
 |3|Red|Green|Blue|
 |4|Red|Green|Blue|White|
-|5|Red|Green|Blue|Warm White|Cold White|
+|5|Red|Green|Blue|Cold White|Warm White|
 
 Some lights use different controllers instead of PWM (f.e. SM16716 or MY92x1). In that case channel mapping is dependent on the controller. It can be remapped using [`SetOption37`](Commands#setoption37).
 
