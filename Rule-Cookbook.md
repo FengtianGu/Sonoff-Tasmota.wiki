@@ -1,3 +1,4 @@
+<a id="top"></a>
 1. [Use long press action on a switch](#1-use-long-press-action-on-a-switch)
 2. [Execute any MQTT message when a button is pressed](#2-execute-any-mqtt-message-when-a-button-is-pressed)
 3. [Execute Several Commands when a Timer Expires](#3-execute-several-commands-when-a-timer-expires)
@@ -26,7 +27,6 @@
 25. [Arithmetic Commands to be used with VARs](#25-arithmetic-commands-to-be-used-with-vars)
     - [Sending the value of a sensor to MQTT only when a delta is reached](#sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
     - [Adjust the value of a sensor and send it by MQTT](#adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
-[BackToTop](#top)
 
 ------------------------------------------------------------------------------
 
@@ -40,7 +40,6 @@ SetOption32 20
 Rule on switch1#state=3 do cmnd/sonoff02/POWER 2 endon
 Rule 1
 ```
-
 ------------------------------------------------------------------------------
 
 #### 2. Execute any MQTT message when a button is pressed
@@ -67,7 +66,7 @@ Result
 - When button 1 is pressed the rule kicks in and sends a MQTT message substituting variable `%value%` with the button state like `cmnd/ring2/power 2`. When button 2 is pressed a MQTT message like `cmnd/strip1/power 2` will be sent.
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -90,7 +89,7 @@ Result
 If you want to have blink functionality define a rule like `on clock#Timer=5 do power 3 endon`
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -109,7 +108,7 @@ Now the MQTT message will be sent once, and only once, while the condition is me
 It meets the 'hard thermostat' requests that have been common.
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -133,7 +132,7 @@ Result
 Clever Dickies now finally have a way to send Temperatures from multiple DS18B20 to Domoticz.
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -163,7 +162,7 @@ Result
 NOTE: You might want to execute command `SaveData 2` to reduce flash writes ;-)
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -228,7 +227,7 @@ Note that the following won't work:
 Well at least not as you probably would expect. The var1 value used by the power1 command will be the value present before the backlog command is executed. This is so, because the rule will replace %var1% BEFORE the backlog commands are put in the backlog-log.
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 #### 8. Control device LEDs with Relays
@@ -243,7 +242,7 @@ setoption13 1
 ```
 Note: This method doubles the number of flash writes. [Link to the device](https://blakadder.github.io/templates/DS-102_3.html)
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -351,7 +350,7 @@ TIMERS:
 `Rule2 on Clock#Timer=1 do mem 1 endon on Clock#Timer=2 do mem 0`
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -375,7 +374,7 @@ TIMERS:
  * After the RuleTimer1 expires the light will be switched off (if you forgot to switch it off)
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 #### 10.a. Advanced PIR rules for Staircase
@@ -434,7 +433,7 @@ The LEDs turn off after the RuleTimer expires
 * Rule3 is active on daylight and pipe the PIR signal in a power1 off signal. The LEDs stay off.
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -458,7 +457,7 @@ Rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; 
 ```
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -477,7 +476,7 @@ Switchmode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
 If you don't set Switchmode1 or it is equal 0, it will only have Switch1#state=2 (toggle) and the previous rule will not work.
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -520,9 +519,7 @@ Rule on switch1#state=3 do power1 2 endon on switch1#state=2 do delay endon
 Rule 1
 ```
 
-
-[BackToExamples](#examples)
-
+[Back To Top](#top)
 ------------------------------------------------------------------------------
 
 #### 14. Rule to Make Sure Light is on at Night
@@ -544,7 +541,7 @@ The previous rules are conditionals that represent the following logic:
 IF %time%>%sunset DO power1 1 / IF %time%<%sunrise DO power1 1
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -568,7 +565,7 @@ on event#checksunset>%sunset% do power1 1 endon
 Rule1 1
 ```
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -644,7 +641,7 @@ Rule on Switch1#State=3 do Power1 2 endon on Switch1#State=2 do Delay endon
 Rule 1
 ```
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -702,8 +699,9 @@ On:
 http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=event%20doorbell=1
 ```
 
+[Back To Top](#top)
 
-[BackToExamples](#examples)
+------------------------------------------------------------------------------
 
 #### 18. Rule to force automatic reconnection to MQTT server via SD DNS
 
@@ -732,7 +730,7 @@ mosquitto_pub -h mqtt_server.local -t "cmnd/sonoff-0657/MqttHost" -m ''
 ```
 
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -751,7 +749,7 @@ on event#senddistance do backlog SCALE1 %var1%, 128, 69, 0, 100; event pubdata e
 on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
 ```
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -797,7 +795,7 @@ Output:
 00:05:16 MQT: stat/wemos-4/RESULT = {"POWER1":"0"}
 ```
 
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
 
@@ -837,7 +835,9 @@ description:
 
 In this case we have lock for 60 seconds for multiple people calls or to be resistant for speaker voltage drops.
 
-[BackToExamples](#examples)
+[Back To Top](#top)
+
+------------------------------------------------------------------------------
 
 #### 22. Invoking Rules using Clock Timer to control a Luminance triggered switch (only in mornings)
 
@@ -886,6 +886,8 @@ Rule2 on Clock#Timer=3 do Rule1 1 endon on Clock#Timer=4 do  Rule1 0  endon
 Rule2 1
 ```
 
+[Back To Top](#top)
+
 ------------------------------------------------------------------------------
 #### 23. Prevent Wemos D1 mini load overcurrent
 As a WS2812 24 led ring draws approximately 24x3x20 mA = 1.44A and the Wemos D1 mini powered from a PC's USB port can only provide up to 0.5A it would be nice to have some kind of mechanism in place to limit the amount of current to the WS2812 LEDring to 0.1A. This is still enough to light all 24 leds up to color 202020.
@@ -918,6 +920,9 @@ Another rule was created to issued commands on boot so the serial interface work
 ```
 Rule3 on system#boot do backlog baudrate 9600; seriallog 2; serialsend5 55aa000300010306 endon on event#high do backlog serialsend5 55AA00060005650400010175; publish2 stat/diffuser/FAN high endon on event#low do backlog serialsend5 55AA00060005650400010074; publish2 stat/diffuser/FAN low endon
 ```
+[Back To Top](#top)
+
+------------------------------------------------------------------------------
 #### 25. Arithmetic commands to be used with VARs
 
 * ADD
@@ -980,7 +985,6 @@ on tele-SI7021#temperature do backlog var1 %value%; add1 2; event sendtemp endon
 on event#sendtemp do publish stat/sonoff/temp %var1% endon
 ```
 
-
-[BackToExamples](#examples)
+[Back To Top](#top)
 
 ------------------------------------------------------------------------------
