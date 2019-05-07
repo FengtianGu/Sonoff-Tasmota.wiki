@@ -426,8 +426,7 @@ Software Serial Bridge can use any other GPIO to be selected with command ``GPIO
 <a id="Baudrate"></a>Baudrate|`1` = set hardware serial bridge to default baudrate of 115200 bps<BR>`<value>` = set baudrate<a id="SBaudrate"></a>
 SBaudrate|`1` = set software serial bridge to default baudrate of 9600 bps<BR>`<value>` = set baudrate<a id="SerialDelimiter"></a>
 SerialDelimiter | Show current serial delimiter<a id="SerialDelimiter"></a>
-SerialDelimiter|`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter<BR>
-SerialDelimiter | `<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character<a id="SerialDelimiter"></a>
+SerialDelimiter|`<value>` = set serial delimiter to [escape character code](https://en.wikipedia.org/wiki/Escape_character#ASCII_escape_character) or ASCII character<a id="SerialDelimiter"></a>`1..127` = set serial delimiter to [decimal ASCII](http://www.asciichart.com/)<BR>`128` = only allow ASCII characters 32 to 127 in response text<BR>`129..255` = disable serial delimiter<BR>
 SerialSend|`<value>` = disable serial logging and send text to serial port ending with `\n`<a id="SerialSend2"></a>
 SerialSend2|`<value>` = disable serial logging and send text to serial port<a id="SerialSend3"></a>
 SerialSend3|`<value>` = disable serial logging, replace escape characters and send text to serial port<a id="SerialSend4"></a>
