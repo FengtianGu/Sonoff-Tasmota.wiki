@@ -231,7 +231,7 @@ Well at least not as you probably would expect. The var1 value used by the power
 [BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
-#### 8.Control device LEDs with Relays
+#### 8. Control device LEDs with Relays
 If a device has more than one relay and LEDs on different GPIOs (not connected to the relay) you need to use rules to display current relay status on LEDs. This example is a 3 gang wall switch. Instead of LEDs you need to assign 3 dummy relays that will be controlled when the real relays are switched to reflect their status.
 
 ```
