@@ -8,7 +8,7 @@ is a One-Click Online IDE, running on any recent browser. All you need to use it
 ![Gitpod login](https://i.imgur.com/irTdi4A.png)
 
 After you successfully sign in you can start your personal project.
-The fastest way to load Tasmota on gitpod is with the following link
+The fastest way to load Tasmota on Gitpod is with the following link
 
 [https://gitpod.io#https://github.com/arendst/Sonoff-Tasmota](https://gitpod.io#https://github.com/arendst/Sonoff-Tasmota)
 
@@ -52,4 +52,10 @@ If you like another flavor, we get you covered!
 [Here](https://github.com/arendst/Sonoff-Tasmota/wiki/Builds) you can find a list of Tasmota builds with respective futures supported.
 Compiling time normally takes a couple of minutes, this time is directly related to the configuration you made: more future added means more time needed to compile.
 When done, you will find you binary on `/Sonoff-Tasmota/.pioenvs/[name of the build]/`
+![folders](https://i.imgur.com/SEqyGy2.png)
 You just need to download the file firmware.bin to your computer, you are now ready to flash with [Esptool](https://github.com/arendst/Sonoff-Tasmota/wiki/Esptool) or any other compatible [tool](https://github.com/arendst/Sonoff-Tasmota/wiki/Flashing).
+
+#### Extension:
+Gitpod has a browser extension (Chrome and Firefox) useful to load directly a GitHub project in your personal work-space. 
+![Gitpod link](https://i.imgur.com/uEHszIn.png)
+More information [here](https://www.gitpod.io/docs/20_Browser_Extension/).
