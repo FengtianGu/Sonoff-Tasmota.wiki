@@ -1,55 +1,30 @@
-[1. Use long press action on a switch](#1-use-long-press-action-on-a-switch)
-
-[2. Execute any MQTT message when a button is pressed](#2-execute-any-mqtt-message-when-a-button-is-pressed)
-
-[3. Execute Several Commands when a Timer Expires](#3-execute-several-commands-when-a-timer-expires)
-
-[4. Usage of one-shot (once)](#4-usage-of-one-shot-once)
-
-[5. Use of Variables and tele-](#5-use-of-variables-and-tele-)
-
-[6. Use a Potentiometer](#6-use-a-potentiometer)
-
-[7. Setting Variables](#7-setting-variables)
-
-[8. Arithmetic Commands to be used with VARs](#8-arithmetic-commands-to-be-used-with-vars)
-
-  [8.a. Sending the value of a sensor to MQTT only when a delta is reached](#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
-
-  [8.b. Adjust the value of a sensor and send it by MQTT](#8b-adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
-
-[9. Simple Thermostat Example](#9-simple-thermostat-example)
-
-[10. Simple Staircase Timer](#10-simple-staircase-timer)
-
-[10.a. Advanced PIR rules for Staircase](#10a-advanced-pir-rules-for-staircase)
-
-[11. Energy Saving Smart Switch](#11-energy-saving-smart-switch)
-
-[12. Controlling Timers Enable from a switch](#12-controlling-timers-enable-from-a-switch)
-
-[13. Toggle a Relay only when holding the button for 2 seconds](#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
-
-[14. Rule to Make Sure Light is on at Night](#14-rule-to-make-sure-light-is-on-at-night)
-
-
-[15. Rule to enable a PIR Sensor only at night](#15-rule-to-enable-a-pir-sensor-only-at-night)
-
-[16. Using an external button with single press - double press and hold](#16-using-an-external-button-with-single-press---double-press-and-hold)
-
-[17. Rule to enable or disable doorbell relay with HTTP call](#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
-
-[18. Rule to force automatic reconnection to MQTT server via SD DNS](#18-rule-to-force-automatic-reconnection-to-mqtt-server-via-sd-dns)
-
-[19. Rule to change distance to percentage](#19-rule-to-change-distance-to-percentage)
-
-[20. Rules to distinguish Switch1 and Switch2 without the use of Relay1 and Relay2](Rules/#20-rules-to-distinguish-switch1-and-switch2-without-the-use-of-relay1-and-relay2)
-
-[21. Rule for receiving state of intercom doorbell (or anything that triggers your SWITCHX more than one times).](#21-rule-for-receiving-state-of-intercom-doorbell-or-anything-that-triggers-your-switchx-more-than-one-times)
-
-[22. Invoking rules using clock timer to control a luminance-triggered switch only in mornings](#22-invoking-rules-using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
-
-[23. Prevent Wemos D1 mini load overcurrent](#1-prevent-wemos-d1-mini-load-overcurrent)
+1. [Use long press action on a switch](#1-use-long-press-action-on-a-switch)
+2. [Execute any MQTT message when a button is pressed](#2-execute-any-mqtt-message-when-a-button-is-pressed)
+3. [Execute Several Commands when a Timer Expires](#3-execute-several-commands-when-a-timer-expires)
+4. [Usage of one-shot (once)](#4-usage-of-one-shot-once)
+5. [Use of Variables and tele-](#5-use-of-variables-and-tele-)
+6. [Use a Potentiometer](#6-use-a-potentiometer)
+7. [Setting Variables](#7-setting-variables)
+8. [Arithmetic Commands to be used with VARs](#8-arithmetic-commands-to-be-used-with-vars)
+ -[Sending the value of a sensor to MQTT only when a delta is reached](#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
+  -[Adjust the value of a sensor and send it by MQTT](#8b-adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
+9. [Simple Thermostat Example](#9-simple-thermostat-example)
+10. [Simple Staircase Timer](#10-simple-staircase-timer)
+   - [Advanced PIR rules for Staircase](#10a-advanced-pir-rules-for-staircase)
+11. [Energy Saving Smart Switch](#11-energy-saving-smart-switch)
+12. [Controlling Timers Enable from a switch](#12-controlling-timers-enable-from-a-switch)
+13. [Toggle a Relay only when holding the button for 2 seconds](#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
+14. Make sure light is on at night](#14-rule-to-make-sure-light-is-on-at-night)
+15. [Enable a PIR Sensor only at night](#15-rule-to-enable-a-pir-sensor-only-at-night)
+16. [Using an external button with single press - double press and hold](#16-using-an-external-button-with-single-press---double-press-and-hold)
+17. [Enable or disable doorbell relay with HTTP call](#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
+18. [Force automatic reconnection to MQTT server via SD DNS](#18-rule-to-force-automatic-reconnection-to-mqtt-server-via-sd-dns)
+19. [Change distance to percentage](#19-rule-to-change-distance-to-percentage)
+20. [Rules to distinguish Switch1 and Switch2 without the use of Relay1 and Relay2](Rules/#20-rules-to-distinguish-switch1-and-switch2-without-the-use-of-relay1-and-relay2)
+21. [Rule for receiving state of intercom doorbell (or anything that triggers your SWITCHX more than one times).](#21-rule-for-receiving-state-of-intercom-doorbell-or-anything-that-triggers-your-switchx-more-than-one-times)
+22. [Invoking rules using clock timer to control a luminance-triggered switch only in mornings](#22-invoking-rules-using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
+23. [Prevent Wemos D1 mini load overcurrent](#23-prevent-wemos-d1-mini-load-overcurrent)
+24. [Using dummy relays to send Serial codes to the MCU](#24-Using-dummy-relays-to-send-Serial-codes-to-the-MCU
 [BackToTop](#top)
 
 ------------------------------------------------------------------------------
@@ -979,3 +954,18 @@ Rule
 
 Result
 - When a user raises brightness to a level using more than 0.1A the rule kicks in and lowers the current by executing command `Dimmer 10` and changes the color to Red with command `Color 10,0,0`.
+
+24. Using dummy relays to send Serial codes to the MCU
+
+By having a device ([Oil Diffusser](https://blakadder.github.io/templates/oil_diffuser_550ml.html) that controls all its features through an MCU and reports the states in serial codes to the ESP8266 I had to create some rules to control it using the Web UI or standard Power commands.
+
+```
+Rule2 on power1#state=1 do serialsend5 55AA00060005020400010213 endon on power1#state=0 do serialsend5 55AA00060005020400010011 endon on power2#state=1 do serialsend5 55AA00060005060400010217 endon on power2#state=0 do serialsend5 55AA00060005060400010015 endon
+```
+Power1 controls the device, Power2 turn on and off the light on the device.
+
+Another rule was created to issued commands on boot so the serial interface works every time and to control the built in fan using Event triggers and have its state retained in an MQTT message for Home Assistant.
+
+```
+Rule3 on system#boot do backlog baudrate 9600; seriallog 2; serialsend5 55aa000300010306 endon on event#high do backlog serialsend5 55AA00060005650400010175; publish2 stat/diffuser/FAN high endon on event#low do backlog serialsend5 55AA00060005650400010074; publish2 stat/diffuser/FAN low endon
+```
