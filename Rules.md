@@ -16,7 +16,7 @@ Rules perform actions based on triggers (f.e. switch state change, temperature t
 
 ## Rule Syntax
 
-Every rule is using the following syntax:
+Every rule need to follow this syntax:
 
 `on <trigger> do <command> endon`
 
