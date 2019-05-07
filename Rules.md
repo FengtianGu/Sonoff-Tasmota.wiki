@@ -73,30 +73,30 @@ Some of available triggers:
 
 Trigger           | When it occurs |
 ------------------|-------------|
-`System#Boot`       | occurs once after MQTT is initialized. Due to the command execution order it cannot occur earlier than that.
-`Mqtt#Connected`    | when MQTT is connected
-`Mqtt#Disconnected` | when MQTT is disconnected
-`Wifi#Connected`    | when Wi-Fi is connected
-`Wifi#Disconnected` | when Wi-Fi is disconnected
-`Time#Initialized`  | once when NTP is initialized and time is in sync
-`Time#Initialized>120` | once, 120 seconds after NTP is initialized and time is in sync
-`Time#Set`          | every hour when NTP makes time in sync
-`Time#Minute`       | every minute
-`Time#Minute==241`  | every day once at 04:01 (241 minutes after midnight)
-`Time#Minute\|5`    | every five minutes
-`Clock#Timer=3`     | when global `Timer3` is activated
-`Rules#Timer=1`     | when countdown `RuleTimer1` expires
-`Event#User`        | when command `Event User` is executed. You can define your own event values and trigger them with the [`Event`](commands#event) command.
-`Power1#State`      | when a power output is changed<br>use `Power1#state=0` and `Power1#state=1` for comparison, not =off or =on<br>Power2 for Relay2, etc.
-`Power1#Boot`       | after Tasmota starts
-`Button2#State`     | when a button changes state:<br>`0` = OFF<BR>`1` = ON<BR>`2` = TOGGLE<BR>`3` = HOLD
-`Switch1#State`     | when a switch changes state:<br>`0` = OFF<BR>`1` = ON<BR>`2` = TOGGLE<BR>`3` = HOLD<BR>(`SwitchTopic 0` must be set for this to trigger)
-`Switch1#Boot`      | occurs after Tasmota starts
-`Dimmer#State`      | when a the value for Dimmer is changed
-`Dimmer#Boot`      | occurs after Tasmota starts
-<a id="ADC0">	</a> `Analog#A0div10`    | when the `A0` input changes by more than 1% it provides a value between 0 and 100
-`Var<x>#State`        | when the value for Var\<x\> is changed
-`Mem<x>#State`        | when the value for Mem\<x\> is changed
+System#Boot       | occurs once after MQTT is initialized. Due to the command execution order it cannot occur earlier than that.
+Mqtt#Connected    | when MQTT is connected
+Mqtt#Disconnected | when MQTT is disconnected
+Wifi#Connected    | when Wi-Fi is connected
+Wifi#Disconnected | when Wi-Fi is disconnected
+Time#Initialized  | once when NTP is initialized and time is in sync
+Time#Initialized>120 | once, 120 seconds after NTP is initialized and time is in sync
+Time#Set          | every hour when NTP makes time in sync
+Time#Minute       | every minute
+Time#Minute==241  | every day once at 04:01 (241 minutes after midnight)
+Time#Minute\|5    | every five minutes
+Clock#Timer=3     | when global `Timer3` is activated
+Rules#Timer=1     | when countdown `RuleTimer1` expires
+Event#User        | when command `Event User` is executed. You can define your own event values and trigger them with the `Event`](commands#event) command.
+Power1#State      | when a power output is changed<br>use `Power1#state=0` and `Power1#state=1` for comparison, not =off or =on<br>Power2 for Relay2, etc.
+Power1#Boot       | after Tasmota starts
+Button2#State     | when a button changes state:<br>`0` = OFF<BR>`1` = ON<BR>`2` = TOGGLE<BR>`3` = HOLD
+Switch1#State     | when a switch changes state:<br>`0` = OFF<BR>`1` = ON<BR>`2` = TOGGLE<BR>`3` = HOLD<BR>(`SwitchTopic 0` must be set for this to trigger)
+Switch1#Boot      | occurs after Tasmota starts
+Dimmer#State      | when a the value for Dimmer is changed
+Dimmer#Boot      | occurs after Tasmota starts<a id="ADC0"></a> 
+Analog#A0div10    | when the `A0` input changes by more than 1% it provides a value between 0 and 100
+Var<x>#State        | when the value for Var\<x\> is changed
+Mem<x>#State        | when the value for Mem\<x\> is changed
 
 Connected sensors can be a trigger in the form as they are represented in the `TelePeriod` or `Status 8` JSON message. 
 
@@ -104,19 +104,19 @@ To trigger only at TelePeriod time, prefix the sensor with the word `Tele-`.
 
 Trigger           | When it occurs |
 ------------------|-------------|
-|`Tele-AM2301#Temperature`|triggers on the TelePeriod time for the sensor AM2301|
-| `Dsb18b20#Temperature<20`| whenever the temperature of sensor DSB18B20 is below 20 degrees|
-|`AM2301-12#Humidity==55.5`| whenever the humidity of sensor AM2301-12 equals 55.5%|
-| `INA219#Current>0.100`| whenever the current drawn is more than 0.1A|
-|`Energy#Power>100`| whenever the power used is more than 100W|
+|Tele-AM2301#Temperature|triggers on the TelePeriod time for the sensor AM2301|
+|Dsb18b20#Temperature<20| whenever the temperature of sensor DSB18B20 is below 20 degrees|
+|AM2301-12#Humidity==55.5| whenever the humidity of sensor AM2301-12 equals 55.5%|
+|INA219#Current>0.100| whenever the current drawn is more than 0.1A|
+|Energy#Power>100| whenever the power used is more than 100W|
 
 Devices using RF ([Sonoff RF Bridge](Sonoff-RF-Bridge-433)) or IR are also supported based on their JSON message like:
 
 Trigger           | When it occurs |
 ------------------|-------------|
-|`IrReceived#Data=801`| whenever an IR signal for a RC5 remote control button 1 is received|
-|`IrReceived#Data=0x00FF9867`|whenever an IR signal with hex code 0x00FF9867 is received|
-|`RfReceived#RfKey=4`| whenever the [RF Bridge](Sonoff-RF-Bridge-433) receives a recognized RfKey 4 signal
+|IrReceived#Data=801| whenever an IR signal for a RC5 remote control button 1 is received|
+|IrReceived#Data=0x00FF9867|whenever an IR signal with hex code 0x00FF9867 is received|
+|RfReceived#RfKey=4| whenever the [RF Bridge](Sonoff-RF-Bridge-433) receives a recognized RfKey 4 signal
 
 [Back To Top](#top)
 
