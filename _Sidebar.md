@@ -1,6 +1,7 @@
 [**Home**](https://github.com/arendst/Sonoff-Tasmota/wiki)<br>
 [**What's New**](What's-New)<br>
 [**Contributing**](Contributing)<br>
+[**FAQ**](FAQ)<br>
 <br>
 **Installation**<br>
 [**Prerequisites**](Prerequisites)<br>
@@ -9,7 +10,6 @@
 [**Initial Configuration**](Initial-Configuration)<br>
 [**MQTT**](MQTT)<br>
 [**Upgrading**](Upgrading)<br>
-[**FAQ**](FAQ)<br>
 [**Troubleshooting**](Troubleshooting)<br>
 [**Tutorials**](Tutorials)<br>
 <br>
