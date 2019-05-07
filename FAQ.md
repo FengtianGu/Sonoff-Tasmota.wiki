@@ -38,7 +38,7 @@
  19. [Config problems](#D20)
 
 ### [I cannot find an answer to my problem here](#I-cannot-find-an-answer-here)
-## A. Installation
+## Installation
 <a id="A1"></a>
 #### Cannot enter flash mode
 If your on device button doesn't allow you to enter flash mode or there is none, you can always connect GPIO0 and GND pins directly on the chip. Search on the internet for your chip pinouts and use [the tutorial](https://github.com/arendst/Sonoff-Tasmota/wiki/Hardware-Preparation#bringing-the-module-in-flash-mode).
@@ -89,7 +89,7 @@ Yes, you've released the fabled "white smoke", the mysterious substance all elec
 
 In the immortal words of Doctor Bones: **It's dead Jim!**
 
-## B. Wi-Fi
+## Wi-Fi
 <a id="B1"></a>
 #### Cannot connect to Wi-Fi 
 If your device does not connect to your Wi-Fi and you've made sure the Wi-Fi credentials are correct, it is caused by using special chars or white spaces in your SSID or Password of your Wi-Fi. Remove them and try again. Other reason can be using an SSID longer than the allowed 32 characters.
@@ -139,7 +139,7 @@ We've also seen reports then when a specific LED light bulb was hooked up near o
 
 All you can really do is check the solder joints, move the device closer to your Access Point. If all else fails, replace the device.
 
-## C. MQTT
+## MQTT
 <a id="C1"></a>
 #### Cannot connect to my MQTT broker
 Make sure you've [configured MQTT](MQTT) correctly. If that didn't solve the issue check your MQTT broker logs. 
@@ -178,7 +178,7 @@ For MQTT disconnections with Arduino core v2.5.0, please try command:
 
    `Sleep 0`
 
-## D. Device
+## Device
 <a id="D2"></a>
 #### Relay clicks and LED flashes at 1 sec intervals
 This indicates that your device did not get flashed properly. In this case it will toggle all it's pins at 1 sec intervals. A flash erase and a new flash is required.
