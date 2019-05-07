@@ -5,9 +5,7 @@
 5. [Use of Variables and tele-](#5-use-of-variables-and-tele-)
 6. [Use a Potentiometer](#6-use-a-potentiometer)
 7. [Setting Variables](#7-setting-variables)
-8. [Arithmetic Commands to be used with VARs](#8-arithmetic-commands-to-be-used-with-vars)
-    - [Sending the value of a sensor to MQTT only when a delta is reached](#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
-    - [Adjust the value of a sensor and send it by MQTT](#8b-adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
+8. [Control device LEDs with Relays](#8-control-device-leds-with-relays)
 9. [Simple Thermostat Example](#9-simple-thermostat-example)
 10. [Simple Staircase Timer](#10-simple-staircase-timer)
     - [Advanced PIR rules for Staircase](#10a-advanced-pir-rules-for-staircase)
@@ -25,7 +23,9 @@
 22. [Invoking rules using clock timer to control a luminance-triggered switch only in mornings](#22-invoking-rules-using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
 23. [Prevent Wemos D1 mini load overcurrent](#23-prevent-wemos-d1-mini-load-overcurrent)
 24. [Using dummy relays to send Serial codes to the MCU](#24-Using-dummy-relays-to-send-Serial-codes-to-the-MCU)
-
+25. [Arithmetic Commands to be used with VARs](#25-arithmetic-commands-to-be-used-with-vars)
+    - [Sending the value of a sensor to MQTT only when a delta is reached](#sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
+    - [Adjust the value of a sensor and send it by MQTT](#adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
 [BackToTop](#top)
 
 ------------------------------------------------------------------------------
@@ -231,69 +231,17 @@ Well at least not as you probably would expect. The var1 value used by the power
 [BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
-
-#### 8. Arithmetic commands to be used with VARs
-
-* ADD
-
-`ADD1` to `ADD5`: Add a value to `VARx`
-Syntax: `ADDx value`
-Usage: `ADD1 15`
-Result: `VAR1 = VAR1 + 15`
-
-* SUBTRACT
-
-`SUB1 `to `SUB5`: Subtract a value from `VARx`
-Syntax: `SUBx value`
-Usage: `SUB1 15`
-Result: `VAR1 = VAR1 - 15`
-
-* MULTIPLY
-
-`MULT1 `to `MULT5`: Multiply a value to `VARx`
-Syntax: `MULTx value`
-Usage: `MULT1 15`
-Result: `VAR1 = VAR1 * 15`
-
-* SCALE A VALUE
-
-`SCALE1 `to `SCALE5`: Scale a value from a low and high limit to another low and high limit and store it in `VARx` (directly equivalent to MAP arduino command)
-
-Syntax: `SCALEx value, fromLow, fromHigh, toLow, toHigh`
-
-where,
-
-_value_: the number to scale
-_fromLow_: the lower bound of the value’s current range
-_fromHigh_: the upper bound of the value’s current range
-_toLow_: the lower bound of the value’s target range
-_toHigh_: the upper bound of the value’s target range
-
-_(omitted values are taken as zero)_
-
-Usage: `SCALE1 15, 0, 100, 0, 1000`
-Result: `VAR1 = 150`
-
-#### 8.a. Sending the value of a sensor to MQTT only when a delta is reached
-
-When it is needed that a sensor value is only sent when it changes a delta, can be solved applying the following rule example:
+#### 8.Control device LEDs with Relays
+If a device has more than one relay and LEDs on different GPIOs (not connected to the relay) you need to use rules to display current relay status on LEDs. This example is a 3 gang wall switch. Instead of LEDs you need to assign 3 dummy relays that will be controlled when the real relays are switched to reflect their status.
 
 ```
-Rule
-on SI7021#temperature>%var1% do backlog var1 %value%; publish stat/sonoff/temp %value%; var2 %value%; add1 2; sub2 2 endon
-on SI7021#temperature<%var2% do backlog var2 %value%; publish stat/sonoff/temp %value%; var1 %value%; add1 2; sub2 2 endon
+seriallog 0
+rule1 on power1#state do power4 %value% endon on power2#state do power5 %value% endon on power3#state do power6 %value% endon
+rule1 1
+ledmask 0x0000
+setoption13 1
 ```
-
-#### 8.b. Adjust the value of a sensor and send it by MQTT
-
-This example adds 2 degrees to the measured temperature and then sends that value to a MQTT topic.
-
-```
-Rule
-on tele-SI7021#temperature do backlog var1 %value%; add1 2; event sendtemp endon
-on event#sendtemp do publish stat/sonoff/temp %var1% endon
-```
-
+Note: This method doubles the number of flash writes. [Link to the device](https://blakadder.github.io/templates/DS-102_3.html)
 
 [BackToExamples](#examples)
 
@@ -970,3 +918,69 @@ Another rule was created to issued commands on boot so the serial interface work
 ```
 Rule3 on system#boot do backlog baudrate 9600; seriallog 2; serialsend5 55aa000300010306 endon on event#high do backlog serialsend5 55AA00060005650400010175; publish2 stat/diffuser/FAN high endon on event#low do backlog serialsend5 55AA00060005650400010074; publish2 stat/diffuser/FAN low endon
 ```
+#### 25. Arithmetic commands to be used with VARs
+
+* ADD
+
+`ADD1` to `ADD5`: Add a value to `VARx`
+Syntax: `ADDx value`
+Usage: `ADD1 15`
+Result: `VAR1 = VAR1 + 15`
+
+* SUBTRACT
+
+`SUB1 `to `SUB5`: Subtract a value from `VARx`
+Syntax: `SUBx value`
+Usage: `SUB1 15`
+Result: `VAR1 = VAR1 - 15`
+
+* MULTIPLY
+
+`MULT1 `to `MULT5`: Multiply a value to `VARx`
+Syntax: `MULTx value`
+Usage: `MULT1 15`
+Result: `VAR1 = VAR1 * 15`
+
+* SCALE A VALUE
+
+`SCALE1 `to `SCALE5`: Scale a value from a low and high limit to another low and high limit and store it in `VARx` (directly equivalent to MAP arduino command)
+
+Syntax: `SCALEx value, fromLow, fromHigh, toLow, toHigh`
+
+where,
+
+_value_: the number to scale
+_fromLow_: the lower bound of the value’s current range
+_fromHigh_: the upper bound of the value’s current range
+_toLow_: the lower bound of the value’s target range
+_toHigh_: the upper bound of the value’s target range
+
+_(omitted values are taken as zero)_
+
+Usage: `SCALE1 15, 0, 100, 0, 1000`
+Result: `VAR1 = 150`
+
+#### Sending the value of a sensor to MQTT only when a delta is reached
+
+When it is needed that a sensor value is only sent when it changes a delta, can be solved applying the following rule example:
+
+```
+Rule
+on SI7021#temperature>%var1% do backlog var1 %value%; publish stat/sonoff/temp %value%; var2 %value%; add1 2; sub2 2 endon
+on SI7021#temperature<%var2% do backlog var2 %value%; publish stat/sonoff/temp %value%; var1 %value%; add1 2; sub2 2 endon
+```
+
+#### Adjust the value of a sensor and send it by MQTT
+
+This example adds 2 degrees to the measured temperature and then sends that value to a MQTT topic.
+
+```
+Rule
+on tele-SI7021#temperature do backlog var1 %value%; add1 2; event sendtemp endon
+on event#sendtemp do publish stat/sonoff/temp %var1% endon
+```
+
+
+[BackToExamples](#examples)
+
+------------------------------------------------------------------------------
