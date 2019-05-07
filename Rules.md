@@ -24,7 +24,7 @@ Every rule needs to follow this syntax:
 
 **`<trigger>`** is what needs to occur for the rule to execute the `<command>` after `do`.
 
-**`do`** is the separator between the <trigger> and <command>
+**`do`** is the separator between the `<trigger>` and `<command>`
 
 **`endon`**  marks the end of that rule. It can be followed by another rule. Alternative you can end the rule with `break` instead.
 
