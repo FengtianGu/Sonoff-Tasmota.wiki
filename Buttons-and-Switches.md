@@ -99,7 +99,7 @@ The switch will send a toggle command when pressed (closing the circuit). When t
 
 When held for time set in `SetOption32` (default = 4s) sends HOLD message (Use Switch<x>#state=3 in rules).
 
->Long press or hold can be used in [conjunction with rules](Rules#1-use-long-press-action-on-a-switch) to create additional features or to control another Tasmota device.
+>Long press or hold can be used in [conjunction with rules](Rule-cookbook#1-use-long-press-action-on-a-switch) to create additional features or to control another Tasmota device.
 
 **`SwitchMode 7`**
 
