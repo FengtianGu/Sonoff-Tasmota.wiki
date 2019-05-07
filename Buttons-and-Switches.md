@@ -46,7 +46,7 @@ Apart from the default toggling of the relay, switches can be configured to do l
 ## [SwitchMode](Commands#switchmode)
 > For visual learners: [Tasmota Switchmode Explained](https://www.youtube.com/watch?v=kiXAGkyqFeU) - video by Dr Zzs
 
-To change the mode of a switch or button use the [`SwitchMode`](Commands#switchmode) command. If there is more than one use `SwitchMode<x>` where <x> is the number of your switch or button  from GPIO configuration.
+To change the mode of a switch or button use the [`SwitchMode`](Commands#switchmode) command. If there is more than one, use `SwitchMode<x>` where `<x>` is the number of your switch or button from GPIO configuration.
 
 **`SwitchMode 0`**
 
