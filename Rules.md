@@ -29,15 +29,15 @@ Every rule needs to follow this syntax:
 **`endon`**  marks the end of that rule. It can be followed by another rule. 
 
 Alternatively you can end the rule with `break`.<br>
-**`break`** will stop the execution for all the triggers that follow this rule inside the rule buffer. If a trigger that ends with `break` occurs, the following triggers of that rule buffer will not be executed. This allows the rules to simulate "IF .. ELSEIF .. ELSE .. ENDIF". 
+**`break`** will stop the execution for all the triggers that follow this rule inside the rule set. If a trigger that ends with `break` occurs, the following triggers of that rule set will not be executed. This allows the rules to somewhat simulate an "IF THEN" statement. 
 
 Rules are defined by using the [`Rule<x>`](Commands#rule) command. After defining one you have to activate the rule (turn it on) using `Rule<x> 1`. Similarly you can deactivate the rule using `Rule<x> 0`. 
 
 See [Commands](Commands#Rules) for a complete list of rules related commands.
 
-There are 3 separate buffers for rule definitions called `Rule1`, `Rule2` and `Rule3`. Each buffer contain as many rules as can fit within a 511 character limit. Whenever a rule buffer is active all the rules in it will fire.
+There are 3 separate rule sets called `Rule1`, `Rule2` and `Rule3`. Each rule set can contain as many rules as can fit within the 512 character limit. Whenever a rule set is active all the rules in it will fire.
 
-Rules inside a buffer can be concatenated and have to be in one line:
+Rules inside a rule set can be concatenated and have to be in one line:
 
 ```on <trigger1> do <command> endon on <trigger2> do <command> endon ...```
 
