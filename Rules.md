@@ -22,7 +22,7 @@ Every rule needs to follow this syntax:
 
 **`on`** marks the start of a new rule. 
 
-**`<trigger>`** is what needs to occur for the rule to execute the `<command>` after `do`.
+**`<trigger>`** is what needs to occur for the rule to execute the `<command>`
 
 **`do`** is the separator between the `<trigger>` and `<command>`
 
