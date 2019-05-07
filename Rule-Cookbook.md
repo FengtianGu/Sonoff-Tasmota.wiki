@@ -1,55 +1,55 @@
-[1. Use long press action on a switch](Rules#1-use-long-press-action-on-a-switch)
+[1. Use long press action on a switch](#1-use-long-press-action-on-a-switch)
 
-[2. Execute any MQTT message when a button is pressed](Rules#2-execute-any-mqtt-message-when-a-button-is-pressed)
+[2. Execute any MQTT message when a button is pressed](#2-execute-any-mqtt-message-when-a-button-is-pressed)
 
-[3. Execute Several Commands when a Timer Expires](Rules#3-execute-several-commands-when-a-timer-expires)
+[3. Execute Several Commands when a Timer Expires](#3-execute-several-commands-when-a-timer-expires)
 
-[4. Usage of one-shot (once)](Rules#4-usage-of-one-shot-once)
+[4. Usage of one-shot (once)](#4-usage-of-one-shot-once)
 
-[5. Use of Variables and tele-](Rules#5-use-of-variables-and-tele-)
+[5. Use of Variables and tele-](#5-use-of-variables-and-tele-)
 
-[6. Use a Potentiometer](Rules#6-use-a-potentiometer)
+[6. Use a Potentiometer](#6-use-a-potentiometer)
 
-[7. Setting Variables](Rules#7-setting-variables)
+[7. Setting Variables](#7-setting-variables)
 
-[8. Arithmetic Commands to be used with VARs](Rules#8-arithmetic-commands-to-be-used-with-vars)
+[8. Arithmetic Commands to be used with VARs](#8-arithmetic-commands-to-be-used-with-vars)
 
-  [8.a. Sending the value of a sensor to MQTT only when a delta is reached](Rules#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
+  [8.a. Sending the value of a sensor to MQTT only when a delta is reached](#8a-sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
 
-  [8.b. Adjust the value of a sensor and send it by MQTT](Rules#8b-adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
+  [8.b. Adjust the value of a sensor and send it by MQTT](#8b-adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
 
-[9. Simple Thermostat Example](Rules#9-simple-thermostat-example)
+[9. Simple Thermostat Example](#9-simple-thermostat-example)
 
-[10. Simple Staircase Timer](Rules#10-simple-staircase-timer)
+[10. Simple Staircase Timer](#10-simple-staircase-timer)
 
-[10.a. Advanced PIR rules for Staircase](Rules#10a-advanced-pir-rules-for-staircase)
+[10.a. Advanced PIR rules for Staircase](#10a-advanced-pir-rules-for-staircase)
 
-[11. Energy Saving Smart Switch](Rules#11-energy-saving-smart-switch)
+[11. Energy Saving Smart Switch](#11-energy-saving-smart-switch)
 
-[12. Controlling Timers Enable from a switch](Rules#12-controlling-timers-enable-from-a-switch)
+[12. Controlling Timers Enable from a switch](#12-controlling-timers-enable-from-a-switch)
 
-[13. Toggle a Relay only when holding the button for 2 seconds](Rules#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
+[13. Toggle a Relay only when holding the button for 2 seconds](#13-toggle-a-relay-only-when-holding-the-button-for-2-seconds)
 
-[14. Rule to Make Sure Light is on at Night](Rules#14-rule-to-make-sure-light-is-on-at-night)
+[14. Rule to Make Sure Light is on at Night](#14-rule-to-make-sure-light-is-on-at-night)
 
 
-[15. Rule to enable a PIR Sensor only at night](Rules#15-rule-to-enable-a-pir-sensor-only-at-night)
+[15. Rule to enable a PIR Sensor only at night](#15-rule-to-enable-a-pir-sensor-only-at-night)
 
-[16. Using an external button with single press - double press and hold](Rules#16-using-an-external-button-with-single-press---double-press-and-hold)
+[16. Using an external button with single press - double press and hold](#16-using-an-external-button-with-single-press---double-press-and-hold)
 
-[17. Rule to enable or disable doorbell relay with HTTP call](Rules#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
+[17. Rule to enable or disable doorbell relay with HTTP call](#17-rule-to-enable-or-disable-doorbell-relay-with-http-call)
 
-[18. Rule to force automatic reconnection to MQTT server via SD DNS](Rules#18-rule-to-force-automatic-reconnection-to-mqtt-server-via-sd-dns)
+[18. Rule to force automatic reconnection to MQTT server via SD DNS](#18-rule-to-force-automatic-reconnection-to-mqtt-server-via-sd-dns)
 
-[19. Rule to change distance to percentage](Rules#19-rule-to-change-distance-to-percentage)
+[19. Rule to change distance to percentage](#19-rule-to-change-distance-to-percentage)
 
 [20. Rules to distinguish Switch1 and Switch2 without the use of Relay1 and Relay2](Rules/#20-rules-to-distinguish-switch1-and-switch2-without-the-use-of-relay1-and-relay2)
 
-[21. Rule for receiving state of intercom doorbell (or anything that triggers your SWITCHX more than one times).](Rules#21-rule-for-receiving-state-of-intercom-doorbell-or-anything-that-triggers-your-switchx-more-than-one-times)
+[21. Rule for receiving state of intercom doorbell (or anything that triggers your SWITCHX more than one times).](#21-rule-for-receiving-state-of-intercom-doorbell-or-anything-that-triggers-your-switchx-more-than-one-times)
 
-[22. Invoking rules using clock timer to control a luminance-triggered switch only in mornings](Rules#22-invoking-rules-using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
+[22. Invoking rules using clock timer to control a luminance-triggered switch only in mornings](#22-invoking-rules-using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
 
-[23. Prevent Wemos D1 mini load overcurrent](Rules#1-prevent-wemos-d1-mini-load-overcurrent)
+[23. Prevent Wemos D1 mini load overcurrent](#1-prevent-wemos-d1-mini-load-overcurrent)
 [BackToTop](#top)
 
 ------------------------------------------------------------------------------
@@ -91,7 +91,7 @@ Result
 - When button 1 is pressed the rule kicks in and sends a MQTT message substituting variable `%value%` with the button state like `cmnd/ring2/power 2`. When button 2 is pressed a MQTT message like `cmnd/strip1/power 2` will be sent.
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -114,7 +114,7 @@ Result
 If you want to have blink functionality define a rule like `on clock#Timer=5 do power 3 endon`
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -133,7 +133,7 @@ Now the MQTT message will be sent once, and only once, while the condition is me
 It meets the 'hard thermostat' requests that have been common.
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -157,7 +157,7 @@ Result
 Clever Dickies now finally have a way to send Temperatures from multiple DS18B20 to Domoticz.
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -187,7 +187,7 @@ Result
 NOTE: You might want to execute command `SaveData 2` to reduce flash writes ;-)
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -252,7 +252,7 @@ Note that the following won't work:
 Well at least not as you probably would expect. The var1 value used by the power1 command will be the value present before the backlog command is executed. This is so, because the rule will replace %var1% BEFORE the backlog commands are put in the backlog-log.
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -319,7 +319,7 @@ on event#sendtemp do publish stat/sonoff/temp %var1% endon
 ```
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -364,7 +364,7 @@ An available button is configured as switch to set thermostat ON or OFF
 `on event#toggling1=1 do mem 0 endon`
 
 Check temp sensor connection. If fails, set to off and turn off thermostat. Also continue checking
-`on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon`
+`on #Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon`
 
 Resets checking timer if temperature is connected
 `on tele-SI7021#temperature do backlog var1 1; RuleTimer1 30; event ctrl_ready=1; event temp_demand=%value% endon`
@@ -403,13 +403,13 @@ INITIAL CONFIG: (To note RuleTimer1 must be greater that TelePeriod for expected
 RULES:
 
 ```
-Rule1 on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on tele-SI7021#temperature do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
+Rule1 on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on #Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on tele-SI7021#temperature do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
 ```
 
 EXAMPLE RULES WITHOUT TEMP SENSOR TO TEST THE THERMOSTAT RULES
 
 ```
-Rule on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on event#temp do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
+Rule on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on #Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on event#temp do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
 ```
 
 TESTS:
@@ -427,14 +427,14 @@ TIMERS:
 `Rule2 on Clock#Timer=1 do mem 1 endon on Clock#Timer=2 do mem 0`
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
 #### 10. Simple Staircase Timer
 **Rule:**
 
-`Rule1 on button1#state do backlog power1 %value%; RuleTimer1 600 endon on Rules#Timer=1 do power1 off endon`
+`Rule1 on button1#state do backlog power1 %value%; RuleTimer1 600 endon on #Timer=1 do power1 off endon`
 
 **Result:**
 
@@ -446,12 +446,12 @@ TIMERS:
 
  * Additionally RuleTimer1 will begin to countdown 10 minutes
 
-` on Rules#Timer=1 do power1 off endon`
+` on #Timer=1 do power1 off endon`
 
  * After the RuleTimer1 expires the light will be switched off (if you forgot to switch it off)
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 #### 10.a. Advanced PIR rules for Staircase
@@ -479,7 +479,7 @@ and i type the following rules in the konsole:
 
 `Rule1 on analog#a0<400 do backlog Rule3 0; Rule2 1 endon on analog#a0>500 do backlog Rule2 0; Rule3 1 endon`
 
-`Rule2 on switch1#state do backlog power1 1; RuleTimer1 30 endon on Rules#Timer=1 do power1 off endon`
+`Rule2 on switch1#state do backlog power1 1; RuleTimer1 30 endon on #Timer=1 do power1 off endon`
 
 `Rule3 on switch1#state do power1 off endon`
 
@@ -504,13 +504,13 @@ disable Rule2 and activate Rule3
 
  * Rule2 activates the LEDs for RuleTimer1 30 seconds on each trigger from PIR the RuleTimer start again.
 
-`on Rules#Timer=1 do power1 off`
+`on #Timer=1 do power1 off`
 The LEDs turn off after the RuleTimer expires
 
 * Rule3 is active on daylight and pipe the PIR signal in a power1 off signal. The LEDs stay off.
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -534,7 +534,7 @@ Rule on switch1#state=1 do var1 100 endon on switch1#state=0 do backlog var1 0; 
 ```
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -553,7 +553,7 @@ Switchmode1 1 will make Switch1#state to be 1 when ON and 0 when OFF
 If you don't set Switchmode1 or it is equal 0, it will only have Switch1#state=2 (toggle) and the previous rule will not work.
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -597,7 +597,7 @@ Rule 1
 ```
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -620,7 +620,7 @@ The previous rules are conditionals that represent the following logic:
 IF %time%>%sunset DO power1 1 / IF %time%<%sunrise DO power1 1
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -644,7 +644,7 @@ on event#checksunset>%sunset% do power1 1 endon
 Rule1 1
 ```
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -720,7 +720,7 @@ Rule on Switch1#State=3 do Power1 2 endon on Switch1#State=2 do Delay endon
 Rule 1
 ```
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -779,7 +779,7 @@ http://<tasmotaIP>/cm?&user=<tasmotaUsername>&password=<tasmotaPassword>&cmnd=ev
 ```
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 #### 18. Rule to force automatic reconnection to MQTT server via SD DNS
 
@@ -808,7 +808,7 @@ mosquitto_pub -h mqtt_server.local -t "cmnd/sonoff-0657/MqttHost" -m ''
 ```
 
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -827,7 +827,7 @@ on event#senddistance do backlog SCALE1 %var1%, 128, 69, 0, 100; event pubdata e
 on event#pubdata do publish tele/pannrum-temp/SENSOR %var1% endon
 ```
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -873,7 +873,7 @@ Output:
 00:05:16 MQT: stat/wemos-4/RESULT = {"POWER1":"0"}
 ```
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 ------------------------------------------------------------------------------
 
@@ -898,7 +898,7 @@ on Switch2#State do backlog add1 1; event START endon
 on event#START do event BELL=%var1% endon
 on event#BELL=1.000 do backlog publish cmnd/bell/power on; RuleTimer1 60 endon
 on event#BELL=0 do publish cmnd/bell/power off endon
-on Rules#Timer=1 do backlog var1 0; event BELL=%var1% endon
+on #Timer=1 do backlog var1 0; event BELL=%var1% endon
 ```
 
 description:
@@ -913,7 +913,7 @@ description:
 
 In this case we have lock for 60 seconds for multiple people calls or to be resistant for speaker voltage drops.
 
-[BackToExamples](Rules#examples)
+[BackToExamples](#examples)
 
 #### 22. Invoking Rules using Clock Timer to control a Luminance triggered switch (only in mornings)
 
