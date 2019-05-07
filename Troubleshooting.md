@@ -25,12 +25,12 @@ On systems running rsyslog (most linux distros), edit the file /etc/rsyslog.conf
 $ModLoad imudp
 $UDPServerRun 514
 
-# Erasing flash
+## Erasing flash
 This approach solved a lot of small issues. Sometimes this is due to a bad flash, a bad OTA or invalid data that remains in the flash where the SDK memory is.
 
 Erase flash and flash the latest precompiled bins from http://thehackbox.org/tasmota/ over serial.
 
-## esptool
+### esptool
 Using the latest esptool makes this process "rather" easy.
 
 1. Go to https://github.com/espressif/esptool and read the README.md regarding installing esptool which comes down to
@@ -43,7 +43,7 @@ Using the latest esptool makes this process "rather" easy.
   - Erase the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
 3. Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
 
-## PlatformIO + esptool
+### PlatformIO + esptool
 With the Command Prompt execute:
 1. cd %USERPROFILE%\\.platformio\python27\Scripts\
 2. pip install pyserial
@@ -52,6 +52,11 @@ With the Command Prompt execute:
 After this you can use the same commands as above:
 1. esptool --port COM5 erase_flash
 2. esptool --port COM5 write_flash --flash_mode dout --flash_size 1MB 0x0 firmware.bin
+
+## MQTT traffic
+To check the flow of MQTT traffic you can use [MQTT Explorer](https://mqtt-explorer.com/) which shows your entire MQTT traffic in an organised and structured way.
+
+[Tasmota Device Manager](https://github.com/jziolkowski/tdm) offers an overview of all your Tasmota devices using MQTT protocol. You can manage them, use device features and do basic troubleshooting with ease. It also cleanly displays if your device is dropping from the network often or reboots unexpectedly.
 
 ## Running out of memory
 This typically shows up in the device working when it first starts up (hitting the button toggles the relay), but some time later it either reboots or some function won't work.
