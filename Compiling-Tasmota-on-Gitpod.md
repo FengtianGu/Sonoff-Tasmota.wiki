@@ -1,5 +1,6 @@
 Even if we offer various Tasmota flavors, sometimes the ready-to-flash binary aren't enough.
 Do you want to enable or disable some features, or simply change some parameters? Then you need to compile yourself a binary.
+
 If you are not skilled enough or don't want to install an IDE (Integrated Development Environment) like PlatformIO or Arduino-IDE on your computer, you can compile yourself in a breeze on [GitPod](https://www.gitpod.io/).
 
 #### Gitpod:
