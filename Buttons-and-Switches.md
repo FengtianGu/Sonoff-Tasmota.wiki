@@ -107,7 +107,7 @@ When held for time set in `SetOption32` (default = 4s) sends HOLD message (Use S
 
 The switch will send a toggle command when pressed and another toggle command when released.
 
->`SwitchMode 7` has the same behaviour as the default `SwitchMode 0`*
+>`SwitchMode 7` has the same behaviour as the default `SwitchMode 0`
 
 ## [SwitchTopic](Commands#switchtopic)
 SwitchTopic and ButtonTopic are almost identical in use. Read [ButtonTopic](Button-usage#ButtonTopic) for its guide.
