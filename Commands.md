@@ -496,7 +496,7 @@ OPTION|	OPTION Value|	OPTION|	OPTION Value
 15|	Button 7|	255|	EMPTY
 16|	Button 8	|
 
-### Displays
+### [Displays](https://github.com/arendst/Sonoff-Tasmota/wiki/Displays)
 
 |Command		 | Parameters		
 |:---		 | :---
