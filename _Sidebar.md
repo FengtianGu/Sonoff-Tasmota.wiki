@@ -1,7 +1,6 @@
 [**Home**](https://github.com/arendst/Sonoff-Tasmota/wiki)<br>
 [**What's New**](What's-New)<br>
 [**Contributing**](Contributing)<br>
-[**FAQ**](FAQ)<br>
 <br>
 **Installation**<br>
 [**Prerequisites**](Prerequisites)<br>
@@ -12,6 +11,7 @@
 [**Upgrading**](Upgrading)<br>
 [**Troubleshooting**](Troubleshooting)<br>
 [**Tutorials**](Tutorials)<br>
+[**FAQ**](FAQ)<br>
 <br>
 **Device Configuration**<br>
 [**Device Templates**](https://blakadder.github.io/templates/)<br>
