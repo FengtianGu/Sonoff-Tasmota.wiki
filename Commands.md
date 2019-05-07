@@ -154,7 +154,7 @@ Upgrade|`1` = download firmware from `OtaUrl` and restart<BR>`<value>` = downloa
 Upload|`1` = download firmware from `OtaUrl` and restart<BR>`<value>` = download firmware from `OtaUrl` if \<value\> is higher than device version<a id="WebLog"></a>
 WebLog|`0` = disable web logging<BR> `1` = show only error messages<BR> `2` = show error and info messages<BR>`3` = show error, info and debug messages<BR>`4` = show all messages
 	
-### Wi-Fi				
+### [Wi-Fi](https://github.com/arendst/Sonoff-Tasmota/wiki/Troubleshooting#Wi-Fi-issues-arduino-core-versions-and-espressif-sdk)				
 				
 |Command		 | Parameters
 |:---		 | :---
