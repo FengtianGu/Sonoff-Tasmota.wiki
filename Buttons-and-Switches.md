@@ -41,7 +41,7 @@ Apart from the default toggling of the relay, switches can be configured to do l
 >
 >A built in push-button can be configured as a Switch and a toggle switch can be configured as a Button. We don't recommend to do so, but it is entirely possible! 
 
-## Switch and button options
+## Switch and Button options
 
 ## [SwitchMode](Commands#switchmode)
 > For visual learners: [Tasmota Switchmode Explained](https://www.youtube.com/watch?v=kiXAGkyqFeU) - video by Dr Zzs
