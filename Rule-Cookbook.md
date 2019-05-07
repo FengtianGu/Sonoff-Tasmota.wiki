@@ -25,6 +25,7 @@
 22. [Invoking rules using clock timer to control a luminance-triggered switch only in mornings](#22-invoking-rules-using-clock-timer-to-control-a-luminance-triggered-switch-only-in-mornings)
 23. [Prevent Wemos D1 mini load overcurrent](#23-prevent-wemos-d1-mini-load-overcurrent)
 24. [Using dummy relays to send Serial codes to the MCU](#24-Using-dummy-relays-to-send-Serial-codes-to-the-MCU)
+
 [BackToTop](#top)
 
 ------------------------------------------------------------------------------
@@ -955,7 +956,7 @@ Rule
 Result
 - When a user raises brightness to a level using more than 0.1A the rule kicks in and lowers the current by executing command `Dimmer 10` and changes the color to Red with command `Color 10,0,0`.
 
-24. Using dummy relays to send Serial codes to the MCU
+#### 24. Using dummy relays to send Serial codes to the MCU
 
 By having a device ([Oil Diffusser](https://blakadder.github.io/templates/oil_diffuser_550ml.html) that controls all its features through an MCU and reports the states in serial codes to the ESP8266 I had to create some rules to control it using the Web UI or standard Power commands.
 
