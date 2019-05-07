@@ -29,5 +29,6 @@
 ### Non-English Tutorials
 * DE - [Tuya Geräte Flashen](https://www.youtube.com/watch?v=0MAPHmvPGFM)
 * DE - [ESP8266 flashen von A - Z](https://www.youtube.com/watch?v=Xfb8Y1R-y1U)
+* FR - [Add a switch to Sonoff Basic](https://www.domo-blog.fr/ajouter-un-bouton-physique-au-sonoff-basic/)
 * IT - [Installazione firmware Tasmota su Sonoff Basic](https://www.youtube.com/watch?v=kFkPk2TDNg8)
 
