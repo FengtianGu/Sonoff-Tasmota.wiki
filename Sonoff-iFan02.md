@@ -19,8 +19,9 @@ If you have an Arduino you may be able to flash without providing an additional 
 An easy way that I used for flashing was using a CP2102 USB to TTL(can't confirm if other ttl to usb works as well or not). Connect RX -> TX | 3.3 -> 3.3 | TX -> RX | GND -> GND  and connect TP16 to GND (as used in the TTL). 
 
 Press hold the button while connecting to the computer. I flashed the tasmota bin file using ESP Flash tool, flashed successfully at first attempt.
-
-The FTDI232-1 USB to serial interface works fine for the flashing operation but you should transfer to mains power to test the module. (Hold the GPIO0 to GND whilst connecting the USB to the computer then disconnect GPIO0 from GND and proceed to flashing)
+*************
+The FTDI232-1 USB to serial interface works fine for the flashing operation (Hold the GPIO0 to GND whilst connecting the USB to the computer then disconnect GPIO0 from GND and proceed to flashing). You should transfer to mains power to test the module. 
+************
 
 Images
 https://drive.google.com/open?id=1wTlpXhFoSty7vdHFppUUrNNYyMt2x-HV
