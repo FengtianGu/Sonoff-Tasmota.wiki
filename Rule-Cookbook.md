@@ -32,14 +32,16 @@
 
 #### 1. Use long press action on a switch
 
-Activate long press action with `Switchmode 5` first and shorten long press time to 2 seconds.
-Long pressing on switch1 sends `POWER TOGGLE` command to the `sonoff02` device
+Activate long press action with `Switchmode 5` and shorten long press time to 2 seconds (`Setoption32 20´).
+
+Long pressing on switch1 sends `POWER 2` (toggle action) command to the `sonoff02` device
 ```
 SwitchMode 5
 SetOption32 20
 Rule on switch1#state=3 do cmnd/sonoff02/POWER 2 endon
 Rule 1
 ```
+Notice we use `Rule` which edits `Rule1` rule set. They can be used interchangeably.
 ------------------------------------------------------------------------------
 
 #### 2. Execute any MQTT message when a button is pressed
