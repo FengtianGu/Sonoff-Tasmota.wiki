@@ -62,7 +62,7 @@ Tele-[SensorName]#[ValueName]
 Comparison operators are:
 
 |Operator|Function|
-|---|---|
+|:-:|:--|
 |`=` | equal to (used for string comparison)|
 |`==`| equal to (used for numerical comparison)|
 |`>`| greater than|
