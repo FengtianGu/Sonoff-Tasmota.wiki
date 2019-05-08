@@ -42,6 +42,7 @@ Rule on switch1#state=3 do cmnd/sonoff02/POWER 2 endon
 Rule 1
 ```
 Notice we use `Rule` which edits `Rule1` rule set. They can be used interchangeably.
+
 ------------------------------------------------------------------------------
 
 #### 2. Execute any MQTT message when a button is pressed
