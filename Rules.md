@@ -142,8 +142,8 @@ They provide a means to store the trigger `%value%` to be used in any rule.
 The value of a `Var<x>` and `Mem<x>` can be:
 - any number
 - any text
-- %var1% - %var5%
-- %mem1% - %mem5%- 
+- %var1% to %var5%
+- %mem1% to %mem5% 
 - %time%
 - %timestamp%
 - %uptime%
