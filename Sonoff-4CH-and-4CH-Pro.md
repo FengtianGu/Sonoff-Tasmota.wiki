@@ -6,6 +6,8 @@
 
 Unlike most Sonoff modules that use the ESP8266 SOC, the Sonoff 4CH is based on the ESP8285.
 
+The "Sonoff 4CH R2 V1.0" can be flashed using the FTDI 232-1 USB to serial converter. The Rx and Tx pins are correctly labelled. The button labelled IO0 does put the module in flash mode.
+
 **Sonoff 4CH Pro**
 
 * [Itead Product Page](http://sonoff.itead.cc/en/products/sonoff/sonoff-4ch-pro)
