@@ -60,14 +60,17 @@ Tele-[SensorName]#[ValueName]
 ```
 
 Comparison operators are:
-```
-"=", ">", "<", "|"
-"==", ">=", "<=", "!="
 
-"=" operator is used for string comparison
-"==" operator is used for numerical comparison
-"|" operator is used for modulo calculation remainder = 0 (i.e., exact division)
-```
+|Operator|Function|
+|---|---|
+|`=` | equal to (used for string comparison)|
+|`==`| equal to (used for numerical comparison)|
+|`>`| greater than|
+|`<`| lesser than|
+|`!=`| not equal to|
+|`>=`| greater than or equal to|
+|`<=`| lesser than or equal to|
+|`\|`| used for modulo calculation remainder = 0 (i.e., exact division)|
 
 Some of available triggers:
 
