@@ -25,6 +25,8 @@ On systems running rsyslog (most linux distros), edit the file /etc/rsyslog.conf
 $ModLoad imudp
 $UDPServerRun 514
 
+If you do not have access to a Linux system, there are [Microsoft Windows Syslog server options](https://www.ittsystems.com/best-free-syslog-server-windows/).
+
 ## Erasing flash
 This approach solved a lot of small issues. Sometimes this is due to a bad flash, a bad OTA or invalid data that remains in the flash where the SDK memory is.
 
