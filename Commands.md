@@ -263,37 +263,37 @@ Note: Information on sensors documented below is transmitted in the Tasmota tele
 Command		 | Parameters
 :---		 | :---
 Altitude|<a id="Altitude"></a>`-30000..30000` - altitude in meters<a id="AmpRes"></a>
-AmpRes | Current sensor resolution<BR>`0..3` = maximum number of decimal points<a id="Counter"></a>
+AmpRes | Current sensor resolution<BR>`0..3` = maximum number of decimal places<a id="Counter"></a>
 Counter\<x\>|`0` = reset Counter\<x\><BR> `1..64900` = preset Counter\<x\><BR>`-1..-64900` = decrease Counter\<x\><BR>`+1..+64900` = increase Counter\<x\><BR>In order to define and use a Counter, _**you must configure one of the free device GPIO as 'Counter<x>'**_<a id="CounterDebounce"></a>
 CounterDebounce|`0` = turn off counter debounce<BR> `1..3200` = set counter debounce time in msec<a id="CounterType"></a>
 CounterType\<x\>|`0` = set Counter\<x\> as pulse Counter<BR>`1` = set Counter\<x\> as pulse Timer<a id="EnergyRes"></a>
-EnergyRes | Energy sensor resolution<BR>`0..5` = maximum number of decimal points<a id="HumRes"></a>
-HumRes | Humidity sensor resolution<BR>`0..3` = maximum number of decimal points<a id="PressRes"></a>
-PressRes | Pressure sensor resolution<BR>`0..3` = maximum number of decimal points<a id="Sensor13"></a>
+EnergyRes | Energy sensor resolution<BR>`0..5` = maximum number of decimal places<a id="HumRes"></a>
+HumRes | Humidity sensor resolution<BR>`0..3` = maximum number of decimal places<a id="PressRes"></a>
+PressRes | Pressure sensor resolution<BR>`0..3` = maximum number of decimal places<a id="Sensor13"></a>
 Sensor13 | [INA219](http://www.ti.com/product/INA219) low voltage current sensor calibration mode<BR>`0` = set INA219 calibration to max 32V and 2A<BR>`1` = set INA219 calibration to max 32V and 1A<BR>`2` = set INA219 calibration to max 16V and 0.4A<a id="Sensor15"></a>
 Sensor15 | [Automatic Baseline Correction](https://github.com/arendst/Sonoff-Tasmota/blob/c97ea4d9176eb7e87abff5f963a0f1c60f0a5e52/sonoff/xsns_15_mhz19.ino#L47) for [MH-Z19B](MH-Z19B) CO<sub>2</sub> sensor<BR>`0` = disabled<BR>`1` = enabled *(default)*<BR>`2` = disable and start manual calibration from 400 ppm of CO<sub>2</sub><BR>`9` = reset sensor to factory defaults<BR>`1000` = sets measurement range to 1000ppm CO<sub>2</sub><BR>`2000` = sets measurement range to 2000ppm CO<sub>2</sub><BR>`3000` = sets measurement range to 3000ppm CO<sub>2</sub><BR>`5000` = sets measurement range to 5000ppm CO<sub>2</sub><a id="Sensor20"></a>
 Sensor20 | [Nova Fitness SDS011](Wemos-D1-Mini-and-Nova-Fitness-SDS011-Laser-Dust-Sensor) dust sensor. *Introduced in 6.5.0.3*<BR>`1..255` = change working period in minutes<a id="Sensor27"></a>
 Sensor27 | [APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level and proximity sensor / disable gestures *(default)* <BR> `1` = enable gesture mode/ disable light level and proximity sensor<BR> `2` = enable gestures with half gain / disable light and proximity sensor<BR>`3..255` = Set [ATIME register](APDS-9960#known-issues) for different integration times<a id="Sensor34"></a>
 Sensor34 | [HX711 load cell](https://github.com/bogde/HX711) sensor calibration<BR>`1` = reset display to 0<BR>`2` = start calibration<BR>`2 <value>` = set reference weight in grams and start calibration<BR>`3` = show reference weight in grams<BR>`3 <value>` = set reference weight in grams<BR>`4` = show calibrated scale value<BR>`4 <value>` = set calibrated scale value<BR>`5` = show max weigth in gram<BR>`5 <value>` = set max weight in grams<BR>`6` = show item weigth in decigram<BR>`6 <value>` = set item weight in decigrams<BR><a id="TempRes"></a>
-TempRes | Temperature sensor resolution<BR>`0..3` = maximum number of decimal points<a id="VoltRes"></a>
-VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal points<a id="WattRes"></a>
-WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal points
+TempRes | Temperature sensor resolution<BR>`0..3` = maximum number of decimal places<a id="VoltRes"></a>
+VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal places<a id="WattRes"></a>
+WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal places
 See also		 | [`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2</sub> sensor
 
 ### [Power Monitoring](Power-Monitoring-Calibration)				
 				
 Command		 | Parameters
 :---		 | :---
-AmpRes |<a id="AmpRes"></a>Current sensor resolution<BR>`0..3` = maximum number of decimal points<a id="CurrentHigh"></a>
+AmpRes |<a id="AmpRes"></a>Current sensor resolution<BR>`0..3` = maximum number of decimal places<a id="CurrentHigh"></a>
 CurrentHigh|`0` = disable current high threshold *(default)*<BR>`<value>` = set current high threshold value in miliamps<a id="CurrentLow"></a>
 CurrentLow|`0` = disable current low threshold *(default)*<BR>`<value>` = set current low threshold value in miliamps<a id="CurrentSet"></a>
 CurrentSet|`<value>` = [calibrate](power-monitoring-calibration) current to target value in mA<a id="EnergyRes"></a>
-EnergyRes | Energy sensor resolution<BR>`0..5` = maximum number of decimal points<a id="EnergyReset"></a>
+EnergyRes | Energy sensor resolution<BR>`0..5` = maximum number of decimal places<a id="EnergyReset"></a>
 EnergyReset | Show Energy Total, Yesterday and Today<a id="EnergyReset1"></a>
 EnergyReset1|`0..42500` = ((p)re)set Energy Today in Wh<a id="EnergyReset2"></a>
 EnergyReset2|`0..42500` = ((p)re)set Energy Yesterday in Wh<a id="EnergyReset3"></a>
 EnergyReset3|`0..42500000` = ((p)re)set Energy Total in Wh<a id="FreqRes"></a>
-FreqRes | Frequency sensor resolution<BR>`0..3` = maximum number of decimal points<a id="FrequencySet"></a>
+FreqRes | Frequency sensor resolution<BR>`0..3` = maximum number of decimal places<a id="FrequencySet"></a>
 FrequencySet|`<value>` = [calibrate](power-monitoring-calibration) frequency to a target value in Hz<a id="MaxPower"></a>
 MaxPower|`0` - disable use maximum power monitoring<BR>`<value>` = set maximum allowed power in W<a id="MaxPowerHold"></a>
 MaxPowerHold|`1` = set default time to 10 seconds to stay over MaxPower before power off<BR>`<value>` = set time in seconds to stay over MaxPower before power off<a id="MaxPowerWindow"></a>
@@ -306,8 +306,8 @@ Status|`8` = show power usage<BR>`9` = show power thresholds<a id="VoltageHigh">
 VoltageHigh|`0` = disable voltage high threshold *(default)*<BR>`<value>` = set voltage high threshold value in V <a id="VoltageLow"></a>
 VoltageLow|`0` = disable voltage low threshold *(default)*<BR>`<value>` = set voltage low threshold value in V <a id="VoltageSet"></a>
 VoltageSet|`<value>` = [calibrate](power-monitoring-calibration) voltage to a target value in V<a id="VoltRes"></a>
-VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal points<a id="WattRes"></a>
-WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal points
+VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal places<a id="WattRes"></a>
+WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal places
 See Also		 | [`SetOption21`](#SetOption21) - Energy monitoring when power is off<BR>[`SetOption33`](#SetOption33) - Configure power monitoring Max_Power_Retry count number<BR>
 
 ### [Light](Lights)
