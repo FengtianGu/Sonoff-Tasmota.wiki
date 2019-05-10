@@ -280,7 +280,7 @@ VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal points
 WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal points
 See also		 | [`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2</sub> sensor
 
-### [Power Monitoring](Sonoff-Pow-and-Pow-R2)				
+### [Power Monitoring](Power-Monitoring-Calibration)				
 				
 Command		 | Parameters
 :---		 | :---
