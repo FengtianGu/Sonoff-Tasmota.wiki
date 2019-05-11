@@ -35,14 +35,14 @@ Erase flash and flash the latest precompiled bins from http://thehackbox.org/tas
 ### esptool
 Using the latest esptool makes this process "rather" easy.
 
-1. Go to https://github.com/espressif/esptool and read the README.md regarding installing esptool which comes down to
-  - Install Python for your operating system from https://www.python.org/
-  - Open a command prompt and install pyserial with command<br/> ``pip install pyserial``
-  - Install esptool with command<br/> ``pip install esptool``
+1. Go to https://github.com/espressif/esptool and read the README.md regarding installing esptool which boils down to:
+    - Download and install Python for your operating system from https://www.python.org
+    - Open a command prompt and install pyserial with command<br/> ``pip install pyserial``
+    - Install esptool with command<br/> ``pip install esptool``
 2. Erase Flash 
-  - Connect your device to a known serial port (say COM5)
-  - Hold the push button and apply 3.3v power to the device from the USB/serial connecting device
-  - Erase the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
+    - Connect your device to a known serial port (say COM5)
+    - Hold the push button and apply 3.3v power to the device from the USB/serial connecting device
+    - Erase the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
 3. Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
 
 ### NodeMCU PyFlasher
