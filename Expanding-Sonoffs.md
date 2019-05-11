@@ -169,5 +169,5 @@ D1 | 5 | 	SCL (I²C) | 	-	 | -
 D6 | 12 | MISO (SPI) | 	- | 	-
 D7 | 13 | 	MOSI (SPI)	 | - | 	-
 D5 | 14 | 	SCK (SPI)	 | - | 	-
-D8 | 15 | 	SS (SPI)	 | 0V	 | Pull-up resistor not usable
+D8 | 15 | 	SS (SPI)	 | 0V	 | Pull-up resistor not usable (extern pull down resistor)
 D0 | 16 | 	Wake up from sleep	 | - | 	No pull-up resistor, but pull-down instead Should be connected to RST to wake up
