@@ -277,8 +277,9 @@ Sensor27 | [APDS-9960](APDS-9960) sensor commands<BR>`0` = enable light level an
 Sensor34 | [HX711 load cell](https://github.com/bogde/HX711) sensor calibration<BR>`1` = reset display to 0<BR>`2` = start calibration<BR>`2 <value>` = set reference weight in grams and start calibration<BR>`3` = show reference weight in grams<BR>`3 <value>` = set reference weight in grams<BR>`4` = show calibrated scale value<BR>`4 <value>` = set calibrated scale value<BR>`5` = show max weigth in gram<BR>`5 <value>` = set max weight in grams<BR>`6` = show item weigth in decigram<BR>`6 <value>` = set item weight in decigrams<BR><a id="TempRes"></a>
 TempRes | Temperature sensor resolution<BR>`0..3` = maximum number of decimal places<a id="VoltRes"></a>
 VoltRes | Voltage sensor resolution<BR>`0..3` = maximum number of decimal places<a id="WattRes"></a>
-WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal places
-See also		 | [`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2</sub> sensor
+WattRes | Power sensor resolution<BR>`0..3` = maximum number of decimal places<a id="WeightRes"></a>
+WeightRes | Load cell sensor resolution<BR>`0..3` = maximum number of decimal places
+See also		 | [`SetOption8`](#SetOption8)  - Show temperature in Celsius *(default)* or Fahrenheit<BR>[`SetOption18`](#SetOption18) - Set status of signal light paired with CO<sub>2</sub> sensor<BR>[`SetOption24`](#SetOption24) - Set pressure units
 
 ### [Power Monitoring](Power-Monitoring-Calibration)				
 				
@@ -391,7 +392,7 @@ SetOption18|Set status of signal light paired with [CO<sub>2</sub> sensor](#sens
 SetOption19|[Home Assistant](Home-Assistant) automatic discovery.<BR>***WARNING*** On version 6.4.1.x enabling may cause a watchdog reset if used on a device with a configured sensor <BR> `0` = disabled *(default)*<BR> `1` = enabled and also sets [`SetOption59`](#setoption59)`= 1`<BR>If you enable and then disable `SetOption19`, doing so does not set [`SetOption59`](#setoption59)`= 0` and does not revert to default `%prefix%/%topic%/` [`FullTopic`](#fulltopic)<a id="SetOption20"></a>
 SetOption20|Update of Dimmer/Color/CT without turning power on<BR>`0` = disabled *(default)*<BR>`1` = enabled<a id="SetOption21"></a>
 SetOption21|Energy monitoring when power is off<BR>`0` = disabled *(default)*<BR>`1` = enabled<a id="SetOption24"></a>
-SetOption24|Show pressure unit in<BR> `0` = hPa *(default)*<BR> `1` = mmHg<a id="SetOption26"></a>
+SetOption24|Set pressure units in<BR> `0` = hPa *(default)*<BR> `1` = mmHg<a id="SetOption26"></a>
 SetOption26|Use indexes even when only one relay is present<BR> `0` = messages use POWER *(default)*<BR> `1` = messages use POWER1<a id="SetOption28"></a>
 SetOption28|RF received data format<BR> `0` = hex *(default)*<BR> `1` = decimal <a id="SetOption29"></a>
 SetOption29|IR received data format<BR> `0` = hex *(default)*<BR> `1` = decimal <a id="SetOption30"></a>
