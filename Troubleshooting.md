@@ -45,15 +45,8 @@ Using the latest esptool makes this process "rather" easy.
   - Erase the complete flash with command<br/> ``esptool.py --port COM5 erase_flash``
 3. Load Tasmota into a device with command<br/> ``esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin``
 
-### PlatformIO + esptool
-With the Command Prompt execute:
-1. cd %USERPROFILE%\\.platformio\python27\Scripts\
-2. pip install pyserial
-3. pip install esptool
-
-After this you can use the same commands as above:
-1. esptool --port COM5 erase_flash
-2. esptool --port COM5 write_flash --flash_mode dout --flash_size 1MB 0x0 firmware.bin
+### NodeMCU PyFlasher
+If you don't want to install Pythong you can downloads [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher). It offers a checkbox option in the GUI to erase flash before uploading a new binary.
 
 ## MQTT traffic
 To check the flow of MQTT traffic you can use [MQTT Explorer](https://mqtt-explorer.com/) which shows your entire MQTT traffic in an organised and structured way.
