@@ -209,9 +209,9 @@ client.subscribe("tele/my_house_living_room/+")
 # if using sonoff-sensors.bin next section will not work unless you replace "STATE" with "SENSOR"
 while 1:
     if last_topic.startswith("tele/") and last_topic.endswith("STATE"):
-        locate_time = last_payload.find('"Time":')
+        locate_time = last_payload.find(b'"Time":')
         the_time = last_payload[locate_time+8:locate_time+8+19]
-        print("the sonoff thinks the time is: "+the_time)
+        print("the sonoff thinks the time is: "+the_time.decode("utf-8"))
         break
     time.sleep(5)
 
