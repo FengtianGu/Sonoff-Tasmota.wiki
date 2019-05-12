@@ -161,7 +161,7 @@ Let's turn the lights on, wait a few seconds, turn them off, check the status an
 import paho.mqtt.client as mqtt, time, sys
 
 last_topic = ""
-lasy_payload = ""
+last_payload = ""
 
 # main
 def on_connect(client, userdata, flags, rc):
