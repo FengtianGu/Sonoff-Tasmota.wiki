@@ -1000,15 +1000,15 @@ To set the whole period of operation, set the ON timer1 through the web interfac
 
 Write the following rules:
 
-rule1 on Clock#Timer=1 do backlog power 1; ruletimer#1 10 endon
+`rule1 on Clock#Timer=1 do backlog power 1; ruletimer#1 10 endon`
 
 This rule is triggered by global timer 1 and switched the device on then sets the timeout at 10 seconds
 
-rule2 on RuleTimer=1 do backlog power 2; rules#timer=1 10 endon
+`rule2 on RuleTimer=1 do backlog power 2; rules#timer=1 10 endon`
 
 This rule is called on the ruletimer timeout and toggles the power then resets the timer for another 10 seconds
 
-rule3 on Clock#Timer=2 do backlog power 0; ruletimer#1 0 endon
+`rule3 on Clock#Timer=2 do backlog power 0; ruletimer#1 0 endon`
 
 At the end of the desired period of operation, the clocktimer times out and runs rule3 which turns power off and sets the ruletimer to zero so it does not run. The device remains off.
 
