@@ -105,7 +105,7 @@ Use this automation to get all your (auto discovered) devices in sync, including
     - service: mqtt.publish
       data:
         topic: "sonoffs/cmnd/state"
-        payload: "" 
+        payload: ""
 ```
 ### Tip: Make all Tasmota devices be automatically discovered
 
