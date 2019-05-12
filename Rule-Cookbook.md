@@ -824,7 +824,7 @@ on Switch2#State do backlog add1 1; event START endon
 on event#START do event BELL=%var1% endon
 on event#BELL=1.000 do backlog publish cmnd/bell/power on; RuleTimer1 60 endon
 on event#BELL=0 do publish cmnd/bell/power off endon
-on #Timer=1 do backlog var1 0; event BELL=%var1% endon
+on Rules#Timer=1 do backlog var1 0; event BELL=0 endon
 ```
 
 description:
