@@ -23,9 +23,12 @@ Restarts the device.
 ### 7 short presses
 Start OTA update of firmware using [OtaUrl](commands#otaurl). The green LED is lit during the update.
 
-### **Pressing the button for over 40 seconds** 
-Resets the device to  firmware defaults and restarts it. 
->:warning: When a button is configured with a [Switchmode](commands#switchmode) that keeps it as ON while depressed it activates this function.
+### **Button long press**
+Tasmota interprets a button long press according to the setting of [SetOption32](Commands#setoption32) _(default = 40)_. There are two separate functions associated with a long press based on the duration:
+- A HOLD action occurs when when the button is pressed for SetOption32 x 0.1 seconds and released.
+- When the button is held continuously and released after SetOption32 x 1 seconds, Tasmota will reset the device back to firmware defaults and restarts it.
+
+  >:warning: When a button is configured with a [Switchmode](commands#switchmode) that keeps it as ON while depressed it activates this function.
 
 ## [ButtonTopic](Commands#ButtonTopic)
 
