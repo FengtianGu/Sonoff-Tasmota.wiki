@@ -27,10 +27,10 @@ IMPORTANT: For Windows users, before executing *arduino.exe* add an empty folder
 Remove default compile options for floating point ``printf`` and ``scanf`` which are not being used by Tasmota and save 15k code space.
 - Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.4.2* file *platform.txt* with the Tasmota Source code file *arduino\version 2.4.2\platform.txt*.
 
-#### ESP8266 Board version 2.5.0
-Remove default compile options for floating point ``printf`` and ``scanf`` which are not being used by Tasmota and save 15k code space. Remove default exceptions code from Tasmota save 60k code space 
-- Disable Exceptions in Arduino IDE / ``Tools``.
-- Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.5.0* file *platform.txt* with the Tasmota Source code file *arduino\version 2.5.0\platform.txt*. 
+#### ESP8266 Board version 2.5.1
+Remove default compile options for floating point ``printf`` and ``scanf`` which are not being used by Tasmota and save 15k code space. 
+- Use Setting Disable Exceptions in Arduino IDE / ``Tools``
+- Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.5.1* file *platform.txt* with the Tasmota Source code file *arduino\version 2.5.1\platform.txt*. 
 
 #### For all versions
 - Copy all files from the Tasmota release Source code folder *lib* into your *sketchbook\libraries* folder.
