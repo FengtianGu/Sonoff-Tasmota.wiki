@@ -28,7 +28,7 @@
     - [Sending the value of a sensor to MQTT only when a delta is reached](#sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
     - [Adjust the value of a sensor and send it by MQTT](#adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
 26. [Timer-triggered Low frequency blink (intermittent timer)](#26-Timer-triggered-low-frequency-blink)
-27. [Switch relais via serial interface](#27-serial-switch-relais) 
+27. [Switch relais via serial interface](#27-Switch-relais-via-serial-interface) 
 ------------------------------------------------------------------------------
 
 #### 1. Use long press action on a switch
