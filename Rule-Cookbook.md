@@ -27,7 +27,8 @@
 25. [Arithmetic Commands to be used with VARs](#25-arithmetic-commands-to-be-used-with-vars)
     - [Sending the value of a sensor to MQTT only when a delta is reached](#sending-the-value-of-a-sensor-to-mqtt-only-when-a-delta-is-reached)
     - [Adjust the value of a sensor and send it by MQTT](#adjust-the-value-of-a-sensor-and-send-it-by-mqtt)
-26. [Timer-triggered Low frequency blink (intermittent timer)](#26-Timer-triggered-low-frequency-blink) 
+26. [Timer-triggered Low frequency blink (intermittent timer)](#26-Timer-triggered-low-frequency-blink)
+27. [Switch relais via serial interface](#27-serial-switch-relais) 
 ------------------------------------------------------------------------------
 
 #### 1. Use long press action on a switch
@@ -1013,5 +1014,26 @@ This rule is called on the ruletimer timeout and toggles the power then resets t
 At the end of the desired period of operation, the clocktimer times out and runs rule3 which turns power off and sets the ruletimer to zero so it does not run. The device remains off.
 
 These rules were used to run a heater intermittently to keep a room warm in the absence of a thermostat.
+
+------------------------------------------------------------------------------
+#### 27. Switch relais via serial interface
+
+This example switches a connected relais on and off (via the received string) over the software serial. 
+Write the following rules:
+
+`rule1 on SSerialReceived#Data=on do power1 1 endon on SSerialReceived#Data=off do power1 0 endon`
+
+receiving on and off results in
+
+```
+MQT: tele/sonoff-1585B3/RESULT = {"SSerialReceived":"on"}
+RUL: SSERIALRECEIVED#DATA=ON performs "power1 1"
+MQT: stat/sonoff-1585B3/RESULT = {"POWER":"ON"}
+MQT: stat/sonoff-1585B3/POWER = ON
+MQT: tele/sonoff-1585B3/RESULT = {"SSerialReceived":"off"}
+RUL: SSERIALRECEIVED#DATA=OFF performs "power1 0"
+MQT: stat/sonoff-1585B3/RESULT = {"POWER":"OFF"}
+MQT: stat/sonoff-1585B3/POWER = OFF
+```
 
 ------------------------------------------------------------------------------
