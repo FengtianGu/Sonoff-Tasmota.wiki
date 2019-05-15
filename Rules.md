@@ -121,6 +121,13 @@ Trigger           | When it occurs |
 |IrReceived#Data=0x00FF9867|whenever an IR signal with hex code 0x00FF9867 is received|
 |RfReceived#RfKey=4| whenever the [RF Bridge](Sonoff-RF-Bridge-433) receives a recognized RfKey 4 signal
 
+Devices using Software Serial function are supported based on their [JSON](https://github.com/arendst/Sonoff-Tasmota/issues/5638#issuecomment-492680996) status message:
+
+Trigger           | When it occurs |
+------------------|-------------|
+|SSerialReceived#Data=\<string\>| whenever \<string\> is received via software serial|
+
+
 [Back To Top](#top)
 
 ### Rule Command
