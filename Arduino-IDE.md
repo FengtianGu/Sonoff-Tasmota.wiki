@@ -1,4 +1,6 @@
 How to setup and configure Arduino IDE for Tasmota compilation and upload.
+If you did not used Arduino IDE until now, use Platformio or VSC for building Tasmota fimware.
+For these IDEs Setup is much easier and Tasmota project is already configured for.
 
 ## Download Arduino IDE
 - Download Arduino IDE from https://www.arduino.cc/en/Main/Software
