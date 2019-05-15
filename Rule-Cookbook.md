@@ -1018,7 +1018,7 @@ These rules were used to run a heater intermittently to keep a room warm in the 
 ------------------------------------------------------------------------------
 #### 27. Switch relais via serial interface
 
-This example switches a connected relais on and off (via the received string) over the software serial. 
+This example switches a connected relais over the software serial on and off. 
 Write the following rules:
 
 `rule1 on SSerialReceived#Data=on do power1 1 endon on SSerialReceived#Data=off do power1 0 endon`
