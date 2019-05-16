@@ -8,7 +8,7 @@ Each module is assigned a number which is used in [Templates](templates) configu
 
 | #| Name| Module specifics
 | ---: | :--- | :---
-| 0 | Template | Module from currently active template. Its named after the template NAME field.|
+| 0 | Template | Module from currently active template. Named after the template NAME field.|
 | 1 | Sonoff Basic | 
 | 2 | Sonoff RF | 
 | 3 | Sonoff SV | 
