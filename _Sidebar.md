@@ -21,14 +21,14 @@
 [**Displays**](Displays)<br>
 [**Buttons and Switches**](Buttons-and-Switches)<br>
 <br>
-**Usage**<br>
+**Features**<br>
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
 [**Smart Home Integrations**](Integrations) <br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 <br>
-**Featured Topics**<br>
+**Useful Topics**<br>
 [**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
 [**MQTT Overview**](MQTT-Overview)<br>
 [**MQTT Retained Messages**](PowerOnState-Configuration)<br>
