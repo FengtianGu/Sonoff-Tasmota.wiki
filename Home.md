@@ -23,6 +23,10 @@ You will need [some tools](Prerequisites) to [prepare](Hardware-preparation) you
 
 ## News
 <img src="https://user-images.githubusercontent.com/5904370/55974399-d4ada180-5c87-11e9-99cc-316220bf5e95.png" align="right" width=200></img>
+**2019-05-15**
+
+200 devices are now listed in the [Templates repository](https://blakadder.github.io/templates) and India devices have their own page.
+ 
 **2019-05-13**
 
 [Shelly 1PM](https://blakadder.github.io/templates/shelly_1PM.html) sensors support is added in 6.5.0.10 development branch. 
