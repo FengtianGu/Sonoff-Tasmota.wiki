@@ -9,7 +9,6 @@ The software supports:
 - [Dual wire or I<sup>2</sup>C sensors](#i2c-sensor)
 - [Single wire devices](#device)
 
-Only one sensor per group is allowed.
 
 ## Single wire sensor
 The following single wire sensors are supported:
