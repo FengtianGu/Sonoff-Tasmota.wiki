@@ -30,7 +30,7 @@ When you have identified pins on your device, connect wires according to the tab
 |        GND | GND                |
 
 **Note that TX from your adapter goes to RX on the ESP8266 device and RX from adapter goes to TX on the device!**
-![wiring](https://user-images.githubusercontent.com/24528715/57868836-01635480-7804-11e9-8400-63a73a8a1113.jpg))
+![Image courtesy of https://www.domo-blog.fr/](https://user-images.githubusercontent.com/5904370/57880182-69bf2f80-781e-11e9-8953-88599cb89155.png)
 
 ## Bringing the Module in Flash Mode
 <img alt="Example without button" src="https://user-images.githubusercontent.com/5904370/55689595-8dbd6480-5986-11e9-81c6-a13c6b7e5971.png" height=200 align=right></img>
