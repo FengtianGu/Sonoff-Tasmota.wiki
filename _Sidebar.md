@@ -17,11 +17,12 @@
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
-[**Smart Home Integrations**](Integrations) <br>[**Lights**](Lights)<BR>
 [**Modules**](Modules)<br>
+[**Lights**](Lights)<BR>
+[**Buttons and Switches**](Buttons-and-Switches)<br>
 [**Sensors**](Supported-Sensors)<br>
 [**Displays**](Displays)<br>
-[**Buttons and Switches**](Buttons-and-Switches)<br>
+[**Smart Home Integrations**](Integrations) <br>
 <br>
 **Device Configuration**<br>
 [**Device Templates**](https://blakadder.github.io/templates/)<br>
