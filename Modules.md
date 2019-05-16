@@ -4,7 +4,7 @@ A **module** is a firmware supported device which has specific code to enable on
 
 **Configure Module** page is used to configure your device as one of the modules **and** to configure additional components connected to one of the free GPIO pins.
 
-Each module is assigned a number which is used in [Templates](templates) configuration (BASE number) and when using [`Module`](commands#module) command.
+Each module is assigned a number which is used in [Template configuration](templates#base) or when using [`Module`](commands#module) command.
 
 | #| Name| Module specifics
 | ---: | :--- | :---
