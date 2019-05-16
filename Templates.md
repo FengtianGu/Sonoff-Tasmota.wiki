@@ -207,4 +207,4 @@ BASE is the [starting module](Modules) setup for the custom template. Some modul
 
 ***example***
 >In the [RGB Smart Plug](https://blakadder.github.io/templates/rgbpow.html)
-template we used the [`BlitzWolf SHP (45)`](Moduels#BlitzwolfSHP) module as BASE since the power monitoring circuitry is identical but GPIO00, GPIO02 were changed and an unused GPIO04 was added to enable the RGB LED function. Using that specific module we took advantage of that module's calibrated power monitoring special programming which the `Generic (18)` module does not use.
+template we used the [`BlitzWolf SHP (45)`](Modules#BlitzwolfSHP) module as BASE since the power monitoring circuitry is identical but GPIO00, GPIO02 were changed and an unused GPIO04 was added to enable the RGB LED function. Using that specific module we took advantage of that module's calibrated power monitoring special programming which the `Generic (18)` module does not use.
