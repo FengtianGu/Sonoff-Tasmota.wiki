@@ -9,7 +9,7 @@ Each module is assigned a number which is used in [Template configuration](templ
 
 | #| Name| Module specifics
 | ---: | :--- | :---
-| 0 | Template | Module from currently active template. Named after the template NAME field.|
+| 0 | Template | Module for currently active template. Named after the template NAME field. <br>*If a template is not active it will display `Generic (0)`. **Do not use it until you enter a template**, use `Generic (18)`*|
 | 1 | Sonoff Basic | 
 | 2 | Sonoff RF | 
 | 3 | Sonoff SV | 
