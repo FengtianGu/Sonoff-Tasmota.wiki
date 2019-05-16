@@ -13,19 +13,19 @@
 [**Tutorials**](Tutorials)<br>
 [**FAQ**](FAQ)<br>
 <br>
-**Device Configuration**<br>
-[**Device Templates**](https://blakadder.github.io/templates/)<br>
-[**Supported Modules**](Supported-Devices)<br>
-[**Lights**](Lights)<BR>
-[**Sensors**](Supported-Sensors)<br>
-[**Displays**](Displays)<br>
-[**Buttons and Switches**](Buttons-and-Switches)<br>
-<br>
 **Features**<br>
 [**Commands**](Commands)<br>
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
-[**Smart Home Integrations**](Integrations) <br>
+[**Smart Home Integrations**](Integrations) <br>[**Lights**](Lights)<BR>
+[**Modules**](Modules)<br>
+[**Sensors**](Supported-Sensors)<br>
+[**Displays**](Displays)<br>
+[**Buttons and Switches**](Buttons-and-Switches)<br>
+<br>
+**Device Configuration**<br>
+[**Device Templates**](https://blakadder.github.io/templates/)<br>
+[**Supported Modules**](Supported-Devices)<br>
 <br>
 **Useful Topics**<br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
