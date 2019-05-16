@@ -291,7 +291,7 @@ An available button is configured as switch to set thermostat ON or OFF
 `on event#toggling1=1 do mem 0 endon`
 
 Check temp sensor connection. If fails, set to off and turn off thermostat. Also continue checking
-`on #Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon`
+`on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon`
 
 Resets checking timer if temperature is connected
 `on tele-SI7021#temperature do backlog var1 1; RuleTimer1 30; event ctrl_ready=1; event temp_demand=%value% endon`
@@ -330,13 +330,13 @@ INITIAL CONFIG: (To note RuleTimer1 must be greater that TelePeriod for expected
 RULES:
 
 ```
-Rule1 on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on #Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on tele-SI7021#temperature do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
+Rule1 on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on tele-SI7021#temperature do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
 ```
 
 EXAMPLE RULES WITHOUT TEMP SENSOR TO TEST THE THERMOSTAT RULES
 
 ```
-Rule on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on #Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on event#temp do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
+Rule on system#boot do RuleTimer1 70 endon on Switch1#State do event toggling1=%mem1% endon on event#toggling1=0 do mem 1 endon on event#toggling1=1 do mem 0 endon on Rules#Timer=1 do backlog var1 0; RuleTimer1 70; power1 0 endon on event#temp do backlog var1 1; RuleTimer1 70; event ctrl_ready=1; event temp_demand=%value% endon on event#ctrl_ready>%mem1% do var1 0 endon on event#temp_demand>%mem2% do power1 0 endon on event#temp_demand<%mem3% do power1 %var1% endon
 ```
 
 TESTS:
@@ -361,7 +361,7 @@ TIMERS:
 #### 10. Simple Staircase Timer
 **Rule:**
 
-`Rule1 on button1#state do backlog power1 %value%; RuleTimer1 600 endon on #Timer=1 do power1 off endon`
+`Rule1 on button1#state do backlog power1 %value%; RuleTimer1 600 endon on Rules#Timer=1 do power1 off endon`
 
 **Result:**
 
@@ -373,7 +373,7 @@ TIMERS:
 
  * Additionally RuleTimer1 will begin to countdown 10 minutes
 
-` on #Timer=1 do power1 off endon`
+` on Rules#Timer=1 do power1 off endon`
 
  * After the RuleTimer1 expires the light will be switched off (if you forgot to switch it off)
 
@@ -406,7 +406,7 @@ and i type the following rules in the konsole:
 
 `Rule1 on analog#a0<400 do backlog Rule3 0; Rule2 1 endon on analog#a0>500 do backlog Rule2 0; Rule3 1 endon`
 
-`Rule2 on switch1#state do backlog power1 1; RuleTimer1 30 endon on #Timer=1 do power1 off endon`
+`Rule2 on switch1#state do backlog power1 1; RuleTimer1 30 endon on Rules#Timer=1 do power1 off endon`
 
 `Rule3 on switch1#state do power1 off endon`
 
@@ -431,7 +431,7 @@ disable Rule2 and activate Rule3
 
  * Rule2 activates the LEDs for RuleTimer1 30 seconds on each trigger from PIR the RuleTimer start again.
 
-`on #Timer=1 do power1 off`
+`on Rules#Timer=1 do power1 off`
 The LEDs turn off after the RuleTimer expires
 
 * Rule3 is active on daylight and pipe the PIR signal in a power1 off signal. The LEDs stay off.
@@ -1009,7 +1009,7 @@ This rule is triggered by global timer 1 and switched the device on then sets th
 
 This rule is called on the ruletimer timeout and toggles the power then resets the timer for another 10 seconds
 
-`rule3 on Clock#Timer=2 do backlog power 0; ruletimer#1 0 endon`
+`rule3 on Clock#Timer=2 do backlog power 0; rules#timer=1 0 endon`
 
 At the end of the desired period of operation, the clocktimer times out and runs rule3 which turns power off and sets the ruletimer to zero so it does not run. The device remains off.
 
