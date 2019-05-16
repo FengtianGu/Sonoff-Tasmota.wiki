@@ -355,9 +355,12 @@ Example: Core-/SDK-Version: **2_3_0**/1.5.3(aec24ac9)
   - If the Wi-Fi router has auto channel, channel switching is not reliably  managed by this core. Use Fixed Channels in the router instead.
 
 * 2.5.0: 
-  - This core has some unsolved issues (do not use if no need for), better try latest core/stage 
-  - All Tasmota features
-  - Modem Sleep works to save energy (see [Energy Saving](Energy-Saving))
+  - This core has some unsolved issues. Do not use.  
+
+* 2.5.1 (bug fix release of 2.5.0): 
+  - All Tasmota features work
+  - Extend PWM resolution for low brightness lights [(Details)](https://github.com/arendst/Sonoff-Tasmota/pull/5742)
+  - Modem Sleep doesn't work but Tasmota has a CPU dynamic sleep to save energy, so it is not a big issue for this core
   - Alexa works
   - Web UI is fast
   - Serial Software exceptions of 2.3.0 are solved
