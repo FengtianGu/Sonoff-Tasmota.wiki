@@ -1,4 +1,4 @@
-Tasmota WebUI displays **Brightness** and **CT** or **White** level sliders depending on the number of channels configured.
+Tasmota WebUI displays **Brightness** and **CT** or **White** level sliders depending on your module or the number of PWM channels configured.
 
 The WebUI doesn't have a color picker for RGB lights due to memory and flash size requirements to implement one. Instead use [`Color`](commands#color) to control colors.
 
