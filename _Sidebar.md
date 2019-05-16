@@ -26,13 +26,13 @@
 [**Rules**](Rules)<br>
 [**Templates**](Templates)<br>
 [**Smart Home Integrations**](Integrations) <br>
-[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 <br>
 **Useful Topics**<br>
-[**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
+[**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
 [**MQTT Overview**](MQTT-Overview)<br>
 [**MQTT Retained Messages**](PowerOnState-Configuration)<br>
 [**Energy Saving**](Energy-Saving)<br>
+[**Securing Your Setup**](Securing-your-IoT-from-hacking)<br>
 [**Syslog Setup**](https://www.sigmdel.ca/michel/ha/rpi/syslog_en.html)<br>
 [**Theo's Tips**](Theo's-Tasmota-Tips)<br>
 [**Various Tips**](Tips)<br>
