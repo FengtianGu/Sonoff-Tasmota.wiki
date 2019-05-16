@@ -408,8 +408,8 @@ SetOption52|Control display of optional time offset from UTC in JSON messages<BR
 SetOption53|Display hostname and IP address in GUI<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption54"></a>
 SetOption54|Apply [`SetOption20`](#SetOption20) settings to commands from Tuya device<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption55"></a>
 SetOption55|mDNS service<BR>`0` = disable *(default)* <BR> `1` = enable<a id="SetOption56"></a>
-SetOption56|Wi-Fi network scan to select strongest signal on restart<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption57"></a>
-SetOption57|Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption58"></a>
+SetOption56|Wi-Fi network scan to select strongest signal on restart (network has to be visible)<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption57"></a>
+SetOption57|Wi-Fi network re-scan every 44 minutes with switch to +10dB stronger signal if detected (only visible networks)<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption58"></a>
 SetOption58|[IR Raw data in JSON message](https://github.com/arendst/Sonoff-Tasmota/issues/2116#issuecomment-440716483)<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption59"></a>
 SetOption59|Send `tele/%topic%/STATE` in addition to `stat/%topic%/RESULT` for commands: [`State`](#State), [`Power`](#Power) and any command causing a light to be turned on.<BR>`0` = disable *(default)*<BR> `1` = enable<a id="SetOption60"></a>
 SetOption60|Enable normal sleep instead of [dynamic sleep](Dynamic%20Sleep)<BR> `0` = dynamic sleep *(default)*<BR> `1` = sleep<a id="SetOption61"></a>
