@@ -3,7 +3,7 @@ The Shelly 1 is supported in Tasmota from version 6.2.1.7<br>
 <img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
 * [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
-* [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
+* [Allterco Shelly 1 Shop](https://shelly.cloud/product/shelly-1-open-source/)
 
 ## ⚠️️Special Shelly Attention⚠️️
 
