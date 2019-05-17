@@ -24,8 +24,8 @@
 [**Displays**](Displays)<br>
 [**Smart Home Integrations**](Integrations) <br>
 <br>
-Devices
-[**Device Templates**](https://blakadder.github.io/templates/)<br>
+**Devices**<br>
+[**Device Templates Repository**](https://blakadder.github.io/templates/)<br>
 [**Flashing Guides**](supported-devices)
 <br>
 **Useful Topics**<br>
