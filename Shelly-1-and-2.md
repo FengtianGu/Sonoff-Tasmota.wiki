@@ -1,10 +1,12 @@
 The Shelly 1 and 2 are fully supported in Tasmota from version 6.2.1.7<br>
+The Shelly 1PM is supported in Tasmota 6.5.0.10 using below template.
 The Shelly 2.5 is supported in Tasmota 6.5.0.8 using below template.
 
 <img src="https://shelly.cloud/wp-content/uploads/2018/11/shelly1_thumb.png" width="250" align="right" />
 
 * [Allterco Shelly 1 Product Page](https://shelly.cloud/shelly1-open-source/)
 * [Allterco Shelly 1 Shop: https](https://shelly.cloud/product/shelly-1-open-source/)
+* [Allterco Shelly 1 PM Product Page](https://shelly.cloud/shelly-1pm-wifi-smart-relay-home-automation/)
 * Shelly 2 sales discontinued 
 * [Shelly 1 and 2 Initial issue](https://github.com/arendst/Sonoff-Tasmota/issues/2789)
 * [Allterco Shelly 2.5 Product Page](https://shelly.cloud/shelly-25-wifi-smart-relay-roller-shutter-home-automation/)
@@ -39,6 +41,16 @@ Please note what version of the Shelly 1 you have (V1, V2 or V3). The V2 user gu
 ### Video tutorial by BurnsHA
 [![](http://img.youtube.com/vi/O5MT5t1DT6A/0.jpg)](http://www.youtube.com/watch?v=O5MT5t1DT6A "")
 
+# [Shelly 1PM](https://shelly.cloud/shelly-1pm-wifi-smart-relay-home-automation/)
+An ESP8266 with 2MB flash single relay device 42mm "round" in size.
+
+## Serial Connection
+Shelly1PM comes with a partially exposed programming/debug header which can be used to flash Tasmota on the device. A USB-to-UART adapter is needed as well as a reliable 3.3V with at least 350 mA drive capability. The following diagram shows the device pinout and power source voltage selection jumper.
+
+<img src="https://github.com/arendst/arendst.github.io/blob/master/media/shelly/shelly1pm-pinout-812x400.png" height="250" />
+
+## Template as of v6.5.0.10
+``{"NAME":"Shelly 1PM","GPIO":[56,0,0,0,82,134,0,0,0,0,0,21,0],"FLAG":2,"BASE":18}``
 
 # Shelly 2
 An ESP8266 with 2MB flash dual relay device with Energy Monitoring the size of round 45mm.<br>
