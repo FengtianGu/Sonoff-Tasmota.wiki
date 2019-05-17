@@ -24,9 +24,9 @@
 [**Displays**](Displays)<br>
 [**Smart Home Integrations**](Integrations) <br>
 <br>
-**Device Configuration**<br>
+Devices
 [**Device Templates**](https://blakadder.github.io/templates/)<br>
-[**Supported Modules**](Supported-Devices)<br>
+[**Flashing Guides**](supported-devices)
 <br>
 **Useful Topics**<br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
