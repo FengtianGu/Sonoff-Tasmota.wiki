@@ -26,7 +26,7 @@
 <br>
 **Devices**<br>
 [**Device Templates Repository**](https://blakadder.github.io/templates/)<br>
-[**Flashing Guides**](supported-devices)br>
+[**Flashing Guides**](supported-devices)<br>
 <br>
 **Useful Topics**<br>
 [**Power Monitoring Calibration**](Power-Monitoring-Calibration)<br>
