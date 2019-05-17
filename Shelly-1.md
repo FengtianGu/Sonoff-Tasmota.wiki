@@ -16,7 +16,6 @@ It can at least destroy your Shelly!
 **Check the correct jumper position before connecting AC power to Shelly 1.**
 If the jumper is set to 12V you will destroy your Shelly!
 
-# [Shelly 1](https://shelly.cloud/shelly1-open-source/)
 An ESP8266 with 2MB flash single relay device 42mm "round" in size.
 
 ## Serial Connection
