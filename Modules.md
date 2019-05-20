@@ -22,7 +22,7 @@ Each module is assigned a number which is used in [Template configuration](templ
 | 10 | Sonoff Touch | Invert LedState 1 functionality
 | 11 | Sonoff LED | Set light type to 2 PWM channels disregarding SetOption15. Fix device specific LED instabilities by disabling GPIO04, GPIO5 and GPIO14
 | 12 | 1 Channel | 
-| 13 | 4 Channel | 
+| 13 | 4 Channel | See Sonoff Dual
 | 14 | Motor C/AC | Force all relays ON at Power On and disable command PowerOnState
 | 15 | ElectroDragon | 
 | 16 | EXS Relay(s) | Enable pulse latching using even/odd numbered relay pairs
@@ -37,9 +37,9 @@ Each module is assigned a number which is used in [Template configuration](templ
 | 25 | Sonoff RF Bridge | Enable and Process data via hardware serial interface using GPIO01 and GPIO03. Change baudrate to 19200 bps. Process 16 buttons in web GUI. Enable EFM8BB1 firmware upload
 | 26 | Sonoff B1 | Set light type to RGBWC using MY92x1
 | 27 | Ailight | Set light type to RGBW using MY92x1
-| 28 | Sonoff T1 1Ch | See 10
-| 29 | Sonoff T1 2Ch | See 10
-| 30 | Sonoff T1 3Ch | See 10
+| 28 | Sonoff T1 1Ch | See Sonoff Touch
+| 29 | Sonoff T1 2Ch | See Sonoff Touch
+| 30 | Sonoff T1 3Ch | See Sonoff Touch
 | 31 | Supla Espablo | 
 | 32 | Witty Cloud | 
 | 33 | Yunshan Relay | 
