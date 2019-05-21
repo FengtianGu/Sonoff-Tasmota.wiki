@@ -145,6 +145,7 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |33|Relay5i|34|Relay6i|35|Relay7i|36|Relay8i|
 |52|Led1|53|Led2|54|Led3|55|Led4|
 |56|Led1i|57|Led2i|58|Led3i|59|Led4i|
+|157|LedLink|158|LedLinki|
 |37|PWM1|38|PWM2|39|PWM3|40|PWM4|
 |41|PWM5|46|PWM1i|47|PWM2i|48|PWM3i|
 |49|PWM4i|50|PWM5i|
