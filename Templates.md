@@ -183,7 +183,7 @@ The GPIO functionality numbers are the same as shown by command ``GPIOs``. In ad
 |140|SM16716 CLK|141|SM16716 DAT|142|SM16716 PWR|
 |143|MY92x1 DI|144|MY92x1 DCKI|
 |145|CSE7766 Tx|146|CSE7766 Rx|
-|147|ALux IrRcv|
+|147|ALux IrRcv|159|ALux IrSel|
 |148|Serial Tx|149|Serial Rx|
 
 [Google Sheet](https://docs.google.com/spreadsheets/d/10aYCaR3P09omn_vryFGyyq7dS-XK54K2fGAcb4gruik/edit?usp=sharing) with the GPIOS sorted by number or alphabetically.
