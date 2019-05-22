@@ -1,7 +1,6 @@
 This is just a small part of [supported devices](https://blakadder.github.io/templates). All the devices listed come with a guide on flashing and using it with Tasmota.
 
 - [**Sonoff 4CH**](https://blakadder.github.io/templates/sonoff_4CH.html)<img src="https://user-images.githubusercontent.com/5904370/53279262-400ad680-370f-11e9-8449-742fbfac5908.png" align="right" />
-
 - [**Sonoff 4CH Pro**](https://blakadder.github.io/templates/sonoff_4CH_Pro.html)
 - [**Sonoff 4CH DIY**](Sonoff-4CH-DIY)
 - [**Sonoff / Geekcreit 2CH**](Geekcreit-Sonoff-2-Channel-Relay-(AC-85V-250V))
