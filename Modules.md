@@ -1,4 +1,4 @@
-A **module** is a firmware supported device which has specific code to enable one of its features.
+**Module** is a firmware supported device which has specific code to enable one of its features.
 
 > New Modules are added to Tasmota only if a device requires additional code for new functions. Use [Templates](Templates) first to configure your device if it's not in the module list.
 
