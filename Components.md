@@ -2,7 +2,7 @@
 
 Components can be: buttons, switches, relays, LEDs, sensors, displays, MCU units, etc. Every component is assigned to the ESP8266 GPIO it is wired (connected) to in the device template. 
 
-Every Tasmota device has components configured by default. Most often there is a relay, a button and a LED configured as is the case for a Sonoff Basic in the following image.
+Every Tasmota device has some components configured by default. Most often there is a relay, a button and a LED configured as is the case for a Sonoff Basic in the following image.
 
 ![Sonoff components](https://user-images.githubusercontent.com/5904370/58194273-61a33c00-7cc5-11e9-96f2-e676d184453a.png)
 
