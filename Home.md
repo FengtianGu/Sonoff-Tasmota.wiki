@@ -1,5 +1,4 @@
 ![Logo](https://user-images.githubusercontent.com/48162188/58189472-dae96180-7cba-11e9-83bc-f27f9fa7f660.png)
-<img src="https://user-images.githubusercontent.com/5904370/55939882-34338f00-5c3f-11e9-8c33-78b5590ea352.png" height=150 align="right"></img>
 
 Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki/ESP8266) based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/), [Allterco Shelly](https://shelly.cloud) and [many, many more](https://blakadder.github.io/templates).
 
