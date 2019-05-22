@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/blakadder/Sonoff-Tasmota/development/tools/logo/TASMOTA_FullLogo_Vector.svg" alt="Logo" />
 
+##Home
+
 Alternative open source firmware for [**ESP8266**](https://en.wikipedia.org/wiki/ESP8266) based devices such as [iTead Sonoff](https://sonoff.itead.cc/en/), [Allterco Shelly](https://shelly.cloud) and [many, many more](https://blakadder.github.io/templates).
 
 ### Features
