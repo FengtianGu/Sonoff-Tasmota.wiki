@@ -1,6 +1,6 @@
 If you have followed [Hardware preparation](Hardware-preparation) your device is in Flash Mode and ready to be flashed with Tasmota and for that you need a **flashing tool**.
 
-Jump [here](#flashing-and-compiling-from-source) if you want to compile your own version of Tasmota. Be sure that you download the appropriate firmware for your device. For devices with 1MB of flash memory (such as many Sonoff devices), precompiled binaries can be found at https://thehackbox.org/tasmota/. Using the wrong version may result in an boot loop or unstable operation.
+Jump [here](#flashing-and-compiling-from-source) if you want to compile your own version of Tasmota.
 
 # NodeMCU PyFlasher
 NodeMCU PyFlasher is an easy to use GUI flasher based on [esptool.py](https://github.com/espressif/esptool) and is our recommended tool for a quick and easy flash.
