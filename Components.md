@@ -6,7 +6,7 @@ Every Tasmota device has components configured by default. Most often there is a
 
 ![Sonoff components](https://user-images.githubusercontent.com/5904370/58194273-61a33c00-7cc5-11e9-96f2-e676d184453a.png)
 
-> GPIOs configured as User (255) are the GPIOs that can be configured in the Configure Module page. See image in adding components!
+> GPIOs configured as User (255) are the GPIOs that can be assigned to components in the Configure Module page. See next image for an example!
 
 ## Adding Components
 If you wish to expand a device with your own component, after properly wiring everything, you need to assign it to a free GPIO in **Configure Module** page or use command [`GPIO`](commands#gpio).
